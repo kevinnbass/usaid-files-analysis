@@ -7,7 +7,7 @@ structured rows of the data repository (https://github.com/kevinnbass/usaid-file
 its quoted words show any of six stated tests (`TESTS.md`), groups the rows that do into distinct activities, and checks every step.
 Frozen outputs: version 2026-12-07c (built 2026-12-07T19:00:19Z, with the additions of two further readings, the struck-text check, and programs and their parts marked); the earlier version 2026-12-07a is kept as it was in `versions/2026-12-07a/`.
 
-Version v1.0. Compiled by Kevin Bass (@kevinnbass). Corrections are welcome as issues: name the row (`uid`) or activity and the page.
+Version v1.1. Compiled by Kevin Bass (@kevinnbass). Corrections are welcome as issues: name the row (`uid`) or activity and the page.
 
 ## What is here
 | path | what | size |
@@ -19,7 +19,7 @@ Version v1.0. Compiled by Kevin Bass (@kevinnbass). Corrections are welcome as i
 | `figure/` | both figures, their tables and every element of each | |
 | `cuts/` | big-picture tables of this version (`cuts/CUTS.md` gives each counting rule) | |
 | `baseline/polls.tsv` | what polls ask Americans about foreign aid | 178 lines |
-| `versions/` | the frozen outputs of each version, byte for byte | 47 files |
+| `versions/` | the frozen outputs of each version, byte for byte | 49 files |
 | `method/` | the contracts, check tables, dispositions and scripts of every step after the rows | |
 
 ## The six tests
@@ -41,7 +41,7 @@ Version v1.0. Compiled by Kevin Bass (@kevinnbass). Corrections are welcome as i
 4. **Final checks.** Every activity under every test was judged against the pages by two more independent readers (test shown, grade right, plain or strained fit); every label and every element of the figures was checked by a reader that did not write it. Every objection has a written disposition (`method/checks/`).
 5. **Undecided tests (the doubt check).** The first reader had marked 1060 tests on rows as considered but undecided. Each was judged against the page by two separate readers (50 reader lanes in all, with tests whose answer was known mixed in both ways), a third where the two differed, and two more for a follow-up set. 312 tests were added, on 302 rows. 748 were left out: 507 because no reader found the test shown, 107 because the readers decided it was not shown, 132 because the words that showed it stood outside the row's quotations and not every reader called the fit plain (the project's rule), and 2 withdrawn by the supervisor after four readers split two and two (`method/checks/doubt_dispositions.tsv`).
 6. **Third reading.** A third reader read every page again (3315 pages) for passages that meet a test and stand in no row, and two auditors judged each of the 45 rows it proposed that were not passages already recorded; 34 were accepted and 1 later withdrawn, so 33 stand in `rows.jsonl`. To measure what it still misses, 139 known passages were hidden from the third readers; they found 110 again by the same passage. The catalogue is therefore not a complete list of what the files contain.
-7. **Field check.** Two more readers checked the `attribution` of every row under the messaging test that was not added by the doubt check (371 rows: 66 `shown`, 305 `not_stated`; 56 changed from the first reading) and every printed amount on a row with a test (121 amounts: 119 found as printed, of which 96 are for the activity itself, 10 for a part of it, 11 the budget of a larger program or award, 2 unclear). The line between "told" and "not stated" is a judgment of what the page says; no page says an audience was kept from knowing.
+7. **Field check.** Two more readers checked the `attribution` of every row under the messaging test that was not added by the doubt check (371 rows: 66 `shown`, 305 `not_stated`; 56 changed from the first reading) and every printed amount on a row with a test (121 amounts: 119 found as printed, of which 96 are for what the passage records, 10 for a part of it, 11 the budget of a larger program or award, 2 unclear). Those scopes are relative to the passage, not to the catalogue activity a line is listed under; two further readers judged each of the 110 listed amounts relative to its catalogue activity (`cuts/amounts.v2.tsv`, `cuts/ERRATA.md`: 72 own total, 14 part, 9 rate, 8 own, one of several figures, 6 larger, 1 unclear; 105 the same from both readers, 5 decided by the supervisor). The line between "told" and "not stated" is a judgment of what the page says; no page says an audience was kept from knowing.
 
 No person has read all 459 files. The readers and checkers were language models (`method/models.tsv`); the safeguards are exact quotations re-found by script, independent readings, planted faults to measure what a checker misses, and tables in which every change keeps what it replaced.
 

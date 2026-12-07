@@ -89,7 +89,7 @@ def main():
         sys.exit(f'{O} exists: give --replace (the earlier file is kept beside it)')
     lines = [
         ('README.md', 'both', 'each part writes its own'), ('FIELDS.md', 'both', 'each part writes its own'), ('VERSION', 'both', 'the build'),
-        ('MANIFEST.sha256', 'both', 'sha256 of every file of the part'), ('LICENSE.md', 'both', 'the licence of each kind of file'),
+        ('MANIFEST.sha256', 'both', 'sha256 of every file of the part'), ('LICENSE.md', 'both', 'the licence of each kind of file'), ('CHANGES.md', 'both', 'what changed between releases of the part'),
         ('documents.tsv', 'data', 'one line per file; the count of rows with a test is left out of this part'),
         ('proof/*', 'data', 'how each copy was proven'), ('originals/*', 'data', 'the files as posted'), ('text/*', 'data', 'the page-marked text'),
         ('rows.jsonl', 'data', 'the neutral fields of every row'), ('rows.tsv', 'data', 'the neutral fields of every row'),
