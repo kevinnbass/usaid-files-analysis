@@ -1,0 +1,24 @@
+uid	doc_id	page	field	source	kind	words_in_span	struck_words_in_span	struck_words	tests	activity_ids	page_image
+x1_01-108	batch-2-016	1	quote	text layer	part of the span	37	4	Sensitive But Unclassified (SBU)			data/record/struck_pages/batch-2-016_p1.png
+x1_01-109	batch-2-016	2	quote	text layer	part of the span	23	1	SBU.			data/record/struck_pages/batch-2-016_p2.png
+x1_05-013	batch-2-089	19	quote2	text layer	part of the span	11	1	(SBU)			data/record/struck_pages/batch-2-089_p19.png
+x1_05-029	batch-2-090	1	quote	text layer	part of the span	36	2	non-SBU SBU			data/record/struck_pages/batch-2-090_p1.png
+x1_06-056	batch-2-103	7	quote	text layer	part of the span	46	1	(SBU)	T3	c1_02-a053	data/record/struck_pages/batch-2-103_p7.png
+x1_06-058	batch-2-103	7	quote	text layer	part of the span	25	1	(SBU)	T3 T5	c1_02-a053	data/record/struck_pages/batch-2-103_p7.png
+x1_06-178	batch-2-112	2	quote2	text layer	part of the span	23	3	senior and technical			data/record/struck_pages/batch-2-112_p2.png
+x1_08-015	batch-2-132	1	quote	text layer	part of the span	24	8	Please keep this document internal to the USG.			data/record/struck_pages/batch-2-132_p1.png
+x1_10-084	batch-2-189	15	quote2	text layer	punctuation only	14	2	= –			data/record/struck_pages/batch-2-189_p15.png
+x1_11-106	batch-2-210	4	quote	text layer	part of the span	8	3	(SBU, USAID Internal)			data/record/struck_pages/batch-2-210_p4.png
+x1_11-106	batch-2-210	4	quote2	text layer	part of the span	12	3	(SBU, USAID Internal)Why			data/record/struck_pages/batch-2-210_p4.png
+x1_26-041	publication-005	4	quote2	text layer	part of the span	12	1	our			data/record/struck_pages/publication-005_p4.png
+x1_33-008	publication-022	15	quote	text layer	part of the span	20	1	(SBU)			data/record/struck_pages/publication-022_p15.png
+x1_33-009	publication-022	17	quote	text layer	part of the span	61	1	(SBU)	T3 T4	c1_03-a041	data/record/struck_pages/publication-022_p17.png
+x1_33-035	publication-022	54	quote	text layer	part of the span	54	1	(SBU)	T3	c1_03-a020	data/record/struck_pages/publication-022_p54.png
+x1_33-061	publication-022	98	quote	text layer	part of the span	50	1	(SBU)	T3	c1_02-a010	data/record/struck_pages/publication-022_p98.png
+x1_33-066	publication-022	104	quote	text layer	part of the span	27	1	(SBU)			data/record/struck_pages/publication-022_p104.png
+x1_34-034	publication-015	9	quote2	OCR	whole span	46	46	These partners monitor, identify, and expose disinformation to alert governments, civil society, and tech companies of hateful and dangerous speech and disinformation. They provide critical signals that social media platforms could and should address, of bad actors and behaviors before they lead to real world harms.	T1 T2	c1_03-a076	data/record/struck_pages/publication-015_p9.png
+x1_36-073	publication-107	3	quote	text layer	part of the span	23	1	(SBU)	T3 T5	c1_03-a084	data/record/struck_pages/publication-107_p3.png
+x1_40-075	publication-092	1	quote	text layer	part of the span	28	1	(SBU)			data/record/struck_pages/publication-092_p1.png
+x2_05-a053	batch-2-095	7	quote	text layer	part of the span	46	1	(SBU)	T3	c1_02-a053	data/record/struck_pages/batch-2-095_p7.png
+x2_06-a051	batch-2-112	1	quote	text layer	part of the span	45	11	Once the Action Memo is cleared and we finish interagency coordination,			data/record/struck_pages/batch-2-112_p1.png
+x2_08-a015	batch-2-149	1	quote2	text layer	part of the span	7	1	(SBU)			data/record/struck_pages/batch-2-149_p1.png

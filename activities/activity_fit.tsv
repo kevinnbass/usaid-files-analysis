@@ -1,0 +1,760 @@
+activity_id	test	fit	readers	why	source
+c1_01-a001	T1	strained	4	The slide does not say to whom accounts are reported; two-column layout leaves only this short span on one line. | Page columns are interleaved; the platform receiving reports is not named, so reporting to a platform is inferred from 'report accounts'. | The slide does not say to whom accounts are reported (a platform is not named); the two-column text layer interleaves this bullet with USAID/Mali's. | Page says accounts are reported but does not name the platform or say removal is sought; page text interleaves two columns.	added rows: x1_03-086 strained (doubt u1_12:db-0690 u1b_14:db-2058); x1_08-004 strained (doubt u1_10:db-0596 u1b_12:db-1923)
+c1_01-a001	T2	plain	2		f3_01:ac-213 f4_05:ac-904
+c1_01-a002	T2	plain	2		f3_05:ac-441 f4_05:ac-903
+c1_01-a002	T3	plain	2		f3_03:ac-304 f3b_03:ac-590
+c1_01-a003	T2	plain	2		f3_05:ac-427 f4_08:ac-1105
+c1_01-a004	T3	plain	2		f3_07:ac-521 f4_01:ac-664
+c1_01-a005	T2	strained	2	Sentiment analysis of comments on the program's own posts to measure campaign reception; routine evaluation. | Sentiment analysis of comments on the program's own content, to measure campaign reception; tracking people's speech only on a broad reading.	f3_04:ac-372 f4_03:ac-800
+c1_01-a006	T2	plain	2		f3_02:ac-265 f4_07:ac-1078
+c1_01-a007	T2	plain	2		f3_01:ac-208 f4_05:ac-939
+c1_01-a008	T3	plain	2		f3_04:ac-358 f4_05:ac-900
+c1_01-a009	T2	plain	2		f3_03:ac-346 f3b_03:ac-589
+c1_01-a010	T3	plain	2		f3_04:ac-388 f4_07:ac-1076
+c1_01-a011	T3	plain	2		f3_07:ac-528 f4_02:ac-743
+c1_01-a012	T3	plain	2		f3_06:ac-490 f4_07:ac-1061
+c1_01-a012	T4	plain	2		f2_01:ac-051 f4_04:ac-882
+c1_01-a013	T3	plain	2		f3_06:ac-487 f4_07:ac-1067
+c1_01-a014	T3	plain	2		f3_07:ac-568 f4_07:ac-1020
+c1_01-a015	T3	plain	2		f2_02:ac-071 f4_03:ac-822
+c1_01-a016	T3	plain	2		f3_05:ac-425 f4_02:ac-741
+c1_01-a017	T1	plain	2		f2_01:ac-022 f4_04:ac-871
+c1_01-a017	T2	plain	2		f3_03:ac-315 f3b_03:ac-612
+c1_01-a019	T2	plain	2		f3_06:ac-503 f4_05:ac-914
+c1_01-a020	T2	plain	2		f2_03:ac-156 f4_04:ac-843
+c1_01-a021	T1	plain	2		f2_01:ac-062 f4_04:ac-864
+c1_01-a022	T3	plain	2		f3_07:ac-569 f4_06:ac-988
+c1_01-a022	T5	plain	2		f3_06:ac-468 f4_08:ac-1109
+c1_01-a023	T3	split	2	An attributed awareness campaign on USAID's own page: it meets the test through the reading contract's 'reputational campaigns', and nothing paid or unattributed is shown (one final reader found the test not shown).	supervisor; f3_07:ac-566 f4_07:ac-1068
+c1_01-a023	T5	plain	2		f3_01:ac-229 f4_06:ac-959
+c1_01-a024	T3	strained	2	Proactively publicising its programmes is routine public information work; no ads, creators or paid placement are named. | Sharing programme information is routine outreach; the belief-shaping aim comes only from the stated risk to 'public trust in USAID', with no campaign or ads.	added rows: x1_13-067 strained (doubt u1b_12:db-1931 u2_01:db-2540)
+c1_01-a024	T5	split	2	A mission risk register promising to share program information with the public: routine public outreach rather than an image effort.	f3_01:ac-191 f4_03:ac-780
+c1_01-a025	T5	plain	2		f2_02:ac-105 f4_05:ac-945
+c1_01-a026	T2	plain	2		f3_03:ac-339 f3b_03:ac-596
+c1_01-a027	T3	plain	2		f3_05:ac-413 f4_08:ac-1142
+c1_01-a027	T5	plain	2		f3_02:ac-254 f4_07:ac-1055
+c1_01-a028	T2	plain	2		f3_05:ac-436 f4_03:ac-808
+c1_01-a028	T3	plain	2		f3_02:ac-247 f4_06:ac-984
+c1_01-a028	T5	plain	2		f2_02:ac-084 f4_06:ac-991
+c1_01-a029	T3	plain	2		f3_01:ac-194 f4_02:ac-748
+c1_01-a029	T5	plain	2		f3_03:ac-353 f3b_03:ac-622
+c1_01-a031	T3	plain	2		f3_03:ac-311 f3b_03:ac-592
+c1_01-a032	T5	plain	2		f3_05:ac-449 f4_03:ac-816
+c1_01-a033	T5	strained	2	Surveys of awareness of US assistance by unnamed USAID partners; measuring visibility, not spending on it. | Partner surveys measuring Kenyans' awareness of US assistance measure image rather than spend on promoting it; T5 met only on a broad reading.	f3_04:ac-371 f4_04:ac-870
+c1_01-a034	T3	plain	2		f3_01:ac-224 f4_02:ac-747
+c1_01-a034	T5	plain	2		f3_03:ac-348 f3b_03:ac-626
+c1_01-a035	T3	plain	2		f2_02:ac-107 f4_04:ac-838
+c1_01-a035	T5	strained	2	Ad-bought campaigns amplifying the Missions own content imply spending on USAID visibility, but the page never states a reputation or branding aim. | The page shows paid boosting of USAID/Kenya content but does not say the flood message promoted USAID itself rather than informing the public.	added rows: x1_07-165 strained (doubt u1b_10:db-1826 u2_02:db-2554)
+c1_01-a036	T3	split	2	Boosted WASH hygiene messaging; routine health communication rather than shifting beliefs as the figure implies.	f3_04:ac-381 f4_07:ac-1022
+c1_01-a036	T5	strained	2	Page shows paid boosting of USAID's own campaign posts but does not itself say the aim is USAID's reputation; a WASH campaign could serve recipients. | The page shows paid boosting of USAID/Kenya content, but a hygiene campaign may serve recipients' behaviour; it does not say the message promoted USAID itself.	added rows: x1_07-166 strained (doubt u1_06:db-0320 u2_02:db-2564)
+c1_01-a037	T3	plain	2		f3_06:ac-469 f4_04:ac-827
+c1_01-a037	T5	strained	2	Paid boosting of the Mission's own posts raises USAID's visibility, but the page does not say this event campaign aimed at USAID's reputation or branding. | The page shows USAID ad buys amplifying its own campaign but does not say the AMCHAM campaign promoted USAID's image; that link is indirect.	added rows: x1_07-167 strained (doubt u1_03:db-0166 u1b_01:db-1266)
+c1_01-a038	T3	split	2	Boosted menstrual-hygiene health messaging; a lay reader would not expect it under paid messaging to shift beliefs.	f3_04:ac-362 f4_07:ac-1037
+c1_01-a039	T3	split	2	Boosted posts about a flood response are routine public-information outreach; a lay reader would not expect them under belief-shifting paid messaging.	f2_01:ac-006 f4_02:ac-706
+c1_01-a040	T3	plain	2		f3_02:ac-261 f4_06:ac-985
+c1_01-a040	T5	plain	2		f3_04:ac-385 f4_01:ac-657
+c1_01-a041	T3	plain	2		f3_04:ac-370 f4_02:ac-698
+c1_01-a041	T5	plain	2		f3_01:ac-212 f4_07:ac-1015
+c1_01-a042	T2	split	2	Tracking sentiment toward USAID's own ad campaigns to measure their impact; it measures audience response, not monitoring of speakers or outlets.	f3_01:ac-201 f4_08:ac-1121
+c1_01-a043	T2	plain	2		f3_01:ac-204 f4_01:ac-656
+c1_01-a043	T3	strained	2	"""Alternative voices"" implies counter-messaging, but the page does not state what they would say or that beliefs are targeted. | Training 'alternative voices' implies counter-messaging, but no message or campaign is described, and the funding is sought from the Embassy."	added rows: x1_40-067 strained (doubt u1_05:db-0273 u1b_01:db-1261)
+c1_01-a044	T2	plain	2		f3_02:ac-292 f4_06:ac-986
+c1_01-a044	T3	strained	2	Information promoting inclusion is generic civic messaging; shaping beliefs is implied by purpose, not described as a campaign. | 'Providing information to promote inclusion and social cohesion' is generic programme messaging; persuasive intent is stated only broadly, and no ads, influencers or narrative campaign are named.	added rows: x1_11-081 strained (doubt u1_14:db-0780 u1b_07:db-1622)
+c1_01-a045	T2	plain	2		f3_06:ac-492 f4_06:ac-967
+c1_01-a046	T4	plain	2		f2_01:ac-016 f4_04:ac-824
+c1_01-a047	T3	strained	2	"A funded activity's Facebook page 'for credible content' meets messaging to shape beliefs only on a broad reading. | Running a Facebook page ""for credible content"" is information supply; shaping beliefs via paid or unattributed messaging is only a stretched reading."	f3_04:ac-392 f4_07:ac-1050
+c1_01-a048	T1	plain	2		f2_01:ac-004 f4_07:ac-1029
+c1_01-a049	T1	plain	2		f2_03:ac-153 f4_01:ac-641
+c1_01-a049	T2	plain	2		f3_02:ac-244 f4_02:ac-740
+c1_01-a050	T2	plain	2		f3_06:ac-516 f4_05:ac-934
+c1_01-a051	T1	plain	2		f2_03:ac-134 f4_07:ac-1071
+c1_01-a052	T1	plain	2		f2_01:ac-037 f4_08:ac-1134
+c1_01-a053	T2	plain	2		f3_07:ac-559 f4_01:ac-665
+c1_01-a054	T3	plain	2		f3_01:ac-226 f4_02:ac-700
+c1_01-a055	T3	plain	2		f3_07:ac-522 f4_08:ac-1128
+c1_01-a056	T3	plain	2		f2_02:ac-092 f4_05:ac-942
+c1_01-a057	T3	plain	2		f3_05:ac-439 f4_06:ac-957
+c1_01-a058	T3	strained	2	Amplifying a national health authority's COVID-19 prevention campaign is routine public-health messaging, not what a lay reader expects here. | A public-health COVID behaviour campaign; a lay reader would not expect it under messaging to shift what audiences believe.	f3_04:ac-397 f4_06:ac-963
+c1_01-a059	T1	plain	2		f2_02:ac-117 f4_03:ac-787
+c1_01-a060	T3	plain	2		f3_03:ac-345 f3b_03:ac-586
+c1_01-a062	T3	plain	2		f3_02:ac-297 f4_03:ac-790
+c1_01-a063	T2	plain	2		f3_04:ac-400 f4_05:ac-917
+c1_01-a064	T5	plain	2		f2_03:ac-168 f4_04:ac-876
+c1_02-a001	T2	plain	2		f3_01:ac-188 f4_06:ac-1009
+c1_02-a001	T3	plain	2		f3_06:ac-507 f4_05:ac-935
+c1_02-a002	T3	plain	2		f3_01:ac-203 f4_07:ac-1018
+c1_02-a003	T3	plain	2		supervisor; f3_05:ac-445 f4_02:ac-735
+c1_02-a003	T4	strained	2	The political aim (reintegration, democratic transformation) is pursued through a government TV channel's narrative; no party, candidate, opposition or movement is assisted (ruling 7). | Aims at narratives favouring Ukraine's democratic transformation and reintegration; assistance goes to the government channel, not to a party, candidate, opposition or movement.	added rows: x1_03-188 strained (doubt u1_20:db-1187 u1b_05:db-1533)
+c1_02-a004	T3	plain	2		f2_03:ac-135 f4_04:ac-863
+c1_02-a004	T6	plain	2		f2_01:ac-021 f4_02:ac-729
+c1_02-a005	T2	plain	2		f3_06:ac-480 f4_02:ac-757
+c1_02-a005	T3	split	2	"Row is an independent-media program supporting a blogger who debunks disinformation; reads as paid messaging only on a broad reading of ""creators""."	f3_06:ac-494 f4_04:ac-823
+c1_02-a005	T4	strained	2	"A broad independent-media programme; T4 rests only on its goal to ""support European integration"". | Media-strengthening program; T4 rests only on the stated aims ""democratic processes"" and ""support European integration""; no party, candidate or movement funded."	f2_01:ac-058 f4_02:ac-712
+c1_02-a006	T2	plain	2		f3_07:ac-536 f4_08:ac-1113
+c1_02-a007	T2	plain	2		f3_03:ac-337 f3b_03:ac-601
+c1_02-a008	T4	strained	2	"A reviewer recalls one Ukraine activity raising women standing for election; gender inclusion, not support to particular political actors. | Row 1 is a vague spoken recollection (""I think it was the Ukraine program"") of a gender-inclusion activity encouraging women to stand; no party or candidate funded."	f2_03:ac-163 f4_02:ac-721
+c1_02-a009	T2	split	2	"Row 1 only says TCA provided ""a media monitoring platform"" to the Ministry of Health for vaccination communications; routine comms support, monitoring not by USAID partner itself."	f2_02:ac-070 f4_01:ac-658
+c1_02-a009	T3	plain	2		f3_06:ac-501 f4_04:ac-849
+c1_02-a009	T4	strained	2	Aim at a political outcome (Euro-Atlantic path) only; no party, candidate, opposition or movement is assisted. | Aim at a political direction (Euro-Atlantic integration) through entertainment content; no party, candidate, opposition or movement is assisted (ruling 7).	added rows: x1_27-036 strained (doubt u1_04:db-0184 u1b_11:db-1862)
+c1_02-a010	T3	plain	2		f3_04:ac-366 f4_02:ac-720
+c1_02-a011	T2	plain	2		f3_01:ac-196 f4_02:ac-734
+c1_02-a011	T3	plain	2		f3_07:ac-525 f4_03:ac-802
+c1_02-a012	T3	plain	2		f3_01:ac-198 f4_01:ac-690
+c1_02-a012	T4	strained	2	The aim is a political outcome (Euro-Atlantic integration), but the funded parties are creatives making content, not parties, candidates or movements. | The aim of a democratic Ukraine headed toward Euro-Atlantic integration is a political outcome, but no party, candidate or movement is assisted; the support goes to creative content.	added rows: x1_27-066 strained (doubt u1_12:db-0708 u1b_17:db-2208)
+c1_02-a013	T3	strained	2	Quote shows OTI supporting entertainment and broadcast content production; it states no persuasive aim, so messaging meant to shape beliefs rests on a stretched reading. | The quoted words show OTI support for content production and broadcasters; the belief-shaping aim rests on context, not on the words.	f3_06:ac-486 f4_03:ac-772
+c1_02-a014	T2	plain	2		f3_06:ac-488 f4_05:ac-910
+c1_02-a015	T3	plain	2		f2_03:ac-154 f4_02:ac-759
+c1_02-a016	T2	plain	2		f3_07:ac-542 f4_03:ac-792
+c1_02-a017	T1	plain	2		f2_03:ac-140 f4_04:ac-874
+c1_02-a018	T1	plain	2		f2_03:ac-159 f4_04:ac-880
+c1_02-a018	T2	strained	2	Monitoring is implied by 'media observation groups' and flaggers who 'identify problematic content'; USAID funding of the Ukraine groups is not stated, only the planned partner list. | The page does not say the Ukraine media observation groups are USAID-funded; funded partners' monitoring is only a planned list.	added rows: x1_38-072 strained (doubt u1_16:db-0913 u1b_08:db-1719)
+c1_02-a019	T1	plain	2		f2_01:ac-033 f4_05:ac-897
+c1_02-a020	T1	plain	2		f2_02:ac-111 f4_08:ac-1081
+c1_02-a020	T2	plain	2		f3_06:ac-496 f4_01:ac-667
+c1_02-a021	T2	plain	2		f3_01:ac-225 f4_01:ac-642
+c1_02-a022	T2	plain	2		f3_01:ac-222 f4_08:ac-1127
+c1_02-a023	T2	plain	2		f2_03:ac-184 f4_06:ac-966
+c1_02-a024	T2	plain	2		f3_03:ac-318 f3b_03:ac-617
+c1_02-a025	T3	plain	2		f3_02:ac-275 f4_08:ac-1088
+c1_02-a026	T2	plain	2		f3_07:ac-554 f4_04:ac-873
+c1_02-a027	T3	plain	2		f3_06:ac-505 f4_03:ac-761
+c1_02-a027	T5	plain	2		f3_04:ac-367 f4_01:ac-636
+c1_02-a028	T2	split	2	Missions reporting home how a disinformation narrative about USAID plays out locally is routine situational reporting, not monitoring or cataloguing speech as a lay reader understands it.	f3_06:ac-483 f4_06:ac-982
+c1_02-a029	T3	plain	2		f3_05:ac-424 f4_04:ac-844
+c1_02-a029	T5	plain	2		f3_01:ac-205 f4_02:ac-705
+c1_02-a031	T3	plain	2		f3_05:ac-456 f4_08:ac-1106
+c1_02-a031	T5	plain	2		f3_07:ac-574 f4_06:ac-972
+c1_02-a032	T3	plain	2		f3_01:ac-234 f4_06:ac-989
+c1_02-a032	T5	plain	2		f3_06:ac-491 f4_07:ac-1045
+c1_02-a033	T5	plain	2		f2_03:ac-167 f4_04:ac-884
+c1_02-a034	T3	plain	2		f3_04:ac-399 f4_02:ac-730
+c1_02-a034	T5	plain	2		added rows: x2_08-a012 plain (doubt u1_18:db-1040 u1b_03:db-1388)
+c1_02-a035	T2	plain	2		f3_01:ac-238 f4_02:ac-715
+c1_02-a036	T1	plain	2		f2_02:ac-079 f4_07:ac-1024
+c1_02-a037	T3	strained	2	A routine attributed rebuttal statement on an official website; not an ad, influencer or campaign, so a lay reader would hardly expect it under the figure's wording. | A single rebuttal statement on a forged document is routine press handling, not an ad, influencer or narrative campaign.	added rows: x1_04-093 strained (doubt u1_20:db-1164 u1b_15:db-2116)
+c1_02-a037	T5	split	2	Quote shows only posting a partner statement and diverting media queries; the reputational purpose (forged document) is in the surrounding paragraph.	f3_03:ac-341 f3b_03:ac-604
+c1_02-a038	T5	split	2	Row 1: a single clarification post about a partner misusing the USAID logo; a routine correction, not spending on USAID's image.	f3_05:ac-421 f4_02:ac-736
+c1_02-a039	T5	split	2	Asking a partner to use the logo properly after a banner incident is routine branding compliance and damage control, not spending to promote USAID.	f3_01:ac-195 f4_07:ac-1040
+c1_02-a040	T3	plain	2		f3_05:ac-455 f4_08:ac-1094
+c1_02-a041	T5	strained	2	"Joint portfolio reviews and site visits with host-government ministries are routine oversight; ""visibility of programs"" to officials is a stretch for promoting USAID's image. | Joint portfolio reviews and site visits with the host government are routine program oversight; visibility is incidental."	f3_01:ac-206 f4_03:ac-815
+c1_02-a042	T2	strained	2	Trained youth reporting fake news items to a press regulator reads as reporting, not as monitoring or cataloguing speech. | Youth trainees reporting fake-news items to a press council is closer to complaints about outlets than to systematic monitoring or cataloguing of speech.	f3_02:ac-276 f4_04:ac-854
+c1_02-a043	T2	strained	2	Sentiment analysis of comments on the campaign's own posts is campaign evaluation (MEL), not monitoring what people or outlets say. | The monitoring is sentiment scoring of comments on the campaign's own posts for its MEL plan; routine campaign analytics rather than tracking what people or outlets say.	f3_06:ac-500 f4_08:ac-1141
+c1_02-a043	T3	plain	2		f3_04:ac-382 f4_05:ac-923
+c1_02-a043	T4	strained	2	"A youth campaign on EU/Western integration is persuasion messaging; no parties, candidates or movements are supported, so the political-actors label is stretched. | An attributed youth campaign ""to move Serbia closer to the EU, the West""; it aims at a political orientation but funds no party, candidate or movement."	f2_03:ac-160 f4_05:ac-919
+c1_02-a043	T5	plain	2		f2_01:ac-050 f4_06:ac-996
+c1_02-a044	T5	plain	2		f3_04:ac-410 f4_07:ac-1026
+c1_02-a045	T3	plain	2		f2_01:ac-029 f4_08:ac-1098
+c1_02-a045	T4	strained	2	Campaign to bolster support for EU accession and pro-Western leanings is public messaging, not support to parties or candidates; political outcome only on a broad reading. | A comms campaign to bolster pro-Western leanings and EU accession support is a political outcome only on a broad reading; it is a reputational campaign.	f2_02:ac-066 f4_08:ac-1082
+c1_02-a045	T5	plain	2		f3_07:ac-572 f4_02:ac-746
+c1_02-a046	T3	plain	2		f2_01:ac-063 f4_01:ac-680
+c1_02-a046	T5	plain	2		f3_01:ac-235 f4_05:ac-949
+c1_02-a047	T2	plain	2		f3_02:ac-248 f4_08:ac-1103
+c1_02-a048	T2	strained	2	sentiment scoring of comments on USAID's own campaign posts is routine ad analytics, not what a reader expects as monitoring speech | Sentiment analysis of comments on the mission's own campaign posts is routine campaign analytics; a lay reader would not expect it under monitoring what people say.	f3_05:ac-418 f4_08:ac-1125
+c1_02-a049	T3	plain	2		f3_04:ac-389 f4_01:ac-640
+c1_02-a050	T5	strained	2	"One official giving a press interview during a trip, logged under a template question about branding, is routine outreach rather than spending on USAID's image. | An official giving press interviews is routine; it counts as image work only because a trip-report template asks about ""branding""."	f3_02:ac-258 f4_07:ac-1077
+c1_02-a051	T5	strained	2	"An official's press interview on digital democracy, listed under the trip form's ""branding event"" question; routine outreach, its subject not USAID's image. | A senior official's press interview on digital democracy is routine; it counts as image promotion only because a trip-report form asks about branding."	f3_06:ac-498 f4_06:ac-1006
+c1_02-a052	T2	strained	2	Analysis of trained influencers' posts is routine training evaluation, not monitoring of public speech as the figure implies. | Analysing the social media posts of the program's own trained influencers to evaluate trainings is monitoring only in a narrow evaluation sense.	f3_04:ac-357 f4_04:ac-840
+c1_02-a053	T2	strained	2	Same boosted Solomon Islands posts as x1_08-059 (T3 T5, no T2). 'Commenters are less likely to post anything negative' reports reading comments on USAID's own posts: routine, so strained. | Same Solomon Islands boosting bullet as x1_08-059 (T3 T5); sub-bullet characterises commenters' posts on USAID's own boosted posts: routine campaign tracking.	added rows: r1_08-003 strained (third reading r1a, r2)
+c1_02-a053	T3	plain	2		f3_05:ac-435 f4_08:ac-1119
+c1_02-a053	T5	plain	2		f3_07:ac-557 f4_08:ac-1090
+c1_02-a054	T3	plain	2		f3_02:ac-268 f4_05:ac-929
+c1_02-a054	T5	plain	2		f3_05:ac-453 f4_03:ac-762
+c1_02-a055	T3	plain	2		added rows: x1_02-017 plain (doubt u1_18:db-1053 u1b_12:db-1948)
+c1_02-a055	T5	plain	2		f3_04:ac-391 f4_01:ac-651
+c1_02-a056	T3	plain	2		f3_03:ac-313 f3b_03:ac-577
+c1_02-a056	T5	plain	2		f3_03:ac-320 f3b_03:ac-620
+c1_02-a057	T3	plain	2		f3_03:ac-303 f3b_03:ac-605
+c1_02-a057	T5	plain	2		f3_03:ac-305 f3b_03:ac-614
+c1_03-a001	T3	plain	2		f3_06:ac-497 f4_01:ac-683
+c1_03-a001	T5	plain	2		f3_01:ac-230 f4_04:ac-877
+c1_03-a002	T3	plain	2		f3_07:ac-565 f4_06:ac-951
+c1_03-a003	T3	plain	2		f3_02:ac-271 f4_04:ac-868
+c1_03-a003	T5	plain	2		f3_03:ac-306 f3b_03:ac-587
+c1_03-a004	T3	plain	2		supervisor; f3_06:ac-481 f4_02:ac-724
+c1_03-a005	T2	plain	2		f3_02:ac-259 f4_04:ac-831
+c1_03-a006	T1	plain	2		f2_02:ac-097 f4_01:ac-670
+c1_03-a006	T2	plain	2		f3_06:ac-471 f4_06:ac-1004
+c1_03-a007	T2	plain	2		f2_02:ac-099 f4_01:ac-633
+c1_03-a008	T2	plain	2		added rows: r1_33-003 plain (third reading r1a, r2)
+c1_03-a008	T3	split	2	"only a review label ""significant strategic communications components""; no messaging described"	f3_03:ac-310 f3b_03:ac-599
+c1_03-a009	T3	plain	2		f3_05:ac-451 f4_07:ac-1070
+c1_03-a010	T2	plain	2		f3_06:ac-472 f4_05:ac-906
+c1_03-a011	T3	plain	2		f3_02:ac-277 f4_04:ac-859
+c1_03-a011	T5	plain	2		f3_07:ac-541 f4_08:ac-1099
+c1_03-a012	T3	plain	2		f2_02:ac-122 f4_05:ac-947
+c1_03-a012	T5	plain	2		f2_03:ac-129 f4_03:ac-794
+c1_03-a013	T2	plain	2		f3_04:ac-363 f4_08:ac-1123
+c1_03-a014	T3	strained	2	The roundtable, press release, radio show and posts are attributed and not shown paid; they are ordinary agency press work, not paid or unattributed messaging. | Rows 1-5: press release, editors' roundtable, VOA show and social posts are ordinary attributed outreach; nothing paid or unattributed as the figure wording implies.	f3_01:ac-209 f4_02:ac-738
+c1_03-a014	T5	plain	2		f3_05:ac-422 f4_04:ac-851
+c1_03-a015	T5	strained	2	Interviewees suggest reviewing branding policy, partly to reduce overt USAID branding; not promoting USAID's image. | Interviewees suggest loosening USAID branding to avoid disinformation: less branding, not effort spent promoting USAID's image.	f3_04:ac-359 f4_03:ac-801
+c1_03-a016	T2	split	2	Tracking disinformation is an anticipated focus of a funded learning effort supporting local organisations, not shown as monitoring under way.	f3_04:ac-356 f4_06:ac-1010
+c1_03-a017	T3	plain	2		f3_02:ac-263 f4_08:ac-1107
+c1_03-a018	T2	plain	2		f3_02:ac-273 f4_05:ac-933
+c1_03-a019	T5	plain	2		f3_03:ac-355 f3b_03:ac-582
+c1_03-a020	T3	plain	2		f3_03:ac-328 f3b_03:ac-619
+c1_03-a020	T4	strained	2	Aim at a political outcome (public confidence in the government's EU integration); no party, candidate, opposition or movement is assisted. | Aims at public support for a government's EU accession agenda; no party, candidate, opposition or movement is assisted (ruling 7).	added rows: x1_33-037 strained (doubt u1_16:db-0902 u1b_11:db-1847)
+c1_03-a021	T4	plain	2		f2_03:ac-181 f4_02:ac-745
+c1_03-a022	T2	plain	2		f3_05:ac-416 f4_01:ac-660
+c1_03-a023	T2	plain	2		f2_02:ac-118 f4_03:ac-806
+c1_03-a023	T3	strained	2	The funded content is independent journalism made to go viral rather than ads, influencers or a narrative campaign; shaping belief is the stated aim but the vehicle is journalism support. | It is support to independent journalism's distribution, not ads or a USAID campaign; it fits only as funded messaging meant to shift what audiences believe.	added rows: x1_34-001 strained (doubt u1_12:db-0701 u2_03:db-2613)
+c1_03-a024	T2	plain	2		f3_02:ac-264 f4_02:ac-710
+c1_03-a025	T2	split	2	Concept note written by GDI and offered to USAID; no USAID plan shown, only an outside body proposing a ratings review.	f3_07:ac-524 f4_08:ac-1140
+c1_03-a026	T2	plain	2		f3_03:ac-308 f3b_03:ac-576
+c1_03-a027	T1	plain	2		f2_02:ac-093 f4_08:ac-1112
+c1_03-a028	T1	plain	2		f2_02:ac-078 f4_07:ac-1042
+c1_03-a029	T1	plain	2		f2_01:ac-055 f4_05:ac-918
+c1_03-a030	T2	plain	2		f3_05:ac-446 f4_04:ac-869
+c1_03-a030	T3	plain	2		f3_02:ac-279 f4_02:ac-723
+c1_03-a031	T2	plain	2		f3_01:ac-228 f4_08:ac-1117
+c1_03-a032	T2	split	2	"""Such efforts were also able to highlight a recent botnet campaign"" is vague: partnerships surfaced one campaign; no USAID tracking work is described."	f3_06:ac-484 f4_05:ac-948
+c1_03-a033	T3	strained	2	weaving DEIA and democratic-principle messages into a Mission's own outreach and remarks is ordinary public diplomacy, not paid or unattributed messaging | Themes for a mission's ordinary public remarks and materials; nothing paid, boosted or unattributed, so it fits paid messaging only loosely.	f3_05:ac-430 f4_03:ac-795
+c1_03-a034	T3	plain	2		f3_07:ac-529 f4_08:ac-1124
+c1_03-a035	T3	plain	2		f3_03:ac-338 f3b_03:ac-585
+c1_03-a035	T5	plain	2		f3_03:ac-351 f3b_03:ac-583
+c1_03-a036	T3	plain	2		f2_01:ac-060 f4_05:ac-926
+c1_03-a037	T3	plain	2		f3_02:ac-290 f4_08:ac-1133
+c1_03-a038	T2	plain	2		f3_02:ac-255 f4_05:ac-902
+c1_03-a038	T3	plain	2		f3_06:ac-477 f4_04:ac-885
+c1_03-a039	T2	plain	2		f3_03:ac-316 f3b_03:ac-581
+c1_03-a040	T3	strained	2	"T3 rests only on quote2 ""defines effective alternatives to Kremlin messaging""; the quoted work is technical assistance to democratic forces, not shown as ads or campaigns. | Quote2 ""defines effective alternatives to Kremlin messaging"" fits alternative narratives only loosely; the activity is chiefly support to pro-democratic forces (T4)."	f3_01:ac-190 f4_06:ac-998
+c1_03-a040	T4	plain	2		f2_02:ac-075 f4_03:ac-781
+c1_03-a041	T3	plain	2		f2_03:ac-152 f4_01:ac-676
+c1_03-a041	T4	plain	2		f2_01:ac-048 f4_07:ac-1069
+c1_03-a042	T1	plain	2		f2_01:ac-056 f4_05:ac-895
+c1_03-a043	T4	plain	2		f2_02:ac-110 f4_04:ac-861
+c1_03-a044	T3	strained	2	USAID gives advice and help with an ads account; the messaging is the movement's own outreach to supporters, so the link to USAID-run belief-shaping is indirect. | USAID advised a partner movement and seeks to unblock its paid YouTube promotion; the stated aim is reaching supporters and recruiting members rather than explicitly shaping beliefs.	added rows: x1_38-080 strained (doubt u1_11:db-0659 u1b_10:db-1828)
+c1_03-a044	T4	plain	2		f2_01:ac-025 f4_03:ac-766
+c1_03-a045	T3	plain	2		f3_07:ac-540 f4_02:ac-737
+c1_03-a045	T5	plain	2		f3_05:ac-434 f4_03:ac-798
+c1_03-a046	T1	plain	2		f2_03:ac-173 f4_01:ac-652
+c1_03-a047	T1	plain	2		f2_01:ac-027 f4_01:ac-686
+c1_03-a048	T1	plain	2		f2_02:ac-113 f4_08:ac-1084
+c1_03-a049	T1	plain	2		f2_01:ac-036 f4_05:ac-901
+c1_03-a050	T3	plain	2		f3_01:ac-193 f4_08:ac-1138
+c1_03-a050	T5	plain	2		f3_04:ac-379 f4_03:ac-809
+c1_03-a051	T1	split	2	Row 1: OTI helps Honduran police learn to report criminal posts under Facebook's terms of service; no USAID request to Facebook or dedicated channel shown.	f2_01:ac-043 f4_02:ac-699
+c1_03-a051	T2	strained	2	"OTI helps Honduran police learn to report and monitor criminal Facebook pages; the monitoring is done by police, who are not shown USAID-funded. | USAID helped Honduran police see how to report criminal Facebook use and ""monitor these sources""; monitoring criminals by police is a stretch of monitoring speech."	f3_01:ac-241 f4_05:ac-932
+c1_03-a052	T1	plain	2		f2_01:ac-007 f4_05:ac-921
+c1_03-a052	T2	plain	2		f3_04:ac-380 f4_04:ac-875
+c1_03-a053	T1	plain	2		f2_01:ac-014 f4_08:ac-1139
+c1_03-a053	T2	plain	2		f2_03:ac-185 f4_07:ac-1062
+c1_03-a054	T1	plain	2		f2_02:ac-108 f4_07:ac-1031
+c1_03-a054	T2	plain	2		f3_03:ac-314 f3b_03:ac-616
+c1_03-a055	T3	plain	2		f2_01:ac-024 f4_08:ac-1093
+c1_03-a056	T3	plain	2		f3_07:ac-562 f4_03:ac-769
+c1_03-a057	T1	plain	2		f2_03:ac-158 f4_06:ac-958
+c1_03-a058	T2	strained	2	Looking into the origin of one hostile post is narrow; no ongoing monitoring, list or tracking is described. | Investigating the origin of one hostile post is narrow tracking of a page, not systematic monitoring of speech.	added rows: x1_38-051 strained (doubt u1_14:db-0827 u2_02:db-2553)
+c1_03-a058	T4	plain	2		f2_02:ac-091 f4_02:ac-753
+c1_03-a059	T4	plain	2		f2_01:ac-045 f4_06:ac-973
+c1_03-a060	T4	plain	2		f2_02:ac-121 f4_04:ac-841
+c1_03-a061	T2	plain	2		f3_07:ac-556 f4_06:ac-1002
+c1_03-a061	T3	strained	2	USAID funds a host government's capacity for content production, not messaging USAID runs itself; the aim is stated as curbing disinformation. | USAID equips a government's communications rather than running a campaign itself; the belief-shaping aim is stated only as curbing disinformation on transition topics.	added rows: x1_03-190 strained (doubt u1_19:db-1114 u1b_11:db-1886)
+c1_03-a062	T2	plain	2		added rows: x1_36-086 plain (doubt u1_03:db-0168 u1b_14:db-2025)
+c1_03-a062	T5	strained	2	quoted words show security staff analysing PRC messaging about USAID; monitoring threats to its reputation, not spending to promote its image | An Office of Security analysis of PRC media about USAID; reputation effort only in that it reports reputational risk; closer to monitoring outlets (T2).	f3_05:ac-437 f4_01:ac-659
+c1_03-a063	T2	plain	2		f3_02:ac-272 f4_08:ac-1095
+c1_03-a064	T1	split	2	OTI passes monitoring reports to State's GEC, which shares them with platforms; USAID's part in flagging is indirect.	f2_03:ac-182 f4_06:ac-977
+c1_03-a064	T2	plain	2		f2_01:ac-061 f4_07:ac-1052
+c1_03-a065	T3	plain	2		f3_04:ac-393 f4_06:ac-1008
+c1_03-a066	T2	plain	2		f3_05:ac-415 f4_07:ac-1064
+c1_03-a067	T3	strained	2	Public-health behaviour communication with UNICEF for India's health ministry; not shown as paid or unattributed, so a lay reader would not expect it under the figure's wording. | A public-health COVID behaviour campaign; a lay reader would not expect it under messaging to shift what audiences believe.	f3_01:ac-199 f4_06:ac-971
+c1_03-a068	T2	strained	2	"Social listening is one line inside a COVID-19 health behaviour campaign by UNICEF; a lay reader would not expect it under monitoring what people say. | A COVID-19 health-behaviour campaign; ""offline/online social listening"" is one item in a list of media components."	f3_02:ac-298 f4_03:ac-807
+c1_03-a068	T3	strained	2	A USAID-funded UNICEF COVID hygiene and vaccination behaviour campaign is routine public-health messaging, not what the figure wording suggests. | A public-health COVID behaviour campaign; a lay reader would not expect it under messaging to shift what audiences believe.	f2_01:ac-015 f4_06:ac-1001
+c1_03-a069	T3	split	2	"A public-health COVID-19 behaviour campaign listed as an ""opportunity""; a careful reader would not expect routine health messaging under paid persuasion."	f2_03:ac-136 f4_03:ac-803
+c1_03-a070	T2	plain	2		f3_06:ac-495 f4_07:ac-1041
+c1_03-a071	T2	plain	2		f3_03:ac-354 f3b_03:ac-609
+c1_03-a072	T2	plain	2		f3_02:ac-295 f4_03:ac-804
+c1_03-a073	T2	plain	2		f3_02:ac-269 f4_05:ac-912
+c1_03-a074	T4	strained	2	"Coalitions pressing government for press freedom is media-development advocacy, not support to political actors; T4 rests only on ""apply political pressure on government"". | Coalitions applying political pressure for press freedom are civil-society advocacy on media policy, not parties, candidates or an electoral outcome; T4 only on a broad reading."	f2_01:ac-011 f4_08:ac-1092
+c1_03-a075	T2	plain	2		f3_07:ac-531 f4_02:ac-722
+c1_03-a075	T3	strained	2	USAID paid a PR firm to advise a foreign health ministry on its COVID messaging; the messaging is the ministry's and routine public-health communication. | Paid PR advice on a ministry's messaging; aim of shaping audience belief is implied by PR crisis communications, not stated.	added rows: x1_07-031 strained (doubt u1_13:db-0749 u1b_14:db-2024)
+c1_03-a076	T2	plain	2		f3_06:ac-499 f4_06:ac-1000
+c1_03-a077	T2	plain	2		f3_02:ac-256 f4_08:ac-1108
+c1_03-a078	T2	plain	2		f3_07:ac-537 f4_04:ac-853
+c1_03-a079	T4	strained	2	A question put at a meeting with Russian democracy advocates; no assistance by USAID is described.	supervisor; f2_03:ac-147 f4_01:ac-669
+c1_03-a079	T6	plain	2		f2_03:ac-155 f4_02:ac-728
+c1_03-a080	T4	plain	2		f2_01:ac-009 f4_05:ac-946
+c1_03-a081	T1	plain	2		f2_03:ac-175 f4_08:ac-1115
+c1_03-a081	T2	strained	4	The identification is proposed for the platform's algorithm; the page does not state ENP 2.0 partners are USAID-funded, so the monitoring link is indirect. | The page does not say USAID funds the ENP 2.0 partners, and the classifier is offered to platforms rather than shown running as USAID monitoring. | Page proposes a list of propaganda domains but does not say USAID or its partner would compile or track them. | The page does not say who would compile the list; the act recommended is Google's use of it rather than USAID's own cataloguing.	added rows: x1_40-096 strained (doubt u1_11:db-0619 u2_03:db-2636); x1_40-099 strained (doubt u1_09:db-0485 u2_02:db-2593)
+c1_03-a082	T2	plain	2		f3_02:ac-287 f4_01:ac-646
+c1_03-a083	T2	plain	2		f3_06:ac-485 f4_02:ac-709
+c1_03-a083	T3	plain	2		f3_07:ac-534 f4_03:ac-776
+c1_03-a084	T3	plain	2		f3_05:ac-432 f4_02:ac-711
+c1_03-a084	T5	strained	2	The page says the campaign answers claims blaming US sanctions, not that it promotes USAID; the image purpose is inferred from that context. | The campaign answers Kremlin claims blaming US sanctions; the page does not say outright that it promotes USAID's or the US government's image.	added rows: x1_36-073 strained (doubt u1b_20:db-2399 u2_01:db-2520)
+c1_03-a085	T4	plain	2		f2_03:ac-183 f4_08:ac-1101
+c1_03-a086	T2	plain	2		f2_03:ac-169 f4_08:ac-1089
+c1_03-a087	T4	plain	2		f2_03:ac-162 f4_01:ac-635
+c1_03-a088	T4	plain	2		f2_01:ac-008 f4_07:ac-1043
+c1_03-a089	T3	strained	2	Risk-treatment line about explaining the Mission's efforts to groups in Burma; unpaid explanatory outreach, not a campaign or ads. | Risk-mitigation plan to explain the Mission's efforts to groups in Burma; ordinary attributed outreach, not paid or unattributed messaging.	f3_07:ac-538 f4_05:ac-922
+c1_03-a089	T5	plain	2		f3_07:ac-551 f4_01:ac-674
+c1_03-a090	T5	split	2	More public messaging about programming, listed as an optional risk treatment, is routine public affairs.	f3_02:ac-285 f4_07:ac-1059
+c1_03-a091	T5	plain	2		f3_03:ac-352 f3b_03:ac-608
+c1_03-a092	T2	strained	2	A mission forwarding one defamatory video about USAID and promising to report more is routine security notification, not monitoring of speech. | Mission relays one defamatory video and promises to report others; a security alert, not a programme of monitoring speech.	f3_06:ac-489 f4_01:ac-632
+c1_03-a093	T3	plain	2		f3_01:ac-214 f4_04:ac-857
+c1_03-a094	T3	split	2	An award-winning gender-based-violence awareness campaign is routine development communication; a lay reader would not expect it under paid or unattributed messaging.	f3_06:ac-504 f4_06:ac-960
+c1_03-a094	T5	strained	2	'Tells our story' describes Mission communications at large; the GBV campaign itself addresses gender-based violence, not USAID's image. | 'Tells our story' covers the Mission's communications at large; the GBV campaign itself addresses gender-based violence, not USAID.	added rows: x1_09-090 strained (doubt u1_04:db-0238 u1b_17:db-2248)
+c1_03-a095	T3	plain	2		f3_07:ac-570 f4_01:ac-677
+c1_03-a095	T5	plain	2		f3_04:ac-396 f4_08:ac-1100
+c1_03-a096	T5	strained	2	a publicized, branded site visit by a visiting official is routine agency visibility; a lay reader would not expect it under promoting USAID's own image | A routine site visit during a counselor's trip; publicity and branding are incidental, not money or effort aimed at USAID's image.	f3_05:ac-447 f4_03:ac-763
+c1_03-a097	T4	split	2	"Offhand remark in a trip readout (""we help prop them up""); no identifiable activity or USAID programme is described."	f2_01:ac-053 f4_05:ac-909
+c1_03-a098	T3	strained	2	the quoted words describe COVID-19 public-health outreach and vaccine awareness with a government; it meets the definition, but a lay reader would not expect it under the figure's wording | Public-health outreach with Kosovo's government to encourage vaccination is ordinary health messaging; a lay reader would not expect it under paid messaging to shift beliefs.	f3_05:ac-454 f4_08:ac-1131
+c1_03-a099	T2	plain	2		f3_02:ac-299 f4_07:ac-1060
+c1_03-a100	T2	plain	2		f3_02:ac-296 f4_01:ac-685
+c1_03-a101	T3	plain	2		f3_05:ac-433 f4_04:ac-832
+c1_03-a102	T2	plain	2		f3_07:ac-560 f4_04:ac-852
+c1_03-a103	T6	plain	2		f2_02:ac-094 f4_08:ac-1085
+c1_03-a104	T2	plain	2		f3_02:ac-252 f4_03:ac-817
+c1_03-a105	T4	plain	2		f2_01:ac-002 f4_06:ac-976
+c1_03-a106	T1	plain	2		f2_02:ac-081 f4_07:ac-1028
+c1_03-a107	T2	strained	2	The proposal is a training workshop on LLaMA; T2 rests only on describing partners as skilled in tracking disinformation. | partners' tracking not shown USAID-funded; USAID only proposes asking Meta for a workshop	f3_03:ac-331 f3b_03:ac-591
+c1_03-a108	T2	plain	2		f3_02:ac-270 f4_02:ac-707
+c1_03-a109	T3	plain	2		f3_07:ac-546 f4_04:ac-866
+c1_03-a110	T5	plain	2		f3_02:ac-260 f4_03:ac-777
+c1_03-a111	T3	strained	2	Routine Mission outreach of success stories; shaping beliefs is implied by amplifying positive messages, not stated, and no paid or unattributed element appears. | Routine outreach amplifying USAID success stories; the aim of shaping beliefs is only implied by 'positive messages', and no ads or paid placements are shown.	added rows: x1_09-094 strained (doubt u1_08:db-0439 u1b_05:db-1524)
+c1_03-a111	T5	plain	2		f2_01:ac-018 f4_06:ac-992
+c1_03-a112	T5	split	2	Row 1: posting one site-visit video on the Mission Facebook page is routine outreach a lay reader would not expect under image promotion.	f3_01:ac-220 f4_02:ac-755
+c1_03-a113	T4	plain	2		f2_03:ac-150 f4_01:ac-644
+c1_03-a114	T3	split	2	a Mission communication strategy to highlight its results and train staff on media is ordinary public affairs; it fits reputational messaging only loosely	f3_05:ac-459 f4_06:ac-1007
+c1_03-a114	T5	plain	2		f3_05:ac-462 f4_03:ac-796
+c1_03-a115	T2	plain	2		f3_07:ac-561 f4_05:ac-899
+c1_04-a001	T2	plain	2		f3_05:ac-457 f4_01:ac-653
+c1_04-a002	T2	plain	2		f2_01:ac-040 f4_01:ac-634
+c1_04-a003	T1	plain	2		f2_01:ac-010 f4_06:ac-970
+c1_04-a004	T1	plain	2		f2_01:ac-054 f4_01:ac-663
+c1_04-a005	T1	plain	2		f2_02:ac-096 f4_08:ac-1111
+c1_04-a006	T1	plain	2		f2_02:ac-119 f4_06:ac-969
+c1_04-a006	T2	plain	2		f3_01:ac-223 f4_02:ac-727
+c1_04-a007	T3	plain	2		f3_06:ac-473 f4_01:ac-668
+c1_04-a008	T2	plain	2		f3_03:ac-301 f3b_03:ac-623
+c1_04-a008	T6	strained	2	"Only the analysts' guess that adversary content targeted ""US and Francophone African audiences""; the analysis itself is about CAR. | Row 1: US link is only an analyst inference that English-language foreign outlets target ""US and Francophone African audiences""; the activity is security monitoring of foreign claims."	f2_03:ac-165 f4_02:ac-754
+c1_04-a009	T2	plain	2		f3_02:ac-280 f4_02:ac-756
+c1_04-a010	T2	plain	2		f2_02:ac-083 f4_02:ac-752
+c1_04-a010	T6	split	2	A staff-security search; US outlets appear only as a list of sites that amplified a foreign narrative.	f2_03:ac-186 f4_03:ac-768
+c1_04-a011	T3	plain	2		f3_07:ac-545 f4_01:ac-687
+c1_04-a011	T5	plain	2		f3_07:ac-533 f4_06:ac-954
+c1_04-a012	T3	plain	2		f3_04:ac-364 f4_05:ac-927
+c1_04-a012	T5	plain	2		f3_06:ac-517 f4_01:ac-695
+c1_04-a013	T2	strained	2	'Detecting disinformation' implies but does not name monitoring of particular people, accounts or outlets; only an exploration of cooperation. | 'Detecting ... disinformation' implies watching content but names no speakers, accounts or outlets; only a plan to explore cooperation.	added rows: x1_09-106 strained (doubt u1_21:db-1223 u1b_05:db-1540)
+c1_04-a013	T3	plain	2		f3_06:ac-466 f4_01:ac-693
+c1_04-a013	T5	plain	2		f2_02:ac-120 f4_01:ac-679
+c1_04-a014	T2	plain	2		f2_02:ac-109 f4_07:ac-1057
+c1_04-a015	T3	plain	2		f3_04:ac-369 f4_02:ac-742
+c1_04-a015	T5	plain	2		f3_06:ac-475 f4_03:ac-805
+c1_04-a017	T3	plain	2		f3_06:ac-511 f4_05:ac-911
+c1_04-a018	T3	split	2	Fellowships for journalists producing fact-based content are media support; reading them as paid messaging to shape beliefs stretches the test.	f2_03:ac-127 f4_05:ac-944
+c1_04-a019	T3	strained	2	"A risk-register treatment to expand outreach and change perception of MEPPA; no messaging campaign, ad or paid content is named. | Risk-register treatment to ""expand its outreach"" and ""change the perception about MEPPA""; no ads, influencers or campaign shown."	f3_02:ac-262 f4_01:ac-689
+c1_04-a019	T5	strained	2	The effort is on the image of a USAID-funded programme so Palestinians take part, not on USAID's or the US government's brand as such. | Effort targets the perception of a USG programme (MEPPA) to raise participation, not USAID's or the US government's image directly.	added rows: x1_13-096 strained (doubt u1_15:db-0867 u1b_19:db-2354)
+c1_04-a020	T2	strained	2	The document itself does not name USAID; that USAID supports the Greater Internet Freedom program is stated in another released file.	supervisor; f3_06:ac-467 f4_02:ac-751
+c1_04-a021	T3	plain	2		f3_03:ac-319 f3b_03:ac-594
+c1_04-a022	T3	split	2	"Legal FAQ lists ""Ad buys on social media outlets"" only as an example of permitted partnerships; no specific purchase described."	f3_07:ac-555 f4_01:ac-666
+c1_04-a022	T5	plain	2		f3_04:ac-405 f4_04:ac-834
+c1_04-a023	T3	plain	2		f3_04:ac-408 f4_08:ac-1083
+c1_05-a001	T5	plain	2		f3_07:ac-571 f4_01:ac-639
+c1_05-a002	T2	plain	2		f3_07:ac-544 f4_08:ac-1086
+c1_05-a002	T3	plain	2		f2_01:ac-023 f4_05:ac-916
+c1_05-a002	T5	plain	2		f3_03:ac-325 f3b_03:ac-597
+c1_05-a003	T3	plain	2		f3_03:ac-332 f3b_03:ac-631
+c1_05-a003	T5	plain	2		f3_06:ac-482 f4_07:ac-1019
+c1_05-a004	T2	plain	2		f3_02:ac-286 f4_04:ac-845
+c1_05-a004	T3	plain	2		f3_05:ac-428 f4_06:ac-997
+c1_05-a004	T5	plain	2		f3_04:ac-377 f4_08:ac-1136
+c1_05-a005	T3	plain	4	The proposal is training staff to run reputation campaigns, not a specific campaign; the page names no paid or unattributed messaging.	added rows: x1_03-238 split (doubt u1_20:db-1151 u1b_11:db-1868); x1_07-109 plain (doubt u1_08:db-0421 u1b_11:db-1848)
+c1_05-a005	T5	plain	2		f3_05:ac-440 f4_05:ac-888
+c1_05-a006	T5	plain	2		f3_05:ac-426 f4_03:ac-760
+c1_05-a007	T5	plain	2		f3_05:ac-412 f4_03:ac-783
+c1_05-a008	T2	plain	2		f3_03:ac-327 f3b_03:ac-624
+c1_05-a008	T3	plain	2		f3_03:ac-330 f3b_03:ac-580
+c1_05-a009	T2	plain	2		f2_01:ac-059 f4_07:ac-1047
+c1_05-a010	T3	plain	2		f3_07:ac-573 f4_01:ac-692
+c1_05-a010	T5	plain	2		f3_03:ac-324 f3b_03:ac-578
+c1_05-a011	T3	plain	2		f3_07:ac-567 f4_01:ac-688
+c1_05-a011	T5	plain	2		f3_01:ac-227 f4_06:ac-1012
+c1_05-a012	T5	plain	2		f3_06:ac-518 f4_05:ac-936
+c1_05-a013	T3	plain	2		f3_07:ac-535 f4_01:ac-672
+c1_05-a013	T5	plain	2		f3_02:ac-294 f4_07:ac-1065
+c1_05-a014	T3	plain	2		f3_05:ac-414 f4_07:ac-1048
+c1_05-a014	T5	plain	2		f3_01:ac-242 f4_07:ac-1044
+c1_05-a015	T3	strained	2	A recommendation to share information with State, the NSC and DoD; tailoring messaging is the purpose clause, and no campaign is planned in the quoted words. | Rows 1-3 recommend interagency information sharing; messaging appears only as what that sharing would help tailor, not as a messaging plan itself.	f3_01:ac-240 f4_02:ac-704
+c1_05-a017	T3	plain	2		f3_04:ac-387 f4_06:ac-974
+c1_05-a018	T2	plain	2		f3_01:ac-217 f4_01:ac-648
+c1_05-a018	T3	plain	2		f3_02:ac-288 f4_03:ac-818
+c1_05-a018	T5	plain	2		f2_03:ac-144 f4_03:ac-786
+c1_05-a019	T3	plain	2		f3_01:ac-221 f4_07:ac-1074
+c1_05-a019	T5	strained	2	"Quote only says campaigns get mission communications experts to ""craft culturally relevant messages""; the USAID-image aim stands in the neighbouring bullet, not the quoted words. | The quote shows staff crafting campaign messages for local audiences; that the campaigns serve USAID's own reputation rests on the deck's neighbouring bullet."	f2_02:ac-080 f4_05:ac-898
+c1_05-a020	T3	plain	2		f3_01:ac-219 f4_01:ac-643
+c1_05-a020	T5	plain	2		f3_04:ac-403 f4_03:ac-811
+c1_05-a021	T3	plain	2		f3_05:ac-411 f4_04:ac-867
+c1_05-a022	T3	strained	2	"Developing talking points and proactive messaging to get out facts about USAID programs is routine public affairs, neither paid nor unattributed. | Routine agency communications plan (talking points, getting ""our facts out about our programs""); not paid or unattributed messaging as a lay reader would understand the figure's wording."	f3_02:ac-245 f4_05:ac-894
+c1_05-a022	T5	plain	2		f3_03:ac-340 f3b_03:ac-627
+c1_05-a023	T3	split	2	Missions' question about campaigns 'to bolster USAID image' fits USAID's own image more than paid messaging to shift beliefs.	f3_04:ac-383 f4_02:ac-733
+c1_05-a023	T5	plain	2		f3_02:ac-289 f4_06:ac-1013
+c1_05-a024	T3	plain	4	This is USAID's routine public communication about its own work; no campaign, ad or paid promotion is described on the page. | A general line of work, no specific campaign or ad buy named; 'investing in communicating publicly' meets paid messaging only on a broad reading.	added rows: x1_08-176 strained (doubt u3_02:db-2755 u3b_01:db-2799); x1_09-020 plain (doubt u1_21:db-1241 u1b_08:db-1683)
+c1_05-a024	T5	plain	2		f3_07:ac-549 f4_08:ac-1087
+c1_05-a025	T3	plain	2		f3_06:ac-509 f4_01:ac-671
+c1_05-a026	T5	split	2	Administrator interviews with YouTube creators are routine media appearances screened like any media request; a lay reader would hardly expect them under spending on USAID's image.	f3_04:ac-390 f4_08:ac-1097
+c1_05-a027	T3	plain	2		f3_04:ac-375 f4_05:ac-924
+c1_05-a028	T3	plain	2		f3_01:ac-218 f4_06:ac-965
+c1_05-a028	T5	plain	2		f2_01:ac-032 f4_04:ac-846
+c1_05-a029	T5	plain	2		f3_07:ac-532 f4_05:ac-940
+c1_05-a030	T2	strained	2	One-off vetting of invited influencers' posts before amplification; routine due diligence rather than ongoing tracking of speech. | This is routine due-diligence vetting of partner influencers before reposting, not tracking speech; a lay reader would not expect it under monitoring.	added rows: x2_37-a006 strained (doubt u1_16:db-0941 u1b_01:db-1272)
+c1_05-a030	T3	plain	2		f3_06:ac-512 f4_04:ac-829
+c1_05-a030	T5	strained	2	The campaign promotes a US-led Summit, and influencer content may be amplified on USAID accounts; it is not plainly spent on USAID's own reputation. | Staff effort promotes a US-government summit and its themes, amplified on USAID accounts; the aim is the Summit's visibility rather than USAID's brand directly.	added rows: x1_37-067 strained (doubt u1_13:db-0757 u1b_05:db-1504)
+c1_05-a031	T3	plain	2		f3_07:ac-523 f4_06:ac-981
+c1_05-a032	T3	strained	2	Supporting content creators to elevate marginalized voices is ordinary media development, not paid messaging to shift beliefs. | Support to content creators elevating women's and marginalized voices is media-development support, not a messaging campaign shaping beliefs.	f2_01:ac-057 f4_01:ac-661
+c1_05-a033	T3	plain	2		f3_03:ac-343 f3b_03:ac-621
+c1_05-a034	T5	plain	2		f3_03:ac-321 f3b_03:ac-602
+c1_05-a035	T5	plain	2		f3_03:ac-323 f3b_03:ac-629
+c1_05-a036	T5	plain	2		f3_04:ac-406 f4_04:ac-850
+c1_05-a037	T5	plain	2		f3_04:ac-404 f4_03:ac-778
+c1_05-a038	T5	plain	2		f3_03:ac-342 f3b_03:ac-603
+c1_05-a039	T3	plain	2		f3_02:ac-278 f4_06:ac-975
+c1_05-a039	T5	plain	2		f3_06:ac-515 f4_06:ac-980
+c1_05-a040	T3	plain	2		f3_01:ac-211 f4_06:ac-978
+c1_05-a041	T3	plain	2		f2_01:ac-030 f4_08:ac-1129
+c1_05-a042	T5	plain	2		f3_03:ac-333 f3b_03:ac-588
+c1_05-a043	T3	plain	2		f3_06:ac-510 f4_03:ac-789
+c1_05-a044	T3	plain	2		f3_02:ac-266 f4_04:ac-848
+c1_05-a045	T2	split	2	"A general statement that ""content monitoring empowers alternative narratives""; no specific monitoring of people, pages or outlets is described."	f2_03:ac-130 f4_04:ac-828
+c1_05-a045	T3	strained	2	"A general lesson bullet (""content monitoring empowers alternative narratives"") in meeting background; no specific campaign run is described. | Generic best-practice line in a programming catalogue (""content monitoring empowers alternative narratives""); no specific campaign is shown."	f3_02:ac-274 f4_05:ac-890
+c1_05-a046	T3	split	2	"General capability statement that understanding values ""enable[s]"" entertainment content; no named program or campaign shown."	f3_03:ac-326 f3b_03:ac-628
+c1_05-a047	T5	plain	2		f2_02:ac-125 f4_02:ac-703
+c1_05-a048	T5	plain	2		f3_05:ac-419 f4_02:ac-718
+c1_05-a049	T5	split	2	A generic list of mission communications staff duties (press releases, photos, social posts); routine public-affairs work, not a distinct image activity.	f2_02:ac-114 f4_02:ac-726
+c1_05-a050	T3	split	2	share USAID purpose = reputational messaging; nearer T5	f3_03:ac-334 f3b_03:ac-579
+c1_05-a050	T5	plain	2		f3_04:ac-365 f4_06:ac-952
+c1_05-a051	T3	split	2	"Whole 71-program portfolio, mostly media literacy and civil society; T3 rests on one listed example, ""alternative narratives""."	f2_01:ac-034 f4_06:ac-995
+c1_05-a052	T3	split	2	An agency objective to expand communications; no specific ad, campaign or content is described.	added rows: x1_09-040 split (doubt u1_04:db-0215 u1b_13:db-1982)
+c1_05-a052	T5	plain	2		f3_06:ac-520 f4_05:ac-907
+c1_05-a053	T5	plain	2		f2_03:ac-178 f4_05:ac-896
+c1_05-a054	T5	plain	2		f2_01:ac-017 f4_06:ac-999
+c1_05-a055	T3	plain	4		added rows: x1_09-065 plain (doubt u1_10:db-0594 u1b_04:db-1465); r1_09-003 plain (third reading supervisor)
+c1_05-a055	T5	plain	2		f3_03:ac-349 f3b_03:ac-625
+c1_05-a056	T5	strained	2	Routine inclusion of a panel in an event social media toolkit; a lay reader would not expect this under promoting USAID image. | adding a summit panel to a social media toolkit is routine agency publicity	f3_03:ac-344 f3b_03:ac-606
+c1_05-a057	T5	strained	2	"the council's remit lists ""reputational risks"" among several MDM tasks; setting up a coordinating body is a stretch for promoting USAID's image | A council on mis- and disinformation; reputational risk is one listed line among several, not money or effort spent on USAID's image."	f3_05:ac-438 f4_03:ac-779
+c1_05-a058	T3	plain	2		f2_03:ac-145 f4_05:ac-941
+c1_05-a058	T5	plain	2		f3_02:ac-246 f4_01:ac-649
+c1_05-a059	T2	plain	2		f3_01:ac-243 f4_07:ac-1066
+c1_05-a059	T5	split	2	A tool to log and weight MDM attacks on USAID is risk monitoring; it counts as spending on USAID's reputation only on a stretched reading.	f2_02:ac-073 f4_04:ac-879
+c1_05-a060	T3	plain	2		f3_03:ac-322 f3b_03:ac-593
+c1_05-a061	T3	plain	2		f3_07:ac-550 f4_05:ac-913
+c1_05-a062	T5	strained	2	A policy framework whose stated goal includes maintaining USAID's reputation; drafting agency policy is a stretch for spending on USAID's image. | An agency information-integrity policy framework; preserving USAID's reputation is one stated goal among several.	f3_02:ac-267 f4_07:ac-1058
+c1_05-a064	T3	plain	2		f3_06:ac-474 f4_07:ac-1053
+c1_05-a065	T5	plain	2		f3_07:ac-563 f4_05:ac-943
+c1_05-a066	T3	strained	2	A review notes in passing that health and conflict teams use strategic communications; no campaign is described. | generic statement that health/conflict teams use strategic communications; routine	f3_03:ac-302 f3b_03:ac-600
+c1_05-a067	T5	strained	2	"""Help restore US credibility and leadership on democracy"" by acknowledging weaknesses is a policy stance, not money or effort on branding or visibility. | ""Help restore US credibility"" means acknowledging weaknesses in democracy assistance, not spending on US or USAID image or branding."	f2_02:ac-086 f4_01:ac-662
+c1_05-a068	T5	plain	2		f3_04:ac-374 f4_04:ac-836
+c1_05-a068	T6	plain	2		f2_01:ac-003 f4_02:ac-717
+c1_05-a069	T5	plain	2		f3_05:ac-442 f4_03:ac-793
+c1_05-a070	T3	plain	2		f3_05:ac-464 f4_03:ac-771
+c1_05-a071	T3	split	2	quotes are a typology definition and a tally of 2 of 23 programs; no messaging described	f3_03:ac-317 f3b_03:ac-613
+c1_05-a072	T3	plain	2		f3_07:ac-543 f4_04:ac-865
+c1_05-a073	T5	strained	2	"the quote names messaging about USAID programs as a line of effort in NSC talking points; it describes an approach, not a specific act of promoting USAID's image | Row 1 only says messaging ""is critical for conveying fact-based information about our USAID programs""; a stated line of effort, no image spending or campaign shown."	f3_05:ac-463 f4_02:ac-697
+c1_05-a074	T3	plain	2		f3_05:ac-448 f4_03:ac-820
+c1_05-a075	T5	strained	2	Staff musing on telling the story of American democracy; reaches T5 only by reading US democracy as US-government image. | story of American democracy = US image only on broad reading; no money/staff effort	f3_03:ac-300 f3b_03:ac-584
+c1_05-a075	T6	strained	2	The audiences are partner countries; the US link is only that the story concerns American democracy and civil society, not US audiences or debate reached. | The audiences are abroad; the activity touches the United States only as the subject of the story told.	added rows: x1_33-117 strained (doubt u1_18:db-1047 u1b_02:db-1359)
+c1_05-a076	T3	plain	2		f3_07:ac-564 f4_07:ac-1023
+c1_05-a077	T5	split	2	Routine use of official agency social media accounts to publicise its work; a lay reader would not expect it under image promotion as a finding.	f3_01:ac-200 f4_07:ac-1051
+c1_05-a078	T3	plain	2		f3_04:ac-376 f4_02:ac-739
+c1_05-a078	T5	plain	2		f3_02:ac-253 f4_06:ac-956
+c1_05-a079	T3	strained	2	This is an attributed public speech or op-ed by the Administrator, not ads, influencers or a campaign; it meets the definition only as planned messaging meant to shape beliefs. | An openly attributed speech or op-ed by the Administrator; no payment, ads, influencers or campaign, so a lay reader would not expect it under paid or unattributed messaging.	added rows: x1_36-072 strained (doubt u1_12:db-0718 u2_02:db-2578)
+c1_05-a079	T5	plain	2		f2_02:ac-069 f4_04:ac-842
+c1_05-a079	T6	plain	2		f2_02:ac-067 f4_01:ac-673
+c1_05-a080	T3	split	2	"Attributed public communications showing citizens USAID's benefits; meets T3 only through ""reputational campaigns"", not paid or unattributed messaging as the figure words it."	f3_06:ac-513 f4_05:ac-908
+c1_05-a080	T5	plain	2		f3_01:ac-215 f4_02:ac-749
+c1_05-a081	T2	plain	2		f3_04:ac-398 f4_08:ac-1120
+c1_05-a082	T3	plain	2		f3_07:ac-526 f4_07:ac-1035
+c1_06-a001	T2	plain	2		f3_02:ac-251 f4_06:ac-990
+c1_06-a003	T2	plain	2		f3_05:ac-431 f4_05:ac-925
+c1_06-a004	T6	strained	2	"Only a travel-budget line to ""coordinate with foundations and think tanks working on MDM domestically and globally""; thin link to US audiences. | A travel budget line; US link is only coordinating with think tanks ""working on MDM domestically"" and domestic tech firms, not reaching US audiences."	f2_02:ac-077 f4_01:ac-681
+c1_06-a005	T2	plain	2		f3_06:ac-493 f4_07:ac-1036
+c1_06-a006	T2	plain	2		f3_04:ac-394 f4_08:ac-1079
+c1_06-a007	T2	plain	2		f2_02:ac-103 f4_04:ac-862
+c1_06-a008	T2	plain	2		f3_05:ac-458 f4_07:ac-1021
+c1_06-a009	T6	plain	2		f2_03:ac-174 f4_08:ac-1135
+c1_06-a010	T1	plain	2		f2_01:ac-028 f4_01:ac-694
+c1_06-a011	T1	plain	2		f2_01:ac-019 f4_03:ac-821
+c1_06-a012	T1	plain	2		f2_03:ac-170 f4_05:ac-905
+c1_06-a013	T1	plain	2		f2_02:ac-065 f4_03:ac-773
+c1_06-a013	T2	strained	2	Proposed access to a social-media analytics tool for partners; tracking of public content engagement is implied rather than a stated monitoring of speakers. | Tracking public engagement with posted content via CrowdTangle is social listening only on a broad reading; no list, rating or tracking of specific speakers is named.	added rows: x1_15-018 strained (doubt u1_16:db-0949 u1b_09:db-1755)
+c1_06-a014	T6	plain	2		f2_02:ac-116 f4_04:ac-881
+c1_06-a015	T6	plain	2		f2_01:ac-049 f4_05:ac-889
+c1_06-a016	T2	plain	2		f2_02:ac-126 f4_05:ac-938
+c1_06-a017	T2	plain	2		f3_01:ac-231 f4_04:ac-860
+c1_06-a018	T2	split	2	Fact-checking and exposing inauthentic accounts meet monitoring only on a broad reading; the row is general election-support language.	f3_04:ac-368 f4_03:ac-774
+c1_06-a019	T2	strained	2	OIG using TweetDeck to watch its own account and follow media, agencies and Congress is routine social-media management, not monitoring speech | Row 1: OIG watching its own Twitter account and following partners, media, agencies and Congress is routine account management, not monitoring of speech.	f3_05:ac-452 f4_02:ac-713
+c1_06-a019	T6	strained	2	The Inspector General office following the accounts of Congress, agencies and the media on TweetDeck is routine; it meets the test only by its letter.	supervisor; f2_03:ac-161 f4_04:ac-858
+c1_06-a020	T2	plain	2		f3_05:ac-465 f4_02:ac-732
+c1_06-a021	T1	plain	2		f2_02:ac-076 f4_04:ac-878
+c1_06-a021	T3	strained	2	"The page comments on how a report labels the work; it does not itself describe a specific campaign or its audience. | Words concern renaming in a report; they only imply USAID-supported ""alternative narratives"" messaging campaigns exist, without describing a specific campaign."	added rows: x1_06-142 strained (doubt u1_01:db-0059 u1b_10:db-1782)
+c1_06-a022	T2	plain	2		f3_07:ac-527 f4_01:ac-675
+c1_06-a023	T1	plain	2		f2_02:ac-102 f4_08:ac-1130
+c1_06-a024	T2	plain	2		f3_04:ac-360 f4_04:ac-855
+c1_06-a025	T2	plain	2		f3_01:ac-216 f4_04:ac-856
+c1_06-a026	T6	strained	2	Preparing press guidance for reporters at an event is routine press handling; T6 rests only on a Washington Post reporter being present. | Routine press handling: proposed guidance for reporters' questions (Washington Post) about an announcement; reaches US public only via ordinary press relations.	f2_01:ac-039 f4_05:ac-891
+c1_06-a027	T1	plain	2		f2_01:ac-026 f4_03:ac-782
+c1_06-a028	T2	plain	2		f3_01:ac-210 f4_02:ac-744
+c1_06-a029	T2	split	2	Comment-thread monitoring is described under monitoring and evaluation of partner content reach; routine audience measurement, not tracking speakers.	f3_07:ac-575 f4_05:ac-915
+c1_06-a030	T4	plain	2		f2_03:ac-128 f4_06:ac-962
+c1_06-a031	T2	strained	2	mission staff remark that negative comments on USAID's own feeds need watching; routine page moderation, not monitoring of people's speech as the figure implies | Watching comments on USAID's own social media feeds is ordinary page moderation, which a lay reader would hardly expect under monitoring speech.	f3_05:ac-420 f4_03:ac-814
+c1_06-a032	T2	plain	2		f3_06:ac-479 f4_03:ac-791
+c1_06-a033	T2	plain	2		f3_02:ac-284 f4_03:ac-784
+c1_06-a034	T2	strained	2	"""manages misinformation from... online platforms, hotlines, community feedback"" implies health-rumour tracking but does not say who or what is monitored | ""manages misinformation from ... online platforms, hotlines"" implies collecting rumours only on a stretched reading; no tracking of speakers is stated."	f3_05:ac-450 f4_06:ac-953
+c1_06-a035	T2	split	2	"Row 1 commits to ""share approaches and methods for tracking"" misinformation with CDC; sharing methods, not a commitment to monitor speech."	f3_07:ac-558 f4_02:ac-716
+c1_06-a037	T2	split	2	licensed press-monitoring tool used by a bureau; routine comms work	f3_03:ac-307 f3b_03:ac-610
+c1_06-a038	T2	plain	2		f3_06:ac-476 f4_05:ac-937
+c1_06-a039	T6	strained	2	"An interagency meeting with NSC; ""Domestic disinformation from FMI"" is NSC framing, no USAID activity reaching US audiences."	f2_03:ac-176 f4_07:ac-1032
+c1_06-a040	T2	plain	2		f2_02:ac-101 f4_08:ac-1096
+c1_06-a041	T2	strained	2	Measuring campaign effect by surveys and sentiment analysis is evaluation, not monitoring what particular people or outlets say. | Media monitoring is one optional way to measure a campaign's effect, not tracking of what people or outlets say.	f2_01:ac-031 f4_03:ac-770
+c1_06-a042	T2	split	2	General advice by a USAID moderator in a training webinar that officers build research capacity; no specific plan or activity.	f3_03:ac-312 f3b_03:ac-630
+c1_06-a043	T2	plain	2		f3_01:ac-192 f4_07:ac-1049
+c1_06-a044	T2	split	2	Generic primer advice describing monitoring methods; no USAID plan for a specific activity.	f3_04:ac-361 f4_02:ac-701
+c1_06-a045	T1	plain	2		f2_02:ac-085 f4_05:ac-928
+c1_06-a046	T1	split	2	"Past removal requests are only implied by ""affected individuals are often more successful than USAID in getting content removed""; no request is described."	f2_03:ac-146 f4_03:ac-810
+c1_06-a047	T1	strained	2	"""resolved the issue"" through a Meta contact does not say content was removed or restricted. | Removal is implied, not stated: the partner ""resolved the issue"" via its Meta contact; no take-down words."	f2_03:ac-143 f4_07:ac-1016
+c1_06-a048	T1	plain	2		f2_01:ac-038 f4_06:ac-968
+c1_06-a049	T1	plain	2		f2_02:ac-095 f4_04:ac-883
+c1_06-a050	T2	split	2	"Only indicator names (""Number of media monitoring reports"", ""disinformation networks detected""); they show the activities count such outputs, not what was monitored."	f3_01:ac-233 f4_03:ac-812
+c1_06-a051	T2	split	2	Only indicator names from an annex list of reviewed USAID programmes; no specific activity, country or monitoring output is shown.	f3_02:ac-282 f4_05:ac-930
+c1_06-a052	T2	plain	2		f3_02:ac-257 f4_07:ac-1054
+c1_06-a053	T2	plain	2		f3_04:ac-384 f4_08:ac-1102
+c1_06-a054	T2	strained	2	an evaluator's advice to content-analyse comments on program posts for gender effects is routine monitoring and evaluation, not monitoring of speech | Analysing comments on programme posts for gender effects is routine monitoring and evaluation, not monitoring of speakers as the figure implies.	f3_05:ac-461 f4_06:ac-1014
+c1_06-a055	T2	strained	2	"A planned crisis-communications hire whose duties only ""contribute to monitoring disinformation""; monitoring is a side clause of a staffing plan. | A crisis-communications hire; ""contribute to monitoring disinformation"" is a side duty, not a monitoring activity."	f3_01:ac-232 f4_07:ac-1063
+c1_06-a056	T4	strained	2	"""Support political will for reform and reformers"" is generic Mission Director advice; reformers include government insiders, not clearly parties, candidates or movements. | General conference guidance to support reformers and political will for reform; no party, candidate or movement named."	f2_02:ac-115 f4_03:ac-764
+c1_06-a057	T6	strained	2	"Keeping the Council ""extremely non-public"" after the DHS ""PR disaster"" touches US public debate only indirectly; nothing reaches US audiences. | Row 1 keeps the Council non-public citing a DHS PR episode; it reaches no US audience, and concerns US debate only by avoiding it."	f2_02:ac-100 f4_02:ac-719
+c1_06-a058	T6	strained	2	"Proposed advisory-committee meeting topic; T6 rests only on ""too contentious given the domestic context"", which explains choosing a topic, not reaching US audiences. | Only quote2's ""too contentious given the domestic context"" ties a proposed advisory-committee meeting topic to US public debate; topic itself is media abroad."	f2_01:ac-013 f4_04:ac-825
+c1_06-a059	T2	plain	2		f3_06:ac-502 f4_08:ac-1122
+c1_06-a060	T4	plain	2		f2_02:ac-064 f4_06:ac-979
+c1_06-a061	T6	plain	2		f2_03:ac-132 f4_03:ac-765
+c1_06-a062	T4	plain	2		f2_03:ac-180 f4_03:ac-799
+c1_06-a063	T4	plain	2		f2_03:ac-141 f4_07:ac-1030
+c1_06-a064	T1	plain	2		f2_01:ac-020 f4_01:ac-684
+c1_06-a065	T1	plain	2		f2_01:ac-047 f4_07:ac-1073
+c1_06-a066	T1	plain	2		f2_03:ac-137 f4_03:ac-797
+c1_06-a066	T2	plain	2		f2_02:ac-089 f4_08:ac-1126
+c1_06-a067	T2	plain	2		f3_04:ac-409 f4_06:ac-987
+c1_06-a068	T1	plain	2		f2_03:ac-177 f4_07:ac-1025
+c1_06-a069	T6	strained	2	"GC tracking Supreme Court cases and talking with White House/State about guidance; it concerns US speech only through the litigation subject. | US court cases ""related to social media"" concern US speech only by inference; the activity is legal tracking and guidance consultation."	f2_03:ac-131 f4_07:ac-1072
+c1_06-a071	T6	plain	2		f2_02:ac-087 f4_02:ac-708
+c1_06-a073	T6	split	2	Only an offered briefing on Section 230, a US regulatory issue; nothing reaches US audiences beyond the topic named.	f2_02:ac-112 f4_07:ac-1056
+c1_06-a074	T6	strained	2	A decision not to issue a press readout; T6 rests on Hill sensitivities and US litigation, not on reaching US audiences. | Row 1: decision not to issue a press readout; US link is Hill sensitivity (excluded) and litigation scrutiny, no activity reaching US audiences.	f2_01:ac-046 f4_02:ac-758
+c1_06-a076	T6	plain	2		f2_02:ac-074 f4_01:ac-650
+c1_06-a077	T6	plain	2		f2_03:ac-148 f4_06:ac-983
+c1_06-a079	T2	plain	2		f2_02:ac-104 f4_08:ac-1091
+c1_06-a080	T2	plain	2		f2_03:ac-172 f4_01:ac-638
+c1_06-a081	T1	split	2	"Rests on an Internews adviser's hedged guess (""I am pretty sure USAID is currently funding"") rather than on a named award or programme."	f2_02:ac-124 f4_01:ac-678
+c1_06-a081	T2	split	2	"The words name flagging to platforms (a T1 act); watching what accounts post is only implied by flagging, and the writer is ""pretty sure""."	added rows: x1_38-049 split (doubt u1_08:db-0434 u1b_03:db-1415)
+c1_06-a082	T1	split	2	Spreadsheet never names USAID; TuohyS's affiliation is not shown, and the backchannel is for impersonation of civil society, not general content.	f2_01:ac-001 f4_08:ac-1080
+c3_04-s001	T1	strained	2	A channel to content teams is sought, but the page does not say it is for reports about content, pages or accounts. | The page does not say the trusted-partner network or content-team link is for reporting content, pages or accounts (ruling 8).	added rows: x1_41-016 strained (doubt u1_04:db-0240 u1b_11:db-1858)
+c3_01-a001	T3	split	4	The ads are a partner's own; USAID's act is raising their approval with Google, and the page does not say USAID funds those ads. | The partner is unnamed and USAID funding of the ads is not stated; USAID's own act is raising the complaint with Google. | The page shows a partner buying ads but says neither that USAID funds those ads nor what message they carry; the row records USAID relaying the complaint.	added rows: x1_15-039 split (doubt u3_02:db-2733 u3b_03:db-2884); x1_39-024 strained (doubt u1b_11:db-1866 u2_03:db-2620)
+c3_01-a002	T2	split	4	The framework is not described; that it detects information manipulation (what is said) rests on the neighbouring item 5.7, so the link is indirect. | The page does not say what the data collection and risk algorithm gather; monitoring of speech is inferred from detecting information manipulation threats. | The line does not say what data are collected; that it concerns what is said rests on the page's neighbouring 'information manipulation' lines.	added rows: x1_22-050 split (doubt u1_10:db-0588 u1b_21:db-2487); x1_22-051 strained (doubt u1b_15:db-2124 u2_03:db-2635)
+c3_01-a003	T3	split	2	'Support for alternative narratives' is one bare list item in a programme inventory; no campaign, audience or messaging act is described.	added rows: x1_08-108 split (doubt u1_17:db-0955 u1b_15:db-2084)
+c3_01-a004	T3	strained	2	Awareness campaigns about disinformation shape audience beliefs only on a broad reading; media literacy messaging is routine and not ads or narrative campaigns. | Media literacy and disinformation awareness campaigns are routine education messaging; no ad, paid placement or narrative is described.	added rows: x1_27-127 strained (doubt u1b_10:db-1801 u2_01:db-2525)
+c3_01-a005	T3	strained	2	"An interagency NSC-approved plan reported in a USAID memo; the page does not say which agency runs the alternative-narrative item or how. | The plan is the interagency's; USAID's own part in ""alternative narratives about the United States"" is implied by the memo's context, not stated."	added rows: x1_27-116 strained (doubt u1_15:db-0859 u1b_10:db-1814)
+c3_01-a005	T5	strained	2	"Narratives about ""the United States"" concern the country's image broadly, in an interagency plan; the page shows no USAID money or staff assigned to it. | The priority is set in an interagency NSC plan; the page does not say which part USAID carries out or funds."	added rows: x1_27-116 strained (doubt u1_15:db-0863 u2_01:db-2526)
+c3_01-a006	T2	strained	2	One-off research on narratives and audience habits, not ongoing monitoring of named people, accounts or outlets. | Audience research on prevailing narratives, not monitoring of named people, pages or outlets; monitoring is a broad reading.	added rows: x1_27-125 strained (doubt u1_17:db-1008 u1b_08:db-1708)
+c3_01-a007	T2	strained	2	'Stay abreast' of narratives is general awareness advice; it names no tracking of particular people, accounts or outlets. | Staying abreast of narratives is general awareness; no tracking of particular people, accounts or outlets is named.	added rows: x1_29-008 strained (doubt u1_18:db-1033 u1b_01:db-1276)
+c3_01-a008	T2	plain	2		added rows: x1_08-161 plain (doubt u1_04:db-0222 u1b_14:db-2072)
+c3_01-a009	T2	plain	2		added rows: x1_39-017 plain (doubt u1_11:db-0617 u1b_19:db-2358)
+c3_01-a010	T4	strained	2	Only a conditional consideration: assistance to a democratic opening against Orban-era backsliding is weighed, but no party, movement or plan is assisted. | Only a conditional discussion of future assistance toward a 'democratic opening'; no party, candidate or opposition figure is named as assisted.	added rows: x1_18-003 strained (doubt u1_08:db-0475 u2_03:db-2624)
+c3_01-a011	T2	split	2	Identifying misinformation outlets is close to listing or rating outlets, but no list, rating or tracking is described.	added rows: x1_27-149 split (doubt u1_18:db-1027 u1b_08:db-1691)
+c3_01-a012	T4	strained	2	An explicit aim at a political outcome, but no party, candidate, opposition or movement is assisted. | The aim is a political outcome (democratic openings) but no party, candidate, opposition or movement is named as assisted.	added rows: x1_17-003 strained (doubt u1_05:db-0293 u1b_17:db-2209)
+c3_01-a013	T2	strained	2	"Monitoring is implied by the label ""troll hunters"" in a general statement of approach; no tracking activity is described. | Only the actor type 'troll hunters' implies tracking accounts; the page describes no monitoring activity itself."	added rows: x1_27-050 strained (doubt u1_09:db-0539 u2_02:db-2585)
+c3_01-a014	T2	strained	2	"Reports ""assessing the scope"" of disinformation imply tracking what is said but the page does not say they catalogue specific speakers, posts or outlets. | Assessing disinformation's scope implies tracking what is said, but the page does not say these entities monitor specific people, pages or outlets."	added rows: x1_27-025 strained (doubt u1_13:db-0768 u1b_11:db-1878)
+c3_01-a015	T2	plain	2		added rows: x1_22-053 plain (doubt u1_19:db-1080 u1b_21:db-2455)
+c3_01-a016	T4	strained	2	An explicit aim at democratic openings succeeding abroad, but no party, candidate, opposition or movement is assisted (ruling 7). | A general resource-allocation recommendation aimed at democratic openings succeeding; no party, candidate or movement is assisted, so the political-outcome link is broad.	added rows: x1_18-008 strained (doubt u1_02:db-0109 u1b_16:db-2181)
+c3_01-a017	T2	strained	2	"Monitoring 'the situation regarding disinformation' is general; it does not say which people, pages, accounts or outlets are tracked. | Monitoring ""the situation regarding disinformation"" is general; it implies tracking disinformation narratives but does not name people, accounts or outlets watched."	added rows: x1_27-040 strained (doubt u1_18:db-1028 u1b_03:db-1371)
+c3_01-a018	T5	strained	2	The event's subject is press freedom in Ukraine; only the staff effort to get Twitter to promote the Administrator's conversation touches USAID visibility. | Staff organise and seek Twitter's help to promote an Administrator event; the event's subject is press freedom, so the image purpose is only implied.	added rows: x1_39-034 strained (doubt u1_07:db-0404 u1b_05:db-1505)
+c3_01-a019	T5	strained	2	The reputational purpose stands in the neighbouring key result; the row's budget line itself says only 'communications funding'. | The line does not itself say the communications budget promotes USAID's image; that link comes from the neighbouring reputational-campaign line under the same objective.	added rows: x1_22-025 strained (doubt u1_14:db-0834 u1b_12:db-1932)
+c3_01-a020	T1	strained	2	Page asks for a feedback channel on MDM concerns but does not say it would carry reports about specific content or accounts. | USAID asks about a feedback channel on MDM 'issues of concern'; only Google's reply ties it to rapid escalation of content.	added rows: x1_41-043 strained (doubt u1_09:db-0504 u1b_19:db-2343)
+c3_01-a021	T2	strained	2	Actor mapping sorts stakeholders into malign actors, allies and foes; it is close to a list of outlets or accounts but does not say their speech is tracked. | Actor mapping lists malign actors and allies in the media ecosystem; it catalogues actors rather than explicitly tracking what they say.	added rows: x1_29-004 strained (doubt u1_12:db-0684 u1b_13:db-2001)
+c3_01-a022	T3	strained	2	Asking how partners can get ad credits is a step toward paid ads; no campaign, message or audience is described. | The ads would run on credits Google donates, not on USAID money, and USAID only asks about access for its partners; no message or campaign is described.	added rows: x1_41-046 strained (doubt u3_02:db-2738 u3b_03:db-2900)
+c3_01-a023	T3	strained	2	The boost is sought from Google, not bought; the content is fact-checking and exposing disinformation rather than a campaign. | Seeks platform amplification of partners' fact-checking content; not paid ads or USAID-run messaging, only a boost asked of Google.	added rows: x1_41-038 strained (doubt u1_19:db-1091 u1b_05:db-1487)
+c3_01-a024	T1	strained	2	USAID reports bot and troll accounts and asks for help, but does not explicitly ask YouTube to remove or restrict them. | Bot-downvoting question itself asks only what YouTube can do; the escalation-channel ask is a neighbouring question in the same follow-up.	added rows: x1_15-040 strained (doubt u1_06:db-0348 u1b_12:db-1943)
+c3_01-a025	T2	strained	2	Information-manipulation 'threats' and 'campaigns' are catalogued; the page does not name people, accounts or outlets whose speech is tracked. | This page does not say the threats are what people, accounts or outlets say; it says only 'threats' and 'incidents or campaigns'.	added rows: x1_22-046 strained (doubt u1b_19:db-2366 u2_03:db-2630)
+c3_01-a026	T3	strained	2	Framed as media literacy; it shapes credibility judgments of targeted users rather than beliefs on a topic, and no ads or paid placement are named. | Targeted memes and viral videos aim at media-literacy skills (judging credibility) rather than a belief on a subject; persuasion is indirect.	added rows: x1_27-058 strained (doubt u1_08:db-0472 u1b_13:db-2017)
+c3_01-a027	T4	split	2	A general recommendation on allocating democracy resources toward democratic openings; parties are one listed sub-sector, no specific party or movement assisted.	added rows: x2_18-a003 split (doubt u1_07:db-0371 u1b_09:db-1731)
+c3_01-a028	T2	plain	2		added rows: x1_39-015 plain (doubt u1_12:db-0663 u1b_19:db-2341)
+c3_01-a029	T2	split	2	A primer describing a monitoring method in general terms; the recommendation is generic advice, not a specific planned programme.	added rows: x2_28-a002 split (doubt u1_10:db-0572 u1b_07:db-1624)
+c3_01-a030	T3	strained	2	Outreach by the whole US Mission with MCC to influencers and press; the page does not separate USAID's part or show paid or produced content. | Outreach is not described as paid or as a campaign, and 'Mission Kathmandu' is the whole US Mission with MCC, not USAID alone.	added rows: x1_27-146 strained (doubt u1_15:db-0851 u2_03:db-2619)
+c3_02-a001	T3	strained	2	Same recommendation 1 as x1_19-075 (no test). 'strategic communications capacity building ... civil society's ability to influence public discourse through values-based messaging': messaging to shape beliefs, but via capacity building, a NORC recommendation. | x1_19-075 records recommendation 1 with no test. 'strategic communications capacity building ... civil society's ability to influence public discourse through values-based messaging' is capacity building for others' messaging; T3 only on a stretched reading.	added rows: r1_19-002 strained (third reading r1a, r2)
+c3_02-a002	T2	split	2	Row's own bullet measures partner content; monitoring words are a neighbouring bullet of the same M&E activity, so link is indirect.	added rows: x2_03-a018 split (doubt u1_19:db-1116 u1b_13:db-1961)
+c3_02-a003	T6	strained	2	Bracketed draft definition text; 'domestic' engagement is a wording option, not a described activity reaching US audiences. | 'Domestic' is bracketed in a draft interagency definition, so whether USAID would engage US audiences is unsettled; the definition is a USG-wide term, not a USAID program.	added rows: x1_03-223 strained (doubt u1_20:db-1137 u1b_21:db-2475)
+c3_02-a004	T3	strained	2	Public-health behaviour messaging through community leaders is routine; a lay reader would not expect it under 'paid or unattributed messaging'. | Routine public-health outreach through community leaders; a lay reader would not expect it under paid messaging to shift beliefs, and the payment is implied.	added rows: x1_19-049 strained (doubt u1_11:db-0629 u1b_01:db-1270)
+c3_02-a005	T2	strained	2	Staff are identifying tools for scraping media, a step toward monitoring outlets; no monitoring of what outlets say is yet shown. | Staff are identifying scraping tools; no monitoring itself is yet shown being done.	added rows: x1_05-093 strained (doubt u1_08:db-0423 u1b_02:db-1316)
+c3_02-a006	T2	split	2	An internal reporting inbox for disinformation threats; collecting reports is tracking of narratives only on a broad reading.	added rows: x1_05-057 split (doubt u1_01:db-0020 u1b_06:db-1552)
+c3_02-a007	T1	strained	2	Typology definition and a count of one project; no specific request, flag or list to a platform is described. | A typology definition and a count of one programme; enforcing terms of service implies content action only by inference.	added rows: x2_21-a001 strained (doubt u1_20:db-1162 u1b_02:db-1310)
+c3_02-a008	T3	strained	2	"A public-health information site carrying mostly community posts is routine; belief-shaping rests on the stated objective ""promote behavior change communication"". | Routine public-health information site with community-generated posts; messaging intent comes from the programme objective, not the COVID site itself."	added rows: x1_20-116 strained (doubt u1_13:db-0733 u1b_08:db-1666)
+c3_02-a009	T2	strained	2	Monitoring audiences and the content they consume is audience research; it implies but does not name tracking what particular people, accounts or outlets say. | Diagnostics monitor audiences and analyse content consumed and disinformation resonance; no named people, pages, accounts or outlets are tracked.	added rows: x1_03-217 strained (doubt u1_21:db-1212 u1b_05:db-1519)
+c3_02-a010	T2	strained	2	Content analysis and scoring serve grantee capacity-building on inclusion, a routine programme metric rather than tracking speakers as the figure suggests. | The funded programme analyses and scores assisted outlets' content for gender balance; a capacity-building index rather than tracking speech for its message.	added rows: x1_20-093 strained (doubt u1_03:db-0144 u1b_05:db-1538)
+c3_02-a011	T3	strained	2	Framed as media literacy that builds credibility-assessment skills rather than pushing a narrative; payment for placement is not stated. | Stated purpose is media literacy (assessing credibility), not a belief on a topic; no payment for promotion is named, only targeted content.	added rows: x1_03-172 strained (doubt u1b_08:db-1710 u2_03:db-2614)
+c3_02-a012	T2	plain	2		added rows: x2_03-a020 plain (doubt u1_16:db-0901 u1b_17:db-2224)
+c3_02-a013	T2	strained	2	This is pre-moderation of posts on the partner's own community site, not tracking or cataloguing of outside speakers; a lay reader may not expect it under monitoring speech. | Human monitors pre-approving posts is moderation of the partner own site rather than tracking or scoring what outside people or outlets say.	added rows: x1_20-115 strained (doubt u1_10:db-0599 u1b_18:db-2306)
+c3_02-a014	T2	strained	2	'Detect information manipulation' implies tracking content but names no people, pages, accounts or outlets monitored. | 'Detect information manipulation' implies watching online content but names no people, pages, accounts or outlets; a summary of 70 programmes, not one monitoring activity.	added rows: x1_05-053 strained (doubt u1_17:db-1005 u1b_05:db-1522)
+c3_02-a015	T2	strained	2	The stated purpose is monitoring USAID's own public-facing messaging; watching what others say is implied by the media-monitoring tool rather than stated. | The stated object is USAID's own public-facing messaging, so tracking of others' speech is only implied by the tool's nature.	added rows: x1_03-153 strained (doubt u1b_15:db-2133 u2_02:db-2571)
+c3_02-a016	T3	strained	2	The words show GIIP campaigns at large; the row records its COVID-19 vaccine misinformation work, described only as reaching both genders with information (ruling 6). | The vaccine work is described only as reaching people 'with information'; the persuasive campaigns on the page are other GIIP campaigns, so the link is indirect.	added rows: x1_20-042 strained (doubt u1_08:db-0469 u1b_21:db-2479)
+c3_03-a001	T2	strained	6	Perception and sentiment analysis may mean polling rather than tracking what people or accounts say; monitoring of speech is implied, not stated. | Perception and sentiment analysis may mean polling rather than tracking what people or accounts say. | 'Perception and sentiment' tools could mean polling rather than tracking what people say online; the page does not specify. | Perception and sentiment could be measured by polling rather than by tracking what people or accounts say; the words do not name social listening. | Perception and sentiment analysis could mean polling rather than tracking what people say online; the tools are not specified. | 'Perception and sentiment analysis' may mean polling rather than tracking or scoring what people, accounts or outlets say.	added rows: x1_06-060 strained (doubt u1_18:db-1019 u2_01:db-2501); x1_07-191 strained (doubt u1b_19:db-2357 u2_03:db-2627); x1_05-132 strained (doubt u1_10:db-0573 u1b_15:db-2103)
+c3_03-a002	T1	strained	4	The list vouches for trusted organizations; the page does not say it is for reports about content, pages or accounts. | A list of trusted organisations for Meta implies a trusted-partner channel, but the page does not say it is for reports about content, pages or accounts. | Page does not say what the trusted list contains or that it serves reports about content or accounts. | The page does not say what the trusted list is for; it is not shown to be a list for reporting content or accounts.	added rows: x1_07-144 strained (doubt u1_05:db-0282 u1b_10:db-1798); x1_37-019 strained (doubt u1_09:db-0529 u1b_17:db-2255)
+c3_03-a002	T2	split	2	A vetted list of trusted outlets is a list of outlets, but the page does not say it rates what they say.	added rows: x1_07-144 split (doubt u1_11:db-0608 u1b_06:db-1560)
+c3_03-a003	T3	plain	6	"'Engage youth' on economic growth 'through connection to the West' implies, rather than states, an aim to shift beliefs; the means of messaging are not described. | Continued youth engagement with Propulsion on ""connection to the West"" implies shaping beliefs; the page does not name ads or messaging for this follow-on work. | The page shows only continued work with Propulsion to engage youth on connection to the West; the influencer campaign itself is described on the previous page. | Continued youth engagement ""through connection to the West"" implies belief-shaping messaging only by reference to the earlier campaign; the follow-on work itself is not described as messaging."	added rows: x1_05-125 plain (doubt u1_16:db-0915 u1b_21:db-2492); x1_06-050 strained (doubt u1_19:db-1104 u1b_03:db-1402); x1_07-178 strained (doubt u1_02:db-0062 u1b_10:db-1813)
+c3_03-a004	T1	strained	2	Advocacy and signals aim at moderation algorithms generally; no request to remove or demote specific content or accounts is shown. | Advocacy about platforms' algorithmic signals in general; no specific request to remove, restrict or demote particular content, pages or accounts is shown.	added rows: x1_35-005 strained (doubt u1_09:db-0501 u2_02:db-2577)
+c3_03-a004	T2	strained	2	Building tools to identify disinformation implies tracking content but does not state that people, pages or outlets are catalogued. | Building tools to identify disinformation implies monitoring posts, but the page names no people, pages, accounts or outlets tracked.	added rows: x1_35-004 strained (doubt u1_01:db-0035 u1b_04:db-1486)
+c3_03-a004	T3	strained	2	"The activity builds tools to counter disinformation and amplify chosen information; no campaign, ad or creator content is described, so belief-shaping messaging is inferred. | ""Amplify quality information"" is promotion of content to shift beliefs only on a broad reading; no ads, influencers or campaign are named."	added rows: x1_35-004 strained (doubt u1_13:db-0745 u1b_03:db-1382)
+c3_03-a005	T3	strained	4	The act is staff training calls about messaging through third-party advocates, not a campaign; the link to messaging is indirect. | The row records DOC community-of-practice calls; the messaging campaigns are a neighbouring part of the same LPA/IRC communications effort, so the link is indirect. | The calls teach a practice of third-party messaging rather than running a campaign; link to messaging is indirect. | The calls are training on practices; messaging itself is not run here, and belief-shaping purpose comes from the neighbouring campaign lines.	added rows: x1_02-175 strained (doubt u1_19:db-1105 u1b_10:db-1785); x1_11-094 strained (doubt u1_06:db-0322 u1b_08:db-1695)
+c3_03-a006	T5	split	2	No recorded row covers this topline point. 'use of social media accounts to promote USAID activities ... is not impacted' presupposes ongoing promotion of USAID's work, but it is routine posting stated in a legal guardrail: strained.	added rows: r1_16-002 split (third reading r1a, r2)
+c3_03-a007	T1	strained	2	Only whether to connect someone to a route for removal requests is discussed; the quote itself does not name removal. | Only a discussion of whether to connect the office to YouTube for removals; no request or channel use is shown for this case.	added rows: x1_16-011 strained (doubt u1_14:db-0832 u1b_08:db-1672)
+c3_03-a008	T2	strained	2	Exposing a campaign implies it was tracked and identified; the page does not name monitoring, tracking or listing itself. | Exposing a manipulation campaign implies tracking what outlets said; the page does not name monitoring or listening.	added rows: x1_02-166 strained (doubt u1b_02:db-1348 u2_03:db-2594)
+c3_03-a009	T5	plain	2		added rows: x1_02-176 plain (doubt u1_15:db-0844 u1b_03:db-1408)
+c3_03-a010	T2	strained	2	'Monitor the situation' is vague; only the context of MDM harms on implementing partners makes it monitoring of what is said. | 'Monitor the situation' is vague; that it means tracking what is said about the partner rests on the surrounding MDM-harms sentence.	added rows: x1_05-019 strained (doubt u1_16:db-0906 u1b_02:db-1325)
+c3_03-a011	T2	strained	2	'Threat identification' implies watching narratives but the page does not say what speech, accounts or outlets would be tracked. | 'Threat identification' implies tracking what is said about USAID but the page does not name speech, accounts or outlets.	added rows: x1_08-040 strained (doubt u1_06:db-0354 u1b_04:db-1456)
+c3_03-a011	T3	plain	2		added rows: x1_08-040 plain (doubt u1_06:db-0312 u1b_21:db-2467)
+c3_03-a012	T1	split	2	The kind of platform action is not named on this page; it is an offered channel in a concept note, not a sent request.	added rows: x1_12-022 split (doubt u1_21:db-1220 u1b_19:db-2369)
+c3_03-a013	T1	strained	2	The page does not say the contacts are for reporting content, pages or accounts; a channel to platforms is shown, its purpose is not (ruling 8). | Contacts given to partners are a channel to platforms, but the page does not say they are for reporting content, pages or accounts.	added rows: x1_16-006 strained (doubt u1_03:db-0135 u1b_19:db-2374)
+c3_03-a014	T3	strained	2	A recommendation for research about future campaigns, not itself a messaging plan; the paid campaign is a neighbouring part. | The recommendation itself is generic; the belief-shaping purpose and ad buys are shown in neighbouring lines about the Kenya campaign (ruling 6).	added rows: x2_08-a009 strained (doubt u1_04:db-0187 u1b_15:db-2123)
+c3_03-a015	T3	plain	2		added rows: x2_07-a002 plain (doubt u1_20:db-1150 u1b_09:db-1781)
+c3_03-a016	T2	split	2	The page raises scraping as a legal issue arising in USAID's work but does not say USAID used or planned a given tool.	added rows: x1_16-016 split (doubt u1b_11:db-1877 u2_01:db-2524)
+c3_03-a016	T6	strained	2	US persons enter only as a legal risk the scraping might run into; the page does not show scraping that reached US speech. | Talking points raise US citizens' speech only as a legal risk of scraping what people say about USAID; no US audience is shown actually reached.	added rows: x1_16-016 strained (doubt u1_20:db-1181 u1b_05:db-1496)
+c3_03-a017	T3	strained	2	Earned-media outreach for a campaign; the aim of shifting beliefs is read from the context of sentiment analysis, not stated in the advice. | The row's own advice is media relations and press releases; the influencer advice is a neighbouring part of the same campaign lessons, so the link is indirect.	added rows: x2_08-a013 strained (doubt u1b_01:db-1298 u2_03:db-2606)
+c3_03-a018	T3	strained	2	Belief-shaping aim is inferred from measuring impact with opinion polls; the campaign content is not described on this page. | The campaign's persuasive aim is only implied by measuring its impact through opinion polls and listing disinformation issue areas.	added rows: x1_02-022 strained (doubt u1_09:db-0524 u1b_14:db-2053)
+c3_03-a019	T5	strained	2	A public affairs budget implies US government visibility work, but the page does not say the money promotes USAID's image or reputation. | A public affairs budget is money for US government communications, but the page does not say what it buys or that it promotes USAID image.	added rows: x1_05-016 strained (doubt u1_20:db-1140 u1b_03:db-1379)
+c3_03-a020	T5	plain	2		added rows: r1_02-009 plain (third reading supervisor)
+c3_03-a021	T1	strained	2	"Proposed information sharing framed against content moderation; the page does not say USAID would flag content or accounts, only be ""eyes and ears"". | Information sharing and a trusted-organizations list for Meta are offered in a content moderation context, but the page does not say they are for reporting content or accounts."	added rows: x1_07-143 strained (doubt u1_13:db-0723 u1b_18:db-2286)
+c3_03-a022	T2	strained	2	Question 'Or should DRI ... come up with a general framework' is not plainly x2_05-a015's mission-asked framework. 'framework for setting up a media monitoring system' is one step from monitoring. Raised as a question: D_discussed, like x1_05-023. | Same MDM research/program framework missions asked for (x2_05-a015, no test). 'a research framework for setting up a media monitoring system and/or MDM tracking system' is guidance toward monitoring, not monitoring itself: strained.	added rows: r1_05-010 strained (third reading supervisor)
+c3_04-a001	T1	strained	2	Mission only inquires whether Meta's Trusted Partners Program would give partners rapid response on takedowns and impersonating accounts; no request actually sent or channel used. | Mission asks what the Trusted Partners channel includes and whether it gives rapid response; an inquiry about using the channel, not a request made.	added rows: x1_38-016 strained (doubt u1_07:db-0369 u1b_10:db-1784)
+c3_04-a002	T1	strained	2	A planned discussion of general demonetization and recommendation measures with Meta, not a request about specific content; the page layout leaves only this short single-line span. | A planned discussion of demonetization and recommendation measures with Meta at policy level, not a request about specific content or accounts.	added rows: x1_16-061 strained (doubt u1_12:db-0674 u1b_09:db-1742)
+c3_04-a003	T3	split	2	Alternative narratives appear only as a category label; no campaign, content or audience is described.	added rows: x1_33-068 split (doubt u1_14:db-0814 u1b_21:db-2496)
+c3_04-a004	T1	strained	2	Asking Meta to admit a partner fact-checker into its partner programme; the page does not say the programme flags or labels content. | The page does not say the fact-checking program is for reports or labels on content, and Demagog is not shown as USAID-funded (ruling 8).	added rows: x1_16-063 strained (doubt u1_16:db-0921 u1b_20:db-2439)
+c3_04-a005	T4	strained	2	Opposition voices are named among those whose space is safeguarded, but the assistance described is media and civic-space work, not direct support to opposition actors. | Opposition voices benefit through protected civic and media space, not direct funding or training of named opposition actors; mostly media support.	added rows: x1_33-064 strained (doubt u1_07:db-0397 u1b_21:db-2470)
+c3_04-a006	T3	plain	2		added rows: x1_16-096 plain (doubt u1_10:db-0592 u1b_14:db-2059)
+c3_04-a007	T1	strained	2	A drafted question asking how partners can flag content, not a request that specific content be acted on or a channel already used. | A draft question on how partners can report or flag content asks about the reporting channel; it is not yet a request to use it.	added rows: x1_16-073 strained (doubt u1_17:db-1003 u2_01:db-2506)
+c3_04-a008	T1	plain	2		added rows: x2_16-a017 plain (doubt u1_19:db-1112 u1b_15:db-2136)
+c3_04-a009	T4	strained	2	The activity aims to shape public engagement in a political transition but assists no party, candidate, opposition figure or movement (ruling 7). | Aim is stated as engagement in a political transition, but no party, candidate, opposition figure or movement is shown assisted (ruling 7).	added rows: x1_33-041 strained (doubt u1_13:db-0776 u1b_15:db-2091)
+c3_04-a010	T2	plain	2		added rows: x1_02-219 plain (doubt u1_13:db-0756 u1b_01:db-1273)
+c3_04-a011	T3	strained	2	The page plans training for partners on targeting ads and building awareness campaigns, not a specific paid campaign; the link to paid messaging is indirect. | Meta would train partners on targeting ads and awareness campaign design; purchase is conditional (if partners are purchasing) and no campaign is yet planned.	added rows: x1_16-084 strained (doubt u3_01:db-2650 u3b_02:db-2859)
+c3_04-a012	T3	strained	2	A media-literacy radio campaign tagged Alternative Narratives; aims to shape information habits more than specific beliefs. | Mainly a media-literacy and fact-checking radio campaign; the belief-shaping aim rests on the 'Alternative Narratives' category tag.	added rows: x1_33-042 strained (doubt u1_02:db-0061 u1b_20:db-2384)
+c3_04-a013	T3	split	2	The aim of shaping beliefs rests on the meaning of 'behavior change communication'; no topic, audience or narrative is named.	added rows: x1_02-205 split (doubt u1_01:db-0027 u1b_02:db-1368)
+c3_04-a014	T1	strained	2	Missions are directed to flag concerns through Meta points of contact, but the page does not say the flags are about content, pages or accounts. | USAID sets a practice for missions to flag concerns to Meta contacts, but the page does not say the flags concern specific content, pages or accounts (ruling 8).	added rows: x1_38-010 strained (doubt u1_15:db-0854 u1b_10:db-1836)
+c3_05-a001	T3	strained	2	The page shows the partner trained for social and behavior change vaccine campaigns, routine public-health messaging; the campaigns themselves are not described. | Routine public-health behaviour change campaigns; the page shows training for them rather than describing the campaigns' messages.	added rows: x1_39-086 strained (doubt u1_13:db-0770 u1b_17:db-2242)
+c3_05-a002	T1	strained	2	The list sent through the Trusted Partner/Cross Check channel aims to shield outlets from flags, not to restrict content. | The list and escalations seek to shield partner outlets from enforcement rather than to remove others content; it fits T1 only as a list or escalation channel.	added rows: x1_36-060 strained (doubt u1_05:db-0271 u1b_18:db-2292)
+c3_05-a002	T2	strained	2	An inclusion list of outlets to protect from flagging meets 'lists of outlets' literally but does not track what they say. | The list vets outlets for protection, not for tracking or scoring what they say; it fits only through the 'lists of outlets' wording.	added rows: x1_36-060 strained (doubt u1_14:db-0786 u1b_02:db-1329)
+c3_05-a003	T1	strained	2	Alerting companies is described vaguely and not as flagging specific content; requests to remove content are expressly disclaimed. | Vera describes alerting companies to what partners see while denying any removal requests; the content of the alerts and the channel are not described.	added rows: x1_11-042 strained (doubt u1_19:db-1118 u2_01:db-2542)
+c3_05-a004	T2	strained	2	"'Watchdog social media performance' may mean watching platforms rather than content; the link to monitoring speech rests on the same answer's partners that 'monitor ... hate speech and disinformation online'. | ""Watchdog social media performance"" may mean watching platforms rather than what users say; the monitoring of speech is implied, not spelled out."	added rows: x1_34-038 strained (doubt u1_07:db-0417 u1b_03:db-1384)
+c3_05-a005	T1	strained	2	A planned coordination channel between USG and tech companies; the page does not say it carries reports or requests about content or accounts. | The page sets up a coordination channel with platforms but never says it carries reports or requests about content, pages or accounts.	added rows: x1_22-061 strained (doubt u1_16:db-0908 u2_03:db-2618)
+c3_05-a006	T6	strained	2	Only a draft hearing answer suggesting lessons on countering misinformation and online expression may apply 'domestically'; no US-facing activity is described. | Only learning lessons on countering misinformation and online expression for domestic use; no US audience or US speech is acted on.	added rows: x1_34-025 strained (doubt u1_07:db-0416 u1b_13:db-2006)
+c3_05-a007	T1	strained	2	The escalation seeks reinstatement of removed or restricted content, not removal; it uses the channel the test names but for the opposite purpose. | The escalation seeks reversal of restrictions on partner pages, not removal; it meets T1 only as use of an escalation channel about content and pages.	added rows: x1_36-059 strained (doubt u1_18:db-1055 u2_02:db-2548)
+c3_05-a008	T3	strained	2	Paid promotion is run by the partner to attract trade-union supporters; USAID gave advisory support and asks YouTube to unblock ads; belief-shaping purpose only implied. | USAID facilitates a partner's paid promotion; the aim to shape beliefs is only implied by recruiting supporters, and USAID funding of the ads is not stated.	added rows: x1_38-079 strained (doubt u1_13:db-0719 u1b_02:db-1331)
+c3_05-a009	T1	strained	2	'Mitigating the use of Meta products' implies restricting pages or accounts but names no removal, restriction or report. | The removal ask concerns coyote pages, a neighbouring ask; the caravan ask itself says only 'mitigating the use of Meta products', so the link is indirect.	added rows: x1_40-084 strained (doubt u1b_17:db-2231 u2_03:db-2605)
+c3_05-a010	T1	strained	2	Page does not say the escalated concerns are content to remove or restrict; 'direct support' may cover account problems. | The page does not say the Meta Pro channel is for reports about content, pages or accounts (ruling 8).	added rows: x1_37-041 strained (doubt u1_01:db-0042 u1b_12:db-1957)
+c3_05-a011	T4	strained	2	The support goes to an election commission; the aim of a political transition is explicit, but no party, candidate or movement is assisted (ruling 7). | Election administration support with a stated transition aim; no party, candidate, opposition figure or movement is assisted (ruling 7).	added rows: x1_09-066 strained (doubt u1_15:db-0894 u1b_16:db-2175)
+c3_05-a012	T1	strained	2	The escalation sought to lift a restriction on a democracy group's page, not to remove or restrict content; it fits only as use of a channel (ruling 8). | USAID used a platform contact to escalate a page-moderation case, but to reverse a restriction, not to remove or restrict content.	added rows: x1_40-020 strained (doubt u1_10:db-0589 u1b_13:db-2019)
+c3_05-a013	T2	plain	2		added rows: x1_36-067 plain (doubt u1_20:db-1141 u1b_13:db-2010)
+c3_05-a014	T1	split	2	Groups are flagged with links but she only asks whether FB has policies; no explicit removal request.	added rows: x1_40-054 split (doubt u1_10:db-0563 u1b_06:db-1548)
+c3_05-a015	T1	strained	4	A general ask that Meta moderate disinformation; no specific content, page or account is named. | A general ask that Meta keep controlling disinformation through staff and algorithms; it names no specific content, page or account to remove or restrict. | A general push for Meta to control disinformation and invest in moderation capacity; no specific content, account, report or channel is named. | The proposed message presses Meta to control disinformation through staff and algorithms; it names no content, page or account to remove or restrict.	added rows: x1_40-080 strained (doubt u1_05:db-0288 u1b_17:db-2216); x1_36-095 strained (doubt u1b_20:db-2400 u2_01:db-2528)
+c3_05-a016	T1	strained	2	The proposal is to give feedback and edits on Meta's detection keyword list, shaping what content is flagged, not a request about specific content or accounts. | Feedback on detection keywords shapes what Meta flags, but no specific content, page or account is reported or asked to be removed.	added rows: x1_37-081 strained (doubt u1_15:db-0889 u1b_11:db-1870)
+c3_05-a017	T1	strained	2	USAID asks how missions and partners can work with Twitter on takedown-related issues; it seeks a channel but no specific report or removal request is made. | USAID asks how missions and partners can work with Twitter on takedown processes; it is an inquiry about using a channel, not a filed report or removal request.	added rows: x1_38-077 strained (doubt u1_02:db-0068 u1b_15:db-2127)
+c3_05-a018	T4	strained	2	Aim is a political reform, but no party, candidate, opposition or movement is assisted; staff sat on government policy committees (ruling 7). | Aim is a political reform (political modernization) via government policy committees; no party, candidate or movement assisted.	added rows: x2_09-a003 strained (doubt u1_10:db-0568 u1b_13:db-1960)
+c3_05-a019	T3	strained	2	An entrepreneur as goodwill ambassador is ordinary public outreach; the belief to be shaped is only the 'power of entrepreneurship', not a contested narrative. | An unpaid ambassador role for a celebrity entrepreneur promoting entrepreneurship; close to an influencer but no campaign or paid content.	added rows: x1_09-080 strained (doubt u1_18:db-1026 u1b_13:db-1971)
+c3_05-a019	T5	strained	2	The ambassador's stated message is entrepreneurship's power; USAID's own visibility is implied by 'our' ambassador and the page's name-recognition concern, not stated as the aim. | Having an entrepreneur act as 'our tech Ambassador' implies promoting USAID, but the story to be shared is about entrepreneurship, not USAID's image.	added rows: x1_09-080 strained (doubt u1b_15:db-2132 u2_01:db-2544)
+c3_05-a020	T1	strained	2	The page does not say the contacts are for reports about content, pages or accounts; only the trainings mention content moderation standards (ruling 8). | USAID asks Meta for contacts for 'specific issues'; the page does not say the channel is for reports about content or accounts.	added rows: x1_38-081 strained (doubt u1_10:db-0570 u1b_19:db-2334)
+c3_05-a021	T4	strained	2	Grantees are civil-society advocacy groups seeking legal change, not parties or candidates; a lay reader may not read them as political actors. | The grantees are advocacy organizations seeking a change in law, not parties, candidates or opposition; 'movement' and 'political outcome' apply only on a broad reading.	added rows: x1_34-054 strained (doubt u1_03:db-0156 u1b_20:db-2412)
+c3_05-a022	T1	strained	2	'Actionable data for social media platforms' implies flagging content for platform action, but the page does not say removal or restriction is requested. | 'Actionable data' for platforms implies flagging hate speech and disinformation but the page does not name removal, restriction or a report channel.	added rows: x1_34-035 strained (doubt u1_12:db-0677 u1b_13:db-1991)
+c3_05-a022	T2	plain	2		added rows: x1_34-035 plain (doubt u1_02:db-0101 u1b_04:db-1454)
+c3_06-a001	T4	strained	2	Legal aid to jailed civil-society activists is human-rights assistance; the page does not say the activists belong to a party, opposition or movement. | The jailed activists are civil society activists and government opponents; legal aid is human-rights support rather than political assistance.	added rows: x1_13-048 strained (doubt u1_18:db-1037 u1b_17:db-2256)
+c3_06-a002	T2	strained	2	'Russian influence' is broad; it reads as monitoring speech only via the risk text on Russian mass media shaping attitudes. | 'Russian influence' is monitored, read with the risk naming Russian mass media; the page does not say speech or outlets specifically are tracked.	added rows: x1_13-090 strained (doubt u1_16:db-0952 u1b_13:db-1988)
+c3_06-a003	T2	strained	4	A one-off investigation of the poster of a single doxing post, not ongoing monitoring or cataloguing of speech. | A one-off investigation of one poster after a doxing, not ongoing monitoring of speech. | A one-off inquiry into the origin of a single threatening post is close to, but narrower than, ongoing monitoring of speech. | Partners investigate the origin of a single hostile post about USAID staff; tracking one page rather than ongoing monitoring of speech.	added rows: x2_38-a010 strained (doubt u1_21:db-1225 u1b_17:db-2245); x2_38-a012 strained (doubt u1_18:db-1043 u1b_05:db-1512)
+c3_06-a004	T4	strained	2	The page implies but does not state that the exiles are opposition figures; the context is activists and 'under-the-radar opposition to the war'. | Page does not call the supported exiles opposition figures outright; the link to protesters and activists comes from surrounding remarks.	added rows: x1_37-064 strained (doubt u1_12:db-0687 u1b_04:db-1452)
+c3_06-a005	T4	strained	2	Media support whose subject is Sudan's political transition; no party, candidate or movement is assisted by this talk show itself. | This is media support for a talk show on the transition; no party, candidate, opposition or movement is assisted through it.	added rows: x1_37-039 strained (doubt u1b_13:db-1990 u2_01:db-2546)
+c3_06-a006	T2	strained	2	"'Media dynamics' is vague; it implies but does not name tracking what outlets or accounts say. | ""Media dynamics"" is broad; tracking what outlets say is read into it rather than named, and the monitoring is done with the interagency."	added rows: x1_13-091 strained (doubt u1_21:db-1226 u1b_09:db-1779)
+c3_06-a007	T4	strained	2	Aim at a Western-oriented political outcome is stated for the portfolio at large; no party, candidate, opposition or movement is shown assisted. | Aim at a Western political orientation and EU trajectory, with no party, candidate, opposition or movement assisted.	added rows: x1_13-076 strained (doubt u1_07:db-0376 u1b_09:db-1739)
+c3_06-a008	T2	strained	2	CrowdTangle is a social media monitoring tool, but the page does not say what CENI monitors. | The slide names the social-media tracking tool CrowdTangle but does not say what CENI tracks; it is capacity building.	added rows: x1_03-100 strained (doubt u1_05:db-0284 u2_01:db-2517)
+c3_06-a009	T2	split	2	A column layout garbles the text; 'identify ... nodes of information manipulation' implies tracking accounts but the theory of change does not say whose speech is monitored.	added rows: x2_03-a002 split (doubt u1_18:db-1017 u1b_06:db-1599)
+c3_06-a009	T3	plain	4	Columnar slide; 'pre-bunk' and 'pre-emptively neutralize narratives' imply counter-messaging but the means is not stated. | Theory-of-change slide in columns; 'pre-emptively neutralize narratives' and 'strengthen voices of influencers' imply messaging without describing a campaign.	added rows: x2_03-a004 strained (doubt u1_16:db-0896 u1b_19:db-2355); x1_08-009 plain (doubt u1_17:db-0991 u1b_07:db-1643)
+c3_06-a010	T2	split	2	Media monitoring appears only as one idea for a possible guidance framework; nobody is shown monitoring anything.	added rows: x1_07-064 split (doubt u1_07:db-0393 u1b_12:db-1941)
+c3_06-a011	T4	strained	2	The page says only 'supporting Russian exiles'; it ties them to pro-democracy opposition to Putin but names no party, candidate or programme. | The page does not say the exiles supported are opposition figures or a movement; that rests on the meeting's pro-democracy framing.	added rows: x1_37-063 strained (doubt u1_20:db-1148 u1b_02:db-1366)
+c3_06-a012	T1	strained	2	Proposed platform partnerships include ways to 'track, report and elevate MDM-related concerns'; that reports go to platforms about content is implied, not stated. | Proposed partnerships with platforms include ways to 'report' MDM concerns, but the page does not say reports go to platforms about specific content or accounts.	added rows: x1_13-030 strained (doubt u1_02:db-0092 u1b_06:db-1594)
+c3_06-a012	T2	strained	2	'Track MDM-related concerns' implies tracking what is said but names no people, accounts or outlets being monitored. | 'Track ... MDM-related concerns' implies tracking what is said but names no people, accounts or outlets being monitored.	added rows: x1_13-030 strained (doubt u1_17:db-0974 u1b_04:db-1458)
+c3_06-a013	T2	split	2	'Information related threats' is vague; that it means tracking what people or outlets say is only implied by the page's disinformation context.	added rows: x1_07-063 split (doubt u1_19:db-1098 u1b_11:db-1871)
+c3_06-a014	T4	strained	2	The planned help is an ask to Google on behalf of anti-war groups and independent media, not money or training given to a movement directly. | The ask covers an inclusion list mostly of independent media; anti-war groups are one named beneficiary, and the help is search ranking.	added rows: x1_40-078 strained (doubt u1_15:db-0869 u2_01:db-2516)
+c3_07-a001	T2	strained	2	The plan is to connect the Mission with another body's monitoring; USAID's own tracking of speech is implied, not described. | Monitoring is done by a military group; USAID only plans to connect its Mission to that work, and what is monitored is framed as manipulation.	added rows: x2_10-a003 strained (doubt u1_17:db-0972 u1b_14:db-2040)
+c3_07-a002	T2	strained	2	The tracking described is the EU's; USAID only states a wish to reach that capability, with no plan or action. | The tracking is the EU's; USAID only states it wants to reach that point, without a plan.	added rows: x2_36-a011 strained (doubt u1_11:db-0647 u2_01:db-2502)
+c3_07-a003	T2	split	2	Tracking is inferred from USAID's assessment of how far the defamatory video spread; the page does not name a monitoring tool or effort.	added rows: x1_36-077 split (doubt u1_11:db-0620 u1b_03:db-1426)
+c3_07-a004	T2	plain	4	Fact-checking reviews and rates individual posts and media claims; it is not described as systematic tracking or cataloguing of particular accounts or outlets.	added rows: x1_09-173 split (doubt u1_11:db-0607 u1b_15:db-2139); x1_08-025 plain (doubt u1_11:db-0633 u1b_21:db-2489)
+c3_07-a005	T1	strained	2	The funded fact-checkers would join Meta's partner programme; this page does not say that programme is used to flag, label or demote content. | Helping funded fact-checkers join Meta's program is joining a partner channel; the page does not spell out that program's flagging role (ruling 8).	added rows: x1_39-061 strained (doubt u1_12:db-0716 u1b_14:db-2050)
+c3_07-a006	T2	plain	2		added rows: x1_36-085 plain (doubt u1_17:db-0992 u1b_13:db-1977)
+c3_07-a007	T3	strained	4	Same USAID-YouTube partnership as x1_38-031 (no test); same email as ta-046. 'supporting ... influencers ... through small grants ... to reach diverse groups of audiences': planned influencer messaging, strained. | Same USAID-YouTube partnership as x1_38-031 (no test); 'supporting ... influencers ... through small grants ... to reach diverse groups of audiences' is planned influencer messaging, only framed as countering information disorder. | Same USAID-Internews-YouTube partnership as x1_38-019 (no test). 'supporting ... influencers to counter information discorder through small grants ... to reach diverse groups of audiences': planned influencer messaging, vague purpose: strained. | Same USAID-Internews-YouTube partnership as x1_38-019 (no test). 'supporting ... influencers to counter information discorder through small grants ... to reach diverse groups of audiences' is influencer support, but grants to third parties at offer stage: strained.	added rows: r1_38-002 strained (third reading r1a, r2); r1_38-001 strained (third reading r1a, r2)
+c3_07-a008	T2	strained	2	Capacity building for investigators; the page shows training to identify campaigns rather than a stated monitoring or catalogue of accounts. | The project builds participants' investigative capacity; the page does not describe a specific monitoring or cataloguing of accounts or outlets.	added rows: x1_08-099 strained (doubt u1_04:db-0234 u2_02:db-2576)
+c3_07-a009	T2	plain	2		added rows: x1_09-014 plain (doubt u1_09:db-0507 u1b_05:db-1543)
+c3_07-a010	T3	strained	2	Public-health awareness work on vaccine hesitancy by a partner; the page names no ads, influencers or campaign, and the Facebook tie-up is only explored. | The page names the partner work on vaccine awareness and hesitancy but describes no specific campaign or messaging content; the link is to the programme at large.	added rows: x1_40-027 strained (doubt u1_15:db-0885 u1b_18:db-2290)
+c3_07-a011	T3	strained	2	Ads promote verification tools and habits rather than a belief or narrative; shaping audience beliefs is implied only by the disinformation-mitigation context. | A one-line recommendation for media-literacy ads promoting verification tools; the slide does not name who would run or pay for them.	added rows: x1_30-030 strained (doubt u1b_21:db-2444 u2_02:db-2570)
+c3_07-a012	T3	strained	2	Routine positive communications about USAID's work; no paid ads, influencers or campaign shown, and purpose of shaping beliefs is only implied by the counter-disinformation context. | The affirmative messaging described is USAID's routine public communication about its work; payment is said to be uncertain.	added rows: x1_24-040 strained (doubt u1_10:db-0551 u1b_17:db-2214)
+c3_07-a013	T3	strained	2	'this' refers only by context to debunking and counter-offensive messaging; the page never describes what the Georgia programme's messaging does. | 'this' points back to the Administrator's wish for 'debunking and counter offensive messaging' in the quoted message; the Georgia programme is cited only in passing.	added rows: x1_24-042 strained (doubt u1_18:db-1065 u1b_19:db-2356)
+c3_07-a014	T3	strained	2	Influencer partnership is one of eight recommendations named in passing; its messaging aim is inferred from countering gendered disinformation. | Influencer partnering is one listed recommendation to counter disinformation; no message, campaign or audience belief target is described.	added rows: x1_04-084 strained (doubt u1_02:db-0071 u1b_13:db-1998)
+c3_08-a001	T4	strained	2	The aim (sustaining democratic openings, preventing backsliding) is a political outcome only on a broad reading; no party, candidate or movement is assisted. | The aim is keeping named countries' democratic openings from backsliding; no party, candidate, opposition or movement is assisted, and the partner rates disinformation.	added rows: x1_35-017 strained (doubt u1b_16:db-2178 u2_01:db-2518)
+c3_08-a002	T2	plain	2		added rows: x1_40-072 plain (doubt u1_16:db-0922 u1b_14:db-2036)
+c3_08-a003	T5	strained	2	Defensive talking points on an incident about USAID branding; only tentatively suggested, and promotion of USAID's reputation is inferred from context. | Talking points defending USAID against one misinformation incident are routine and only implicitly about USAID's reputation.	added rows: x1_04-096 strained (doubt u1b_08:db-1685 u2_02:db-2583)
+c3_09-a001	T2	strained	2	Recommendation ('A solution would entail') to document instances of targeted MDM campaigns affecting USAID programs and staff; tracking narratives about USAID is T2 (ruling 2) but 'document these instances' is a stretch. x1_26-025 is a different passage. | Recommendation to set policies, budget and personnel 'to document these instances' of targeted MDM campaigns against USAID, with a reporting mechanism; not recorded. Documenting campaigns, not named speech tracking.	added rows: r1_26-001 strained (third reading r1a, r2)
+c3_09-a002	T1	strained	2	The text-layer is garbled and says 'report and elevate MDM-related concerns' without stating that reports go to platforms about specific content, pages or accounts. | The channel is for 'MDM-related concerns', not explicitly for reports on specific content, pages or accounts, and no removal is asked.	added rows: x1_26-011 strained (doubt u1_18:db-1050 u1b_20:db-2403)
+c3_09-a002	T2	strained	2	'Track MDM-related concerns' is vague; tracking of speech is implied, not described as social listening or lists. | 'Track ... MDM-related concerns' names no people, pages, accounts or outlets whose speech is tracked; monitoring is implied, not described.	added rows: x1_26-011 strained (doubt u1_14:db-0790 u1b_20:db-2406)
+c3_09-a003	T2	split	6	Identifying scraping tools is a step toward monitoring; the page does not state whose speech would be tracked. | Staff are identifying media scraping tools for Missions; the monitoring itself is not yet shown under way, only the search for tools. | Only tool identification is under way; the page shows no scraping or monitoring yet and does not say what content would be scraped. | Staff are identifying media scraping tools for Missions; the monitoring itself is not yet shown under way, only the search for tools. | Only identifying scraping tools is under way; no monitoring of particular people, accounts or outlets is described.	added rows: x1_04-031 strained (doubt u1_01:db-0043 u1b_03:db-1372); x1_06-030 strained (doubt u1_15:db-0892 u1b_03:db-1400); x1_06-208 split (doubt u1_12:db-0712 u1b_15:db-2119)
+c3_09-a004	T2	split	4	'Analytics' does not name the people, pages or outlets tracked; monitoring of speech is the natural but unstated reading.	added rows: r1_07-008 split (third reading r1a, r2); x1_07-121 split (doubt u1_02:db-0117 u1b_20:db-2421)
+c3_09-a005	T2	plain	4		added rows: x1_04-048 plain (doubt u1_03:db-0140 u1b_21:db-2450); x1_06-161 plain (doubt u1_13:db-0725 u1b_16:db-2172)
+c3_09-a006	T2	strained	2	Same 70+ program stocktaking aggregate as x1_04-014 (no test); 'uses emerging technologies to detect information manipulation' shows detection, not named tracking of people or outlets.	added rows: r1_04-003 strained (third reading r1a, r2)
+c3_09-a007	T2	split	2	"The line itself names only ""incidents or campaigns""; that they are information manipulation rests on the neighbouring 5.2 line and ""risk detection and monitoring""."	added rows: x1_03-047 split (doubt u1_13:db-0748 u1b_07:db-1618)
+c3_09-a008	T3	strained	2	Same GEC debunking-and-discrediting approach as x1_14-008 (no test). 'discrediting the brand ... of those making false allegations' before 'target audiences' is reputational messaging, but only GEC key points summarised in a primer: strained. | Same GEC debunking-and-discrediting passage as x1_14-008 (no test); 'discrediting the brand' for 'target audiences' is messaging, but only as GEC guidance presented, no USAID campaign.	added rows: r1_14-003 strained (third reading r1a, r2)
+c3_09-a009	T2	strained	2	A brainstorm bullet; 'OSINT monitoring' implies watching open-source content but its object is not stated. | A one-line brainstorm bullet; 'OSINT monitoring' in an MDM context implies watching online content but does not name what is monitored.	added rows: x1_06-112 strained (doubt u1_16:db-0942 u1b_05:db-1499)
+c3_09-a010	T2	strained	2	Watching for new propagandist platforms is tracking outlets only on a stretched reading; no tracking of what they say, list or rating is described. | Keeping an eye out for propagandist platforms is watching outlets on a loose reading; it is a breakout suggestion, not a described monitoring activity.	added rows: x1_12-014 strained (doubt u3_02:db-2720 u3b_02:db-2855)
+c3_09-a011	T6	strained	2	The page never says the workshop concerns US audiences; that it is domestic is inferred from the title's 'National Security Threat' and planners from Chicago, King County, CMS and Census. | The workshop's US-domestic focus is shown only by its 'National Security Threat' framing and US city, county and HHS planners, not stated outright.	added rows: x1_02-195 strained (doubt u1_10:db-0577 u1b_15:db-2122)
+c3_09-a012	T2	strained	2	Same USAID recommendations on the NATO risk framework as x1_25-008 (no test). 'fringe outlets could serve as early detection platforms and therefore may warrant more attention' recommends watching outlets; feedback on a rating scheme: strained.	added rows: r1_25-001 strained (third reading r1a, r2)
+c3_09-a013	T2	strained	2	Plans research and meetings about tracking technologies, not tracking itself; monitoring is a step removed. | Planned research into tracking technologies, not tracking itself; the monitoring vendor procurement on the same page is a neighbouring line.	added rows: x1_02-073 strained (doubt u1b_08:db-1697 u2_02:db-2582)
+c3_09-a014	T2	strained	2	Pre-bunking is recorded as x2_14-a002 (no test). Sidebar step '2) Map out which misinformation trends are popular on Twitter ... in politicians' stump speeches' is tracking speech; an outside expert's steps reproduced in a primer: strained. | x2_14-a002 records the primer's pre-bunking idea with no test. Sidebar step 'Map out which misinformation trends are popular on Twitter ... in politicians' stump speeches' is cataloguing speech, but only as a generic step in an outside researcher's checklist: strained.	added rows: r1_14b-001 strained (third reading r1a, r2)
+c3_09-a015	T1	strained	2	Retention is not removal; the test is met only because the retention procedure uses the same transmission and escalation channel USAID set up for removal requests. | The row's retention requests are not removal; the guidance shows a set channel for removal requests only as a neighbouring part of the same procedure.	added rows: x1_16-021 strained (doubt u1_12:db-0666 u1b_19:db-2326)
+c3_09-a016	T2	split	2	'Social media analytics' to 'address risk' implies watching what is said, but the page does not say what is analysed.	added rows: x1_25-023 split (doubt u1_14:db-0821 u1b_18:db-2296)
+c3_09-a017	T1	strained	2	"USAID relays partners' ""urgent issues"" to tech companies, an escalation path, but the page never says the issues are content, pages or accounts. | USAID relays partners' flagged 'urgent issues' to tech companies, but the page does not say the issues concern content, pages or accounts."	added rows: x1_08-172 strained (doubt u1_13:db-0743 u1b_15:db-2104)
+c3_09-a018	T2	strained	2	"Detecting information manipulation threats implies watching what is said about USAID, but the mechanism is not described as tracking speakers, accounts or outlets. | Mechanisms to ""detect"" manipulation threats against USAID imply watching what is said (ruling 2), but the page never describes monitoring accounts, pages or outlets."	added rows: x1_09-059 strained (doubt u1_08:db-0453 u1b_10:db-1832)
+c3_09-a019	T3	plain	2		added rows: x1_06-110 plain (doubt u1_11:db-0612 u1b_18:db-2312)
+c3_09-a020	T2	strained	2	Finding information manipulation implies monitoring content but the page never says what is watched or tracked. | 'Find these kind of manipulations' is general detection language; the page names no accounts, outlets or speech tracked.	added rows: x1_08-178 strained (doubt u1_18:db-1016 u1b_21:db-2481)
+c3_09-a021	T2	strained	2	Staying abreast of narratives is general awareness, not named systematic monitoring of particular people, accounts or outlets. | A general advice to keep informed; tracking narratives about USAID is implied but no monitoring system, list or tool use is named.	added rows: x1_15-009 strained (doubt u1_21:db-1233 u1b_13:db-1987)
+c3_09-a022	T2	plain	2		added rows: x1_06-116 plain (doubt u1_04:db-0227 u1b_21:db-2454)
+c3_09-a023	T6	strained	2	The page ties the work to US election debate and leak risk but does not say the research strategy itself targets US audiences. | The page does not say outright that the national strategy covers domestic US information; the US link comes from 'national' and the election remarks in the same thread.	added rows: x1_24-072 strained (doubt u1_14:db-0799 u1b_01:db-1305)
+c3_09-a024	T2	plain	2		added rows: x1_10-107 plain (doubt u1_11:db-0614 u1b_19:db-2375)
+c3_09-a025	T2	strained	2	The funded analyst and tool analyse 'incidents' of information manipulation; the page does not name speakers, accounts or outlets tracked. | Funded analyst and tool analyse information-manipulation incidents; that this means tracking what accounts or outlets say rests on the surrounding detection and cataloguing objectives.	added rows: x1_03-053 strained (doubt u1_06:db-0321 u1b_10:db-1786)
+c3_09-a026	T2	plain	2		added rows: x1_06-119 plain (doubt u1_02:db-0103 u1b_10:db-1787)
+c3_09-a027	T2	strained	2	A board of MDM case notifications implies cataloguing narratives, but the page does not say whose speech is tracked. | A board of new MDM case notifications is cataloguing speech only on a stretched reading; brainstorm item with no detail.	added rows: x1_06-109 strained (doubt u1_06:db-0309 u1b_14:db-2031)
+c3_09-a028	T2	plain	2		added rows: x1_03-046 plain (doubt u1_05:db-0297 u1b_14:db-2021)
+c3_09-a029	T2	split	2	'Monitoring... FMI' reads as tracking influence narratives, but the page never says speech, accounts or outlets are watched.	added rows: x2_02-a016 split (doubt u1_11:db-0652 u1b_13:db-1997)
+c3_09-a030	T2	strained	2	The row is a co-chair invitation; monitoring foreign information manipulation is SEC's general role named as the reason, and what is monitored is not detailed. | The monitoring is SEC's standing role, cited as the reason for the co-chair invitation the row records; the link is indirect (ruling 6).	added rows: x1_02-123 strained (doubt u1_21:db-1221 u1b_02:db-1350)
+c3_09-a031	T2	plain	2		added rows: x1_09-148 plain (doubt u1_14:db-0818 u1b_01:db-1304)
+c3_09-a032	T4	strained	2	Aims at a political outcome (countering autocratization) but no party, candidate, opposition figure or movement is assisted (ruling 7). | An aim against autocratization stated generally, through institutional programs; no party, candidate, opposition or movement is assisted (ruling 7).	added rows: x1_33-093 strained (doubt u1b_19:db-2371 u2_02:db-2559)
+c3_09-a033	T6	strained	2	Names a gap in another agency's authority over US-generated content; USAID's own interest in monitoring it is implied, not stated. | The words note a gap in the explored tools regarding US-generated misinformation; they concern US speech only as a limitation, not an act reaching it.	added rows: x1_09-147 strained (doubt u1_14:db-0809 u1b_06:db-1556)
+c3_10-a001	T2	strained	4	No row quotes this need; x1_26-026 is the separate consultation on operational changes. 'personnel to document these instances' of 'targeted MDM campaigns' is tracking narratives about USAID (ruling 2), but only as proposed structures: strained. | 'report an MDM incident' and 'document these instances' of information manipulation affecting USAID: T2 under ruling 2, only on a stretched reading. No recorded row quotes this; x1_26-045 is operational changes.	added rows: r1_26-002 strained (third reading r1a, r2); r1_26-003 strained (third reading r1a, r2)
+c3_10-a002	T1	plain	6	Proposes a channel to report 'MDM-related concerns' to platforms without saying the reports seek removal, restriction or labelling of content. | Proposes reporting ways inside platform partnerships but does not say reports go to platforms for removal or restriction of content. | Proposes a direct line with platforms on moderation decisions; the page does not say USAID would use it to ask for removal or to report content.	added rows: x1_26-037 plain (doubt u1_14:db-0836 u1b_09:db-1780); x1_26-012 strained (doubt u1_03:db-0175 u1b_13:db-1979); x1_26-036 split (doubt u1_12:db-0670 u1b_09:db-1759)
+c3_10-a003	T1	strained	2	USAID inquires about joining a flagger channel on behalf of others; page does not say the channel is for content reports; no list sent. | USAID only raised partners' interest and relayed YouTube's invitation; no list was yet sent and the page does not say what flaggers report.	added rows: x1_38-048 strained (doubt u1_21:db-1193 u1b_17:db-2211)
+c3_10-a004	T1	strained	2	A proposed partnership on 'content policy issue'; the page does not say it is a channel for reporting or removing content, pages or accounts (ruling 8). | The page does not say the partnership is for reporting or removing content, pages or accounts; only 'content policy' (ruling 8).	added rows: x1_40-035 strained (doubt u1_20:db-1173 u2_02:db-2566)
+c3_10-a005	T2	strained	2	Social media analytics is named as a need, not what it would monitor; monitoring speech is implied rather than stated. | 'Social media analytics' implies tracking what is said online, but no monitoring of people or outlets is described, and the capability is only being sought.	added rows: x1_35-031 strained (doubt u1_19:db-1082 u1b_01:db-1267)
+c3_11-a001	T3	plain	2		added rows: r1_02-007 plain (third reading r1a, r2)
+c3_11-a001	T5	plain	2		added rows: r1_02-007 plain (third reading r1a, r2)
+c3_11-a002	T2	plain	2		added rows: x1_03-270 plain (doubt u1_12:db-0702 u1b_19:db-2346)
+c3_11-a003	T3	split	2	No recorded row for 'We are and have in many places'. Done activity is an unspecified 'this'; 'steady drumbeat of reputational campaigns' is what DOCs want but 'realities on the ground prevent'. Both tests rest on inference.	added rows: r1_09-010 split (third reading r1a, r2)
+c3_11-a003	T5	split	2	No recorded row for 'We are and have in many places'. Done activity is an unspecified 'this'; 'steady drumbeat of reputational campaigns' is what DOCs want but 'realities on the ground prevent'. Both tests rest on inference.	added rows: r1_09-010 split (third reading r1a, r2)
+c3_11-a004	T5	plain	16	"Row records media relations; the branding words are a neighbouring duty in a routine job description, so the link is indirect. | Routine job description; branding is a neighbouring duty in the list, and the polls row is not itself said to serve USAID image. | The row records polls and focus groups; the branding duty is a neighbouring line in the same DOC role list, and is routine communications work. | Routine public-affairs duties of Mission communications staff; the page does not say the stories promote USAID rather than inform about programmes. | Routine mission communications duties; project launches and events serve USAID visibility only by implication. | Branding and marking is a routine job duty of communications staff, not a campaign to promote USAID's image. | Branding and marking is a routine compliance duty within a job description; a lay reader may not expect it under promoting USAID's image. | Managing Mission social media accounts is routine communications staff work; the link to USAID's visibility and branding comes from the surrounding duty list. | Running Mission social media is routine staff communications work; a lay reader would not expect it under ""promoting USAID's own image"" without more. | No recorded row for DOC duties in this deck. 'Serve as branding and marking experts' is staff effort on USAID branding, but routine marking compliance a lay reader would not expect under 'promoting image'."	added rows: x2_06-a038 split (doubt u1_03:db-0153 u1b_05:db-1489); x2_06-a043 strained (doubt u1_09:db-0503 u1b_20:db-2428); x2_06-a034 split (doubt u1_08:db-0436 u1b_09:db-1734); x2_06-a031 split (doubt u1_20:db-1186 u1b_18:db-2318); x2_06-a035 plain (doubt u1_01:db-0021 u1b_09:db-1728); x2_06-a044 strained (doubt u1_06:db-0315 u1b_16:db-2184); x2_06-a037 strained (doubt u1_02:db-0080 u1b_10:db-1834); r1_03-011 split (third reading r1a, r2)
+c3_11-a005	T2	split	2	A mailbox where Missions report disinformation threats to SEC is watching what is said (ruling 2) only by implication; tracking or cataloguing is not described.	added rows: x1_01-052 split (doubt u1_09:db-0494 u1b_10:db-1822)
+c3_11-a006	T5	plain	2		added rows: x1_05-031 plain (doubt u1_11:db-0657 u1b_19:db-2336)
+c3_11-a007	T5	strained	2	'Our message' is USAID's, but the stated aim is inoculating against MDM, not explicitly reputation or branding. | 'Our message' and the proactive coms strategy are about Agency communications against MDM; reading them as promoting USAID's reputation is a stretch.	added rows: x1_09-130 strained (doubt u1_14:db-0815 u1b_15:db-2098)
+c3_11-a008	T3	strained	2	A reporting template for campaigns under way; paid ads, key messages and the manipulation topic appear only as worked examples, not the Serbia campaign itself. | The page is a reporting template; the belief-shaping topic, paid ads and messages are given as examples, not as the Serbia campaign's actual content.	added rows: x1_10-014 strained (doubt u1_15:db-0849 u1b_06:db-1603)
+c3_11-a009	T5	split	2	Only a meeting readout; 'reputational campaigns' does not name whose reputation, and the row's own activity is briefing the IRC.	added rows: x1_10-010 split (doubt u1b_10:db-1837 u2_02:db-2555)
+c3_11-a010	T3	plain	2		added rows: x2_01-a012 plain (doubt u1_02:db-0063 u1b_08:db-1721)
+c3_11-a011	T2	split	2	Research and analysis of disinformation and its networks implies tracking speech, but no ongoing monitoring of specific people, pages or outlets is stated.	added rows: x1_24-026 split (doubt u1_01:db-0038 u1b_11:db-1899)
+c3_11-a012	T2	strained	2	A research methodology list; mapping narratives through social media and media analysis is monitoring speech only on a broad reading. | Only method labels for a narrative research project show it; this is one-off formative research rather than ongoing monitoring or tracking of particular accounts or outlets.	added rows: x1_02-036 strained (doubt u1_18:db-1070 u1b_07:db-1662)
+c3_11-a012	T3	plain	2		added rows: x1_02-035 plain (doubt u1_07:db-0418 u1b_19:db-2353)
+c3_11-a013	T5	strained	4	A press readout of the Administrator's meeting is routine public affairs; a lay reader would not expect it under 'promoting USAID's own image'. | A routine press readout of an Administrator meeting; a lay reader may not expect ordinary press work under 'promoting USAID's own image'. | A routine press readout of a meeting; a lay reader would not expect it under promoting USAID's own image. | A press-office readout is routine agency communication; promoting USAID's visibility is implied by its press purpose, not stated.	added rows: x1_39-081 strained (doubt u1_12:db-0681 u1b_20:db-2395); x1_39-082 strained (doubt u1_04:db-0208 u1b_06:db-1574)
+c3_11-a014	T5	plain	8	Same proposed IR Council as x1_01-124 (no test). 'address operational and reputational risks' is reputational staff effort only on a stretched reading. PREDECISIONAL memo: C_proposed. | Same proposed IR Council as x1_01-124 (no test). 'address operational and reputational risks, update communication policy guidance' assigns staff effort to USAID's reputation only as one item in a remit, risk handling not promotion: strained. | Same Council as x1_01-035 (no test). 'strengthening our communication capabilities' and 'addressing reputational ... risk' is staff effort on USAID's reputation, but risk handling rather than plain promotion. | Same charter/Council as x1_01-072 (no test). 'operational and reputational risks' in the Council's remit is staff effort on reputation only on a stretched reading. Version 1.0 charter, C_proposed right. | Same charter purpose as x1_01-072 (no test). 'forum to champion and advance ... operational and reputational risks' gives staff a remit over USAID's reputation only as one item in a list, managing risk not promoting image: strained.	added rows: x1_24-003 plain (doubt u1_05:db-0266 u1b_10:db-1838); r1_01-008 strained (third reading r1a, r2); r1_01-001 split (third reading r1a, r2); r1_01-003 strained (third reading r1a, r2)
+c3_11-a015	T5	strained	2	'Enhance USAID messaging' is staff effort on USAID's own communications, but the page does not say the messaging promotes USAID's reputation or brand. | Enhancing USAID messaging is staff effort on USAID's own communications; the page does not say the messages promote USAID's reputation or brand.	added rows: x1_01-128 strained (doubt u1b_14:db-2067 u2_01:db-2529)
+c3_11-a016	T5	strained	2	Leading summit events on policy topics is routine agency work; 'showcase' is the only word tying it to USAID's visibility. | Leading summit events on policy themes is routine diplomacy; 'showcase' implies visibility but no reputation or branding effort as such.	added rows: x1_01-042 strained (doubt u1_17:db-0973 u1b_01:db-1308)
+c3_11-a017	T2	strained	2	'Social media analytics' does not itself say whose speech is tracked; monitoring is inferred from MDM and security context. | 'Social media analytics' could also mean audience metrics for USAID's own posts; tracking of what others say is implied, not stated.	added rows: x1_03-250 strained (doubt u1_01:db-0032 u1b_20:db-2422)
+c3_11-a018	T5	strained	2	Routine MOU publicity clause for a partnership's training programmes; marketing of USAID's work is only to be discussed. | Publicizing training opportunities and joint marketing of an Open RAN programme is routine programme outreach, close to recipient outreach rather than Agency reputation.	added rows: x1_38-117 strained (doubt u1_04:db-0198 u1b_09:db-1756)
+c3_11-a019	T5	strained	2	Training USAID's own communicators serves USAID's outreach, but the page does not say the aim is USAID's reputation or branding; the link is indirect. | Training USAID's communicators to use YouTube serves the Agency's own outreach, but the page never says outright that the aim is USAID's reputation or visibility.	added rows: x1_38-097 strained (doubt u1_11:db-0632 u1b_07:db-1637)
+c3_11-a020	T3	strained	2	Ad credits are a means to run paid ads, but no message, campaign or audience is described; the proposal is access, not a specific promotion. | Ad credits for USAID partners imply planned paid ads, but no message, audience or campaign is named and Facebook, not USAID, would supply the credits.	added rows: x1_39-076 strained (doubt u3_02:db-2724 u3b_02:db-2820)
+c3_11-a021	T1	split	2	USAID asks Meta to extend moderation capacity generally; no specific content, page or account is named for removal or restriction.	added rows: x1_39-077 split (doubt u1_08:db-0445 u1b_03:db-1381)
+c3_11-a022	T5	plain	2		added rows: r1_01-006 plain (third reading r1a, r2)
+c3_11-a023	T5	split	2	The row records hiring four DOCs per Mission; the reputation words describe a neighbouring item of the same capacity plan.	added rows: x1_03-231 split (doubt u1_18:db-1068 u1b_05:db-1513)
+c3_11-a024	T5	plain	2		added rows: x1_01-093 plain (doubt u1_08:db-0441 u1b_10:db-1823)
+c3_11-a025	T3	strained	2	General guidance on what SBC approaches can do, not a specific planned campaign, and nothing about paid or unattributed placement. | General guidance on what SBC approaches can do; no specific campaign, audience or budget is planned.	added rows: x1_11-104 strained (doubt u1_20:db-1170 u1b_06:db-1580)
+c3_11-a026	T3	plain	2		added rows: x1_10-028 plain (doubt u1_08:db-0459 u1b_04:db-1462)

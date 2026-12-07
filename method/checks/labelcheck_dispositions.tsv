@@ -1,0 +1,14 @@
+item	activity_id	lane_verdict	disposition	what was done
+lb-0475	c1_06-a006	overstates	corrected	label now says the demo of the Logically tool is planned (label_corrections.tsv)
+lb-0608	c1_03-a049	wrong_detail	corrected	label now says the meeting is planned; the year 2022 is kept because the email header on the page prints it (publication-114 p. 1, "Dec 8, 2022"), which the lane was not given
+lb-0642	c1_03-a061	overstates	corrected	label now says equipment and kits delivered, training planned
+lb-0688	c1_05-a031	wrong_detail	corrected	"NORC" removed from the label: it stood only in a reader's note, not in a quotation or printed field
+lb-0728	c1_05-a064	unclear	corrected	label reworded as the quotation has it: grants for public health campaigns combatting COVID-19 disinformation
+lb-0731	c1_02-a005	wrong_detail	rejected	"an MPU-supported blogger" stands in member row x1_27-035, one of the rows beyond the eight the lane was given
+lb-0814	c1_01-a028	wrong_detail	rejected	the campaign name 'We stand with Kenya' and "November 2022–March 2023" stand in member rows the lane was not given (x1_05-120 and two more; the activity has 46 rows)
+lb-0992	c3_06-a003	wrong_detail	rejected	"the year stands on the pages: the email headers print ""Aug 16, 2022"" (publication-181 p. 2) and ""August 16, 2022"" (publication-240 p. 1); the lane was given only the rows"
+lb-0998	c3_03-a019	wrong_detail	corrected	"label no longer names USAID: the page says only ""in Moldova, for instance, they have an annual budget for their public affairs section of $4 million USD"" (batch-2-089 p. 12) (label_corrections.tsv)"
+lb-1037	c3_06-a011	wrong_detail	rejected	"the date stands on the page: the heading of the section reads ""Administrator Power’s Meeting with Russian Democracy Advocates May 30, 2023"" (publication-090 p. 4)"
+lb-1045	c3_08-a003	wrong_detail	corrected	"no forged document is shown: the page speaks of ""use of USAID branding on misinformation"" from the Nepal Mission, which NDI reported to Twitter (batch-2-080 p. 1) (label_corrections.tsv)"
+lb-1072	c3_03-a003	wrong_detail	rejected	"the campaign name stands on the page: ""“Connected to the World” Campaign USAID/Serbia, October 2023–May 2024"" and ""the “Connected” Innovation campaign"" (batch-2-095 p. 4)"
+c4_04 label_ok	c1_03-a068	label does not fit (merge audit c4_04)	corrected	raised by the c4 lane, ordered by the supervisor: label now covers both rows of publication-244 p. 1 (label_corrections.tsv; the old label is kept as label_before)

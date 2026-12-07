@@ -1,0 +1,82 @@
+element	kind	text
+E001	title	The USAID Files document 410 activities, most of kinds that polls on foreign aid do not name
+E002	subtitle	"Distinct activities described in the 459 files posted on usaid.gov as the ""USAID Files"" in late November and early December 2026, by the test each meets. 410 activities meet at least one test; one that meets two is counted under both. Shade shows how firmly the documents show the activity."
+E003	bar label T3	Paid or unattributed messaging to shift what audiences believe
+E004	bar total T3	152
+E005	example T3	"e.g. a Facebook ad-buy pilot in Kenya, fall 2022 to early 2023, ""to raise awareness of the Agency’s food-security efforts"""
+E006	bar label T2	Monitoring what people, pages and outlets say
+E007	bar total T2	141
+E008	example T2	"e.g. a system that ""scrapes approximately 8500 images per day from Indonesian social media"""
+E009	bar label T5	Promoting USAID's own image
+E010	bar total T5	109
+E011	example T5	e.g. a $299,000 investment from USAID’s front office in campaigns in Kenya, Serbia, Nepal and the Solomon Islands
+E012	bar label T1	Asking platforms to remove, restrict or flag content
+E013	bar total T1	51
+E014	example T1	"e.g. in Georgia, Facebook credited a ""USAID-supported"" fair-elections group ""for its removal of more than 500 pages"""
+E015	bar label T4	Support to political actors abroad
+E016	bar total T4	28
+E017	example T4	"e.g. a $5 million program ""to support the Belarusian pro-democracy movement"""
+E018	bar label T6	Reaching or concerning audiences in the United States
+E019	bar total T6	23
+E020	example T6	"e.g. UkraineNow, a campaign USAID ""was asked to support"", which ""reached over 2,500,000 people in the U.S. and across five European countries"""
+E021	legend	Paid for
+E022	legend	Done
+E023	legend	Proposed
+E024	legend	Discussed
+E025	legend title	How firmly the documents show it
+E026	cell T3 Paid for	73
+E027	cell T3 Done	19
+E028	cell T3 Proposed	57
+E029	cell T3 Discussed	3
+E030	cell T2 Paid for	71
+E031	cell T2 Done	25
+E032	cell T2 Proposed	43
+E033	cell T2 Discussed	2
+E034	cell T5 Paid for	20
+E035	cell T5 Done	32
+E036	cell T5 Proposed	51
+E037	cell T5 Discussed	6
+E038	cell T1 Paid for	11
+E039	cell T1 Done	19
+E040	cell T1 Proposed	19
+E041	cell T1 Discussed	2
+E042	cell T4 Paid for	17
+E043	cell T4 Done	4
+E044	cell T4 Proposed	5
+E045	cell T4 Discussed	2
+E046	cell T6 Paid for	0
+E047	cell T6 Done	8
+E048	cell T6 Proposed	10
+E049	cell T6 Discussed	5
+E050	grade note	Paid for: the document shows USAID funding (an award, an amount, a purchase, a named grantee) or presents the work as USAID's own program. Done: staff shown doing it, or reported as done or under way, no funding shown. Proposed: a plan, draft, recommendation or funding request. Discussed: raised or briefed, no USAID action shown.
+E051	poll purpose	Disaster response
+E052	poll value: Disaster response	73%
+E053	poll purpose	Food security
+E054	poll value: Food security	64%
+E055	poll purpose	Counter-terrorism
+E056	poll value: Counter-terrorism	59%
+E057	poll purpose	Anti-drug-trafficking
+E058	poll value: Anti-drug-trafficking	58%
+E059	poll purpose	Poverty relief
+E060	poll value: Poverty relief	57%
+E061	poll purpose	Health care
+E062	poll value: Health care	53%
+E063	poll purpose	Education and workforce development
+E064	poll value: Education and workforce development	51%
+E065	poll purpose	Economic development
+E066	poll value: Economic development	46%
+E067	poll purpose	Conflict prevention
+E068	poll value: Conflict prevention	44%
+E069	poll purpose	Environmental programs
+E070	poll value: Environmental programs	43%
+E071	poll purpose	Women’s empowerment
+E072	poll value: Women’s empowerment	42%
+E073	poll purpose	Democracy promotion
+E074	poll value: Democracy promotion	41%
+E075	poll purpose	Military assistance
+E076	poll value: Military assistance	38%
+E077	poll title	What Americans are asked about
+E078	poll question	"""Do you think the U.S. government should or should not provide aid to foreign countries for the following purposes?"" Share saying it should. YouGov, February 4 - 6, 2025"
+E079	poll note	"None of these 13 purposes names news media abroad or countering disinformation, and no question in the 19 poll reports saved for this figure asks about either. The nearest questions ask about promoting democracy (the nearest to support for political actors abroad), bundle ""a free press"" with democracy, human rights and the rule of law, or concern cuts to U.S. government broadcasters such as Voice of America."
+E080	footer	What this does not show. The administration chose which files to post, so nothing here is a share of USAID's work or budget. Counts are activities, not dollars: the documents print an amount for 48 of the 410. The activities were grouped from 756 quoted passages, each read against its document by at least two independent readers; passages that may describe the same activity were merged only when the documents show they are one (311 if every doubtful pair is one). Two independent final readers then judged how well each activity fits its test: for 323 of the 410 both found a plain fit under at least one test; the other 87 were called a strained fit (routine work, or within the wording only loosely) by at least one reader, 48 of them by both under every test they meet.
+E081	sources	Sources: USAID Files, batches 1 and 2, usaid.gov; YouGov; author's table of quoted passages (every count resolves to document, page and quotation).

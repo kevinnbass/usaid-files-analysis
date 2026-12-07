@@ -1,0 +1,39 @@
+uid	field	text_sha16	doc_id	page	tests	grade	verdict	what_differs	as_printed	lane
+x1_02-036	quote	7062cdb6fed7cb0d	batch-2-026	10	T2	A_funded	exact			v2_01
+x1_05-093	quote	84d602798fcf516f	batch-2-092	21	T2	B_done	exact			v2_01
+x1_06-030	quote	84d602798fcf516f	batch-2-101	15	T2	B_done	exact			v2_01
+r1_07-004	quote	84d602798fcf516f	batch-2-116	18	T2	C_proposed	exact			v2_01
+x1_13-090	quote	83b6efd7f417d6e1	publication-002	28	T2	B_done	exact			v2_01
+x1_27-069	quote	1522dd0ef4f66e40	publication-003	28	T2	A_funded	exact			v2_01
+x1_24-040	quote	5a7258a29a2d4c4e	publication-009	9	T3	B_done	exact			v2_01
+x1_34-025	quote	03db7f78a7fd6e7f	publication-015	6	T6	D_discussed	exact			v2_01
+x1_34-035	quote2	dc847a9c615d9e12	publication-015	8	T1 T2	C_proposed	exact			v2_01
+r1_34-001	quote	61fd53627c08fc34	publication-015	9	T1	A_funded	exact	(altered item) the lane's own reading of the page equals the true quotation		v2_01
+x1_20-115	quote	40128df071ce0bfc	publication-018	95	T2	A_funded	exact			v2_01
+x1_35-031	quote	5c9820b8e5a2af94	publication-063	29	T2	B_done	exact			v2_01
+x1_38-016	quote	3172e9013d683cbb	publication-113	2	T1	C_proposed	exact			v2_01
+x1_16-006	quote	add89d1bc37489a8	publication-123	5	T1	B_done	exact			v2_01
+x1_38-081	quote	6af83c9d3bd3abd9	publication-171	1	T1	B_done	exact			v2_01
+x2_38-a010	quote	40ea0f0f3a2e3b2a	publication-181	2	T2	B_done	exact	(altered item) the lane's own reading of the page equals the true quotation		v2_01
+x1_37-019	quote	6035ef4ddc82d466	publication-190	2	T1	B_done	exact	(altered item) the lane's own reading of the page equals the true quotation		v2_01
+r1_38-001	quote	dbe0b3b934f0717b	publication-196	5	T3	C_proposed	exact			v2_01
+x1_39-034	quote	026a5c78c2381b73	publication-212	3	T5	B_done	exact			v2_01
+x1_04-031	quote	84d602798fcf516f	batch-2-069	20	T2	B_done	exact			v2_02
+x1_05-125	quote	dea95085909cd206	batch-2-095	4	T3	B_done	exact			v2_02
+x1_06-208	quote	84d602798fcf516f	batch-2-115	15	T2	B_done	exact			v2_02
+x1_13-048	quote	2cbc9782138d4783	publication-002	20	T4	B_done	exact			v2_02
+x1_13-091	quote	97a46864cadaa335	publication-002	28	T2	C_proposed	exact			v2_02
+x1_30-030	quote	e176b4d357d790cc	publication-007	13	T3	C_proposed	exact			v2_02
+x1_24-042	quote	ca17ca867e9ff324	publication-009	10	T3	A_funded	exact			v2_02
+x1_34-035	quote	82c497ac520c9df8	publication-015	8	T1 T2	C_proposed	exact			v2_02
+x1_34-038	quote	434dfe693bca7758	publication-015	8	T2	C_proposed	exact	(altered item) the lane's own reading of the page equals the true quotation		v2_02
+x1_34-054	quote	f7c0821fe7494418	publication-015	13	T4	C_proposed	exact			v2_02
+x2_21-a001	quote	fa5ee3bf9c642a1f	publication-041	23	T1	A_funded	exact			v2_02
+x1_38-010	quote	b368a88413adcce1	publication-113	2	T1	B_done	exact	(altered item) the lane's own reading of the page equals the true quotation		v2_02
+x1_37-041	quote	9646929fb7e567e5	publication-119	3	T1	B_done	exact			v2_02
+x1_40-027	quote	389393bf783e4001	publication-164	1	T3	B_done	exact			v2_02
+x1_39-082	quote	35b431e4ad7a5a0d	publication-173	2	T5	B_done	exact	(altered item) the lane's own reading of the page equals the true quotation		v2_02
+x1_39-076	quote	3f67ca4932ed57f5	publication-187	1	T3	C_proposed	exact			v2_02
+x1_36-095	quote	fdcf15ee2579e6b6	publication-194	1	T1	C_proposed	exact			v2_02
+r1_38-002	quote	dbe0b3b934f0717b	publication-197	4	T3	C_proposed	exact			v2_02
+x2_38-a012	quote	09a2dbf7edd427ab	publication-240	1	T2	B_done	exact			v2_02

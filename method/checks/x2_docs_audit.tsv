@@ -1,0 +1,481 @@
+lane	doc_id	pages_read	rows_checked	rows_added	note
+x2_01	batch-2-001	4	9	2	BCL for NSC sub-IPC; 008 lists T3 on plain interagency coordination (error); two lines of effort added; page 4 holds only SBU banners.
+x2_01	batch-2-002	1	2	0	IRC soft-launch email; 010 dated to the email rather than the launch and misses T5 on reputational risk.
+x2_01	batch-2-003	5	2	0	Handbook outline and Mission meeting schedule; outline topics are not activities; page 5 has no text.
+x2_01	batch-2-004	2	5	0	Summary of conclusions with GEC; 014 counterpart altered to YouTube (error).
+x2_01	batch-2-005	1	2	0	Primer section tracker; rows stand.
+x2_01	batch-2-006	1	1	0	NORC draft typology; row stands.
+x2_01	batch-2-007	4	0	0	Forwarded MisinfoCon newsletter; no USAID activity described, so zero rows is right.
+x2_01	batch-2-008	5	1	0	AI and information integrity primer; row stands; no further USAID activity stated.
+x2_01	batch-2-009	2	2	0	Email chain with NSC on IRC non-paper; rows stand.
+x2_01	batch-2-010	1	7	0	IRC Program Committee recap; rows stand.
+x2_01	batch-2-011	14	40	1	Spotlight briefer and A/AID progress memo; errors on 033 country, 040 T3, 061 grade, 069 amount; 037 misses T3; one row added; pages 8 and 14 fully redacted.
+x2_01	batch-2-012	7	13	7	IRC charter v1.0; rows stand; seven charter functions and deliverables added.
+x2_01	batch-2-013	1	2	0	Trip report email; 085 period is the email date.
+x2_01	batch-2-014	7	14	3	Administrator IRC remarks briefer; 093 grade raised (error); three rows added (campaign aggregate, comms structure funding, staffing).
+x2_01	batch-2-015	2	7	0	Draft note to Isobel; 101 period is the email date.
+x2_01	batch-2-016	3	4	1	Information memo on research classification; 110 grade raised (error); one recommendation added.
+x2_01	batch-2-017	8	1	0	Draft State cable; only USAID role is the post working group; row stands.
+x2_01	batch-2-018	4	8	0	Quad read-ahead; rows stand; page 4 fully redacted.
+x2_01	batch-2-019	6	3	0	Chat log on IRC working-group leads; 122 what overstates midterm timing.
+x2_01	batch-2-020	4	14	4	Action memo establishing IRC; rows stand; survey, workshop, IDTT and LOE 1 action plan added.
+x2_01	batch-2-021	3	3	0	IRC institutionalization paper; 138 and 139 should be draft like 140.
+x2_02	batch-2-022	9	3	1	email chain Sep 2022, DRG leadership on forming the Information Resilience Council informally; rows hold
+x2_02	batch-2-023	6	3	1	chat log Aug 2022, two USAID staff on detailee positions and the council memo; rows hold
+x2_02	batch-2-024	11	16	3	draft concept note, IRC Communications Working Group pilot reputational campaigns in 3 of 17 countries; 2 rows with wrong country, 1 wrong amount
+x2_02	batch-2-025	5	12	2	memo 30 Oct 2024 answering the Deputy Administrator on strategic comms campaign results in Kenya, Nepal, Serbia, Solomon Islands; page 5 redacted
+x2_02	batch-2-026	10	2	0	USAID-branded slide deck Feb 2024 on values-based pro-democracy narratives, project coordinated by Metropolitan Group; page 6 says ADD IMAGE
+x2_02	batch-2-027	6	46	0	IRC work plan spreadsheet 2023, tasks per sub-group with month grid; rows cover every task line
+x2_02	batch-2-028	11	39	3	DRG digital democracy portfolio review slides 20 Jan 2023: 2022 achievements, 2023 priorities, staffing asks; page 9 columns interleaved in text layer
+x2_02	batch-2-029	1	2	1	email Dec 2024, IRC to become IIR sub-PAC, SEC asked and agrees to co-chair
+x2_02	batch-2-030	19	18	2	action memo approved 9 May 2024 with Agency IIR guidance (Tab 1) and State cable 24 STATE 27966 (Tab 2); page 10 redacted
+x2_02	batch-2-031	1	1	0	email Oct 2022, DEPP assigns three staff to the Information Resilience Council; row holds
+x2_02	batch-2-032	1	5	0	email Dec 2022 describing the IRC initial resource asks to budget officials; one row lists an unsupported test
+x2_02	batch-2-033	15	22	2	briefer for the Administrator, senior IRC meeting 23 July 2024: talking points, NSC FMI IPC, LPA campaign results, event request, invitees, pasted CBS article on Murthy v. Missouri (pages 12-15, no USAID activity)
+x2_02	batch-2-034	1	14	0	one-page notes on DRI information resilience work (origin story and deliverables); not marked draft
+x2_02	batch-2-035	5	9	0	email chain Nov 2022 on strategic communications help for Bright Spots partner governments (Zambia, Moldova), action items after a brainstorm
+x2_02	batch-2-036	2	1	1	email Dec 2022 forwarding a National Academies infodemic workshop planning call; page 2 is Zoom boilerplate
+x2_02	batch-2-037	3	24	1	OTI justification language, $10M request for IIR programs in 5 countries with illustrative interventions and country examples; marked for internal deliberation
+x2_02	batch-2-038	1	2	0	email Dec 2024 asking the digital office to co-chair the IIR sub-PAC; rows hold
+x2_03	batch-2-039	2	2	0	ok 1, qualification 0, error 1.
+x2_03	batch-2-040	1	3	0	ok 3, qualification 0, error 0.
+x2_03	batch-2-041	3	1	0	ok 1, qualification 0, error 0.
+x2_03	batch-2-042	7	4	0	ok 4, qualification 0, error 0.
+x2_03	batch-2-043	5	0	0	ok 0, qualification 0, error 0. Zinc Network slide deck; no USAID party or USAID activity shown on any page (only a question list headed Susan); no rows to add.
+x2_03	batch-2-044	1	5	0	ok 5, qualification 0, error 0.
+x2_03	batch-2-045	3	39	0	ok 39, qualification 0, error 0.
+x2_03	batch-2-046	8	22	0	ok 18, qualification 1, error 3. Errors: country Cambodia not in document; T2 and T5 not shown.
+x2_03	batch-2-047	1	1	0	ok 1, qualification 0, error 0.
+x2_03	batch-2-048	1	4	0	ok 3, qualification 0, error 1.
+x2_03	batch-2-049	1	1	0	ok 1, qualification 0, error 0.
+x2_03	batch-2-050	12	19	5	ok 17, qualification 0, error 2. Slide 8 theory of change (five lines) had no rows; added. Errors: amount $35M vs printed $15M; T6 not shown.
+x2_03	batch-2-051	1	2	0	ok 2, qualification 0, error 0.
+x2_03	batch-2-052	1	2	0	ok 2, qualification 0, error 0.
+x2_03	batch-2-053	2	2	0	ok 2, qualification 0, error 0.
+x2_03	batch-2-054	1	2	0	ok 1, qualification 0, error 1.
+x2_03	batch-2-055	1	3	0	ok 3, qualification 0, error 0.
+x2_03	batch-2-056	6	8	0	ok 8, qualification 0, error 0.
+x2_03	batch-2-057	6	2	6	ok 2, qualification 0, error 0. Draft agenda; added named USAID lines of effort (CEPPS, IGR, SRO APS, CdI VCA, Mali research, Strategic Messaging for Democratic Values). Text layer interleaves columns.
+x2_03	batch-2-058	1	4	0	ok 3, qualification 0, error 1.
+x2_03	batch-2-059	1	1	0	ok 1, qualification 0, error 0.
+x2_03	batch-2-060	2	2	0	ok 2, qualification 0, error 0.
+x2_03	batch-2-061	2	2	0	ok 2, qualification 0, error 0. Page 1 text layer is overlaid survey headers and largely unreadable; page 2 partly readable.
+x2_03	batch-2-062	2	3	0	ok 3, qualification 0, error 0.
+x2_03	batch-2-063	4	6	0	ok 6, qualification 0, error 0.
+x2_03	batch-2-064	1	4	0	ok 4, qualification 0, error 0.
+x2_03	batch-2-065	3	1	0	ok 1, qualification 0, error 0.
+x2_03	batch-2-066	28	82	9	ok 74, qualification 2, error 6. Pages 10, 23, 25 are fully redacted; pages 11-12 mostly blank. Added talking-point proposals, the US-inclusive fourth prong, M&E methods and local-actor support.
+x2_03	batch-2-067	28	50	0	ok 47, qualification 1, error 2. Page 27 has no text. Errors: T3 on GIIP coalition; Indonesia slide given country Sahel.
+x2_04	batch-2-068	3	9	0	all rows ok
+x2_04	batch-2-069	29	55	1	x1_04-013 qualification; x1_04-019 error; x1_04-022 qualification; x1_04-030 error; x1_04-037 error; x1_04-039 error; x1_04-040 qualification; x1_04-062 error
+x2_04	batch-2-070	1	3	0	all rows ok
+x2_04	batch-2-071	7	2	0	all rows ok
+x2_04	batch-2-072	1	2	0	all rows ok
+x2_04	batch-2-073	2	2	0	all rows ok
+x2_04	batch-2-074	3	5	0	x1_04-074 error
+x2_04	batch-2-075	1	1	0	all rows ok
+x2_04	batch-2-076	4	7	0	x1_04-084 error
+x2_04	batch-2-077	4	2	0	all rows ok
+x2_04	batch-2-078	7	1	0	all rows ok
+x2_04	batch-2-079	1	1	0	all rows ok
+x2_04	batch-2-080	5	7	0	all rows ok
+x2_04	batch-2-081	2	8	0	all rows ok
+x2_04	batch-2-082	2	4	1	all rows ok
+x2_04	batch-2-083	2	3	0	x1_04-111 qualification; x1_04-112 error
+x2_04	batch-2-084	2	1	0	x1_04-113 error
+x2_04	batch-2-085	2	1	0	all rows ok
+x2_04	batch-2-086	2	3	0	x1_04-115 error; x1_04-116 error
+x2_04	batch-2-087	2	1	0	all rows ok
+x2_04	batch-2-088	2	3	0	all rows ok
+x2_05	batch-2-089	19	27	19	memo; drafting notes and strikethrough in OCR; one grade raised (021)
+x2_05	batch-2-090	1	11	1	email; text layer and OCR of the same page; T6 and T5 over-listed
+x2_05	batch-2-091	2	4	3	email chain; mission calls and NSC Asia engagement added
+x2_05	batch-2-092	34	66	18	info memo with three tabs; page 6 redacted (OCR shows only [REDACTED]); page 3 has redaction gaps; amount altered on 098
+x2_05	batch-2-093	4	1	0	tasker email chain; no new activity
+x2_05	batch-2-094	6	5	4	open forum notes; two rows graded A_funded with no funding shown
+x2_05	batch-2-095	8	19	8	draft campaigns report; page 5 laid out in two columns; country altered on 129
+x2_05	batch-2-096	1	1	0	cover email for a discussion paper; no new activity
+x2_05	batch-2-097	6	5	1	email chain on the NORC review; Meta counterpart and T4 unsupported
+x2_05	batch-2-098	18	4	1	slide deck on the Kenya ad pilot; comment replies added
+x2_05	batch-2-099	3	7	2	budget request email; budget review step added
+x2_06	batch-2-100	2	6	4	FOUO email on IRC launch; one altered T3 (x1_06-004); four lines-of-effort items added per addendum rulings 4-5
+x2_06	batch-2-101	18	25	15	mission consultation slides; p1-3,5-6 titles only; p9 intervention list and p12/p13/p16 items added
+x2_06	batch-2-102	2	1	1	chat log scheduling IRC meeting with DA; earlier 19 Aug meeting added
+x2_06	batch-2-103	8	27	4	IRC strategic comms campaigns report; country (x1_06-041) and amount (x1_06-055) altered
+x2_06	batch-2-104	5	16	4	IRC discussion document with $10.04M budget requests; travel row grade raised (x1_06-068)
+x2_06	batch-2-105	21	18	15	comms working group briefing; DOC grade raised (x1_06-083); DOC responsibilities list added
+x2_06	batch-2-106	1	1	1	short email on IRC meeting; OKR session added
+x2_06	batch-2-107	7	25	0	comms WG brainstorm slides; T3 added to x1_06-106 is not shown
+x2_06	batch-2-108	8	12	0	email chain on NORC IIR program review; T1 missing on x1_06-142
+x2_06	batch-2-109	2	3	2	email chain on Administrator's IR pilot request
+x2_06	batch-2-110	2	11	1	FOUO white paper for NSC; Omnibus congressional ask added (D)
+x2_06	batch-2-111	6	29	3	info memo June 2023; counterpart (x1_06-167) and T6 (x1_06-172) altered; p6 redacted
+x2_06	batch-2-112	2	4	1	draft emails on IRC soft launch; next-meetings plan added
+x2_06	batch-2-113	2	9	1	email on EE TDY plan; two grades raised (185, 187) and T1 added (189)
+x2_06	batch-2-114	2	3	0	email on IRC technical WG meeting and Georgia awareness campaign
+x2_06	batch-2-115	18	25	14	"near-duplicate of batch-2-101 (adds Georgia; ""No set system""); T5 (190) and T1 (215) altered"
+x2_07	batch-2-116	1-21	64	0	memo, DRI Mission consultations readout; 21 pages incl. OCR of pages 1-3, 9, 18 tables; 2 country/grade issues (ok 62, qual 1, err 1)
+x2_07	batch-2-117	1-15	19	0	IRC campaigns slide deck Oct 2024; 2 errors (A_funded recommendation, T2 not shown) (ok 17, qual 0, err 2)
+x2_07	batch-2-118	1-2	2	0	email on action memos for IRC and Kenya food security pilot (ok 2, qual 0, err 0)
+x2_07	batch-2-119	1-1	2	0	email forwarding approved IIR guidance (ok 2, qual 0, err 0)
+x2_07	batch-2-120	1-4	3	0	email chain on video critical of USAID in Colombia (ok 3, qual 0, err 0)
+x2_07	batch-2-121	1-2	5	0	email chain on IRC senior budget meeting; two resource asks graded A_funded (ok 2, qual 1, err 2)
+x2_07	batch-2-122	1-28	45	0	IRC briefing deck Dec 2022; page 28 has no text; 4 rows list tests the words do not show (ok 40, qual 1, err 4)
+x2_07	batch-2-123	1-1	1	0	email announcing IRC listservs (ok 1, qual 0, err 0)
+x2_07	batch-2-124	1-2	9	0	draft IRC external engagement subgroup notes; Moldova list counterpart wrong (ok 7, qual 1, err 1)
+x2_07	batch-2-125	1-2	9	1	email readout of IRC launch; added council functions row (ruling 5) (ok 8, qual 0, err 1)
+x2_07	batch-2-126	1-12	35	2	information memo and campaigns report Oct 2024; 2 rows added (ok 33, qual 0, err 2)
+x2_07	batch-2-127	1-5	4	0	slides proposing information manipulation as Agency risk (ok 4, qual 0, err 0)
+x2_07	batch-2-128	1-45	42	1	NORC/GTT stocktaking presentation; program list read from OCR of page 4; 1 row added (ok 40, qual 0, err 2)
+x2_07	batch-2-129	1-2	4	0	email chain on MDM in Syria and ad support (ok 3, qual 1, err 0)
+x2_07	batch-2-130	1-3	9	1	draft GTT fact sheet; Pro-INFO amount wrong; 1 row added (ok 7, qual 1, err 1)
+x2_08	batch-2-131	12	13	5	Sahel deck; page 8 theory-of-change columns interleaved in text layer; added recommendations (p9, p10) and three theory-of-change lines
+x2_08	batch-2-132	2	2	0	Belarus monitoring report email; both rows stand
+x2_08	batch-2-133	4	1	0	action memo with template placeholders; one row stands
+x2_08	batch-2-134	1	1	0	email; one row stands
+x2_08	batch-2-135	3	12	0	electoral II&R paper; T2 missing on 020 and 023; T6 not shown on 029 (addendum ruling 2)
+x2_08	batch-2-136	1	2	0	meeting agenda email; rows stand
+x2_08	batch-2-137	2	4	0	discussion paper (draft); 035 grade raised to A_funded without money
+x2_08	batch-2-138	12	6	2	Kenya ad pilot deck; 038 grade A_funded not shown; added page 9 recommendations
+x2_08	batch-2-139	9	8	0	Georgia campaign deck; all eight items rowed and stand
+x2_08	batch-2-140	9	11	6	draft campaigns report; 060 grade A_funded not shown; added co-branding and advice to Missions
+x2_08	batch-2-141	1	1	0	email; row stands
+x2_08	batch-2-142	1	1	0	email; row stands
+x2_08	batch-2-143	2	4	0	webinar readout; 062 grade A_funded not shown; 064 counterpart NDI should be Meta
+x2_08	batch-2-144	2	1	0	invitation email; row stands
+x2_08	batch-2-145	3	7	0	workplan with placeholders; rows stand
+x2_08	batch-2-146	1	5	0	email; rows stand
+x2_08	batch-2-147	1	1	0	invitation email; row stands
+x2_08	batch-2-148	4	2	1	chat log; added action memo and funding questions row
+x2_08	batch-2-149	2	1	1	email chain; added row for the campaigns themselves
+x2_08	batch-2-150	1	1	0	email; row stands
+x2_08	batch-2-151	3	3	0	chat log; rows stand
+x2_08	batch-2-152	16	20	3	draft briefer; pages 7 and 12 hold only DRAFT marks and a redaction; 100 grade understated; added three rows
+x2_08	batch-2-153	12	57	2	draft primer ([IF NEEDED] bracket); 129 T2, 130 country, 142 amount, 151 T3, 155 T3 wrong; added two rows
+x2_08	batch-2-154	2	2	0	email chain; rows stand
+x2_08	batch-2-155	5	11	2	House Judiciary readout; T6 not shown on 169/170; T2 missing on 178; added two rows
+x2_08	batch-2-156	1	2	0	email; 167 grade A_funded not shown
+x2_09	batch-2-157	3	5	0	IRC memos email; 003 grade raised to A_funded on a plan (error); 001 DA funds ambiguity
+x2_09	batch-2-158	3	1	0	IRC setup email; row ok
+x2_09	batch-2-159	2	2	0	portfolio review email; rows ok
+x2_09	batch-2-160	1	2	0	draft PPT email; rows ok
+x2_09	batch-2-161	4	10	0	talking points on four IIR categories; all rows ok
+x2_09	batch-2-162	1	2	0	joining IRC email; rows ok
+x2_09	batch-2-163	2	3	0	primer update; rows ok
+x2_09	batch-2-164	2	3	0	SMM on IRC email; rows ok
+x2_09	batch-2-165	15	34	1	OKR talking points; 053 country Bolivia invented, 056 grade A on planned papers, 062 T1 unsupported; added Objective 3 tech partnerships
+x2_09	batch-2-166	21	46	4	trip report; 069 country Jordan for Libyan El Kul; added Jordan disinfo work, FSN policy committees, Tunisia GOT engagement, Libya economic dialogue
+x2_09	batch-2-167	3	4	0	GC guidance email; 112 T6 not shown (Congress request, audit ruling 2)
+x2_09	batch-2-168	3	9	1	Disinfo email chain; 119 IC ambiguous, 120 T6 not shown; added institutionalization proposal
+x2_09	batch-2-169	2	7	0	IIR IPC feedback; rows ok
+x2_09	batch-2-170	2	2	0	IRC comms WG email; rows ok
+x2_09	batch-2-171	6	26	1	draft white paper; 137 T5 unsupported, 147 grade A on explored tools, 149 grade should be A; added aggregate programs row
+x2_09	batch-2-172	4	11	3	Kenya ad pilot Q&A; 161 amount $7 million for printed $2 million, 157 T2 missing (social listening); added 3 rows
+x2_09	batch-2-173	1	1	0	IRC institutionalization email; row ok
+x2_09	batch-2-174	10	11	1	S4D briefer; 177 country Paraguay for Georgia, 175 country global unstated; added third line of effort (T2)
+x2_09	batch-2-175	2	2	0	MD call email; rows ok
+x2_09	batch-2-176	1	4	0	IRC programming recap; 182 grade A on upcoming retreat (qualification)
+x2_09	batch-2-177	4	9	1	pre-decisional field guidance outline; 191 country Lebanon for Kenya; added non-permissible content moderation item
+x2_09	batch-2-178	1	1	0	Zinc presentation email; 195 counterpart Google for Zinc Network
+x2_09	batch-2-179	2	2	0	IRC meeting cadence; rows ok
+x2_09	batch-2-180	2	0	0	draft IIR R&D sub-working-group plan; names no USAID unit or act, so no rows (reading ruling 8); first reader also gave none
+x2_09	batch-2-181	1	5	0	IRC meeting notes; doc_status draft unsupported on all five rows
+x2_10	batch-2-182	4 of 4	3	0	non-ok: x1_10-003 error
+x2_10	batch-2-183	1 of 1	1	0	all rows ok
+x2_10	batch-2-184	6 of 6	2	0	non-ok: x1_10-124 qualification
+x2_10	batch-2-185	2 of 2	1	0	non-ok: x1_10-005 error
+x2_10	batch-2-186	1 of 1	1	0	all rows ok
+x2_10	batch-2-187	13 of 13	7	0	Machine transcript; mostly outside presenters; USAID activities only in host remarks.; non-ok: x1_10-144 error
+x2_10	batch-2-188	1 of 1	2	0	all rows ok
+x2_10	batch-2-189	17 of 17	15	2	all rows ok
+x2_10	batch-2-190	7 of 7	14	7	non-ok: x1_10-134 error
+x2_10	batch-2-191	5 of 5	15	2	non-ok: x1_10-029 error
+x2_10	batch-2-192	1 of 1	3	0	non-ok: x1_10-010 error
+x2_10	batch-2-193	3 of 3	10	4	non-ok: x1_10-033 error, x1_10-039 qualification
+x2_10	batch-2-194	1 of 1	1	0	all rows ok
+x2_10	batch-2-195	5 of 5	15	4	non-ok: x1_10-088 qualification, x1_10-097 qualification
+x2_10	batch-2-196	2 of 2	1	0	all rows ok
+x2_10	batch-2-197	2 of 2	0	0	Draft USG policy outline; names no USAID activity, so no rows (agrees with first reader).; all rows ok
+x2_10	batch-2-198	2 of 2	1	0	all rows ok
+x2_10	batch-2-199	5 of 5	7	1	Page 4 carries only header/footer text (likely an image tab); nothing else to read.; all rows ok
+x2_10	batch-2-200	3 of 3	10	0	"Page 3 has no text layer (""[no text on this page]""); nothing to read there.; non-ok: x1_10-048 error, x1_10-055 error"
+x2_10	batch-2-201	3 of 3	4	2	all rows ok
+x2_10	batch-2-202	6 of 6	24	2	"Page 6 has no text layer (""[no text on this page]"").; all rows ok"
+x2_10	batch-2-203	3 of 3	9	2	non-ok: x1_10-061 error, x1_10-063 error
+x2_11	batch-2-204	5	20	3	IRC budget request, for discussion (draft); 1 error country, 1 error grade, 1 T6 qualification; 3 rows added from listed functions
+x2_11	batch-2-205	2	1	0	retreat question list; topics are not activities; no rows added
+x2_11	batch-2-206	21	34	5	NORC review presentation transcript; 3 errors (T2, T4, grade), 2 qualifications; 5 rows added
+x2_11	batch-2-207	5	14	0	information memo on reputational campaigns; page 5 is a redacted attachment (text layer and OCR give only [REDACTED]); 2 errors (amount, T6), 1 qualification
+x2_11	batch-2-208	4	22	2	DRG talking points with tracked edits (draft); 1 error counterpart; 2 future-programming rows added
+x2_11	batch-2-209	12	12	1	IRC strategic communication slides; 3 qualifications (T3/T5 resting on a heading outside the quote); 1 row added (analytics support)
+x2_11	batch-2-210	4	4	0	draft SBC guidance note; all rows stand; numbered approaches are generic guidance, no rows added
+x2_11	batch-2-211	5	10	4	IRC/II&R terms of reference; 1 period qualification; 4 deliverable/timeline rows added
+x2_12	publication-066	7	3	1	SEC/DRG staff webinar with GDI head; 002 grade raised to A_funded without funding words
+x2_12	publication-001	6	4	3	USAID-only webinar session 1; 007 lacks T2 shown by quote2
+x2_12	publication-047	4	8	7	webinar session 2; 015 country Zambia not in document; OTI five platform-accountability efforts added
+x2_12	publication-065	4	7	0	GDI concept note to USAID; all rows stand
+x2_12	publication-077	1	2	0	invitation email; 024 lists T1 with no support
+x2_12	publication-073	2	1	0	email chain preparing 5 January webinar; 025 period_printed blank
+x2_13	publication-002	33	86	6	IRC kick-off briefer, July 2022 info memo, annotated agenda, Mission Submission Spotlight; 3 errors, 2 qualifications
+x2_13	publication-031	8	11	0	OTI/DRG email chain after a platform-accountability webinar, 18 Mar 2021; 2 errors (tests T3, T6 added)
+x2_14	publication-049	52	9	8	All 52 given pages read (text layer and OCR); text ends mid Part Six at primer p.48; Part Seven and Annexes 1-7 (TOC pp.59-77) not in the given text; p44/p47/p51 text layers interleave columns.
+x2_15	publication-049	40	16	1	pages 53-92 read (54 and 63 also OCR); body, glossary, annexes, endnotes; 015 grade raised without money
+x2_15	publication-102	2	14	0	draft USAID-Facebook partnership language; 029 lists T5 the words do not show
+x2_15	publication-110	2	11	0	USAID follow-up questions to Google 5/11/22; 048 graded lower than its siblings
+x2_15	publication-115	2	2	0	email forwarding Internews YouTube proposal; rows stand
+x2_15	publication-117	3	1	0	YouTube CEO meeting request routed to DRG; 033 country not printed
+x2_15	publication-147	2	2	0	no readout of Administrator-Meta meeting; rows stand
+x2_15	publication-200	1	2	0	Google offer to brief on Section 230; rows stand
+x2_16	publication-123	19	17	2	GC talking points/presentation drafts on social media engagement; OCR pages read in full
+x2_16	publication-105	9	12	3	GC FAQ on communications with social media companies
+x2_16	publication-040	11	22	10	draft PRO-INFO concept note; amount altered in x1_16-030
+x2_16	publication-058	19	5	0	email chain on front-office disinformation ask; mostly repeated quoted text
+x2_16	publication-247	15	45	3	draft compilation of bureau asks to Meta plus 9/7/23 meeting notes; page 15 blank
+x2_17	publication-054	85	3	2	All 85 pages read (p2 blank). TOC lists Annex D methodology report at report p.84 but the file ends at report p.80 (Mauritius); Annex D not in the given text.
+x2_18	publication-054	86-123 (38 pages, all read; text layer, OCR on 91, 96, 97 also read)	9	3	USAID SEGA Democratic Openings report excerpt: country notes, Annex D methodology, broader considerations, bibliography (121-123 no activity)
+x2_19	publication-018	69	92	12	All 69 pages read (text layer; OCR for pages 1, 28, 29, 31, 42, 43, 45). Page 3 blank; pages 28-31 figures read from OCR.
+x2_20	publication-018	70-144 (75 pages, text layer and all OCR pages)	203	5	Program review (Annexes A-H) of USAID information integrity activities; every page read; Annex C indicator lists and Annex G document lists read but not treated as activities (extract addendum 6).
+x2_21	publication-018	3 of 3 (145-147)	2	5	MEL tip sheet excerpt; rows ok; added its five recommendations (ruling 5); page 147 is an address only.
+x2_21	publication-034	4 of 4 (1-4)	2	1	Email chain on the MDM Learning Retreat; one qualification (counterpart_type); added the contact-sharing step.
+x2_21	publication-041	73 of 73 (1-73)	88	20	Draft NORC program review; 7 rows wrong (country, counterpart, grade, three invented tests), 2 qualifications; added theory-of-change lines, Figure 2 aggregates, Annex H items. Page 3 is a blank placeholder.
+x2_22	publication-011	18	43	6	IIR OKR slide deck; all 18 pages read; 1 grade error, 1 amount error, 1 country/T6 error; key results 2.1, 2.2, 2.3, 5.1, 1.2 and the OKR exercise added
+x2_22	publication-046	59	4	0	long email chain on NSC sub-IPC tech/atrocity prevention; all 59 pages read (many repeat quoted text; pages 17, 25-26, 29, 31-34, 40-42, 47-50, 56-59 carry only headers or repeats); nothing new to add
+x2_22	publication-050	3	5	0	email sending S4D PRO-INFO concept note to NSC/State; 3 pages read, each repeats the same email
+x2_22	publication-051	8	6	0	email chain on DRI MDM efforts (consultations, retreats, stocktaking); 8 pages read, mostly repeats
+x2_22	publication-053	4	5	0	Google Chat on MDM assessment, retreats and evidence summit; 4 pages read; one added test (T4) not shown
+x2_23	publication-014	68	5	2	USAID DRI team reading list; all 68 pages read; USAID named only on pp. 1, 14, 37, 38, 48, 63
+x2_23	publication-035	2	3	0	ACVFA email chain; both pages read; page 2 is signature only
+x2_23	publication-056	2	4	3	Staff chat log; both pages read
+x2_24	publication-009	22	9	1	all 22 OCR pages read; long email chain, mostly repeated forwards and signatures
+x2_24	publication-024	5	35	4	text layer and OCR read; OCR of p1 and p3 also carries the February memo text with comments
+x2_24	publication-025	18	19	0	slide deck; p10 OCR carries unrelated photo text (polling station, biology notes)
+x2_24	publication-027	12	1	0	logistics email chain for the Mission Directors session
+x2_24	publication-038	2	2	0	short email; forwarded OSTP note
+x2_24	publication-042	8	7	1	session design template; bios on pp5-7 hold no activity
+x2_25	publication-006	1-37	11	2	long ACVFA email chain, mostly repeated quoted text; every page read
+x2_25	publication-008	1-3	1	1	short email chain on Administrator feedback to DRG memo
+x2_25	publication-037	1	5	2	OCR of one email page; readable
+x2_25	publication-043	1-5	13	1	USAID response to NSC IPC summary of conclusions
+x2_25	publication-060	1-15	5	2	email chain on DA Coleman meeting; pages 12-14 OCR only, readable
+x2_26	publication-004	10	16	0	Twin of publication-010 (text layer garbled (letters dropped) on most pages, read with OCR p1 and the clean 010 text); pp.6-10 attached NYT article, no USAID activity
+x2_26	publication-005	6	21	0	June 2 2022 info memo; every next-step bullet already has a row
+x2_26	publication-010	5	16	0	July 11 2022 info memo; all rows match the page
+x2_26	publication-030	13	9	1	Repeated intro email chain; added the E&E outreach
+x2_26	publication-039	2	2	0	Action memo for GEC detail
+x2_26	publication-044	10	3	2	NSC IIR IPC email chain; added IPC attendance and Council start
+x2_26	publication-057	5	8	1	Chat log; added the draft IM sent to the Front Office
+x2_27	publication-003	64	163	7	Five bundled info memos to Administrator Power (cover, Ethiopia, Ukraine, Central Asia, Nepal) with tabs; all 64 pages read (text layer, OCR where text layer was blank or garbled); pages 8-16, 21-22, 46, 53, 55-64 hold examples, news clippings or MCC material with no further USAID activity.
+x2_28	publication-003	65-119 (55 pages, text layer and OCR where given)	5	3	Pages 65-67 are the end of an MCC Nepal interview (MCC, no USAID activity); pages 68-119 are the DRG Center Disinformation Primer (Feb 2021) through its page 48; Part Seven and annexes absent.
+x2_29	publication-003	48 (120-167, text layer and OCR)	14	2	USAID Disinformation Primer pp.49-96: practices survey, ten steps, annexes, endnotes; one grade raised, one counterpart changed, one T6 added
+x2_29	publication-055	2	4	0	chat log, USAID staff on NSC request and SP memo/briefing before SOCOM visit
+x2_29	publication-012	5	0	0	deliberative draft vision statement for Alliance for the Future of the Internet; no USAID named or USAID act on any page; zero rows correct
+x2_29	publication-019	1	1	0	email forwarding DDI digital development briefer for Deputy Administrator
+x2_30	publication-007	36	25	8	AEO/Integra slide deck (OCR); all 36 pages read
+x2_30	publication-016	4	19	3	DDI/ITR Technology Division topic brief; all 4 pages read
+x2_30	publication-033	17	4	0	email chain, 5 new messages, rest is quoted repetition (checked by unique-line pass); all 17 pages read
+x2_30	publication-048	1	1	0	one email to IFES with comments on cybersecurity paper
+x2_31	publication-052	33	0	0	IFES draft literature review on election cybersecurity (submitted 2021-10-22), pages 1-33 of a longer paper; no page names USAID or says USAID funds anyone; release-title USAID comments absent from text and OCR
+x2_32	publication-028	4	2	0	Email chain 12 May 2021, DDI clearance of USAID feedback for the IIR/MDM IPC; both rows cover it; nothing missed.
+x2_32	publication-036	22	4	3	Email chain Feb-Jun 2021, USAID DRG and InterAction on the Disinformation Primer and a July 14 feedback session; pp18-22 signatures only.
+x2_32	publication-052	23	1	0	Pages 34-56 only of a DRAFT elections-cybersecurity paper (text layer and OCR read); no USAID comments visible; only USAID mention is a 2011 IFES/USAID publication on p53.
+x2_33	publication-022	110	70	1	All 110 pages read; pages 25-27, 45-48, 77-79, 89-91, 93 print no text; several blank template pages. 7 errors/qualifications on amounts, counterpart, country, T2.
+x2_33	publication-023	3	11	8	All 3 pages read; paper titled Draft; 1 grade error (A_funded for a proposal), 1 T6 error; 8 unrecorded proposals added.
+x2_33	publication-032	3	2	0	All 3 pages (text layer and OCR) read; both rows stand; no further USAID activity.
+x2_33	publication-017	17	22	3	All 17 OCR pages read; 1 T3 error on a funding chart; 2 blank-field qualifications; 3 approach/coordination rows added.
+x2_33	publication-045	7	12	4	All 7 pages read; 2 errors (116 grade raised, 115 T5 not shown), 1 T6 error, 1 period qualification; 4 proposals added.
+x2_34	publication-013	2	2	0	USAID fact sheet, Anti-Viral Media Squad (Moldova); both pages read in text layer and OCR; nothing further found.
+x2_34	publication-015	14	54	6	Draft consolidated Q&A for a nominee hearing with comments and tracked edits; 4 errors and 1 qualification; 6 rows added.
+x2_34	publication-020	17	1	0	USAID-branded slides (OCR only) citing outside reports; page 17 'What to do?' is a topic list, not activities (extract addendum 6).
+x2_34	publication-026	38	0	0	IFES slides (India, Indonesia, counterspeech); no page names USAID or says USAID funds IFES, so no rows; Facebook Trusted Partner item not tied to USAID.
+x2_34	publication-059	39	4	0	IFES working paper; only page 27 footnote 81 ties REAPPS II to USAID funding; the four rows stand; other IFES work is not said to be USAID-funded.
+x2_35	publication-021	1-4	2	0	draft primer outline with comments; 2 rows checked ok; outline topics not activities (ruling 6)
+x2_35	publication-029	1-2	3	0	Friend or Foe fact sheet; row 003 country altered to Maldives (Kenya)
+x2_35	publication-069	1-2	3	2	DRG/SOCOM email; 014 grade D->B; added interagency and SOCOM-meeting rows
+x2_35	publication-082	1-4	0	0	GDI call for country partners; USAID not named; no rows
+x2_35	publication-067	1-1	1	1	email seeking GDI contact; grade D->C; added prior-presentation row
+x2_35	publication-071	1-2	1	0	DRG-GDI email with 10 countries; row ok
+x2_35	publication-063	1-50	4	1	50-page repeating chain, GDI and DRG; all pages read; added the June 2022 call row
+x2_35	publication-076	1-2	0	0	GDI staff reply on ACAN list about a news clip; no USAID role; no rows
+x2_35	publication-079	1-6	5	1	chat log; 026 grade raised to A_funded (D); added primer-via-cable row; InterAction and Grey Zone mentions too vague to row
+x2_35	publication-080	1-1	1	0	chat; 027 what names SEC not printed
+x2_35	publication-061	1-1	2	0	agency notice of SEC/DRG talk; rows ok
+x2_35	publication-081	1-2	1	0	chat on talk day; 028 what adds SEC/DRG/subject not printed
+x2_35	publication-064	1-17	0	0	GDI slide deck for the Jan 2022 talk; no USAID activity printed (GEC listed as GDI funder, another agency); no rows
+x2_35	publication-068	1-2	2	0	draft notice sent to speaker; rows ok
+x2_35	publication-070	1-2	2	0	scheduling emails; 015 unit/counterpart not printed; 016 meeting not shown held
+x2_35	publication-074	1-2	2	0	SEC/DRG emails; 019 T6 added without support
+x2_35	publication-072	1-1	1	0	SEC invitation to speaker; row ok
+x2_35	publication-075	1-3	1	0	SEC honorarium emails; 021 amount is under $500
+x2_35	publication-078	1-1	0	0	GDI report announcement on ACAN list; no USAID role; no rows
+x2_35	publication-062	1-1	1	0	staff survey draft with comment; row ok
+x2_36	publication-107	25	23	3	FMI content and SEC monitoring report, 25 pp; rows stand; 3 rows added (forged-document check, donor proposal, EU sentiment-analysis aspiration)
+x2_36	publication-129	1	1	0	all pages read; rows checked
+x2_36	publication-205	3	3	2	TPP response chain; DRG August 2023 call and CSO recommendation question added
+x2_36	publication-172	7	4	1	TPP email chain; T4 on x1_36-018 not shown; common-agenda proposal added
+x2_36	publication-083	13	27	5	briefer for LAC DAA meeting with Meta, 13 pp; 3 errors/qualifications (NDI counterpart, CEA grade/unit, missing T1 on coyote accounts); 5 rows added
+x2_36	publication-236	3	4	0	readout of LAC meeting with Meta; country Africa on x1_36-024 is wrong (Mexico); unit DRG not printed on x1_36-025
+x2_36	publication-194	2	2	0	all pages read; rows checked
+x2_36	publication-134	7	2	0	all pages read; rows checked
+x2_36	publication-150	2	1	0	all pages read; rows checked
+x2_36	publication-133	1	5	0	all pages read; rows checked
+x2_36	publication-183	1	1	0	all pages read; rows checked
+x2_36	publication-094	8	1	0	Belarusian media community paper; only one USAID mention (p2); proposals are the community's own, no rows added
+x2_36	publication-137	2	2	0	all pages read; rows checked
+x2_36	publication-175	1	0	0	personal meeting arrangement with a former colleague; no USAID activity described; no rows given or added
+x2_36	publication-127	1	1	0	all pages read; rows checked
+x2_36	publication-088	11	16	0	E&E briefer on Belarusian media and Big Tech, 11 pp; 3 errors (grade A on advocacy and on a can-fund proposal, TMA amount)
+x2_36	publication-168	2	3	0	all pages read; rows checked
+x2_37	publication-119	4	4	0	x1_37-043 error
+x2_37	publication-090	5	13	0	all rows ok
+x2_37	publication-169	8	5	0	x1_37-046 error
+x2_37	publication-130	8	4	0	all rows ok
+x2_37	publication-103	6	8	1	x1_37-085 error; x1_37-086 error
+x2_37	publication-180	3	2	0	all rows ok
+x2_37	publication-239	3	1	1	x1_37-067 error
+x2_37	publication-159	3	2	0	all rows ok
+x2_37	publication-185	7	1	0	all rows ok
+x2_37	publication-202	9	5	0	all rows ok
+x2_37	publication-142	4	3	0	all rows ok
+x2_37	publication-120	6	2	0	x1_37-035 qualification
+x2_37	publication-178	1	1	0	all rows ok
+x2_37	publication-182	4	2	0	x1_37-024 qualification
+x2_37	publication-099	3	5	0	x1_37-033 qualification
+x2_37	publication-116	2	5	0	x1_37-008 error
+x2_37	publication-114	3	4	0	all rows ok
+x2_37	publication-085	5	3	0	all rows ok
+x2_37	publication-144	1	1	0	x1_37-004 error
+x2_37	publication-201	3	2	0	all rows ok
+x2_37	publication-138	2	1	0	all rows ok
+x2_37	publication-190	3	4	0	x1_37-019 qualification
+x2_37	publication-160	7	4	0	all rows ok
+x2_37	publication-243	1	0	0	Meta letter inviting the US Ambassador to a Meta event; no USAID activity; no rows needed
+x2_37	publication-199	3	1	0	all rows ok
+x2_37	publication-198	3	4	4	all rows ok
+x2_37	publication-100	1	1	0	all rows ok
+x2_38	publication-131	2/2	5	8	all pages read; every row checked against its page
+x2_38	publication-223	3/3	1	0	all pages read; every row checked against its page
+x2_38	publication-186	7/7	2	0	all pages read; every row checked against its page
+x2_38	publication-113	4/4	10	1	all pages read; every row checked against its page
+x2_38	publication-196	6/6	7	0	all pages read; every row checked against its page
+x2_38	publication-189	2/2	2	0	all pages read; every row checked against its page
+x2_38	publication-197	5/5	8	0	all pages read; every row checked against its page
+x2_38	publication-228	4/4	2	0	all pages read; every row checked against its page
+x2_38	publication-234	3/3	6	0	all pages read; every row checked against its page
+x2_38	publication-151	2/2	1	0	all pages read; every row checked against its page
+x2_38	publication-181	3/3	3	1	all pages read; every row checked against its page
+x2_38	publication-141	3/3	2	1	all pages read; every row checked against its page
+x2_38	publication-240	1/1	2	1	all pages read; every row checked against its page
+x2_38	publication-255	5/5	7	1	all pages read; every row checked against its page
+x2_38	publication-229	1/1	3	0	all pages read; every row checked against its page
+x2_38	publication-191	2/2	1	0	all pages read; every row checked against its page
+x2_38	publication-087	2/2	0	0	Meta press handout on its own Philippine election enforcement; no USAID activity; first reader correctly wrote no rows.
+x2_38	publication-222	2/2	1	0	all pages read; every row checked against its page
+x2_38	publication-167	3/3	4	0	all pages read; every row checked against its page
+x2_38	publication-227	3/3	8	1	all pages read; every row checked against its page
+x2_38	publication-156	3/3	3	0	all pages read; every row checked against its page
+x2_38	publication-233	2/2	2	0	all pages read; every row checked against its page
+x2_38	publication-171	3/3	3	0	all pages read; every row checked against its page
+x2_38	publication-170	3/3	1	1	all pages read; every row checked against its page
+x2_38	publication-204	3/3	2	0	all pages read; every row checked against its page
+x2_38	publication-225	4/4	2	1	all pages read; every row checked against its page
+x2_38	publication-226	4/4	4	1	all pages read; every row checked against its page
+x2_38	publication-153	1/1	1	0	all pages read; every row checked against its page
+x2_38	publication-166	1/1	1	0	all pages read; every row checked against its page
+x2_38	publication-230	3/3	11	1	all pages read; every row checked against its page
+x2_38	publication-254	3/3	5	0	all pages read; every row checked against its page
+x2_38	publication-252	5/5	8	2	all pages read; every row checked against its page
+x2_38	publication-193	5/5	2	0	all pages read; every row checked against its page
+x2_39	publication-250	1-2	0	0	Meta letter to Love Frankie on Indonesia University Challenge; USAID not named; zero rows correct
+x2_39	publication-213	1-2	8	1	added row for follow-up questions document sent to Google
+x2_39	publication-203	1-5	3	0	all rows checked; nothing missed found
+x2_39	publication-214	1	1	0	all rows checked; nothing missed found
+x2_39	publication-245	1	8	0	all rows checked; nothing missed found
+x2_39	publication-246	1-2	9	1	x1_39-031 error: $7 million, page prints $5 million; added pro-bono web development ask
+x2_39	publication-221	1	2	0	all rows checked; nothing missed found
+x2_39	publication-217	1-2	2	0	all rows checked; nothing missed found
+x2_39	publication-212	1-4	3	1	added row for USAID questions on Spaces audio and participant list
+x2_39	publication-215	1-2	4	0	x1_39-038 error: country Central America, page says Guatemalans
+x2_39	publication-184	1-10	1	0	all rows checked; nothing missed found
+x2_39	publication-140	1-2	3	0	x1_39-043 error: grade A_funded for an internal tasking
+x2_39	publication-163	1-2	1	0	x1_39-045 qualification: what adds a title not printed
+x2_39	publication-118	1	1	0	all rows checked; nothing missed found
+x2_39	publication-176	1-4	8	0	all rows checked; nothing missed found
+x2_39	publication-125	1-2	1	0	all rows checked; nothing missed found
+x2_39	publication-211	1-7	1	0	all rows checked; nothing missed found
+x2_39	publication-237	1-5	9	0	unit-description table (ITR Hub, DRG Center, DDI) not added: descriptions of units, not activities
+x2_39	publication-152	1	1	0	x1_39-057 error: T5 added without support
+x2_39	publication-218	1-4	2	0	all rows checked; nothing missed found
+x2_39	publication-220	1-9	1	0	micro-influencer selection (p8) is part of the same proposed program as x1_39-073; not added separately
+x2_39	publication-207	1-3	4	0	all rows checked; nothing missed found
+x2_39	publication-096	1-18	0	0	YouTube white paper on Brazil FTA (18 pp, p14 blank); no USAID activity described; zero rows correct
+x2_39	publication-187	1-2	5	0	x1_39-077 qualification: T1 shown by content-moderation expansion ask
+x2_39	publication-101	1	1	0	x1_39-079 error: counterpart altered to Global Engagement Center (page says Meta)
+x2_39	publication-235	1-2	2	0	all rows checked; nothing missed found
+x2_39	publication-173	1-3	2	0	x1_39-082 qualification: drafting attributed to DRG, page shows DDI comms
+x2_39	publication-192	1	1	0	x1_39-084 qualification: what adds a role not printed in this document
+x2_39	publication-177	1-2	1	0	all rows checked; nothing missed found
+x2_39	publication-165	1-2	2	0	x1_39-087 error: country LAC for Jordan mission request
+x2_39	publication-154	1	1	0	all rows checked; nothing missed found
+x2_39	publication-155	1-2	2	0	all rows checked; nothing missed found
+x2_39	publication-097	1	1	0	all rows checked; nothing missed found
+x2_39	publication-143	1	1	0	all rows checked; nothing missed found
+x2_39	publication-111	1	1	0	all rows checked; nothing missed found
+x2_39	publication-216	1-5	2	0	all rows checked; nothing missed found
+x2_40	publication-086	3	1	0	all rows ok
+x2_40	publication-162	6	1	0	all rows ok
+x2_40	publication-161	2	1	0	all rows ok
+x2_40	publication-257	4	2	0	all rows ok
+x2_40	publication-248	2	7	0	x1_40-012 error
+x2_40	publication-135	3	7	0	all rows ok
+x2_40	publication-232	3	2	0	all rows ok
+x2_40	publication-149	2	2	0	all rows ok
+x2_40	publication-148	2	1	0	all rows ok
+x2_40	publication-164	4	8	0	all rows ok
+x2_40	publication-206	2	2	0	all rows ok
+x2_40	publication-136	5	2	0	all rows ok
+x2_40	publication-210	7	2	0	all rows ok
+x2_40	publication-209	3	2	0	all rows ok
+x2_40	publication-109	1	2	0	all rows ok
+x2_40	publication-195	4	5	0	x1_40-044 error
+x2_40	publication-157	2	1	0	all rows ok
+x2_40	publication-219	2	1	0	x1_40-049 error
+x2_40	publication-179	5	1	0	all rows ok
+x2_40	publication-188	3	3	0	all rows ok
+x2_40	publication-132	1	1	0	all rows ok
+x2_40	publication-253	11	3	0	x1_40-055 qualification; x1_40-056 qualification; x1_40-057 qualification
+x2_40	publication-158	2	4	0	all rows ok
+x2_40	publication-174	2	7	1	all rows ok
+x2_40	publication-106	3	1	0	x1_40-069 error
+x2_40	publication-256	1	3	0	x1_40-070 qualification; x1_40-072 error
+x2_40	publication-112	1	1	0	all rows ok
+x2_40	publication-092	1	6	0	x1_40-074 qualification; x1_40-075 qualification; x1_40-076 qualification; x1_40-077 qualification; x1_40-078 qualification; x1_40-079 qualification
+x2_40	publication-093	1	8	0	x1_40-084 error
+x2_40	publication-095	7	19	0	x1_40-095 error; x1_40-096 qualification
+x2_40	publication-098	3	1	0	all rows ok
+x2_40	publication-104	5	2	0	all rows ok
+x2_40	publication-108	5	1	1	all rows ok
+x2_41	publication-121	26	2	1	GIF harmful speech monitoring methodology (pilot); all 26 pages read; document never names USAID; added community advocacy messaging recommendation
+x2_41	publication-122	4	9	0	USAID RDMA/Internews scope of work for USAID-YouTube collaboration; x1_41-007 lacks T2
+x2_41	publication-126	2	8	0	JHPIEGO Investing in Youth note for Facebook (India); x1_41-027 amount altered
+x2_41	publication-128	4	2	0	Meta follow-up to Northern Triangle deep dive; rest is Meta's own programs
+x2_41	publication-208	5	4	0	USAID-Meta email chain; pages 2-5 are Meta's pasted transparency report (OCR, truncated lines)
+x2_41	publication-238	3	1	0	S4D2 influencer call-to-action template; x1_41-018 period is the Summit date not the campaign window
+x2_41	publication-241	9	31	2	Talking points, meeting notes and draft follow-up for USAID-Google call; x1_41-038 T6 added without support
+x2_41	publication-242	5	2	0	Tech companies HRD mechanisms mapping spreadsheet; no USAID named in text
+x2_41	publication-244	2	7	0	UNICEF India RCCE one pager; x1_41-019 country Mali is wrong; x1_41-025 counterpart
+x2_41	publication-249	2	3	3	USAID-YouTube independent media concept note draft 0; added USAID role and timetable items (addendum ruling 5)
+x2_41	publication-251	2	3	1	Draft Q&A on YouTube asks (Belarus, Moldova, Russia) with comments; x1_41-035 grade raised to A_funded
+x2b_05	batch-2-089	19	27	11	Draft readout memo (tracked strike-outs in OCR); text layer all 19 pages, OCR pages 1,2,8. 1 qualification (T2 missing); 10 rows added for proposals and coordination. Verdicts: {'ok': 26, 'qualification': 1}.
+x2b_05	batch-2-090	1	11	0	One-page email of IRC comms WG notes; 2 errors (T6 on a note to Congress; T5 not shown in quoted goals). Verdicts: {'error': 2, 'ok': 9}.
+x2b_05	batch-2-091	2	4	0	Email chain on IRC comms campaigns; all 4 rows stand. Verdicts: {'ok': 4}.
+x2b_05	batch-2-092	34	66	5	Info memo plus Tabs 1-3; pages 6,18,21,24 OCR-only, page 6 redacted. Errors: grade raised (069), amount $32M vs $12M (074), country Africa vs Moldova (079). Verdicts: {'ok': 59, 'error': 3, 'qualification': 4}.
+x2b_05	batch-2-093	4	1	0	Tasker email chain for DA IRC meeting agenda; row stands. Verdicts: {'ok': 1}.
+x2b_05	batch-2-094	6	5	2	Open forum notes on IRC future; rows stand; 2 discussion rows added. Verdicts: {'ok': 5}.
+x2b_05	batch-2-095	8	19	6	Draft IRC campaigns report; errors: country Pakistan (120) and Ukraine (124), grade raised on a recommendation (131). Verdicts: {'ok': 15, 'qualification': 1, 'error': 3}.
+x2b_05	batch-2-096	1	1	0	Short email sending the draft institutionalization paper; row stands. Verdicts: {'ok': 1}.
+x2b_05	batch-2-097	6	5	0	Email chain on NORC program review; errors: counterpart GEC instead of NORC (135), grade A_funded unsupported (137). Verdicts: {'error': 2, 'ok': 3}.
+x2b_05	batch-2-098	18	4	1	Kenya ad pilot debrief slides; T3 missing on lessons row; 1 row added (comment replies). Verdicts: {'ok': 3, 'qualification': 1}.
+x2b_05	batch-2-099	3	7	1	LPA budget reply email with table of six IRC asks; rows stand; cybersecurity ask added. Verdicts: {'ok': 7}.
+x2b_13	publication-002	33	86	8	IR Council briefer, A/AID info memo, annotated agenda, Mission risk spotlight; 6 errors (2 grades, 2 countries, 2 tests), 1 qualification
+x2b_13	publication-031	8	11	0	OTI/DRG email chain after platform-accountability webinar; all rows stand; nothing missed
+x2b_17	publication-054	85	3	2	SEGA Democratic Openings country list (DevTech for USAID/DDI); all 85 pages read, page 2 blank; Annex D listed in contents is absent from the text (ends p85 with Mauritius); row 003 grade should be C_proposed

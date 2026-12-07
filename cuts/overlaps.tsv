@@ -1,0 +1,22 @@
+line	test_a	test_b	activities
+activities with at least one test			610
+activities that meet exactly 1 test			475
+activities that meet exactly 2 tests			122
+activities that meet exactly 3 tests			12
+activities that meet exactly 4 tests			1
+activities that meet two or more tests			135
+activities that meet both	Asking platforms to remove, restrict or flag content	Monitoring what people, pages and outlets say	22
+activities that meet both	Asking platforms to remove, restrict or flag content	Paid or unattributed messaging to shift what audiences believe	2
+activities that meet both	Asking platforms to remove, restrict or flag content	Support to political actors abroad	0
+activities that meet both	Asking platforms to remove, restrict or flag content	Promoting USAID's own image	0
+activities that meet both	Asking platforms to remove, restrict or flag content	Reaching or concerning audiences in the United States	0
+activities that meet both	Monitoring what people, pages and outlets say	Paid or unattributed messaging to shift what audiences believe	29
+activities that meet both	Monitoring what people, pages and outlets say	Support to political actors abroad	4
+activities that meet both	Monitoring what people, pages and outlets say	Promoting USAID's own image	10
+activities that meet both	Monitoring what people, pages and outlets say	Reaching or concerning audiences in the United States	4
+activities that meet both	Paid or unattributed messaging to shift what audiences believe	Support to political actors abroad	11
+activities that meet both	Paid or unattributed messaging to shift what audiences believe	Promoting USAID's own image	74
+activities that meet both	Paid or unattributed messaging to shift what audiences believe	Reaching or concerning audiences in the United States	2
+activities that meet both	Support to political actors abroad	Promoting USAID's own image	2
+activities that meet both	Support to political actors abroad	Reaching or concerning audiences in the United States	1
+activities that meet both	Promoting USAID's own image	Reaching or concerning audiences in the United States	3

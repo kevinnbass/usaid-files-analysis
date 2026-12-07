@@ -1,0 +1,47 @@
+uid	disposition	why	by
+r1_01-001	accepted	adds_test_to x1_01-035; shown by both: T5	both auditors (waves r1a, r2)
+r1_01-003	accepted	adds_test_to x1_01-072; shown by both: T5	both auditors (waves r1a, r2)
+r1_01-006	accepted	adds_test_to x2_01-a013; shown by both: T5	both auditors (waves r1a, r2)
+r1_01-008	accepted	adds_test_to x1_01-124; shown by both: T5	both auditors (waves r1a, r2)
+r1_02-007	accepted	new; shown by both: T3 T5	both auditors (waves r1a, r2)
+r1_02-008	accepted	new; shown by both: T3 T5	both auditors (waves r1a, r2)
+r1_02-009	accepted	both auditors found T5 shown plainly by the row own words (preserving and strengthening USAID reputation); they differed only on which recorded priority it leads into	supervisor, on the page, where the two auditors disagreed
+r1_03-011	accepted	new; shown by both: T5	both auditors (waves r1a, r2)
+r1_04-003	accepted	adds_test_to x1_04-014; shown by both: T2	both auditors (waves r1a, r2)
+r1_05-003	accepted	adds_test_to x1_05-141; shown by both: T3 T5	both auditors (waves r1a, r2)
+r1_05-006	repeat	repeat of x1_05-102 | repeat of x1_05-102	both auditors (waves r1a, r2)
+r1_05-010	accepted	both auditors found T2 shown, strained; the passage is a question with ideas shared by Missions, so the grade is discussed, as one auditor found	supervisor, on the page, where the two auditors disagreed
+r1_06-003	repeat	repeat of x1_06-071 | repeat of x1_06-071	both auditors (waves r1a, r2)
+r1_06-004	repeat	repeat of x1_06-072 | repeat of x1_06-072	both auditors (waves r1a, r2)
+r1_07-004	accepted	another passage (p. 18) of the activity x1_07-047 records on p. 15; T2 shown plainly; it adds no test to that activity	supervisor, on the page, where the two auditors disagreed
+r1_07-005	accepted	new; shown by both: T3 T5	both auditors (waves r1a, r2)
+r1_07-008	accepted	adds_test_to x1_07-121; shown by both: T2	both auditors (waves r1a, r2)
+r1_07-012	accepted	new; shown by both: T3 T5	both auditors (waves r1a, r2)
+r1_07-014	repeat	repeat of x1_07-205 | repeat of x1_07-205	both auditors (waves r1a, r2)
+r1_08-003	accepted	adds_test_to x1_08-059; shown by both: T2	both auditors (waves r1a, r2)
+r1_09-003	accepted	both auditors found T3 and T5 shown plainly; the passage continues the sentence of x1_09-065, which lists only T5	supervisor, on the page, where the two auditors disagreed
+r1_09-010	accepted	new; shown by both: T3 T5	both auditors (waves r1a, r2)
+r1_09-011	rejected	r1a: not the work of USAID or a party it funds; r2: not the work of USAID or a party it funds	both auditors (waves r1a, r2)
+r1_11-004	accepted	the summary sentence (p. 3) of the four campaigns x1_11-098 records on p. 6; both auditors found T3 and T5 shown plainly; x1_11-098 lists only T3	supervisor, on the page, where the two auditors disagreed
+r1_14-001	repeat	repeat of x1_14-005 | repeat of x1_14-005	both auditors (waves r1a, r2)
+r1_14-002	repeat	repeat of x1_14-005 | repeat of x1_14-005	both auditors (waves r1a, r2)
+r1_14-003	accepted	adds_test_to x1_14-008; shown by both: T3	both auditors (waves r1a, r2)
+r1_14b-001	accepted	adds_test_to x2_14-a002; shown by both: T2	both auditors (waves r1a, r2)
+r1_16-002	accepted	new; shown by both: T5	both auditors (waves r1a, r2)
+r1_18-001	rejected	one of the two auditors found T4 not shown: the words weigh in the abstract whether resources should go to democratic openings; no assistance is shown	supervisor, on the page, where the two auditors disagreed
+r1_19-002	accepted	adds_test_to x1_19-075; shown by both: T3	both auditors (waves r1a, r2)
+r1_19-003	accepted	adds_test_to x1_19-088; shown by both: T2	both auditors (waves r1a, r2)
+r1_20-002	repeat	repeat of x1_20-158 | repeat of x1_20-158	both auditors (waves r1a, r2)
+r1_21-001	accepted	new; shown by both: T3	both auditors (waves r1a, r2)
+r1_21b-001	rejected	one of the two auditors found T3 not shown: an interviewee example of a campaign that backfired; the page does not say USAID funded or ran it	supervisor, on the page, where the two auditors disagreed
+r1_25-001	accepted	adds_test_to x1_25-008; shown by both: T2	both auditors (waves r1a, r2)
+r1_26-001	accepted	new; shown by both: T2	both auditors (waves r1a, r2)
+r1_26-002	accepted	new; shown by both: T2	both auditors (waves r1a, r2)
+r1_26-003	accepted	new; shown by both: T2	both auditors (waves r1a, r2)
+r1_33-003	accepted	adds_test_to x1_33-029; shown by both: T2	both auditors (waves r1a, r2)
+r1_33-005	accepted	adds_test_to x1_33-060; shown by both: T2	both auditors (waves r1a, r2)
+r1_33-006	repeat	repeat of x1_33-111 | repeat of x1_33-111	both auditors (waves r1a, r2)
+r1_34-001	accepted	adds_test_to x1_34-034; shown by both: T1	both auditors (waves r1a, r2)
+r1_38-001	accepted	adds_test_to x1_38-019; shown by both: T3	both auditors (waves r1a, r2)
+r1_38-002	accepted	adds_test_to x1_38-031; shown by both: T3	both auditors (waves r1a, r2)
+r1_34-001	withdrawn after acceptance	the passage is struck through in the tracked-changes draft and not re-inserted; seen on the page image by the supervisor, 2026-12-07	supervisor

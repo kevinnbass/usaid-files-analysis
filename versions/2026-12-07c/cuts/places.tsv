@@ -1,0 +1,90 @@
+place	kind	activities	T1	T2	T3	T4	T5	T6	strongest_grade_paid_for	strongest_grade_done	strongest_grade_proposed	strongest_grade_discussed
+Ukraine	country	36	5	21	14	5	1	1	23	10	3	0
+Georgia	country	31	3	12	17	1	5	0	25	3	3	0
+Libya	country	22	5	7	10	2	0	0	18	3	1	0
+Kenya	country	20	2	5	16	0	11	0	14	1	5	0
+Moldova	country	19	7	7	3	4	3	0	7	7	5	0
+Serbia	country	19	0	7	10	2	9	0	8	4	7	0
+Nepal	country	18	1	4	7	1	10	0	5	6	7	0
+Kyrgyz Republic	country	15	1	6	10	0	5	0	6	2	7	0
+Belarus	country	14	5	5	4	4	0	0	4	6	4	0
+United States	country	13	0	1	1	1	1	13	0	4	6	3
+Guatemala	country	11	9	0	2	0	2	0	0	5	6	0
+Indonesia	country	10	0	5	6	0	0	0	6	3	1	0
+Honduras	country	9	5	3	2	1	2	0	1	4	4	0
+Russia	country	9	1	3	2	6	0	1	3	2	4	0
+Sudan	country	9	1	4	2	4	1	0	5	4	0	0
+Armenia	country	8	2	2	1	3	1	0	1	1	6	0
+Ethiopia	country	8	1	7	1	0	0	0	4	3	1	0
+Solomon Islands	country	8	0	1	8	0	8	0	4	0	4	0
+Jordan	country	7	0	0	4	2	4	0	2	4	0	1
+Zambia	country	7	2	2	1	2	1	0	2	1	4	0
+India	country	6	0	3	4	0	0	0	1	2	3	0
+Iraq	country	6	0	2	5	0	2	0	5	0	1	0
+Mali	country	6	0	2	3	0	2	0	4	1	0	1
+Peru	country	6	0	3	2	1	1	0	3	0	3	0
+Sri Lanka	country	6	3	4	2	0	0	0	0	3	3	0
+Bangladesh	country	5	2	1	0	2	0	0	2	0	3	0
+Burma (Myanmar)	country	5	2	1	1	0	2	0	1	0	4	0
+Philippines	country	5	0	4	1	1	0	0	5	0	0	0
+Colombia	country	4	0	2	0	1	1	0	0	2	1	1
+El Salvador	country	4	3	0	1	0	0	0	1	3	0	0
+Kosovo	country	4	0	2	2	0	0	0	2	0	2	0
+Slovakia	country	4	3	1	0	0	0	0	0	0	4	0
+Syria	country	4	0	0	3	0	3	0	0	1	3	0
+Tunisia	country	4	1	1	1	1	2	0	1	1	2	0
+Burkina Faso	country	3	1	3	0	0	0	0	2	1	0	0
+Ecuador	country	3	0	2	0	1	0	0	2	0	1	0
+Malawi	country	3	0	0	2	1	2	0	0	0	3	0
+Nicaragua	country	3	2	1	1	0	0	0	0	0	3	0
+Uzbekistan	country	3	0	2	1	0	0	0	1	2	0	0
+Afghanistan	country	2	0	2	1	0	0	0	2	0	0	0
+Dominican Republic	country	2	0	0	0	2	0	0	0	0	2	0
+Egypt	country	2	0	1	1	0	1	0	0	2	0	0
+Kazakhstan	country	2	0	0	2	0	2	0	0	0	2	0
+Lebanon	country	2	0	1	1	0	1	0	1	1	0	0
+Malaysia	country	2	0	0	0	2	0	0	1	0	1	0
+Nigeria	country	2	0	1	1	0	0	0	2	0	0	0
+Papua New Guinea	country	2	0	1	0	0	0	1	0	0	2	0
+South Africa	country	2	0	0	2	0	2	0	0	0	2	0
+West Bank and Gaza	territory	2	0	0	2	0	2	0	0	2	0	0
+Yemen	country	2	0	2	0	0	0	1	1	1	0	0
+Zimbabwe	country	2	0	1	1	0	1	0	0	2	0	0
+Benin	country	1	0	0	1	0	0	0	1	0	0	0
+Bosnia and Herzegovina	country	1	0	0	1	0	1	0	0	0	1	0
+Brazil	country	1	0	0	0	1	0	0	0	0	1	0
+Cambodia	country	1	0	0	0	1	0	0	0	1	0	0
+Central African Republic	country	1	0	1	0	0	0	1	0	1	0	0
+Costa Rica	country	1	0	0	1	0	0	0	0	0	1	0
+Haiti	country	1	1	0	0	0	0	0	0	0	1	0
+Hungary	country	1	0	0	0	1	0	0	0	0	0	1
+Maldives	country	1	0	0	0	1	0	0	0	0	1	0
+Mexico	country	1	1	0	0	0	0	0	0	1	0	0
+Morocco	country	1	0	0	1	0	1	0	0	1	0	0
+Niger	country	1	0	1	0	0	0	0	1	0	0	0
+Paraguay	country	1	0	0	1	0	1	0	0	0	1	0
+Poland	country	1	0	0	1	0	0	0	0	1	0	0
+Tanzania	country	1	0	0	0	1	0	0	0	0	1	0
+Togo	country	1	0	0	1	0	0	0	1	0	0	0
+Venezuela	country	1	0	1	0	0	0	0	0	1	0	0
+Europe and Eurasia	region	5	1	2	2	0	0	0	3	1	1	0
+Central Asia	region	4	0	1	3	0	2	0	0	0	4	0
+Latin America and the Caribbean	region	4	4	0	0	0	0	0	0	0	4	0
+Middle East	region	3	0	1	0	0	2	0	0	2	0	1
+Sahel	region	3	0	2	2	0	0	0	1	0	2	0
+Southeast Asia	region	3	0	2	1	0	0	0	2	0	1	0
+Africa	region	2	0	1	1	0	1	0	0	1	0	1
+West Africa	region	2	0	2	0	0	0	0	0	1	1	0
+Asia	region	1	0	1	0	0	0	0	1	0	0	0
+East Africa	region	1	0	1	1	0	1	0	1	0	0	0
+Middle East and North Africa	region	1	0	0	1	0	1	0	0	0	1	0
+South America	region	1	0	1	0	0	0	0	0	0	0	1
+sub-Saharan Africa	region	1	0	0	1	0	0	0	0	0	1	0
+Global South	group not named by country	1	1	0	0	0	0	0	0	0	1	0
+NATO countries	group not named by country	1	0	1	1	0	1	0	0	0	1	0
+SPCPS/GFA countries and regions	group not named by country	1	0	0	1	0	0	0	0	0	1	0
+close to 50 countries	group not named by country	1	0	1	0	0	0	0	0	1	0	0
+low- and middle-income countries	group not named by country	1	0	0	1	0	0	0	0	0	1	0
+partner countries	group not named by country	1	0	0	1	0	1	0	1	0	0	0
+global	global	22	3	14	5	0	4	1	7	5	10	0
+no place named	none	236	33	90	64	9	66	14	30	68	113	25

@@ -1,0 +1,102 @@
+string_as_recorded	kind	place	note
+Afghanistan	country	Afghanistan	
+Africa	region	Africa	
+Armenia	country	Armenia	
+Asia	region	Asia	
+Bangladesh	country	Bangladesh	
+Belarus	country	Belarus	
+Benin	country	Benin	
+Bosnia and Herzegovina	country	Bosnia and Herzegovina	
+Burkina Faso	country	Burkina Faso	
+Burma	country	Burma (Myanmar)	
+Central African Republic	country	Central African Republic	
+Central Asia	region	Central Asia	
+Colombia	country	Colombia	
+Crimea	part of a country	Ukraine	a part of Ukraine; counted under Ukraine
+Donbas	part of a country	Ukraine	a part of Ukraine; counted under Ukraine
+E&E	region	Europe and Eurasia	USAID abbreviation
+East Africa	region	East Africa	
+Ecuador	country	Ecuador	
+Egypt	country	Egypt	
+El Salvador	country	El Salvador	
+Ethiopia	country	Ethiopia	
+Europe and Eurasia	region	Europe and Eurasia	
+Europe/Eurasia	region	Europe and Eurasia	
+Georgia	country	Georgia	
+Global South	group not named by country	Global South	
+Guatemala	country	Guatemala	
+Haiti	country	Haiti	
+Honduras	country	Honduras	
+India	country	India	
+Indonesia	country	Indonesia	
+Iraq	country	Iraq	
+Jordan	country	Jordan	
+Kazakhstan	country	Kazakhstan	
+Kenya	country	Kenya	
+Kosovo	country	Kosovo	
+Kyrgyz Republic	country	Kyrgyz Republic	
+Kyrgyzstan	country	Kyrgyz Republic	another spelling
+LAC	region	Latin America and the Caribbean	USAID abbreviation
+LAC region	region	Latin America and the Caribbean	USAID abbreviation
+Lebanon	country	Lebanon	
+Libya	country	Libya	
+Malawi	country	Malawi	
+Mali	country	Mali	
+Middle East	region	Middle East	
+Moldova	country	Moldova	
+Morocco	country	Morocco	
+Myanmar	country	Burma (Myanmar)	another name
+NATO countries	group not named by country	NATO countries	
+NGCAs	part of a country	Ukraine	non-government-controlled areas of Ukraine, as the document uses the term; counted under Ukraine
+Nepal	country	Nepal	
+Nicaragua	country	Nicaragua	
+Niger	country	Niger	
+Nigeria	country	Nigeria	
+Papua New Guinea	country	Papua New Guinea	
+Paraguay	country	Paraguay	
+Peru	country	Peru	
+Philippines	country	Philippines	
+Russia	country	Russia	
+SEA	region	Southeast Asia	abbreviation; confirmed: the document (publication-122) writes both SEA and Southeast Asia for the same project
+SPCPS/GFA countries and regions	group not named by country	SPCPS/GFA countries and regions	as printed
+Sahel	region	Sahel	
+Serbia	country	Serbia	
+Slovakia	country	Slovakia	
+Solomon Islands	country	Solomon Islands	
+South Africa	country	South Africa	
+South America	region	South America	
+Southeast Asia	region	Southeast Asia	
+Sri Lanka	country	Sri Lanka	
+Sudan	country	Sudan	
+Syria	country	Syria	
+Togo	country	Togo	
+Tunisia	country	Tunisia	
+Ukraine	country	Ukraine	
+United States	country	United States	
+Uzbekistan	country	Uzbekistan	
+Venezuela	country	Venezuela	
+West Africa	region	West Africa	
+West Bank & Gaza	territory	West Bank and Gaza	listed with the countries, marked as a territory
+West Bank and Gaza	territory	West Bank and Gaza	listed with the countries, marked as a territory
+Yemen	country	Yemen	
+Zambia	country	Zambia	
+Zimbabwe	country	Zimbabwe	
+close to 50 countries	group not named by country	close to 50 countries	as printed
+global	global	global	
+low-and-middle-income countries (LMICs)	group not named by country	low- and middle-income countries	as printed
+partner countries	group not named by country	partner countries	as printed
+sub-Saharan Africa	region	sub-Saharan Africa	
+the Philippines	country	Philippines	another spelling
+Brazil	country	Brazil	a country by its ordinary name (added for version 2026-12-07b)
+Cambodia	country	Cambodia	a country by its ordinary name (added for version 2026-12-07b)
+Costa Rica	country	Costa Rica	a country by its ordinary name (added for version 2026-12-07b)
+Dominican Republic	country	Dominican Republic	a country by its ordinary name (added for version 2026-12-07b)
+Hungary	country	Hungary	a country by its ordinary name (added for version 2026-12-07b)
+Malaysia	country	Malaysia	a country by its ordinary name (added for version 2026-12-07b)
+Maldives	country	Maldives	a country by its ordinary name (added for version 2026-12-07b)
+Mexico	country	Mexico	a country by its ordinary name (added for version 2026-12-07b)
+Poland	country	Poland	a country by its ordinary name (added for version 2026-12-07b)
+Tanzania	country	Tanzania	a country by its ordinary name (added for version 2026-12-07b)
+Kenya/East Africa	country	Kenya	recorded with a slash on one row of c1_01-a027; counted under Kenya, the country named; East Africa is not counted from the slash
+MENA	region	Middle East and North Africa	USAID abbreviation; kept apart from the line `Middle East`
+E&E (UMB, Caucasus, Western Balkans, CEE)	region	Europe and Eurasia	USAID abbreviation, with the sub-regions as recorded

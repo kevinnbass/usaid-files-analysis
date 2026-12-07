@@ -1,0 +1,130 @@
+id_1	id_2	lane	said	why
+c1_02-a009	c1_02-a012	c3_01	u-0032 / c1_02-a012	Item names PitchUA, which this activity holds as OTI's open call; placed with TCA (c1_02-a009) because it sits in TCA's p.32 list. Either could hold it.
+c3_01-a024	c3_01-a001	c3_01	u-0034 / g01	Both are YouTube problems of USAID partners raised in the same May 2022 questions to Google, but from different partners about different problems.
+c3_01-a001	c1_06-a011	c3_01	g01 / c1_06-a011	Same follow-up questions to Google; the point-of-contact request includes addressing partners' concerns, possibly covering this complaint, but the words do not tie them.
+c3_01-a024	c1_06-a011	c3_01	u-0034 / c1_06-a011	Same follow-up questions to Google; partner video problem may belong to the point-of-contact request on partners' concerns, not shown.
+c3_01-a023	c1_02-a019	c3_01	u-0033 / c1_02-a019	Same talking points page to Google about the same trusted local partners in Ukraine and region; boost request and escalation request may be one ask.
+c3_01-a014	c1_03-a063	c3_01	u-0019 / c1_03-a063	Same memo page on Ethiopia; the general statement of support to reporting entities may include OTI's biweekly monitoring reports, but names no partner.
+c3_01-a008	c1_03-a104	c3_01	u-0012 / c1_03-a104	Both are recommendations of the same ATARI Peru report (media support vs research in the south); kept apart as different recommendations.
+c3_01-a016	c3_01-a027	c3_01	u-0022 / u-0038	Same page 119 of the Democratic Openings report, both on allocating USAID resources; different recommendations, kept apart.
+c3_01-a026	c1_03-a030	c3_01	u-0036 / c1_03-a030	Unnamed USAID Indonesia program with memes and videos for disinformation audiences resembles Advancing Media Literacy campaigns, but the item names no program.
+c3_01-a017	c1_02-a016	c3_01	u-0023 / c1_02-a016	Same memo page 19 on monitoring disinformation in Ukraine; general monitoring statement vs proposal to scale OTI tools.
+c3_01-a012	c1_03-a085	c3_01	u-0016 / c1_03-a085	Same SEGA Democratic Openings report; the five-country recommendation vs its Armenia-specific recommendation (Armenia is one of the five): whole vs part.
+c3_01-a002	c1_06-a005	c3_01	g02 / c1_06-a005	Both SEC and ITR information-threat monitoring pilots in the same action plan; framework deployment vs third-party monitoring service, kept apart.
+c3_02-a001	c1_05-a072	c3_02	g01 / c1_05-a072	Both are strategic-communications recommendations of the same NORC review (final p. 60 vs draft p. 45), but the item is the long-term-investment recommendation and the activity is the expand-GIIP-type-programs one; the words do not show one recommendation.
+c3_02-a002	c1_06-a029	c3_02	g02 / c1_06-a029	Same briefer page (batch-2-066 p. 19) on how USAID measures online content; the item is direct observation of partner content, the activity monitoring of comment threads; listed as separate methods.
+c3_02-a003	c1_06-a015	c3_02	g03 / c1_06-a015	Draft definition sits in the briefer for the March 2022 Deputies Committee meeting; the words do not say it was tabled at that meeting.
+c3_02-a004	c1_05-a066	c3_02	g05 / c1_05-a066	Both on health activities using communications; the item is COVID-19 work with community figures, the activity a general statement on public health teams.
+c3_02-a005	c1_06-a003	c3_02	g06 / c1_06-a003	Both concern media monitoring capability for Missions in the same memo; the scraping-tool search by LPA and SEC is not named as the IRC OSINT pilot.
+c3_02-a008	c3_02-a013	c3_02	g09 / g14	Both are AtmaGo (Atma Connect, Indonesia, same page); the COVID-19 site is one part of AtmaGo, but its words give it its own aim and period.
+c3_02-a008	c1_03-a034	c3_02	g09 / c1_03-a034	The reader places AtmaGo under MADANI, but the quote names only AtmaGo; the activity is MADANI help to CSOs to create narratives.
+c3_02-a013	c1_03-a034	c3_02	g14 / c1_03-a034	The reader places Atma Connect under MADANI with FHI360, but the quote names only AtmaGo; may be a part of the MADANI activity.
+c3_02-a011	c1_03-a030	c3_02	g12 / c1_03-a030	Indonesia, targeting audiences consuming socially harmful disinformation with media-literacy content resembles the Advancing Media Literacy Redirect method, but no program is named.
+c3_02-a012	c1_05-a045	c3_02	g13 / c1_05-a045	The item's second quote is the activity's quote (content monitoring empowers alternative narratives), but the item's statement is about data and monitoring and audience research for media literacy.
+c3_02-a015	c1_06-a019	c3_02	g17 / c1_06-a019	Both are licensed social media tools listed on the same briefer page for monitoring public-facing messaging; different tool and unit.
+c3_02-a016	c1_01-a002	c3_02	g18 / c1_01-a002	GIIP's COVID-19 vaccine misinformation work is part of the GIIP program; the catalogue keeps GIIP campaigns apart from the program, and this one is not named.
+c3_03-a002	c1_03-a028	c3_03	g02 / c1_03-a028	Same Moldova, Meta and vetted organizations; the activity asks about vetted organizations now in Meta's trusted partner program, the group about a trusted list passed to Meta. The words do not show the list and the program entry are one undertaking.
+c3_03-a002	c1_03-a029	c3_03	g02 / c1_03-a029	Proposal on country criteria for Meta's trusted partner program names Moldova; may be the same trusted-partner effort, not shown.
+c3_03-a002	c3_03-a013	c3_03	g02 / u-0094	Connecting partners to social media company contacts in Moldova may be the trusted list to Meta; the item names no list and no Meta.
+c3_03-a013	c1_03-a028	c3_03	u-0094 / c1_03-a028	Moldova partners connected to a social media company vs vetted Moldovan organizations in Meta's trusted partner program; no shared name.
+c3_03-a003	c1_02-a043	c3_03	g03 / c1_02-a043	Continued work with Propulsion is presented as following the Connected campaign's success; could be read as its later stage, but the rows present it as further work after the campaign.
+c3_03-a012	c1_03-a027	c3_03	u-0091 / c1_03-a027	Same concept note and countries; USAID's platform relationships are the premise of GDI's proposed platform actions on MMR data, but the item is a statement about USAID's relationships, not the defund/downrank/deplatform proposal.
+c1_01-a028	c1_01-a032	c3_03	u-0110 / c1_01-a032	The $50,000 found for the Kenya pilot may be the $50,000 'provided by Washington' that USAID/KEA used for public opinion research and message testing; placed in the pilot because the item names the food security pilot.
+c3_03-a014	c1_01-a031	c3_03	u-0095 / c1_01-a031	'More audience research is needed' may be the Kenya debrief recommendation 'Increase research to understand what does and does not change opinions'; different document and wording.
+c3_03-a001	c1_01-a042	c3_03	g01 / c1_01-a042	Agency-wide recommendation to invest in sentiment and perception tools vs USAID/Kenya's plan to invest in sentiment tracking tools; different scope.
+c3_03-a009	c1_05-a007	c3_03	u-0082 / c1_05-a007	Same briefer page: three in-person training events for the workforce vs training of over 75% of the DOC network on campaigns; may overlap, not shown.
+c3_03-a010	c1_06-a008	c3_03	u-0086 / c1_06-a008	Indonesia's monitoring of threats against The Asia Foundation is an instance of Missions monitoring attacks on partners; general vs specific.
+c3_03-a011	c1_05-a019	c3_03	u-0087 / c1_05-a019	Same debrief page of recommendations for future campaigns (1-3% budgets, regional hub experts); catalogue keeps each recommendation apart.
+c3_03-a018	c1_02-a045	c3_03	u-0102 / c1_02-a045	Concept note naming Serbia as pilot candidate vs IRC Communications Working Group recommending Serbia pilot; possibly one selection process, catalogue keeps concept-note candidacies apart (c1_02-a055).
+c3_03-a018	c1_03-a012	c3_03	u-0102 / c1_03-a012	The concept note's three-pilot-country proposal lists Serbia among 17; the item is the Serbia entry of that note.
+c3_03-a007	c1_06-a046	c3_03	u-0079 / c1_06-a046	Same document page (publication-123 p.10) on getting content removed; the president's office case may be one of the removal cases in the activity's excerpt.
+c3_03-a022	c1_06-a032	c3_03	u-0113 / c1_06-a032	Both are DRI questions in the MDM readout on monitoring/tracking for missions; framework vs desk/tracker service.
+c3_03-a015	c1_01-a040	c3_03	u-0096 / c1_01-a040	Engagement during Gen Z protests vs Youth Day campaign run after the Gen Z protests; different efforts in the rows' words.
+c3_04-a001	c1_04-a006	c3_04	u-0118 / c1_04-a006	Both are USAID/Nicaragua asks to Meta about protecting partners (account takedown attacks, impersonation; troll networks, doxing), but in different documents with different asks; no shared name or request.
+c3_04-a002	c1_03-a106	c3_04	g03 / c1_03-a106	Same E&E Slovakia list of asks to Meta (USAID Meta engagement p.3), but the catalogue keeps each ask apart; demonetization and recommendation systems is a different bullet from points of contact and media council cooperation.
+c3_04-a004	c1_03-a107	c3_04	g05 / c1_03-a107	Same Slovakia passage names Demagog; the catalogue row is the LLaMA workshop ask, the item is a separate ask to get Demagog into Meta's fact-checking program.
+c3_04-a006	c1_01-a060	c3_04	g08 / c1_01-a060	Same El Kul platform and page; the item is the platform itself, the activity is the request to Meta to unblock its boosting: a program versus one request about it.
+c3_04-a007	c1_04-a003	c3_04	g09 / c1_04-a003	The EPP questions sit under 'Support to Missions and Partners Category' of the planned Meta meeting, but the catalogue keeps each unit's asks apart from the meeting.
+c3_04-a008	c1_06-a049	c3_04	g10 / c1_06-a049	Same staff meeting notes on informing platforms (p.13 and p.14); one is the practice of informing platforms, the other a discussion of framing referrals; not shown to be one undertaking.
+c3_04-a010	c1_03-a078	c3_04	g12 / c1_03-a078	Fundamedios in Ecuador in both, around elections, but the item names the Ecuador Chequea platform and an OTI campaign of August 2023, the activity Ecuador Verifica; the words do not show they are one effort.
+c3_04-a011	c1_04-a006	c3_04	g13 / c1_04-a006	Same Nicaragua (LAC-CAM) section of the Meta engagement document (p.9-10), but trainings for exiled partners is a different ask from troll-network coordination.
+c3_04-a014	c3_04-a001	c3_04	g16 / g01	Same email (FYSA FOLLOW UP META FB Points of Contact and Trainings), but one is the LAC bureau offering to coordinate trainings, the other Nicaragua asking about the Trusted Partners Program.
+c3_05-a005	c3_05-a016	c3_05	g05 / g18	Both concern Burma and Bangladesh with tech companies; the roundtable with Meta may be part of the framework pilot, but neither row says so.
+c1_01-a044	c1_01-a047	c3_05	u-0150 / c1_01-a047	Same document and page as the LELSA Facebook page row; the item's words describe LELSA as a whole (a044), not the page.
+c3_05-a008	c1_03-a044	c3_05	g09 / c1_03-a044	Same Rabochy Ruh YouTube presence; the request to YouTube on the Ads account follows earlier advisory support but is a different act.
+c3_05-a012	c1_03-a043	c3_05	g14 / c1_03-a043	Same group ePramova; the request to Facebook on its page is distinct from OTI staff working with the group.
+c3_05-a009	c1_03-a047	c3_05	g10 / c1_03-a047	Same list of asks for Meta (publication-093) on migrant smuggling and caravans; different asks, list not shown to be one request.
+c3_05-a009	c3_05-a014	c3_05	g10 / g16	Both USAID/Guatemala raising migrant movements and Facebook with Meta/Facebook; different dates and different requests.
+c3_05-a015	c1_03-a046	c3_05	g17 / c1_03-a046	Both USAID Guatemala engagement with Meta on information manipulation in 2024; the briefer's areas may include this ask, words do not show it.
+c3_05-a013	c1_03-a042	c3_05	g15 / c1_03-a042	Same briefer page on coordinated inauthentic behavior in Belarus; funding research and asking platforms to review reports are separate proposals.
+c3_05-a019	c1_03-a112	c3_05	g21 / c1_03-a112	Both Go My Code in Tunisia, same trip report; ambassador proposal versus a recorded video.
+c3_05-a022	c1_03-a076	c3_05	g24 / c1_03-a076	Proposed added capacity support to the same local organizations in Myanmar and the Philippines; a pledge of new support, not shown to be the existing support.
+c3_05-a004	c3_05-a022	c3_05	g04 / g24	Same document page; both about local civil society watching social media, but situation rooms during elections are a separate proposal.
+c1_03-a008	c1_03-a004	c3_05	u-0147 / c1_03-a004	Kyrgyz messaging element placed with Media-K (a008) by the program review category; the Kyrgyz social media campaigns and PSAs row could be the same program.
+c3_06-a003	c1_03-a057	c3_06	g03 / c1_03-a057	Same doxing post and same email threads; the look into who posted it may be part of the takedown request, but the rows present a different aim (finding the poster), so kept apart.
+c3_06-a004	c3_06-a011	c3_06	u-0177 / u-0186	Both in the same June 2023 E&E readout on support to Russian exiles; one names legal representation, the other is a general statement; general vs specific, kept apart.
+c3_06-a011	c1_03-a079	c3_06	u-0186 / c1_03-a079	Administrator statement on supporting Russian exiles made in the same meeting with Russian democracy advocates; a statement of existing support, not the meeting itself.
+c3_06-a004	c1_03-a079	c3_06	u-0177 / c1_03-a079	E&E statement on legal representation for Russian exiles made in the same meeting; the support program is not the meeting.
+c3_06-a014	c1_03-a080	c3_06	u-0196 / c1_03-a080	Ask to Google rests on the inclusion list E&E recommends; a specific ask to one company at a YouTube CEO meeting vs a general recommendation to tech companies.
+c3_06-a014	c1_03-a081	c3_06	u-0196 / c1_03-a081	Both are Russia-related asks to Google from the Big Tech engagement work; different asks (not downgrading inclusion-list pages vs demoting pro-war content and a Discover exclusion list).
+c3_06-a008	c1_01-a001	c3_06	u-0182 / c1_01-a001	Same deck, same counterpart CENI in Burkina Faso; CrowdTangle capacity may be the same support as tracking accounts spreading manipulated content, but the words do not say so.
+c3_06-a007	c1_03-a021	c3_06	u-0180 / c1_03-a021	Same page of the same briefer for USAID/Moldova; portfolio-wide Kremlin-influence mitigation under CMKI and Clear Choice vs the line on political processes; may be one Mission framework.
+c3_06-a009	c1_03-a016	c3_06	g09 / c1_03-a016	Sahel theory of change may frame the February 2024 Sahel funding for tracking and countering disinformation; no shared name or date.
+c3_06-a002	c1_02-a006	c3_06	u-0174 / c1_02-a006	USAID/Ukraine continued media programming may be the $60 million media-related programs; general statement, no shared figure or name.
+c3_07-a003	c1_03-a091	c3_07	u-0201 / c1_03-a091	Both concern a video about USAID in Colombia; the rows name no date, title or channel that proves it is the same video, and the meeting (a091) and the decision not to run a campaign are different steps.
+c3_07-a003	c1_03-a092	c3_07	u-0201 / c1_03-a092	Possibly the same Colombia video reported by implementing partners; no shared date or description proves it.
+c3_07-a005	c1_01-a002	c3_07	g05 / c1_01-a002	Item is a component (fact-checker support) of the Georgia Information Integrity Program; catalogue keeps GIIP components apart from the program row (cf. c1_01-a017 on the same page).
+c3_07-a007	c1_03-a077	c3_07	g08 / c1_03-a077	The Internews Media and Human Rights in SEA story grants appear in the YouTube concept note; the item is the proposed collaboration as a whole, not that one component.
+c3_07-a008	c1_03-a077	c3_07	g09 / c1_03-a077	Regional SEA disinformation-investigations project may be the Internews Media and Human Rights in SEA activity, but the item names no activity, implementer or story grants.
+c3_07-a008	c3_07-a007	c3_07	g09 / g08	Item names no YouTube link; same region and topic only.
+c3_07-a012	c1_05-a065	c3_07	g14 / c1_05-a065	Same email thread and page (publication-009 p. 9), both general statements that USAID puts out positive messages; not proven to be the same statement or undertaking.
+c3_07-a013	c1_01-a002	c3_07	g15 / c1_01-a002	Georgia program doing counter messaging is probably the Georgia Information Integrity Program, but the item does not name it.
+c3_07-a014	c1_03-a099	c3_07	g16 / c1_03-a099	Recommendations drawn from the D4D/Pikasa analysis; ruling 2 makes recommendations for future work a separate activity.
+c3_07-a010	c1_03-a069	c3_07	g11 / c1_03-a069	Both concern Facebook and COVID communications in India, but different documents, partners (Samhita/REVIVE vs UNICEF) and no shared campaign.
+c3_07-a002	c1_05-a080	c3_07	g02 / c1_05-a080	Same FMI engagement content, both aspirations to invest more in communications; different pages and different aims (sentiment analysis vs strategic communications).
+c3_07-a006	c1_05-a081	c3_07	g07 / c1_05-a081	Office of Security monitoring logged incidents since July 2024; the Uzbekistan report may be one of them, but catalogue keeps per-incident reports separate.
+c3_08-a001	c1_03-a027	c3_08	u-0223 / c1_03-a027	GDI replies it will write a concept note on the countries listed; the GDI concept note (publication-065) covers Moldova, Zambia, Armenia, all in the ten-country list, but no row links the email to that note or its date
+c3_08-a001	c1_03-a026	c3_08	u-0223 / c1_03-a026	Zambia is in the ten-country list and GDI later proposed a Zambia Media Market Review; the rows do not show the request and the review proposal are one undertaking
+c3_08-a001	c1_03-a024	c3_08	u-0223 / c1_03-a024	Moldova is in the ten-country list and GDI later proposed a Moldova Media Market Review; no shared name or date in the rows
+c3_08-a001	c1_03-a025	c3_08	u-0223 / c1_03-a025	Armenia is in the ten-country list and GDI later proposed an Armenia Media Market Review; no shared name or date in the rows
+c3_08-a001	c1_03-a085	c3_08	u-0223 / c1_03-a085	Item speaks of 'promising democratic openings' and ten-country list; a085 comes from the 'WO 2 Democratic Openings FY 23 Country List' but is a SEGA recommendation on Armenia, not the request to GDI
+c3_08-a002	c1_03-a053	c3_08	u-0224 / c1_03-a053	The primer is attached to the same 30 April 2013 email that sends Facebook the list of priority Sri Lanka hate pages; the primer is a partner's research product, the list a takedown request, so kept apart
+c3_08-a003	c1_02-a036	c3_08	u-0226 / c1_02-a036	The item's sentence is quote2 of the a036 row on NDI reporting the tweet to Twitter; the item is a separate suggestion of proactive talking points, not the report to Twitter
+c3_08-a003	c1_02-a037	c3_08	u-0226 / c1_02-a037	Both are responses to the forged NDI/USAID document in Nepal; a037 is the NDI statement on the Embassy website, the item only suggests possible talking points; rows do not show the suggestion became that statement
+c3_08-a003	c1_02-a035	c3_08	u-0226 / c1_02-a035	Same Nepal forged-document incident and same email chain (batch-2-080); a035 is LPA tracking of the incident, the item a suggestion of talking points
+c3_09-a025	c1_05-a009	c3_09	u-0259 / c1_05-a009	Both print a $450k tool or pilot, but u-0259 calls it 'Currently Resourced' with one analyst; the activity is a requested 12-month vendor pilot. Same money is not shown.
+c3_09-a004	c1_05-a009	c3_09	g04 / c1_05-a009	IR Council recommends an open source intelligence and media analytics capability; the $450,000 OSINT vendor pilot may be its funded form, but no row names the pilot or amount.
+c3_09-a003	c1_05-a009	c3_09	g03 / c1_05-a009	LPA and SEC identifying media scraping tools; u-0245 calls the approved OE item an 'analytics scraping mechanism', but the scraping-tools line names no pilot or amount.
+c3_09-a003	c3_09-a004	c3_09	g03 / g04	Both concern monitoring tools in the IRC mission consultation and briefing; different units and wording, no shared name.
+c3_09-a009	c1_05-a009	c3_09	u-0240 / c1_05-a009	Brainstorm idea of OSINT monitoring via a BPA may be the seed of the OSINT vendor pilot; no amount, vendor or pilot named.
+c3_09-a009	c3_09-a022	c3_09	u-0240 / u-0256	Same brainstorm, both on monitoring tools for DOCs (OSINT via BPA; Dataminr or interagency summaries); listed as separate ideas.
+c3_09-a001	c3_09-a005	c3_09	u-0228 / g06	The memo recommends a mission-Washington reporting mechanism for MDM threats; the mdmreporting@usaid.gov address may be its outcome, but no row says so.
+c3_09-a007	c3_09-a028	c3_09	u-0237 / u-0263	Same objectives page, 5.3.2 (warning system) numbered under 5.3 (knowledge management system); different stated aims.
+c1_06-a013	c1_05-a025	c3_09	u-0233 / c1_05-a025	Same draft Facebook partnership language; the catalogue splits it into two activities, and the CrowdTangle access term could sit with either.
+c3_09-a015	c1_06-a010	c3_09	u-0249 / c1_06-a010	Same FAQ guidance (publication-105); retention requests follow the same procedures as removal requests, but the activity is about removal and retention is a different request.
+c3_09-a012	c1_06-a014	c3_09	u-0244 / c1_06-a014	USAID's written response to the IIR IPC; the activity is USAID's general IPC participation since May 2021, a general statement next to a specific instance.
+c3_09-a013	c1_05-a008	c3_09	u-0246 / c1_05-a008	Same IRC Workplan (batch-2-027); 'research and meetings on technologies to track MDM' may include the MIT/LL research item, but it is listed for a different sub-group.
+c3_09-a016	c1_06-a040	c3_09	u-0250 / c1_06-a040	Both DRG plans to invest in media or social media analytics capability; different documents, and no shared figure, vendor or date.
+c3_09-a024	c1_03-a066	c3_09	u-0258 / c1_03-a066	'Our elections mechanism' with NDI, IRI and IFES may be the GEPT mechanism, but the item does not name GEPT.
+c3_09-a029	c3_09-a030	c3_09	u-0265 / u-0266	Same email and quotation; one row is SEC monitoring of FMI, the other the co-chair invitation for the IIR sub-PAC.
+c3_09-a031	c3_09-a033	c3_09	u-0267 / u-0269	Same white paper page: a monitoring capability gap and the review of interagency tools; related but presented as gap and past exploration.
+c3_09-a018	c3_09-a007	c3_09	u-0252 / u-0237	Agency-wide detection standards and mechanisms (OKR talking points) may cover the 5.3.2 warning system objective; not named.
+c3_10-a003	c1_06-a081	c3_10	g03 / c1_06-a081	Same email thread (publication-141) on trusted flagging; c1_06-a081 is Internews general remark that USAID funds staff who flag through trusted programs, g03 is the specific YouTube Trusted Flagger exchange: general statement vs specific instance.
+c3_10-a004	c1_05-a025	c3_10	g05 / c1_05-a025	Both are draft USAID-Facebook partnership proposals; the rows do not show that the draft attached to the May 14, 2021 email (publication-136) is the draft in publication-102.
+c3_10-a004	c1_06-a013	c3_10	g05 / c1_06-a013	As above: publication-102 draft partnership language for Facebook may be the draft attached in publication-136, but no shared title, date or text proves it.
+c3_10-a002	c3_10-a004	c3_10	g02 / g05	Memo recommends partnerships with platforms on content moderation; g05 is a specific USAID-Facebook content policy partnership draft: general recommendation vs specific proposal, no shared date.
+c3_11-a001	c1_01-a029	c3_11	g01 / c1_01-a029	Same guidance page names buying ads; the Kenya summer 2022 Facebook ads may be its example, but a general permission is not the instance.
+c3_11-a001	c1_06-a010	c3_11	g01 / c1_06-a010	Both are provisions of the same Agency IIR guidance (May 2024); the catalogue activity covers only the content-removal provision.
+c3_11-a002	c3_11-a017	c3_11	g02 / g18	Same IR Council slides recommend an OSINT/media analytics capability (p. 28) and procuring social media analytics (p. 21); the words do not say they are one procurement.
+c3_11-a002	c1_06-a022	c3_11	g02 / c1_06-a022	Media analytics capability to monitor MDM, proposed in the 2022 action memo and in later slides; no shared name or period.
+c3_11-a017	c1_06-a006	c3_11	g18 / c1_06-a006	Recommendation to procure social media analytics may be the procurement for which IRC compared MDM monitoring vendors; not stated.
+c3_11-a006	c1_05-a003	c3_11	g06 / c1_05-a003	The goals row quotes the same page that proposes the funding mechanism, but states the working group agenda as a whole.
+c3_11-a006	c1_05-a069	c3_11	g06 / c1_05-a069	Communications working group agenda versus its 2022 assignment to get out front communicating; different documents and dates.
+c3_11-a006	c3_11-a010	c3_11	g06 / g11	Both speak of increasing Mission capacity and filling communications funding gaps at Missions; one is a working group plan, the other an LPA/DRG effort since 2022.
+c3_11-a008	c1_02-a043	c3_11	g09 / c1_02-a043	Reporting template titled Serbia, November 2023, with example paid ads targeting youth; may be the Connected campaign reporting but the row states a requirement for all missions.
+c3_11-a015	c1_05-a003	c3_11	g16 / c1_05-a003	Crisis and strategic communications mechanism managed in LPA (2022) may be the earlier form of the LPA crisis comms funding mechanism; aims differ (messaging specialists vs Mission surge funding).
+c3_11-a022	c1_05-a003	c3_11	g24 / c1_05-a003	LPA remaining priorities include surge support and Mission funding; may refer to the funding mechanism but names no mechanism.
+c3_11-a024	c1_05-a007	c3_11	g26 / c1_05-a007	Same briefer page lists both; three in-person training events for the workforce versus training 75% of DOCs on campaigns are not shown to be one effort.
+c3_11-a019	c1_06-a064	c3_11	g21 / c1_06-a064	Training offer is one follow-up item of the YouTube meeting out-brief; the catalogue keeps the meeting and its other follow-ups apart.
+c3_11-a020	c3_11-a021	c3_11	g22 / g23	Two of three proposals made to Meta in the same January 6, 2022 meeting; catalogue practice keeps separate proposals from one meeting apart.
+c3_11-a014	c1_05-a069	c3_11	g15 / c1_05-a069	The council as a whole versus its communications working group assignment from the same page; part, not the same activity.

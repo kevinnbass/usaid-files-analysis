@@ -1,0 +1,726 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="1008pt" height="716.4pt" viewBox="0 0 1008 716.4" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-07T01:04:44.192327</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.7+dfsg1, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 716.4 
+L 1008 716.4 
+L 1008 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 298.8 570.24 
+L 536.4 570.24 
+L 536.4 174.24 
+L 298.8 174.24 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <path d="M 298.8 570.24 
+L 298.8 174.24 
+" clip-path="url(#p0f0316b7d4)" style="fill: none; stroke: #e7e7e7; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_2"/>
+     <g id="text_1">
+      <text style="font-size: 9px; font-family: 'Inter'; text-anchor: middle; fill: #666666" x="298.8" y="580.7875" transform="rotate(-0 298.8 580.7875)">0</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_3">
+      <path d="M 334.138737 570.24 
+L 334.138737 174.24 
+" clip-path="url(#p0f0316b7d4)" style="fill: none; stroke: #e7e7e7; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_4"/>
+     <g id="text_2">
+      <text style="font-size: 9px; font-family: 'Inter'; text-anchor: middle; fill: #666666" x="334.138737" y="580.7875" transform="rotate(-0 334.138737 580.7875)">20</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_5">
+      <path d="M 369.477475 570.24 
+L 369.477475 174.24 
+" clip-path="url(#p0f0316b7d4)" style="fill: none; stroke: #e7e7e7; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_6"/>
+     <g id="text_3">
+      <text style="font-size: 9px; font-family: 'Inter'; text-anchor: middle; fill: #666666" x="369.477475" y="580.7875" transform="rotate(-0 369.477475 580.7875)">40</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_7">
+      <path d="M 404.816212 570.24 
+L 404.816212 174.24 
+" clip-path="url(#p0f0316b7d4)" style="fill: none; stroke: #e7e7e7; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_8"/>
+     <g id="text_4">
+      <text style="font-size: 9px; font-family: 'Inter'; text-anchor: middle; fill: #666666" x="404.816212" y="580.7875" transform="rotate(-0 404.816212 580.7875)">60</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_9">
+      <path d="M 440.154949 570.24 
+L 440.154949 174.24 
+" clip-path="url(#p0f0316b7d4)" style="fill: none; stroke: #e7e7e7; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_10"/>
+     <g id="text_5">
+      <text style="font-size: 9px; font-family: 'Inter'; text-anchor: middle; fill: #666666" x="440.154949" y="580.7875" transform="rotate(-0 440.154949 580.7875)">80</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_11">
+      <path d="M 475.493686 570.24 
+L 475.493686 174.24 
+" clip-path="url(#p0f0316b7d4)" style="fill: none; stroke: #e7e7e7; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_12"/>
+     <g id="text_6">
+      <text style="font-size: 9px; font-family: 'Inter'; text-anchor: middle; fill: #666666" x="475.493686" y="580.7875" transform="rotate(-0 475.493686 580.7875)">100</text>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_13">
+      <path d="M 510.832424 570.24 
+L 510.832424 174.24 
+" clip-path="url(#p0f0316b7d4)" style="fill: none; stroke: #e7e7e7; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_14"/>
+     <g id="text_7">
+      <text style="font-size: 9px; font-family: 'Inter'; text-anchor: middle; fill: #666666" x="510.832424" y="580.7875" transform="rotate(-0 510.832424 580.7875)">120</text>
+     </g>
+    </g>
+    <g id="text_8">
+     <text style="font-size: 9px; font-family: 'Inter'; text-anchor: middle; fill: #666666" x="417.6" y="595.171563" transform="rotate(-0 417.6 595.171563)">distinct activities</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2"/>
+   <g id="patch_3">
+    <path d="M 298.8 570.24 
+L 536.4 570.24 
+" style="fill: none; stroke: #c2c2c2; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 298.8 195.36 
+L 398.015401 195.36 
+L 398.015401 219.12 
+L 298.8 219.12 
+z
+" clip-path="url(#p0f0316b7d4)" style="fill: #0e3d7e"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 399.515401 195.36 
+L 415.68477 195.36 
+L 415.68477 219.12 
+L 399.515401 219.12 
+z
+" clip-path="url(#p0f0316b7d4)" style="fill: #1b64be"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 417.18477 195.36 
+L 504.031613 195.36 
+L 504.031613 219.12 
+L 417.18477 219.12 
+z
+" clip-path="url(#p0f0316b7d4)" style="fill: #338ced"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 505.531613 195.36 
+L 509.065487 195.36 
+L 509.065487 219.12 
+L 505.531613 219.12 
+z
+" clip-path="url(#p0f0316b7d4)" style="fill: #84b9f3"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 298.8 261.36 
+L 403.316212 261.36 
+L 403.316212 285.12 
+L 298.8 285.12 
+z
+" clip-path="url(#p0f0316b7d4)" style="fill: #0e3d7e"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 404.816212 261.36 
+L 431.587202 261.36 
+L 431.587202 285.12 
+L 404.816212 285.12 
+z
+" clip-path="url(#p0f0316b7d4)" style="fill: #1b64be"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 433.087202 261.36 
+L 488.129181 261.36 
+L 488.129181 285.12 
+L 433.087202 285.12 
+z
+" clip-path="url(#p0f0316b7d4)" style="fill: #338ced"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 489.629181 261.36 
+L 493.163055 261.36 
+L 493.163055 285.12 
+L 489.629181 285.12 
+z
+" clip-path="url(#p0f0316b7d4)" style="fill: #84b9f3"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 298.8 327.36 
+L 330.8718 327.36 
+L 330.8718 351.12 
+L 298.8 351.12 
+z
+" clip-path="url(#p0f0316b7d4)" style="fill: #0e3d7e"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 332.3718 327.36 
+L 364.443601 327.36 
+L 364.443601 351.12 
+L 332.3718 351.12 
+z
+" clip-path="url(#p0f0316b7d4)" style="fill: #1b64be"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 365.943601 327.36 
+L 440.421886 327.36 
+L 440.421886 351.12 
+L 365.943601 351.12 
+z
+" clip-path="url(#p0f0316b7d4)" style="fill: #338ced"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 441.921886 327.36 
+L 448.989633 327.36 
+L 448.989633 351.12 
+L 441.921886 351.12 
+z
+" clip-path="url(#p0f0316b7d4)" style="fill: #84b9f3"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 298.8 393.36 
+L 314.969369 393.36 
+L 314.969369 417.12 
+L 298.8 417.12 
+z
+" clip-path="url(#p0f0316b7d4)" style="fill: #0e3d7e"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 316.469369 393.36 
+L 341.473422 393.36 
+L 341.473422 417.12 
+L 316.469369 417.12 
+z
+" clip-path="url(#p0f0316b7d4)" style="fill: #1b64be"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 342.973422 393.36 
+L 373.278285 393.36 
+L 373.278285 417.12 
+L 342.973422 417.12 
+z
+" clip-path="url(#p0f0316b7d4)" style="fill: #338ced"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 374.778285 393.36 
+L 378.312159 393.36 
+L 378.312159 417.12 
+L 374.778285 417.12 
+z
+" clip-path="url(#p0f0316b7d4)" style="fill: #84b9f3"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 298.8 459.36 
+L 320.270179 459.36 
+L 320.270179 483.12 
+L 298.8 483.12 
+z
+" clip-path="url(#p0f0316b7d4)" style="fill: #0e3d7e"/>
+   </g>
+   <g id="patch_21">
+    <path d="M 321.770179 459.36 
+L 327.337927 459.36 
+L 327.337927 483.12 
+L 321.770179 483.12 
+z
+" clip-path="url(#p0f0316b7d4)" style="fill: #1b64be"/>
+   </g>
+   <g id="patch_22">
+    <path d="M 328.837927 459.36 
+L 334.138737 459.36 
+L 334.138737 483.12 
+L 328.837927 483.12 
+z
+" clip-path="url(#p0f0316b7d4)" style="fill: #338ced"/>
+   </g>
+   <g id="patch_23">
+    <path d="M 298.8 525.36 
+L 300.833874 525.36 
+L 300.833874 549.12 
+L 298.8 549.12 
+z
+" clip-path="url(#p0f0316b7d4)" style="fill: #1b64be"/>
+   </g>
+   <g id="patch_24">
+    <path d="M 302.333874 525.36 
+L 313.202432 525.36 
+L 313.202432 549.12 
+L 302.333874 549.12 
+z
+" clip-path="url(#p0f0316b7d4)" style="fill: #338ced"/>
+   </g>
+   <g id="patch_25">
+    <path d="M 314.702432 525.36 
+L 320.003242 525.36 
+L 320.003242 549.12 
+L 314.702432 549.12 
+z
+" clip-path="url(#p0f0316b7d4)" style="fill: #84b9f3"/>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 600; font-size: 11px; font-family: 'Inter'; text-anchor: start; fill: #191919" x="511.588673" y="210.118906" transform="rotate(-0 511.588673 210.118906)">119</text>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 600; font-size: 11px; font-family: 'Inter'; text-anchor: start; fill: #191919" x="495.686241" y="276.118906" transform="rotate(-0 495.686241 276.118906)">110</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 600; font-size: 11px; font-family: 'Inter'; text-anchor: start; fill: #191919" x="451.512819" y="342.118906" transform="rotate(-0 451.512819 342.118906)">85</text>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 600; font-size: 11px; font-family: 'Inter'; text-anchor: start; fill: #191919" x="380.835345" y="408.118906" transform="rotate(-0 380.835345 408.118906)">45</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 600; font-size: 11px; font-family: 'Inter'; text-anchor: start; fill: #191919" x="336.661923" y="474.118906" transform="rotate(-0 336.661923 474.118906)">20</text>
+   </g>
+   <g id="text_14">
+    <text style="font-weight: 600; font-size: 11px; font-family: 'Inter'; text-anchor: start; fill: #191919" x="322.526428" y="540.118906" transform="rotate(-0 322.526428 540.118906)">12</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_26">
+    <path d="M 916.56 184.292308 
+L 950.432 184.292308 
+L 950.432 194.649231 
+L 916.56 194.649231 
+z
+" clip-path="url(#pa91b310df1)" style="fill: #8a8a8a"/>
+   </g>
+   <g id="patch_27">
+    <path d="M 916.56 214.753846 
+L 946.256 214.753846 
+L 946.256 225.110769 
+L 916.56 225.110769 
+z
+" clip-path="url(#pa91b310df1)" style="fill: #8a8a8a"/>
+   </g>
+   <g id="patch_28">
+    <path d="M 916.56 245.215385 
+L 943.936 245.215385 
+L 943.936 255.572308 
+L 916.56 255.572308 
+z
+" clip-path="url(#pa91b310df1)" style="fill: #8a8a8a"/>
+   </g>
+   <g id="patch_29">
+    <path d="M 916.56 275.676923 
+L 943.472 275.676923 
+L 943.472 286.033846 
+L 916.56 286.033846 
+z
+" clip-path="url(#pa91b310df1)" style="fill: #8a8a8a"/>
+   </g>
+   <g id="patch_30">
+    <path d="M 916.56 306.138462 
+L 943.008 306.138462 
+L 943.008 316.495385 
+L 916.56 316.495385 
+z
+" clip-path="url(#pa91b310df1)" style="fill: #8a8a8a"/>
+   </g>
+   <g id="patch_31">
+    <path d="M 916.56 336.6 
+L 941.152 336.6 
+L 941.152 346.956923 
+L 916.56 346.956923 
+z
+" clip-path="url(#pa91b310df1)" style="fill: #8a8a8a"/>
+   </g>
+   <g id="patch_32">
+    <path d="M 916.56 367.061538 
+L 940.224 367.061538 
+L 940.224 377.418462 
+L 916.56 377.418462 
+z
+" clip-path="url(#pa91b310df1)" style="fill: #8a8a8a"/>
+   </g>
+   <g id="patch_33">
+    <path d="M 916.56 397.523077 
+L 937.904 397.523077 
+L 937.904 407.88 
+L 916.56 407.88 
+z
+" clip-path="url(#pa91b310df1)" style="fill: #8a8a8a"/>
+   </g>
+   <g id="patch_34">
+    <path d="M 916.56 427.984615 
+L 936.976 427.984615 
+L 936.976 438.341538 
+L 916.56 438.341538 
+z
+" clip-path="url(#pa91b310df1)" style="fill: #8a8a8a"/>
+   </g>
+   <g id="patch_35">
+    <path d="M 916.56 458.446154 
+L 936.512 458.446154 
+L 936.512 468.803077 
+L 916.56 468.803077 
+z
+" clip-path="url(#pa91b310df1)" style="fill: #8a8a8a"/>
+   </g>
+   <g id="patch_36">
+    <path d="M 916.56 488.907692 
+L 936.048 488.907692 
+L 936.048 499.264615 
+L 916.56 499.264615 
+z
+" clip-path="url(#pa91b310df1)" style="fill: #8a8a8a"/>
+   </g>
+   <g id="patch_37">
+    <path d="M 916.56 519.369231 
+L 935.584 519.369231 
+L 935.584 529.726154 
+L 916.56 529.726154 
+z
+" clip-path="url(#pa91b310df1)" style="fill: #8a8a8a"/>
+   </g>
+   <g id="patch_38">
+    <path d="M 916.56 549.830769 
+L 934.192 549.830769 
+L 934.192 560.187692 
+L 916.56 560.187692 
+z
+" clip-path="url(#pa91b310df1)" style="fill: #8a8a8a"/>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 8.6px; font-family: 'Inter'; text-anchor: start; fill: #191919" x="951.824" y="191.72155" transform="rotate(-0 951.824 191.72155)">73%</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 8.6px; font-family: 'Inter'; text-anchor: start; fill: #191919" x="947.648" y="222.183089" transform="rotate(-0 947.648 222.183089)">64%</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 8.6px; font-family: 'Inter'; text-anchor: start; fill: #191919" x="945.328" y="252.644627" transform="rotate(-0 945.328 252.644627)">59%</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 8.6px; font-family: 'Inter'; text-anchor: start; fill: #191919" x="944.864" y="283.106166" transform="rotate(-0 944.864 283.106166)">58%</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 8.6px; font-family: 'Inter'; text-anchor: start; fill: #191919" x="944.4" y="313.567704" transform="rotate(-0 944.4 313.567704)">57%</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 8.6px; font-family: 'Inter'; text-anchor: start; fill: #191919" x="942.544" y="344.029243" transform="rotate(-0 942.544 344.029243)">53%</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 8.6px; font-family: 'Inter'; text-anchor: start; fill: #191919" x="941.616" y="374.490781" transform="rotate(-0 941.616 374.490781)">51%</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 8.6px; font-family: 'Inter'; text-anchor: start; fill: #191919" x="939.296" y="404.95232" transform="rotate(-0 939.296 404.95232)">46%</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 8.6px; font-family: 'Inter'; text-anchor: start; fill: #191919" x="938.368" y="435.413858" transform="rotate(-0 938.368 435.413858)">44%</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 8.6px; font-family: 'Inter'; text-anchor: start; fill: #191919" x="937.904" y="465.875397" transform="rotate(-0 937.904 465.875397)">43%</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 8.6px; font-family: 'Inter'; text-anchor: start; fill: #191919" x="937.44" y="496.336935" transform="rotate(-0 937.44 496.336935)">42%</text>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 8.6px; font-family: 'Inter'; text-anchor: start; fill: #191919" x="936.976" y="526.798474" transform="rotate(-0 936.976 526.798474)">41%</text>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 8.6px; font-family: 'Inter'; text-anchor: start; fill: #191919" x="935.584" y="557.260012" transform="rotate(-0 935.584 557.260012)">38%</text>
+   </g>
+  </g>
+  <g id="patch_39">
+   <path d="M 556.56 141.12 
+L 581.04 141.12 
+L 581.04 129.6 
+L 556.56 129.6 
+z
+" style="fill: #0e3d7e"/>
+  </g>
+  <g id="patch_40">
+   <path d="M 602.64 141.12 
+L 627.12 141.12 
+L 627.12 129.6 
+L 602.64 129.6 
+z
+" style="fill: #1b64be"/>
+  </g>
+  <g id="patch_41">
+   <path d="M 648.72 141.12 
+L 673.2 141.12 
+L 673.2 129.6 
+L 648.72 129.6 
+z
+" style="fill: #338ced"/>
+  </g>
+  <g id="patch_42">
+   <path d="M 694.8 141.12 
+L 719.28 141.12 
+L 719.28 129.6 
+L 694.8 129.6 
+z
+" style="fill: #84b9f3"/>
+  </g>
+  <g id="text_28">
+   <text style="font-weight: 600; font-size: 18px; font-family: 'Inter'; text-anchor: start; fill: #191919" x="35.28" y="39.639375" transform="rotate(-0 35.28 39.639375)">The USAID Files document at least 323 activities, most of kinds that polls on foreign aid do not name</text>
+  </g>
+  <g id="text_29">
+   <text style="font-size: 10.5px; font-family: 'Inter'; fill: #666666" transform="translate(35.28 69.918047)">Distinct activities described in the 459 files posted on usaid.gov as the "USAID Files" in late November and early December 2026, by the test each</text>
+   <text style="font-size: 10.5px; font-family: 'Inter'; fill: #666666" transform="translate(35.28 83.780918)">meets. Counted: the 323 activities that two independent final readers both judged a plain fit to a test; one that meets two is counted under both. Shade</text>
+   <text style="font-size: 10.5px; font-family: 'Inter'; fill: #666666" transform="translate(35.28 97.643789)">shows how firmly the documents show the activity.</text>
+  </g>
+  <g id="text_30">
+   <text style="font-weight: 500; font-size: 11px; font-family: 'Inter'; fill: #191919" transform="translate(35.28 192.488906)">Paid or unattributed messaging to shift what</text>
+   <text style="font-weight: 500; font-size: 11px; font-family: 'Inter'; fill: #191919" transform="translate(35.28 205.26575)">audiences believe</text>
+  </g>
+  <g id="text_31">
+   <text style="font-size: 8.4px; font-family: 'Inter'; fill: #666666" transform="translate(35.28 218.444437)">e.g. a Facebook ad-buy pilot in Kenya, fall 2022 to early 2023,</text>
+   <text style="font-size: 8.4px; font-family: 'Inter'; fill: #666666" transform="translate(35.28 228.574969)">"to raise awareness of the Agency’s food-security efforts"</text>
+  </g>
+  <g id="text_32">
+   <text style="font-weight: 500; font-size: 11px; font-family: 'Inter'; text-anchor: start; fill: #191919" x="35.28" y="264.780625" transform="rotate(-0 35.28 264.780625)">Monitoring what people, pages and outlets say</text>
+  </g>
+  <g id="text_33">
+   <text style="font-size: 8.4px; font-family: 'Inter'; fill: #666666" transform="translate(35.28 278.246812)">e.g. a system that "scrapes approximately 8500 images per</text>
+   <text style="font-size: 8.4px; font-family: 'Inter'; fill: #666666" transform="translate(35.28 288.377344)">day from Indonesian social media"</text>
+  </g>
+  <g id="text_34">
+   <text style="font-weight: 500; font-size: 11px; font-family: 'Inter'; text-anchor: start; fill: #191919" x="35.28" y="330.330625" transform="rotate(-0 35.28 330.330625)">Promoting USAID's own image</text>
+  </g>
+  <g id="text_35">
+   <text style="font-size: 8.4px; font-family: 'Inter'; fill: #666666" transform="translate(35.28 344.491125)">e.g. a $299,000 investment from USAID’s front office in</text>
+   <text style="font-size: 8.4px; font-family: 'Inter'; fill: #666666" transform="translate(35.28 354.509044)">campaigns in Kenya, Serbia, Nepal and the Solomon Islands</text>
+  </g>
+  <g id="text_36">
+   <text style="font-weight: 500; font-size: 11px; font-family: 'Inter'; fill: #191919" transform="translate(35.28 390.605906)">Asking platforms to remove, restrict or flag</text>
+   <text style="font-weight: 500; font-size: 11px; font-family: 'Inter'; fill: #191919" transform="translate(35.28 403.38275)">content</text>
+  </g>
+  <g id="text_37">
+   <text style="font-size: 8.4px; font-family: 'Inter'; fill: #666666" transform="translate(35.28 416.474813)">e.g. in Georgia, Facebook credited a "USAID-supported"</text>
+   <text style="font-size: 8.4px; font-family: 'Inter'; fill: #666666" transform="translate(35.28 426.605344)">fair-elections group "for its removal of more than 500 pages"</text>
+  </g>
+  <g id="text_38">
+   <text style="font-weight: 500; font-size: 11px; font-family: 'Inter'; text-anchor: start; fill: #191919" x="35.28" y="462.447625" transform="rotate(-0 35.28 462.447625)">Support to political actors abroad</text>
+  </g>
+  <g id="text_39">
+   <text style="font-size: 8.4px; font-family: 'Inter'; fill: #666666" transform="translate(35.28 476.608125)">e.g. a $5 million program "to support the Belarusian</text>
+   <text style="font-size: 8.4px; font-family: 'Inter'; fill: #666666" transform="translate(35.28 486.364987)">pro-democracy movement"</text>
+  </g>
+  <g id="text_40">
+   <text style="font-weight: 500; font-size: 11px; font-family: 'Inter'; fill: #191919" transform="translate(35.28 517.557625)">Reaching or concerning audiences in the</text>
+   <text style="font-weight: 500; font-size: 11px; font-family: 'Inter'; fill: #191919" transform="translate(35.28 530.334469)">United States</text>
+  </g>
+  <g id="text_41">
+   <text style="font-size: 8.4px; font-family: 'Inter'; fill: #666666" transform="translate(35.28 543.479813)">e.g. UkraineNow, a campaign USAID "was asked to support",</text>
+   <text style="font-size: 8.4px; font-family: 'Inter'; fill: #666666" transform="translate(35.28 553.497731)">which "reached over 2,500,000 people in the U.S. and across</text>
+   <text style="font-size: 8.4px; font-family: 'Inter'; fill: #666666" transform="translate(35.28 563.529825)">five European countries"</text>
+  </g>
+  <g id="text_42">
+   <text style="font-weight: 500; font-size: 8.6px; font-family: 'Inter'; text-anchor: middle; fill: #191919" x="568.8" y="156.330781" transform="rotate(-0 568.8 156.330781)">Paid for</text>
+  </g>
+  <g id="text_43">
+   <text style="font-weight: 500; font-size: 8.6px; font-family: 'Inter'; text-anchor: middle; fill: #191919" x="614.88" y="156.330781" transform="rotate(-0 614.88 156.330781)">Done</text>
+  </g>
+  <g id="text_44">
+   <text style="font-weight: 500; font-size: 8.6px; font-family: 'Inter'; text-anchor: middle; fill: #191919" x="660.96" y="156.330781" transform="rotate(-0 660.96 156.330781)">Proposed</text>
+  </g>
+  <g id="text_45">
+   <text style="font-weight: 500; font-size: 8.6px; font-family: 'Inter'; text-anchor: middle; fill: #191919" x="707.04" y="156.330781" transform="rotate(-0 707.04 156.330781)">Discussed</text>
+  </g>
+  <g id="text_46">
+   <text style="font-size: 9px; font-family: 'Inter'; text-anchor: start; fill: #666666" x="548.64" y="119.131875" transform="rotate(-0 548.64 119.131875)">How firmly the documents show it</text>
+  </g>
+  <g id="text_47">
+   <text style="font-size: 10.5px; font-family: 'Inter'; text-anchor: middle; fill: #191919" x="568.8" y="209.988047" transform="rotate(-0 568.8 209.988047)">57</text>
+  </g>
+  <g id="text_48">
+   <text style="font-size: 10.5px; font-family: 'Inter'; text-anchor: middle; fill: #191919" x="614.88" y="209.988047" transform="rotate(-0 614.88 209.988047)">10</text>
+  </g>
+  <g id="text_49">
+   <text style="font-size: 10.5px; font-family: 'Inter'; text-anchor: middle; fill: #191919" x="660.96" y="209.988047" transform="rotate(-0 660.96 209.988047)">50</text>
+  </g>
+  <g id="text_50">
+   <text style="font-size: 10.5px; font-family: 'Inter'; text-anchor: middle; fill: #191919" x="707.04" y="209.988047" transform="rotate(-0 707.04 209.988047)">2</text>
+  </g>
+  <g id="text_51">
+   <text style="font-size: 10.5px; font-family: 'Inter'; text-anchor: middle; fill: #191919" x="568.8" y="275.988047" transform="rotate(-0 568.8 275.988047)">60</text>
+  </g>
+  <g id="text_52">
+   <text style="font-size: 10.5px; font-family: 'Inter'; text-anchor: middle; fill: #191919" x="614.88" y="275.988047" transform="rotate(-0 614.88 275.988047)">16</text>
+  </g>
+  <g id="text_53">
+   <text style="font-size: 10.5px; font-family: 'Inter'; text-anchor: middle; fill: #191919" x="660.96" y="275.988047" transform="rotate(-0 660.96 275.988047)">32</text>
+  </g>
+  <g id="text_54">
+   <text style="font-size: 10.5px; font-family: 'Inter'; text-anchor: middle; fill: #191919" x="707.04" y="275.988047" transform="rotate(-0 707.04 275.988047)">2</text>
+  </g>
+  <g id="text_55">
+   <text style="font-size: 10.5px; font-family: 'Inter'; text-anchor: middle; fill: #191919" x="568.8" y="341.988047" transform="rotate(-0 568.8 341.988047)">19</text>
+  </g>
+  <g id="text_56">
+   <text style="font-size: 10.5px; font-family: 'Inter'; text-anchor: middle; fill: #191919" x="614.88" y="341.988047" transform="rotate(-0 614.88 341.988047)">19</text>
+  </g>
+  <g id="text_57">
+   <text style="font-size: 10.5px; font-family: 'Inter'; text-anchor: middle; fill: #191919" x="660.96" y="341.988047" transform="rotate(-0 660.96 341.988047)">43</text>
+  </g>
+  <g id="text_58">
+   <text style="font-size: 10.5px; font-family: 'Inter'; text-anchor: middle; fill: #191919" x="707.04" y="341.988047" transform="rotate(-0 707.04 341.988047)">4</text>
+  </g>
+  <g id="text_59">
+   <text style="font-size: 10.5px; font-family: 'Inter'; text-anchor: middle; fill: #191919" x="568.8" y="407.988047" transform="rotate(-0 568.8 407.988047)">10</text>
+  </g>
+  <g id="text_60">
+   <text style="font-size: 10.5px; font-family: 'Inter'; text-anchor: middle; fill: #191919" x="614.88" y="407.988047" transform="rotate(-0 614.88 407.988047)">15</text>
+  </g>
+  <g id="text_61">
+   <text style="font-size: 10.5px; font-family: 'Inter'; text-anchor: middle; fill: #191919" x="660.96" y="407.988047" transform="rotate(-0 660.96 407.988047)">18</text>
+  </g>
+  <g id="text_62">
+   <text style="font-size: 10.5px; font-family: 'Inter'; text-anchor: middle; fill: #191919" x="707.04" y="407.988047" transform="rotate(-0 707.04 407.988047)">2</text>
+  </g>
+  <g id="text_63">
+   <text style="font-size: 10.5px; font-family: 'Inter'; text-anchor: middle; fill: #191919" x="568.8" y="473.988047" transform="rotate(-0 568.8 473.988047)">13</text>
+  </g>
+  <g id="text_64">
+   <text style="font-size: 10.5px; font-family: 'Inter'; text-anchor: middle; fill: #191919" x="614.88" y="473.988047" transform="rotate(-0 614.88 473.988047)">4</text>
+  </g>
+  <g id="text_65">
+   <text style="font-size: 10.5px; font-family: 'Inter'; text-anchor: middle; fill: #191919" x="660.96" y="473.988047" transform="rotate(-0 660.96 473.988047)">3</text>
+  </g>
+  <g id="text_66">
+   <text style="font-size: 10.5px; font-family: 'Inter'; text-anchor: middle; fill: #c2c2c2" x="707.04" y="473.988047" transform="rotate(-0 707.04 473.988047)">0</text>
+  </g>
+  <g id="text_67">
+   <text style="font-size: 10.5px; font-family: 'Inter'; text-anchor: middle; fill: #c2c2c2" x="568.8" y="539.988047" transform="rotate(-0 568.8 539.988047)">0</text>
+  </g>
+  <g id="text_68">
+   <text style="font-size: 10.5px; font-family: 'Inter'; text-anchor: middle; fill: #191919" x="614.88" y="539.988047" transform="rotate(-0 614.88 539.988047)">2</text>
+  </g>
+  <g id="text_69">
+   <text style="font-size: 10.5px; font-family: 'Inter'; text-anchor: middle; fill: #191919" x="660.96" y="539.988047" transform="rotate(-0 660.96 539.988047)">7</text>
+  </g>
+  <g id="text_70">
+   <text style="font-size: 10.5px; font-family: 'Inter'; text-anchor: middle; fill: #191919" x="707.04" y="539.988047" transform="rotate(-0 707.04 539.988047)">3</text>
+  </g>
+  <g id="text_71">
+   <text style="font-size: 7.8px; font-family: 'Inter'; fill: #666666" transform="translate(548.64 594.261844)">Paid for: the document shows USAID funding (an</text>
+   <text style="font-size: 7.8px; font-family: 'Inter'; fill: #666666" transform="translate(548.64 604.375519)">award, an amount, a purchase, a named grantee)</text>
+   <text style="font-size: 7.8px; font-family: 'Inter'; fill: #666666" transform="translate(548.64 614.110406)">or presents the work as USAID's own program.</text>
+   <text style="font-size: 7.8px; font-family: 'Inter'; fill: #666666" transform="translate(548.64 624.111469)">Done: staff shown doing it, or reported as done</text>
+   <text style="font-size: 7.8px; font-family: 'Inter'; fill: #666666" transform="translate(548.64 634.112531)">or under way, no funding shown. Proposed: a</text>
+   <text style="font-size: 7.8px; font-family: 'Inter'; fill: #666666" transform="translate(548.64 644.113594)">plan, draft, recommendation or funding request.</text>
+   <text style="font-size: 7.8px; font-family: 'Inter'; fill: #666666" transform="translate(548.64 653.800706)">Discussed: raised or briefed, no USAID action</text>
+   <text style="font-size: 7.8px; font-family: 'Inter'; fill: #666666" transform="translate(548.64 663.336694)">shown.</text>
+  </g>
+  <g id="text_72">
+   <text style="font-size: 8.8px; font-family: 'Inter'; text-anchor: end; fill: #191919" x="909.36" y="191.879082" transform="rotate(-0 909.36 191.879082)">Disaster response</text>
+  </g>
+  <g id="text_73">
+   <text style="font-size: 8.8px; font-family: 'Inter'; text-anchor: end; fill: #191919" x="909.36" y="222.323433" transform="rotate(-0 909.36 222.323433)">Food security</text>
+  </g>
+  <g id="text_74">
+   <text style="font-size: 8.8px; font-family: 'Inter'; text-anchor: end; fill: #191919" x="909.36" y="252.696971" transform="rotate(-0 909.36 252.696971)">Counter-terrorism</text>
+  </g>
+  <g id="text_75">
+   <text style="font-size: 8.8px; font-family: 'Inter'; text-anchor: end; fill: #191919" x="909.36" y="283.25751" transform="rotate(-0 909.36 283.25751)">Anti-drug-trafficking</text>
+  </g>
+  <g id="text_76">
+   <text style="font-size: 8.8px; font-family: 'Inter'; text-anchor: end; fill: #191919" x="909.36" y="313.753423" transform="rotate(-0 909.36 313.753423)">Poverty relief</text>
+  </g>
+  <g id="text_77">
+   <text style="font-size: 8.8px; font-family: 'Inter'; text-anchor: end; fill: #191919" x="909.36" y="344.081587" transform="rotate(-0 909.36 344.081587)">Health care</text>
+  </g>
+  <g id="text_78">
+   <text style="font-size: 8.8px; font-family: 'Inter'; text-anchor: end; fill: #191919" x="909.36" y="374.693688" transform="rotate(-0 909.36 374.693688)">Education and workforce development</text>
+  </g>
+  <g id="text_79">
+   <text style="font-size: 8.8px; font-family: 'Inter'; text-anchor: end; fill: #191919" x="909.36" y="405.109851" transform="rotate(-0 909.36 405.109851)">Economic development</text>
+  </g>
+  <g id="text_80">
+   <text style="font-size: 8.8px; font-family: 'Inter'; text-anchor: end; fill: #191919" x="909.36" y="435.616764" transform="rotate(-0 909.36 435.616764)">Conflict prevention</text>
+  </g>
+  <g id="text_81">
+   <text style="font-size: 8.8px; font-family: 'Inter'; text-anchor: end; fill: #191919" x="909.36" y="465.981365" transform="rotate(-0 909.36 465.981365)">Environmental programs</text>
+  </g>
+  <g id="text_82">
+   <text style="font-size: 8.8px; font-family: 'Inter'; text-anchor: end; fill: #191919" x="909.36" y="496.389279" transform="rotate(-0 909.36 496.389279)">Women’s empowerment</text>
+  </g>
+  <g id="text_83">
+   <text style="font-size: 8.8px; font-family: 'Inter'; text-anchor: end; fill: #191919" x="909.36" y="526.938817" transform="rotate(-0 909.36 526.938817)">Democracy promotion</text>
+  </g>
+  <g id="text_84">
+   <text style="font-size: 8.8px; font-family: 'Inter'; text-anchor: end; fill: #191919" x="909.36" y="557.400356" transform="rotate(-0 909.36 557.400356)">Military assistance</text>
+  </g>
+  <g id="text_85">
+   <text style="font-weight: 600; font-size: 11px; font-family: 'Inter'; text-anchor: end; fill: #191919" x="979.2" y="119.518906" transform="rotate(-0 979.2 119.518906)">What Americans are asked about</text>
+  </g>
+  <g id="text_86">
+   <text style="font-size: 8.2px; font-family: 'Inter'; fill: #666666" transform="translate(763.048 135.761531)">"Do you think the U.S. government should or should not</text>
+   <text style="font-size: 8.2px; font-family: 'Inter'; fill: #666666" transform="translate(745.173281 146.275469)">provide aid to foreign countries for the following purposes?"</text>
+   <text style="font-size: 8.2px; font-family: 'Inter'; fill: #666666" transform="translate(772.709906 156.671019)">Share saying it should. YouGov, February 4 - 6, 2025</text>
+  </g>
+  <g id="text_87">
+   <text style="font-size: 7.8px; font-family: 'Inter'; fill: #666666" transform="translate(769.152094 594.181406)">None of these 13 purposes names news media abroad or</text>
+   <text style="font-size: 7.8px; font-family: 'Inter'; fill: #666666" transform="translate(743.999531 604.091063)">countering disinformation, and no question in the 19 poll reports</text>
+   <text style="font-size: 7.8px; font-family: 'Inter'; fill: #666666" transform="translate(752.925656 614.092125)">saved for this figure asks about either. The nearest questions</text>
+   <text style="font-size: 7.8px; font-family: 'Inter'; fill: #666666" transform="translate(760.275938 624.2058)">ask about promoting democracy (the nearest to support for</text>
+   <text style="font-size: 7.8px; font-family: 'Inter'; fill: #666666" transform="translate(747.720375 634.319475)">political actors abroad), bundle "a free press" with democracy,</text>
+   <text style="font-size: 7.8px; font-family: 'Inter'; fill: #666666" transform="translate(771.038719 644.2596)">human rights and the rule of law, or concern cuts to U.S.</text>
+   <text style="font-size: 7.8px; font-family: 'Inter'; fill: #666666" transform="translate(785.430938 654.260662)">government broadcasters such as Voice of America.</text>
+  </g>
+  <g id="text_88">
+   <text style="font-size: 7.8px; font-family: 'Inter'; fill: #666666" transform="translate(35.28 623.701406)">What this does not show. The administration chose which files to post, so nothing here is a share of USAID's work or budget. Counts</text>
+   <text style="font-size: 7.8px; font-family: 'Inter'; fill: #666666" transform="translate(35.28 633.999539)">are activities, not dollars: the documents print an amount for 44 of the 323. The activities were grouped from 655 quoted passages,</text>
+   <text style="font-size: 7.8px; font-family: 'Inter'; fill: #666666" transform="translate(35.28 644.181038)">each read against its document by at least two independent readers; passages that may describe the same activity were merged only</text>
+   <text style="font-size: 7.8px; font-family: 'Inter'; fill: #666666" transform="translate(35.28 654.595805)">when the documents show they are one (242 if every doubtful pair is one). 87 further activities were called a strained fit to every test</text>
+   <text style="font-size: 7.8px; font-family: 'Inter'; fill: #666666" transform="translate(35.28 664.949634)">they meet (routine work, or within the wording only loosely) by at least one of the two readers, 48 of them by both, and are left out.</text>
+  </g>
+  <g id="text_89">
+   <text style="font-size: 7.4px; font-family: 'Inter'; text-anchor: start; fill: #666666" x="35.28" y="700.513031" transform="rotate(-0 35.28 700.513031)">Sources: USAID Files, batches 1 and 2, usaid.gov; YouGov; author's table of quoted passages (every count resolves to document, page and quotation).</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p0f0316b7d4">
+   <rect x="298.8" y="174.24" width="237.6" height="396"/>
+  </clipPath>
+  <clipPath id="pa91b310df1">
+   <rect x="916.56" y="174.24" width="62.64" height="396"/>
+  </clipPath>
+ </defs>
+</svg>

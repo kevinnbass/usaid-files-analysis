@@ -1,0 +1,46 @@
+uid	doc_id	page	grade	tests	outcome	detail	overlaps_proposed
+r1_01-001	batch-2-011	4	B_done	T5	accepted by both	adds_test_to x1_01-035; shown by both: T5	
+r1_01-003	batch-2-012	2	C_proposed	T5	accepted by both	adds_test_to x1_01-072; shown by both: T5	
+r1_01-006	batch-2-014	3	C_proposed	T5	accepted by both	adds_test_to x2_01-a013; shown by both: T5	
+r1_01-008	batch-2-020	2	C_proposed	T5	accepted by both	adds_test_to x1_01-124; shown by both: T5	
+r1_02-007	batch-2-030	7	B_done	T3 T5	accepted by both	new; shown by both: T3 T5	
+r1_02-008	batch-2-033	6	B_done	T3 T5	accepted by both	new; shown by both: T3 T5	
+r1_02-009	batch-2-033	6	C_proposed	T5	the auditors disagree	r1a adds_test_to x1_02-177, r2 adds_test_to x1_02-178	
+r1_03-011	batch-2-067	6	B_done	T5	accepted by both	new; shown by both: T5	
+r1_04-003	batch-2-069	26	A_funded	T2	accepted by both	adds_test_to x1_04-014; shown by both: T2	
+r1_05-003	batch-2-098	9	A_funded	T3 T5	accepted by both	adds_test_to x1_05-141; shown by both: T3 T5	
+r1_05-006	batch-2-092	33	C_proposed	T3	repeat by both	repeat of x1_05-102 | repeat of x1_05-102	
+r1_05-010	batch-2-089	18	C_proposed	T2	the auditors disagree	r1a new, r2 adds_test_to x2_05-a015; grade C_proposed: r1a no D_discussed, r2 yes 	
+r1_06-003	batch-2-104	4	C_proposed	T3	repeat by both	repeat of x1_06-071 | repeat of x1_06-071	
+r1_06-004	batch-2-104	4	C_proposed	T2	repeat by both	repeat of x1_06-072 | repeat of x1_06-072	
+r1_07-004	batch-2-116	18	C_proposed	T2	the auditors disagree	r1a repeat of x1_07-047, r2 new; grade C_proposed: r1a yes , r2 no B_done	
+r1_07-005	batch-2-117	4	A_funded	T3 T5	accepted by both	new; shown by both: T3 T5	
+r1_07-008	batch-2-122	27	C_proposed	T2	accepted by both	adds_test_to x1_07-121; shown by both: T2	
+r1_07-012	batch-2-126	5	C_proposed	T3 T5	accepted by both	new; shown by both: T3 T5	
+r1_07-014	batch-2-128	14	A_funded	T2	repeat by both	repeat of x1_07-205 | repeat of x1_07-205	
+r1_08-003	batch-2-140	9	B_done	T2	accepted by both	adds_test_to x1_08-059; shown by both: T2	
+r1_09-003	batch-2-166	6	C_proposed	T3 T5	the auditors disagree	r1a adds_test_to x1_09-065, r2 repeat of x1_09-065	
+r1_09-010	batch-2-172	2	B_done	T3 T5	accepted by both	new; shown by both: T3 T5	
+r1_09-011	batch-2-180	2	C_proposed	T6	rejected by both	r1a: not the work of USAID or a party it funds; r2: not the work of USAID or a party it funds	
+r1_11-004	batch-2-209	3	B_done	T3 T5	the auditors disagree	r1a new, r2 repeat of x1_11-098	
+r1_14-001	publication-049	37	C_proposed	T2	repeat by both	repeat of x1_14-005 | repeat of x1_14-005	
+r1_14-002	publication-049	38	C_proposed	T2	repeat by both	repeat of x1_14-005 | repeat of x1_14-005	
+r1_14-003	publication-049	50	C_proposed	T3	accepted by both	adds_test_to x1_14-008; shown by both: T3	
+r1_14b-001	publication-049	51	C_proposed	T2	accepted by both	adds_test_to x2_14-a002; shown by both: T2	
+r1_16-002	publication-123	10	B_done	T5	accepted by both	new; shown by both: T5	
+r1_18-001	publication-054	120	D_discussed	T4	the auditors disagree	r1a adds_test_to x1_18-009, r2 repeat of x1_18-009; T4: r1a shown, r2 not_shown; grade D_discussed: r1a no C_proposed, r2 yes 	
+r1_19-002	publication-018	60	C_proposed	T3	accepted by both	adds_test_to x1_19-075; shown by both: T3	
+r1_19-003	publication-018	68	C_proposed	T2	accepted by both	adds_test_to x1_19-088; shown by both: T2	
+r1_20-002	publication-018	109	A_funded	T2	repeat by both	repeat of x1_20-158 | repeat of x1_20-158	
+r1_21-001	publication-041	45	B_done	T3	accepted by both	new; shown by both: T3	
+r1_21b-001	publication-041	40	B_done	T3	the auditors disagree	T3: r1a not_shown, r2 shown; actor: r1a no, r2 yes; grade B_done: r1a no D_discussed, r2 yes 	
+r1_25-001	publication-043	2	C_proposed	T2	accepted by both	adds_test_to x1_25-008; shown by both: T2	
+r1_26-001	publication-004	2	C_proposed	T2	accepted by both	new; shown by both: T2	
+r1_26-002	publication-010	2	C_proposed	T2	accepted by both	new; shown by both: T2	
+r1_26-003	publication-005	2	C_proposed	T2	accepted by both	new; shown by both: T2	
+r1_33-003	publication-022	44	A_funded	T2	accepted by both	adds_test_to x1_33-029; shown by both: T2	
+r1_33-005	publication-022	97	A_funded	T2	accepted by both	adds_test_to x1_33-060; shown by both: T2	
+r1_33-006	publication-045	5	D_discussed	T6	repeat by both	repeat of x1_33-111 | repeat of x1_33-111	
+r1_34-001	publication-015	9	A_funded	T1	accepted by both	adds_test_to x1_34-034; shown by both: T1	
+r1_38-001	publication-196	5	C_proposed	T3	accepted by both	adds_test_to x1_38-019; shown by both: T3	
+r1_38-002	publication-197	4	C_proposed	T3	accepted by both	adds_test_to x1_38-031; shown by both: T3	

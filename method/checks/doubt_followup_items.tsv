@@ -1,0 +1,100 @@
+set	uid	test	source
+paid_declined	x1_01-003	T3	doubt_t3_paid_declined.tsv
+paid_declined	x1_01-105	T3	doubt_t3_paid_declined.tsv
+paid_declined	x1_01-117	T3	doubt_t3_paid_declined.tsv
+paid_declined	x1_01-134	T3	doubt_t3_paid_declined.tsv
+paid_declined	x1_03-132	T3	doubt_t3_paid_declined.tsv
+paid_declined	x1_03-133	T3	doubt_t3_paid_declined.tsv
+paid_declined	x1_03-186	T3	doubt_t3_paid_declined.tsv
+paid_declined	x1_07-176	T3	doubt_t3_paid_declined.tsv
+paid_declined	x1_08-140	T3	doubt_t3_paid_declined.tsv
+paid_declined	x1_09-192	T3	doubt_t3_paid_declined.tsv
+paid_declined	x1_10-040	T3	doubt_t3_paid_declined.tsv
+paid_declined	x1_10-121	T3	doubt_t3_paid_declined.tsv
+paid_declined	x1_11-077	T3	doubt_t3_paid_declined.tsv
+paid_declined	x1_14-008	T3	doubt_t3_paid_declined.tsv
+paid_declined	x1_15-041	T3	doubt_t3_paid_declined.tsv
+paid_declined	x1_15-047	T3	doubt_t3_paid_declined.tsv
+paid_declined	x1_16-039	T3	doubt_t3_paid_declined.tsv
+paid_declined	x1_16-041	T3	doubt_t3_paid_declined.tsv
+paid_declined	x1_16-058	T3	doubt_t3_paid_declined.tsv
+paid_declined	x1_16-066	T3	doubt_t3_paid_declined.tsv
+paid_declined	x1_16-084	T3	doubt_t3_paid_declined.tsv
+paid_declined	x1_20-051	T3	doubt_t3_paid_declined.tsv
+paid_declined	x1_20-053	T3	doubt_t3_paid_declined.tsv
+paid_declined	x1_20-057	T3	doubt_t3_paid_declined.tsv
+paid_declined	x1_20-058	T3	doubt_t3_paid_declined.tsv
+paid_declined	x1_20-099	T3	doubt_t3_paid_declined.tsv
+paid_declined	x1_20-161	T3	doubt_t3_paid_declined.tsv
+paid_declined	x1_21-017	T3	doubt_t3_paid_declined.tsv
+paid_declined	x1_21-074	T3	doubt_t3_paid_declined.tsv
+paid_declined	x1_27-050	T3	doubt_t3_paid_declined.tsv
+paid_declined	x1_27-096	T3	doubt_t3_paid_declined.tsv
+paid_declined	x1_27-119	T3	doubt_t3_paid_declined.tsv
+paid_declined	x1_27-129	T3	doubt_t3_paid_declined.tsv
+paid_declined	x1_36-065	T3	doubt_t3_paid_declined.tsv
+paid_declined	x1_36-077	T3	doubt_t3_paid_declined.tsv
+paid_declined	x1_37-042	T3	doubt_t3_paid_declined.tsv
+paid_declined	x1_38-006	T3	doubt_t3_paid_declined.tsv
+paid_declined	x1_38-019	T3	doubt_t3_paid_declined.tsv
+paid_declined	x1_38-040	T3	doubt_t3_paid_declined.tsv
+paid_declined	x1_38-042	T3	doubt_t3_paid_declined.tsv
+paid_declined	x1_38-071	T3	doubt_t3_paid_declined.tsv
+paid_declined	x1_38-073	T3	doubt_t3_paid_declined.tsv
+paid_declined	x1_38-089	T3	doubt_t3_paid_declined.tsv
+paid_declined	x1_38-091	T3	doubt_t3_paid_declined.tsv
+paid_declined	x1_38-098	T3	doubt_t3_paid_declined.tsv
+paid_declined	x1_38-106	T3	doubt_t3_paid_declined.tsv
+paid_declined	x1_39-027	T3	doubt_t3_paid_declined.tsv
+paid_declined	x1_39-028	T3	doubt_t3_paid_declined.tsv
+paid_declined	x1_39-029	T3	doubt_t3_paid_declined.tsv
+paid_declined	x1_39-076	T3	doubt_t3_paid_declined.tsv
+paid_declined	x1_40-014	T3	doubt_t3_paid_declined.tsv
+paid_declined	x1_40-019	T3	doubt_t3_paid_declined.tsv
+paid_declined	x1_40-077	T3	doubt_t3_paid_declined.tsv
+paid_declined	x1_40-079	T3	doubt_t3_paid_declined.tsv
+paid_declined	x1_40-094	T3	doubt_t3_paid_declined.tsv
+paid_declined	x1_40-100	T3	doubt_t3_paid_declined.tsv
+paid_declined	x1_41-046	T3	doubt_t3_paid_declined.tsv
+paid_declined	x1_41-047	T3	doubt_t3_paid_declined.tsv
+paid_declined	x2_03-a019	T3	doubt_t3_paid_declined.tsv
+ledger_disagreement	x1_08-176	T3	u1b_15 called it shown on the quoted words; a referee had removed T3
+third_reading_lead	x1_03-036	T3	r1_03: influence audiences on information integrity through bilateral, multilateral, and foundation partnerships
+third_reading_lead	x1_03-042	T2	r1_03: 5.1: Develop both active and passive mechanisms to detect information manipulation threats
+third_reading_lead	x2_03-a001	T3	r1_03: voices of influencers
+third_reading_lead	x1_04-120	T6	r1_04: The USG must never coerce social media companies to remove First Amendment protected content.
+third_reading_lead	x1_07-173	T3	r1_07: how USAID/Kenya has continued to use social media advertising to reach key audiences and create awareness around USAID’s
+third_reading_lead	x1_09-122	T6	r1_09: CDC presented the work they are doing in misinformation management and domestically in the US
+third_reading_lead	x1_10-011	T3	r1_10: I can give a quick readout on AFR training on reputational campaigns up top before I have to hop off
+third_reading_lead	x1_11-099	T3	r1_11: USAID/Papua New Guinea, Solomon Islands, and Vanuatu - campaign only in Solomon Islands (ongoing)
+third_reading_lead	x1_12-012	T1	r1_12: identify it and engage with social media platforms and/or third-party fact-checkers to reduce its prevalence
+third_reading_lead	x1_12-014	T2	r1_12: to really keep an eye out in um in the country for alternative propagandist platforms that are being set up
+third_reading_lead	x1_15-039	T3	r1_15: One partner said that ads for the region are still being reviewed by a YouTube team located in Russia and they are unwil
+third_reading_lead	x1_16-003	T6	r1_16: asking questions about USAID's work on disinformation and content moderation, specifically as it relates to the civil li
+third_reading_lead	x1_19-008	T4	r1_19: With USAID support, Ukrainian Civil Society also successfully advocated for reforms to the Ukrainian national public bro
+third_reading_lead	x1_25-024	T2	r1_25: bringing on a specialized contract disinformation Intel analyst to help bring in IC products/information into the Agency
+third_reading_lead	x1_26-039	T5	r1_26: and a definition that minimizes reputational and security risk to USAID.
+third_reading_lead	x1_30-038	T4	r1_30: • Support local lobbying on Telefol
+third_reading_lead	x1_30-046	T2	r1_30: • AI-driven content and context checking
+third_reading_lead	x1_33-105	T5	r1_33: it would be great if she could share this out. and we can do anything to help her move it out there.
+third_reading_lead	x1_36-058	T4	r1_36: These organizations included major media organizations, leading outlets, political actors, and activist content creators
+third_reading_lead	x1_38-053	T5	r1_38: I do think that at some point SP will want to say something publically.. so you need to be ready for that.. even if we s
+third_reading_lead	x1_39-017	T1	r1_39: Texty.org developed a browser add-on called “Fakecrunch” for Google Chrome and Mozilla Firefox which allows users to rep
+third_reading_lead	x1_39-075	T1	r1_39: and expanding content moderation to places FB doesn't
+third_reading_lead	x1_41-037	T3	r1_41b: We have been working with exiles of this country living in Eastern Europe to be able to communicate and
+grade	x1_02-025	grade	T5: u1_10 A_funded / u1b_09 A_funded
+grade	x1_02-027	grade	T5: u1_09 A_funded / u1b_03 A_funded
+grade	x1_02-030	grade	T5: u1_12 A_funded / u2_01 A_funded
+grade	x1_04-055	grade	T5: u1_21 B_done / u1b_07 B_done
+grade	x1_05-031	grade	T5: u1_11 C_proposed / u1b_19 C_proposed
+grade	x1_05-125	grade	T3: u1_16 A_funded / u1b_21 A_funded
+grade	x1_06-119	grade	T2: u1_02 C_proposed / u1b_10 C_proposed
+grade	x1_09-020	grade	T3: u1_21 A_funded / u1b_08 A_funded
+grade	x1_11-050	grade	T3: u1_02 D_discussed / u2_01 D_discussed
+grade	x1_12-022	grade	T1: u1_21 C_proposed / u1b_19 C_proposed
+grade	x1_27-050	grade	T2: u1_09 B_done / u2_02 B_done
+grade	x1_41-038	grade	T3: u1_19 C_proposed / u1b_05 C_proposed
+grade	x2_02-a005	grade	T5: u1_10 C_proposed / u1b_20 C_proposed
+grade	x2_06-a023	grade	T3: u1_21 A_funded / u1b_11 A_funded
+grade	x2_13-a002	grade	T3: u1_14 D_discussed / u1b_21 D_discussed
+grade	x2_24-a003	grade	T3: u1_05 A_funded / u1b_06 A_funded

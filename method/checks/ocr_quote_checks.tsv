@@ -1,0 +1,67 @@
+uid	doc_id	page	tests	grade	verdict	what_differs	as_printed	lane
+x1_02-033	batch-2-025	4	T3	A_funded	exact			v1_01
+x1_03-093	batch-2-050	7	T2	C_proposed	exact			v1_01
+x1_03-142	batch-2-066	1	T6	C_proposed	exact			v1_01
+x1_03-234	batch-2-067	10	T5	C_proposed	exact			v1_01
+x1_03-236	batch-2-067	11	T3 T5	C_proposed	exact			v1_01
+x1_03-243	batch-2-067	19	T2	A_funded	exact			v1_01
+x1_05-128	batch-2-095	6	T3 T5	A_funded	exact			v1_01
+x2_05-a057	batch-2-098	15	T5	B_done	exact			v1_01
+x1_07-114	batch-2-122	19	T2	A_funded	exact			v1_01
+x1_07-197	batch-2-127	4	T3 T5	C_proposed	exact			v1_01
+x1_07-203	batch-2-128	4	T4	A_funded	exact			v1_01
+x1_07-205	batch-2-128	4	T2	A_funded	exact			v1_01
+x1_07-208	batch-2-128	4	T2	A_funded	exact			v1_01
+x1_08-007	batch-2-131	7	T2	C_proposed	exact			v1_01
+x1_08-038	batch-2-138	8	T5	B_done	exact			v1_01
+x1_08-044	batch-2-139	4	T3 T5	C_proposed	exact			v1_01
+x1_08-045	batch-2-139	4	T3 T5	C_proposed	exact			v1_01
+x1_08-047	batch-2-139	4	T3 T5	C_proposed	exact			v1_01
+x1_08-048	batch-2-139	4	T3 T5	C_proposed	exact			v1_01
+x1_08-042	batch-2-139	5	T3 T5	B_done	exact	(altered item) the lane's own reading of the page equals the true quotation		v1_01
+x1_08-049	batch-2-139	8	T3 T5	C_proposed	exact			v1_01
+x1_08-150	batch-2-153	8	T1	A_funded	exact			v1_01
+x1_13-014	publication-002	3	T2	B_done	exact	(altered item) the lane's own reading of the page equals the true quotation		v1_01
+x1_13-040	publication-002	18	T3 T5	B_done	exact			v1_01
+x1_13-042	publication-002	19	T3 T5	C_proposed	exact			v1_01
+x1_13-043	publication-002	19	T5	C_proposed	exact	(altered item) the lane's own reading of the page equals the true quotation		v1_01
+x1_13-051	publication-002	21	T3	C_proposed	exact			v1_01
+x1_13-058	publication-002	22	T5	C_proposed	exact			v1_01
+x1_13-067	publication-002	24	T5	C_proposed	exact			v1_01
+x1_13-096	publication-002	30	T3	B_done	exact			v1_01
+x1_27-065	publication-003	26	T3	A_funded	exact	(altered item) the lane's own reading of the page equals the true quotation		v1_01
+x1_27-073	publication-003	29	T3	A_funded	exact			v1_01
+x1_27-098	publication-003	34	T2	A_funded	exact			v1_01
+x1_30-037	publication-007	23	T2	C_proposed	exact			v1_01
+x1_30-039	publication-007	23	T6	C_proposed	exact			v1_02
+x1_24-038	publication-009	9	T3	B_done	exact			v1_02
+x1_24-039	publication-009	9	T5	B_done	exact			v1_02
+x1_34-011	publication-015	3	T4	A_funded	exact	(altered item) the lane's own reading of the page equals the true quotation		v1_02
+x1_34-014	publication-015	3	T4	A_funded	exact			v1_02
+x1_34-034	publication-015	8	T2	A_funded	exact			v1_02
+x1_34-051	publication-015	12	T4	A_funded	exact			v1_02
+x1_19-052	publication-018	43	T2	A_funded	exact			v1_02
+x1_20-028	publication-018	79	T3	A_funded	exact	(altered item) the lane's own reading of the page equals the true quotation		v1_02
+x1_20-034	publication-018	79	T2	A_funded	exact			v1_02
+x1_20-156	publication-018	108	T3	A_funded	exact			v1_02
+x1_20-164	publication-018	108	T2	A_funded	exact			v1_02
+x1_20-167	publication-018	108	T1	A_funded	exact	(altered item) the lane's own reading of the page equals the true quotation		v1_02
+x1_20-203	publication-018	130	T2	A_funded	exact			v1_02
+x1_24-001	publication-024	1	T6	B_done	exact			v1_02
+x1_24-017	publication-024	3	T3 T5	A_funded	exact			v1_02
+x1_24-060	publication-025	12	T4	C_proposed	exact			v1_02
+x2_21-a002	publication-041	23	T2	A_funded	exact			v1_02
+x2_21-a003	publication-041	23	T3	A_funded	exact			v1_02
+x1_40-023	publication-149	1	T3	A_funded	exact			v1_02
+x1_40-030	publication-164	2	T3	B_done	exact			v1_02
+x1_38-045	publication-181	2	T1	B_done	exact			v1_02
+x1_15-031	publication-200	1	T6	D_discussed	exact			v1_02
+x1_37-017	publication-201	2	T1	B_done	exact			v1_02
+x1_37-018	publication-201	2	T1	C_proposed	exact			v1_02
+x1_39-056	publication-211	4	T1	C_proposed	exact			v1_02
+x1_39-002	publication-213	1	T1	B_done	exact			v1_02
+x1_38-088	publication-225	1	T1	B_done	exact			v1_02
+x1_38-087	publication-225	2	T1	B_done	exact			v1_02
+x1_37-067	publication-239	1	T3	B_done	exact	(altered item) the lane's own reading of the page equals the true quotation		v1_02
+x1_38-050	publication-240	1	T1	B_done	exact			v1_02
+x1_38-051	publication-240	1	T4	A_funded	exact			v1_02

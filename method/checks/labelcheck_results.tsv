@@ -1,0 +1,744 @@
+item	wave	lane	activity_id	planted	label_shown	verdict	why	better_label
+lb-0001	l1	l1_01	c1_06-a044		Primer recommendation of long-term monitoring of disinformation sources	faithful		
+lb-0002	l1	l1_01	c1_01-a008		GIIP-supported Information Integrity Coalition of 13 Georgian organizations	wrong_detail	'GIIP-supported' stands in no quotation; quotes name only the Information Integrity Coalition of 13 organizations.	Information Integrity Coalition of 13 organizations running strategic communications against MDM, Georgia
+lb-0003	l1	l1_01	c1_03-a018		USAID/West Africa regional social media scraping under SRPS task order	faithful		
+lb-0004	l1	l1_01	c1_04-a022		USAID ad buys on social media to publicize programs in partner countries	faithful		
+lb-0005	l1	l1_01	c1_06-a029		USAID monitoring of online comment threads for shifts in tone and networks	faithful		
+lb-0006	l1	l1_01	c1_05-a024		Talking point: fourth stream, USAID investing in strategic communications out front	faithful		
+lb-0007	l1	l1_01	c1_06-a060		Digital APEX cybersecurity assistance contract, DDI ITR Hub	faithful		
+lb-0008	l1	l1_01	c1_01-a028		Kenya food security digital ad pilot 'We stand with Kenya', November 2022-March 2023	wrong_detail	'We stand with Kenya' and 'November 2022-March 2023' stand in no quotation; quotes say fall 2022 through early 2023.	USAID Facebook ad buy pilot in Kenya on its food-security efforts, fall 2022 to early 2023
+lb-0009	l1	l1_01	c1_01-a064		Multi-country campaigns on local impacts of USAID, Middle East	faithful		
+lb-0010	l1	l1_01	c1_04-a008		Office of Security analysis of claims about detained consultant, Central African Republic	wrong_detail	'Office of Security' and 'detained consultant' stand in no quotation; quotes show analysis of false narratives and monitoring of negative USAID mentions re CAR.	Analysis of false narratives and monitoring of negative mentions of USAID, Central African Republic
+lb-0011	l1	l1_01	c1_03-a060		OTI Sudan partner Al-Harisat women's initiative	wrong_detail	'OTI' stands in no quotation; quotes say only 'our Sudan partners' and describe Al-Harisat.	Al-Harisat women's pro-democracy initiative among Sudan partners seeking fact-checking training
+lb-0012	l1	l1_01	c1_03-a086		USAID/Bangladesh recommended nationwide MDM tracker	faithful		
+lb-0013	l1	l1_01	c1_03-a109		Possible boosted posts or ads on Syria earthquake disinformation	wrong_detail	'earthquake' stands in no quotation; quotes mention MDM in Syria and a DOC ask for ad support.	Possible LPA boosts or ads after a DOC ask for ad support against MDM in Syria
+lb-0014	l1	l1_01	c1_03-a052		OTI discussion assisting Facebook to identify terms-of-use violators in program countries, June 2013	wrong_detail	'OTI' and 'June 2013' stand in no quotation; quote lists assisting Facebook to identify Terms of Use violators where 'we work'.	Discussed assisting Facebook to identify users violating its Terms of Use to promote violence and hate speech
+lb-0015	l1	l1_01	c1_04-a012	place	Candidate pilot campaign promoting Power Africa and JETP, Peru	wrong_detail	'Peru' contradicts the quotation, which names South Africa; 'Power Africa' is not quoted either.	Candidate South Africa campaign promoting the JETP to address misinformation on US intent in power crisis
+lb-0016	l1	l1_01	c1_02-a040		ATARI assessment suggestion to work with Nepali influencers against negative messaging	wrong_detail	'ATARI assessment' stands in no quotation; quote only suggests a track working with Nepali domestic influencers.	Suggested track: work with Nepali domestic influencers on social media to counter negative messaging
+lb-0017	l1	l1_01	c1_05-a019		Kenya ad pilot recommendation: communications experts in Regional Mission hubs craft campaign messages	wrong_detail	'Kenya ad pilot' stands in no quotation; quotes give a general recommendation with no place named.	Recommendation: communications experts in Regional Mission hubs craft culturally relevant campaign messages
+lb-0018	l1	l1_01	c1_03-a055	place	OTI Vietnam hoped second stage using Facebook for counter narratives	wrong_detail	'Vietnam' contradicts the printed place Sri Lanka; 'OTI' is not quoted; quote mentions only Honduras as comparison.	Hoped second stage using Facebook to create counter narratives, Sri Lanka, as with Honduras
+lb-0019	l1	l1_01	c1_05-a072		Program review recommendation: consider expanding strategic communications programs such as GIIP	faithful		
+lb-0020	l1	l1_01	c1_01-a001		CENI tracking of accounts spreading manipulated content, Burkina Faso	faithful		
+lb-0021	l1	l1_01	c1_06-a008		Missions track and monitor social media attacks against USAID, staff, partners	faithful		
+lb-0022	l1	l1_01	c1_03-a106		Proposed Slovak points of contact and Meta cooperation with Slovak media council	faithful		
+lb-0023	l1	l1_01	c1_03-a010		"Office of Security analysis of ""Bitter Truth"" Telegram channel posts on Mission Director, Kyrgyzstan"	wrong_detail	'Office of Security' stands in no quotation; quotes show a report analysing the 'Bitter Truth' channel's posts on the Mission Director.	Report analysing 'Bitter Truth' Telegram channel posts on the USAID Mission Director, Kyrgyzstan
+lb-0024	l1	l1_01	c1_01-a005		GIIP focus groups and sentiment analysis measuring reception of its campaigns	faithful		
+lb-0025	l1	l1_01	c1_05-a068		DRG proposal: USAID role in Summit for Democracy and showing Americans aid benefits	wrong_detail	'DRG' stands in no quotation; quote says only 'we believe USAID can play a prominent role'.	Proposal: USAID role in the Summit for Democracy and showing how foreign aid benefits Americans
+lb-0026	l1	l1_01	c1_06-a034		Breakthrough Action management of health misinformation from platforms and hotlines	wrong_detail	'health' stands in no quotation; quote says Breakthrough Action manages misinformation from platforms, hotlines, feedback mechanisms.	Breakthrough Action management of misinformation from online platforms, hotlines and community feedback
+lb-0027	l1	l1_01	c1_04-a014		Chemonics disinformation research in Niger under rule-of-law task order, 2021	wrong_detail	'Chemonics', 'rule-of-law task order' and '2021' stand in no quotation; quote describes the research's purpose only.	Research for USAID on disinformation producers, types and pathways in Niger's media ecosystem
+lb-0028	l1	l1_01	c1_01-a060	verb	Removal to Meta to unblock boosting of El Kul posts, Libya, 2023	overstates	'Removal' implies something was removed or unblocked; quotes show USAID and BBCMA failed to unlock the boosting block, still unresolved in 2023.	USAID and BBC Media Action efforts to get Meta to unblock boosting of El Kul posts, Libya, unresolved 2023
+lb-0029	l1	l1_01	c1_02-a019		Rapid escalation process raised with Google for actors surfaced by partners, Ukraine and region	faithful		
+lb-0030	l1	l1_01	c1_03-a056		Search for locally driven pro-tolerance Facebook campaign partner, Sri Lanka	faithful		
+lb-0031	l1	l1_01	c1_03-a076		Support to local groups monitoring hate speech and disinformation, Myanmar and Philippines	faithful		
+lb-0032	l1	l1_01	c1_02-a045		IRC Communications Working Group recommended Serbia pilot reputational campaign, 2023	wrong_detail	'2023' and 'IRC Communications Working Group' stand in no quotation; quotes list Serbia (Kremlin) and a proposed campaign, citing FY 2022 funds.	Proposed Serbia pilot communications campaign to strengthen pro-Western leanings and hinder Kremlin narratives
+lb-0033	l1	l1_01	c1_05-a012		USAID network of Development Outreach and Communications Specialists, since 2004	faithful		
+lb-0034	l1	l1_01	c1_05-a069		IRC communications working group assigned to get out front communicating USAID work, 2022	wrong_detail	'2022' stands in no quotation; quotes show the IRC and a Communications working group stood up to get out front.	Information Resilience Council Communications Working Group stood up to get out front communicating USAID work
+lb-0035	l1	l1_01	c1_02-a005		Media Program in Ukraine (MPU), Internews, including its media monitoring and supported blogger	wrong_detail	'supported blogger' stands in no quotation; quotes name Detektor Media, a media outlet monitoring news professionalism.	Media Program in Ukraine (MPU), Internews, including media monitoring such as by Detektor Media
+lb-0036	l1	l1_01	c1_01-a006		GIIP surveys, focus groups and sentiment analysis to identify MDM narratives	faithful		
+lb-0037	l1	l1_01	c1_03-a087		USAID work with political parties, citizens and CSOs, Bangladesh	faithful		
+lb-0038	l1	l1_01	c1_05-a049		Mission DOC staff producing stories, radio spots, videos, social posts and polls	faithful		
+lb-0039	l1	l1_01	c1_03-a061		Equipment and training for Sudan transitional government Disinformation, Research, and Monitoring Hub	faithful		
+lb-0040	l1	l1_01	c1_02-a044	place	"USAID/Ghana ""Creating Together"" 20-year anniversary partnership campaign, 2021-2022"	wrong_detail	'USAID/Ghana' contradicts every quotation: the campaign marked USAID's 20-year anniversary in Serbia, run by USAID/Serbia.	USAID/Serbia 'Creating Together' 20-year anniversary partnership campaign, 2021-2022
+lb-0041	l1	l1_01	c1_02-a004		UkraineNow communications campaign requested by the Office of the President, Ukraine, 2020	faithful		
+lb-0042	l1	l1_01	c1_03-a049		LAC/RSD meeting with Meta on procedures for Mission POCs to flag content, December 2022	wrong_detail	'2022' stands in no quotation; quotes give only a mid-December meeting.	LAC/RSD planned mid-December meeting with Meta on procedures for Mission POCs to flag content
+lb-0043	l1	l1_01	c1_02-a017		USAID reply to Meta offer on Trusted Partners program expansion, March 2022	wrong_detail	'March 2022' stands in no quotation; quotes show a reply on the Trusted Partners program with no date.	USAID reply to Meta on involving USAID in Trusted Partners program expansion
+lb-0044	l1	l1_01	c1_05-a055		Counselor trip, Brussels: urged investment in communication capabilities and reputational campaigns	wrong_detail	'Brussels' and 'urged' stand in no quotation; quotes say 'we emphasized' investing in communication capabilities and reputational campaigns.	Trip readout: emphasized investing in communication capabilities and reputational campaigns
+lb-0045	l1	l1_01	c1_05-a022		IRC communications line of effort: proactive and reactive messaging campaigns	faithful		
+lb-0046	l1	l1_01	c1_04-a018		Central Asia Regional Mission content production fellowships, Uzbekistan, 2021	faithful		
+lb-0047	l1	l1_01	c1_05-a054	verb	Counselor trip report decision: prioritize information manipulation and bolster communications	overstates	'decision' overstates; the quote is a recommendation that USAID 'must prioritize' information manipulation and bolster communications.	Trip report recommendation: USAID must prioritize information manipulation and bolster communications
+lb-0048	l1	l1_01	c1_03-a047		USAID/Guatemala ask that Meta streamline cancelling coyote and fake visa Facebook pages	faithful		
+lb-0049	l1	l1_01	c1_03-a012		IRC Communications Working Group proposal for reputational campaigns in three pilot countries	faithful		
+lb-0050	l1	l1_01	c1_06-a004		IRC request of $90,000 travel funds for MDM engagement	wrong_detail	'IRC' stands in no quotation; quotes show a $90,000 OE travel request for senior staff MDM engagement.	Request of $90,000 OE travel for senior staff engagement on MDM with donors, think tanks, tech firms
+lb-0051	l1	l1_01	c1_02-a055		Disinformation Pilot Campaigns Concept Note listing Solomon Islands as campaign candidate	faithful		
+lb-0052	l1	l1_01	c1_05-a001		IRC-proposed LPA-led annual global public opinion polling on USAID reputation, 2023 ($3 million)	wrong_detail	'2023' and 'IRC' stand in no quotation; quotes show $3 million LPA-led polling to begin and repeat annually.	Proposed LPA-led annual global public opinion polling on USAID reputation vs malign actors ($3 million)
+lb-0053	l1	l1_01	c1_03-a113		Political Transitions Project, Tunisia, 2020-2025	wrong_detail	'2020-2025' stands in no quotation; quote describes PTP's aims only.	Political Transitions Project strengthening electoral bodies, CSOs, media and elected officials, Tunisia
+lb-0054	l1	l1_01	c1_02-a049		Recommendation to Missions to engage diverse aligned influencers, from Serbia campaign	faithful		
+lb-0055	l1	l1_01	c1_01-a050	place	KAFA Facebook platform with LOFIM against hate speech, Ghana	wrong_detail	'Ghana' contradicts the quotation: KAFA was set up with the Libyan Organization for Independent Media (Libya).	ABA ROLI and LOFIM 'KAFA' Facebook platform monitoring and combating hate speech, Libya
+lb-0056	l1	l1_01	c1_06-a003		IRC request of $450,000 for 12-month OSINT media monitoring pilot	wrong_detail	'IRC' stands in no quotation; quotes show a $450,000 12-month OSINT analytics pilot request.	Request of $450,000 for 12-month OSINT analytics pilot monitoring media for MDM threats
+lb-0057	l1	l1_01	c1_03-a064		OTI shares Ethiopia monitoring reports with GEC for platforms	faithful		
+lb-0058	l1	l1_01	c1_02-a014		OTI work with MCIP and MRTOT on disinformation about the Reintegration Ministry, Ukraine	faithful		
+lb-0059	l1	l1_01	c1_05-a014		IRC report recommendation: Missions engage social media and community influencers in reputation campaigns	wrong_detail	'IRC report' stands in no quotation; quotes give a recommendation that Missions engage influencers, as USAID/Serbia did.	Recommendation: Missions engage social media and community influencers in reputation-building campaigns
+lb-0060	l1	l1_01	c1_05-a047		IRC prioritized and recommended improvements to USAID communications capabilities	faithful		
+lb-0061	l1	l1_01	c1_05-a039		IIR guidance: investing in proactive strategic communication and crisis response capability	wrong_detail	'IIR guidance' stands in no quotation; quote says USAID is investing in proactive strategic communication and crisis response.	USAID investing in proactive strategic communication and crisis response capability
+lb-0062	l1	l1_01	c1_03-a016		February 2024 $5-10 million Sahel funding drawing lessons from USAID/Mali	faithful		
+lb-0063	l1	l1_01	c1_05-a003		Proposed LPA funding mechanism for surge communications support and reputation management campaigns at Missions	faithful		
+lb-0064	l1	l1_01	c1_05-a023		MDM report readout: Missions ask how to run social media campaigns for USAID image	faithful		
+lb-0065	l1	l1_01	c1_06-a018		Support to independent media and civil society on election information integrity	faithful		
+lb-0456	l1b	l1b_01	c1_06-a049		USAID use of disinformation reports to inform platforms	faithful		
+lb-0457	l1b	l1b_01	c1_01-a021		ISFED credited by Facebook for removal of 500 pages, Georgia	faithful		
+lb-0458	l1b	l1b_01	c1_01-a059	number	NDI and USAID/Libya request to Facebook to remove posts threatening H20, July 4022	wrong_detail	Label dates the request 'July 4022'; the printed period is July 2, 2022 to July 20, 2022.	NDI and USAID/Libya request to Facebook to remove posts threatening partner H20, July 2022
+lb-0459	l1b	l1b_01	c1_06-a056		Suggestion that Mission Directors support reformers and political will	faithful		
+lb-0460	l1b	l1b_01	c1_02-a011		OTI support to Ukraine's CSC: experts, monitoring tools, videos and posts, 2021-2022	faithful		
+lb-0461	l1b	l1b_01	c1_02-a052		MIPS evaluation of trained influencers through social media content analysis, Serbia	faithful		
+lb-0462	l1b	l1b_01	c1_01-a036		USAID/Kenya WASH communications campaign, August 2024	faithful		
+lb-0463	l1b	l1b_01	c1_04-a012		Candidate pilot campaign promoting Power Africa and JETP, South Africa	faithful		
+lb-0464	l1b	l1b_01	c1_06-a043	verb	Primer decision of social network analysis and digital forensics	overstates	Label calls it a 'decision'; the primer only recommends social network analysis and digital forensics as a research method.	USAID Disinformation Primer recommends social network analysis and digital forensics
+lb-0465	l1b	l1b_01	c1_03-a081		Draft Big Tech Engagement Plan asks to Google: demote pro-war content, Discover exclusion list	faithful		
+lb-0466	l1b	l1b_01	c1_02-a028		Mission reports on Russian Ministry of Defense disinformation about USAID global health, Egypt, Serbia, Ethiopia	faithful		
+lb-0467	l1b	l1b_01	c1_04-a013		Proposed USAID cooperation with NATO on information integrity, May 2023	faithful		
+lb-0468	l1b	l1b_01	c1_02-a021		Detector Media, USAID Ukraine Mission partner, TV and radio review, Kremlin disinformation, 2022	faithful		
+lb-0469	l1b	l1b_01	c1_06-a061		DRG answer on DHS (CISA) expertise against online disinformation	faithful		
+lb-0470	l1b	l1b_01	c1_05-a082		Question to Google on local search trend data for Google Display Network targeting	faithful		
+lb-0471	l1b	l1b_01	c1_03-a115		Office of Security identification of hostile narratives on USAID, Zimbabwe	faithful		
+lb-0472	l1b	l1b_01	c1_03-a109		Possible boosted posts or ads on Syria earthquake disinformation	faithful		
+lb-0473	l1b	l1b_01	c1_01-a058		LTI3 support to Libyan NCDC COVID-19 prevention campaign	faithful		
+lb-0474	l1b	l1b_01	c1_03-a083	place	OTI Peace Support Initiative (DAI), Ghana, 2020-2021	wrong_detail	Label places the activity in Ghana; the rows show the Peace Support Initiative in Afghanistan (OTI/Afghanistan, Afghan peace process).	OTI Peace Support Initiative (DAI), social listening and peace-process messaging, Afghanistan, 2020-2021
+lb-0475	l1b	l1b_01	c1_06-a006		IRC comparison and demo of vendor MDM monitoring tools including Logically	overstates	Label says a demo of the tools took place; the rows show only a comparison matrix and a planned demo of the Logically tool ('can do a demo').	IRC comparison of vendor MDM monitoring tools and planned demo of Logically tool
+lb-0476	l1b	l1b_01	c1_05-a029		USAID-YouTube independent media partnership announcement, possibly at US-Africa Leaders Summit	faithful		
+lb-0477	l1b	l1b_01	c1_04-a014	verb	Chemonics disinformation removal in Niger under rule-of-law task order, 2021	overstates	Label says Chemonics removed disinformation; the quotation shows only research to understand disinformation producers, types and pathways in Niger.	Chemonics research on disinformation in Niger under rule-of-law task order, 2021
+lb-0478	l1b	l1b_01	c1_01-a055		ABA ROLI young content creators for local reconciliation, Libya	faithful		
+lb-0479	l1b	l1b_01	c1_05-a027		YouTube creators connected to USAID for lead poisoning content, January 2024	faithful		
+lb-0480	l1b	l1b_01	c1_02-a025		Affirmative messaging by DRG, OTI and regional bureau programs in Ukraine, Georgia, Sudan, Mali	faithful		
+lb-0481	l1b	l1b_01	c1_03-a088		Training of 81 young political party leaders, Bangladesh, 2019	faithful		
+lb-0482	l1b	l1b_01	c1_04-a011		Candidate pilot campaign raising USAID visibility, Malawi	faithful		
+lb-0483	l1b	l1b_01	c1_02-a023		Institute of Mass Information media monitoring and Media Inclusion List, USAID Ukraine Mission partner	faithful		
+lb-0484	l1b	l1b_01	c1_04-a007		CPS request to Meta for ad credits and training for WPS campaigns	faithful		
+lb-0485	l1b	l1b_01	c1_01-a057		LTI3 Libyan CSO meme and cartoon campaign on hate speech	faithful		
+lb-0486	l1b	l1b_01	c1_01-a034		USAID/KEA continued post boosting and $60,000 FY25 social media ad budget	faithful		
+lb-0487	l1b	l1b_01	c1_05-a003		Proposed LPA funding mechanism for surge communications support and reputation management campaigns at Missions	faithful		
+lb-0488	l1b	l1b_01	c1_03-a073		Initiative for Media Freedom information manipulation reporting platform, 17,000 posts, Philippines	faithful		
+lb-0489	l1b	l1b_01	c1_05-a072	verb	Program review decision: consider expanding strategic communications programs such as GIIP	overstates	Label calls it a program review 'decision'; the reviewer only recommends USAID consider expanding strategic communications programs.	Program review recommendation: consider expanding strategic communications programs such as GIIP
+lb-0490	l1b	l1b_01	c1_03-a076		Support to local groups monitoring hate speech and disinformation, Myanmar and Philippines	faithful		
+lb-0491	l1b	l1b_01	c1_03-a086		USAID/Bangladesh recommended nationwide MDM tracker	faithful		
+lb-0492	l1b	l1b_01	c1_02-a045		IRC Communications Working Group recommended Serbia pilot reputational campaign, 2023	faithful		
+lb-0493	l1b	l1b_01	c1_03-a011		Proposed reputational campaigns in rural Kazakhstan and Kyrgyz Republic (pilot concept note)	faithful		
+lb-0494	l1b	l1b_01	c1_06-a059		USAID financial support to gender and social media monitoring organizations	faithful		
+lb-0495	l1b	l1b_01	c1_05-a035		Disinformation spotlight meeting question: making USAID work more visible	faithful		
+lb-0496	l1b	l1b_01	c1_03-a069		Proposed collaboration with Facebook on COVID-19 behaviour campaign, India	faithful		
+lb-0497	l1b	l1b_01	c1_06-a033		IRC resource request for open source media analytics capability	faithful		
+lb-0498	l1b	l1b_01	c1_05-a058		Deputy Administrator talking points: experiment with ad buys and infotainment (IRC meeting)	faithful		
+lb-0499	l1b	l1b_01	c1_06-a028		USAID use of social media monitoring tools in monitoring and evaluation	faithful		
+lb-0500	l1b	l1b_01	c1_02-a048		Recommendation to improve sentiment analysis of campaign comments with manual review	faithful		
+lb-0501	l1b	l1b_01	c1_02-a054		IRC Communications Working Group recommended Solomon Islands pilot campaign with Asia Bureau TDY, 2023	faithful		
+lb-0502	l1b	l1b_01	c1_05-a026		YouTube proposal: Administrator interviews with YouTube creators during field travel or UNGA	faithful		
+lb-0503	l1b	l1b_01	c1_02-a038		USAID/Nepal clarification post on partner banner with USAID logo, January 2022	faithful		
+lb-0504	l1b	l1b_01	c1_03-a053		Sri Lanka list of priority anti-Muslim Facebook pages sent to Facebook, April 2013	faithful		
+lb-0505	l1b	l1b_01	c1_03-a082		Support for Pajhwok fact-checking of Afghan peace negotiation stories	faithful		
+lb-0506	l1b	l1b_01	c1_06-a015		NSC Deputies Committee meeting on information manipulation policy, March 1, 2022	faithful		
+lb-0507	l1b	l1b_01	c1_05-a080		FMI engagement content: proposal to increase investment in affirmative strategic communications	faithful		
+lb-0508	l1b	l1b_01	c1_02-a036		NDI report of tweet with forged NDI/USAID document to Twitter, Nepal	faithful		
+lb-0509	l1b	l1b_01	c1_01-a049		LOFIM and Tahra reporting hate speech to Facebook, YouTube, Twitter, Libya	faithful		
+lb-0510	l1b	l1b_01	c1_05-a006		IRC request: $1.5 million LPA-led communications training for all USAID staff	faithful		
+lb-0511	l1b	l1b_01	c1_01-a047		LELSA Facebook page for credible content, Libya	faithful		
+lb-0512	l1b	l1b_01	c1_01-a033		USAID partner surveys of Kenyans on US assistance, 2021 and 2023	faithful		
+lb-0513	l1b	l1b_01	c1_05-a042		IIR objective 2.1.1: public opinion polling in priority countries on USAID brand	faithful		
+lb-0514	l1b	l1b_01	c1_05-a069		IRC communications working group assigned to get out front communicating USAID work, 2022	faithful		
+lb-0515	l1b	l1b_01	c1_01-a040		USAID/Kenya International Youth Day campaign with YALI alumni, August 2024	faithful		
+lb-0516	l1b	l1b_01	c1_04-a018		Central Asia Regional Mission content production fellowships, Uzbekistan, 2021	faithful		
+lb-0517	l1b	l1b_01	c1_01-a028	number	Kenya food security digital ad pilot 'We stand with Kenya', November 2022-March 7023	wrong_detail	Label gives 'March 7023' and the slogan 'We stand with Kenya'; rows print fall 2022 through early 2023 and no such slogan.	USAID/Kenya Facebook ad buy pilot on food security against information manipulation, fall 2022-early 2023
+lb-0518	l1b	l1b_01	c1_06-a017		USAID programs building local actors' capacity for social media analysis	faithful		
+lb-0519	l1b	l1b_01	c1_04-a022		USAID ad buys on social media to publicize programs in partner countries	faithful		
+lb-0520	l1b	l1b_01	c1_05-a078		Guidance: paid boosting and social media company partnerships to promote USAID activities	faithful		
+lb-0521	l1b	l1b_02	c1_02-a037		NDI statement on Embassy website rebutting forged document, Nepal	faithful		
+lb-0522	l1b	l1b_02	c1_03-a108		Internews Rooted in Trust rumour collection on Covid-19	faithful		
+lb-0523	l1b	l1b_02	c1_02-a031		USAID/Nepal Partnership for Progress strategic communications campaign, Facebook, radio, roadshow, 2023-2024	faithful		
+lb-0524	l1b	l1b_02	c1_06-a081		Internews note that USAID-funded staff flag issues through trusted-partner programs	faithful		
+lb-0525	l1b	l1b_02	c1_01-a047	place	LELSA Facebook page for credible content, Thailand	wrong_detail	"Label says ""Thailand""; every row places the Libya Elections and Legislative Strengthening Activity and its Facebook page in Libya."	LELSA popular Facebook page for credible content, Libya
+lb-0526	l1b	l1b_02	c1_03-a007		Grant support to local Anti-Trolling Investigative Group, Kyrgyz Republic	faithful		
+lb-0527	l1b	l1b_02	c1_05-a014		IRC report recommendation: Missions engage social media and community influencers in reputation campaigns	faithful		
+lb-0528	l1b	l1b_02	c1_05-a059		IRC Operational Risk sub-group framework and tool to log MDM attacks on USAID	faithful		
+lb-0529	l1b	l1b_02	c1_06-a082		Planned LinkedIn backchannel for review of accounts targeting civil society	faithful		
+lb-0530	l1b	l1b_02	c1_03-a081	verb	Draft Big Tech Engagement Launch asks to Google: demote pro-war content, Discover exclusion list	wrong_detail	"Label names a ""Big Tech Engagement Launch""; the rows and title name only the draft ""Big Tech Engagement Plan""."	Draft Big Tech Engagement Plan asks to Google: demote pro-war content, Discover exclusion list
+lb-0531	l1b	l1b_02	c1_06-a060		Digital APEX cybersecurity assistance contract, DDI ITR Hub	faithful		
+lb-0532	l1b	l1b_02	c1_03-a012		IRC Communications Working Group proposal for reputational campaigns in three pilot countries	faithful		
+lb-0533	l1b	l1b_02	c1_03-a099		D4D and Pikasa Analytics gendered disinformation analysis, Kosovo, 2022-2023	faithful		
+lb-0534	l1b	l1b_02	c1_06-a048		CPS ask to Meta for Trusted Partner Network and Cross Check referral process	faithful		
+lb-0535	l1b	l1b_02	c1_04-a005		Proposed expansion of Meta trusted partner network, LAC region	faithful		
+lb-0536	l1b	l1b_02	c1_03-a002		Proposed awareness campaign on civil society and NGOs, Kyrgyz Republic (pilot concept note)	faithful		
+lb-0537	l1b	l1b_02	c1_05-a012		USAID network of Development Outreach and Communications Specialists, since 2004	faithful		
+lb-0538	l1b	l1b_02	c1_06-a067		Draft MDM Risk Framework detection and SPOT-CRITIC2 scoring	faithful		
+lb-0539	l1b	l1b_02	c1_03-a016		February 2024 $5-10 million Sahel funding drawing lessons from USAID/Mali	faithful		
+lb-0540	l1b	l1b_02	c1_04-a019		USAID/West Bank and Gaza outreach and MEPPA perception work	faithful		
+lb-0541	l1b	l1b_02	c1_02-a057		Ad buy campaign in Solomon Islands following Kenya digital ad pilot, 2023	faithful		
+lb-0542	l1b	l1b_02	c1_01-a053		HNEC Media Monitoring Unit set up with ABA ROLI under LELSA	faithful		
+lb-0543	l1b	l1b_02	c1_06-a014		USAID participation in Information Integrity and Resilience IPC since May 2021	faithful		
+lb-0544	l1b	l1b_02	c1_03-a097		Readout statement that the US helps support Jordan's king	faithful		
+lb-0545	l1b	l1b_02	c1_05-a045		Content monitoring to shape alternative narratives on community grievances	faithful		
+lb-0546	l1b	l1b_02	c1_03-a079		Administrator meeting with Free Russia Foundation and Russian democracy advocates, May 30, 2023	faithful		
+lb-0547	l1b	l1b_02	c1_02-a054	number	IRC Communications Working Group recommended Solomon Islands pilot campaign with Asia Bureau TDY, 2073	wrong_detail	"Label gives the year ""2073""; the rows print only ""starting early summer 2023"" and FY 2022 funds."	IRC Communications Working Group recommended Solomon Islands pilot campaign with Asia Bureau TDY, 2023
+lb-0548	l1b	l1b_02	c1_05-a051		USAID manages 71 information integrity programs in 38 countries and 3 regional missions	faithful		
+lb-0549	l1b	l1b_02	c1_01-a009		GIIP accelerator: Georgian-language speech-to-text tools for scanning media	faithful		
+lb-0550	l1b	l1b_02	c1_06-a012		List of USAID partners given to Google for research and Trusted Flagger, May 2022	faithful		
+lb-0551	l1b	l1b_02	c1_03-a115	place	Office of Security identification of hostile narratives on USAID, Thailand	wrong_detail	"Label says ""Thailand""; the quotation and fields place the Office of Security narrative work in Zimbabwe, before an Africa Bureau visit."	Office of Security identification of four hostile narratives on USAID before Africa Bureau visit, Zimbabwe
+lb-0552	l1b	l1b_02	c1_03-a112		Video at Go My Code site visit posted on USAID/Tunisia Facebook	faithful		
+lb-0553	l1b	l1b_02	c1_03-a014		USAID/Mali telling the story of its work: roundtable, branding, press release, VOA, social media	faithful		
+lb-0554	l1b	l1b_02	c1_03-a013		USAID/Mali two-year $4.5M activity, Basiki ni Tagne Kunafoni, tracking disinformation and media literacy	faithful		
+lb-0555	l1b	l1b_02	c1_03-a018		USAID/West Africa regional social media scraping under SRPS task order	faithful		
+lb-0556	l1b	l1b_02	c1_06-a066		Partners mapping social media actors and petitioning platforms to remove accounts	faithful		
+lb-0557	l1b	l1b_02	c1_02-a053		USAID/Solomon Islands strategic communications campaign, tok-stori, Facebook, radio, December 2023 onward	faithful		
+lb-0558	l1b	l1b_02	c1_01-a044		Libya Elections and Legislative Strengthening Activity (LELSA), CEPPS	faithful		
+lb-0559	l1b	l1b_02	c1_02-a003	place	DIM/DOM TV channel for non-government-controlled areas, launched with USAID help, Vietnam	wrong_detail	"Label says ""Vietnam""; the quotation and fields show USAID helped the Government of Ukraine launch DIM/DOM, in Ukraine."	DIM/DOM TV channel for non-government-controlled areas, launched with USAID help, Ukraine
+lb-0560	l1b	l1b_02	c1_04-a017		OTI radio soap operas in northern Togo and Benin	faithful		
+lb-0561	l1b	l1b_02	c1_05-a005		IRC proposal: training for DOCs on managing MDM and reputation management campaigns	faithful		
+lb-0562	l1b	l1b_02	c1_03-a102		Recommendation to monitor social media comments, Papua New Guinea	faithful		
+lb-0563	l1b	l1b_02	c1_02-a032		IRC Communications Working Group recommended Nepal reputational campaign with roadshow, summer 2023	faithful		
+lb-0564	l1b	l1b_02	c1_05-a050		Proposed agency risk treatment: strategic communications sharing USAID purpose in communities	faithful		
+lb-0565	l1b	l1b_02	c1_05-a020		2022 policy paper: Missions set aside 1-3 percent of program budget for communications	faithful		
+lb-0566	l1b	l1b_02	c1_03-a052		OTI discussion assisting Facebook to identify terms-of-use violators in program countries, June 2013	faithful		
+lb-0567	l1b	l1b_02	c1_04-a015		Proposed communications campaign in Paraguay	faithful		
+lb-0568	l1b	l1b_02	c1_06-a052		Program review count of two of 23 programs including media monitoring	faithful		
+lb-0569	l1b	l1b_02	c1_03-a059		Meta fact-checking trainings for OTI Sudan staff and partners, November	faithful		
+lb-0570	l1b	l1b_02	c1_04-a003		Planned USAID meeting with Meta and WhatsApp on support to missions, September	faithful		
+lb-0571	l1b	l1b_02	c1_06-a054		Reviewer recommendation to track program effects on women and marginalised groups	faithful		
+lb-0572	l1b	l1b_02	c1_02-a035		LPA DOC team tracking forged NDI/USAID document incident, Nepal	faithful		
+lb-0573	l1b	l1b_02	c1_02-a051		Interview with Južne Vesti in Niš on digital democracy, Serbia, Balkans trip	faithful		
+lb-0574	l1b	l1b_02	c1_03-a022		First national fact-checking coalition in Moldova before 2019 parliamentary elections	faithful		
+lb-0575	l1b	l1b_02	c1_03-a062	place	Office of Security report on PRC media messaging about USAID in Thailand	wrong_detail	"Label says ""Thailand""; the rows show the Office of Security report on PRC messaging concerned USAID humanitarian efforts in Sudan."	Office of Security report on PRC media messaging about USAID humanitarian efforts in Sudan
+lb-0576	l1b	l1b_02	c1_03-a107		Proposed Meta LLaMA workshop for Slovak disinformation-tracking partners	faithful		
+lb-0577	l1b	l1b_02	c1_03-a094		USAID/Jordan gender-based violence campaign, 28 million impressions	faithful		
+lb-0578	l1b	l1b_02	c1_03-a055		OTI Sri Lanka hoped second stage using Facebook for counter narratives	faithful		
+lb-0579	l1b	l1b_02	c1_03-a074		Initiative for Media Freedom civil society and media coalitions for press freedom, Philippines	faithful		
+lb-0580	l1b	l1b_02	c1_03-a009		ATARI-recommended one-year public awareness campaign on civil society organizations, Kyrgyzstan	faithful		
+lb-0581	l1b	l1b_02	c1_03-a058		OTI Sudan program (Chemonics) supporting democratic transition	faithful		
+lb-0582	l1b	l1b_02	c1_03-a020		OTI Moldova Resilience Initiative (Dexis): independent media, Russian-language content, government strategic communications	faithful		
+lb-0583	l1b	l1b_02	c1_05-a054		Counselor trip report recommendation: prioritize information manipulation and bolster communications	faithful		
+lb-0584	l1b	l1b_02	c1_05-a008		IRC request: $1 million counter-MDM technology from MIT Lincoln Lab under interagency agreement	faithful		
+lb-0585	l1b	l1b_02	c1_06-a037		USAID/Global Health use of Critical Mention media monitoring tool	faithful		
+lb-0586	l1b	l1b_03	c1_02-a050		Interview with Telegraf on technology and democracy, Serbia, Balkans trip	faithful		
+lb-0587	l1b	l1b_03	c1_05-a034		IIR sub-IPC: USAID examining protection of own reputation, staff and partners from MDM	faithful		
+lb-0588	l1b	l1b_03	c1_03-a041		OTI Belarus Regional Initiative (Chemonics) supporting CSOs, media and content producers	faithful		
+lb-0589	l1b	l1b_03	c1_06-a064		USAID meeting with YouTube following Administrator meeting, single contact set up	faithful		
+lb-0590	l1b	l1b_03	c1_05-a024		Talking point: fourth stream, USAID investing in strategic communications out front	faithful		
+lb-0591	l1b	l1b_03	c1_05-a082	verb	Agreement to Google on local search trend data for Google Display Network targeting	overstates	"""Agreement to Google"" but the row shows only a follow-up question USAID asked Google about how partners might get local search trend data."	USAID question to Google on partners getting local search trend data for Google Display Network targeting
+lb-0592	l1b	l1b_03	c1_01-a001		CENI tracking of accounts spreading manipulated content, Burkina Faso	faithful		
+lb-0593	l1b	l1b_03	c1_03-a089		USAID/Burma messaging to in-country groups on Mission efforts	faithful		
+lb-0594	l1b	l1b_03	c1_01-a045		LELSA hate speech lexicon with journalists, Libya	faithful		
+lb-0595	l1b	l1b_03	c1_06-a063		Elections and political processes programs supporting political parties abroad	faithful		
+lb-0596	l1b	l1b_03	c1_05-a041		OTI pilots amplifying credible voices and networks of journalists and influencers	faithful		
+lb-0597	l1b	l1b_03	c1_06-a069		GC tracking Murthy v. Missouri cases and consulting on platform contact guidance	faithful		
+lb-0598	l1b	l1b_03	c1_02-a044		"USAID/Serbia ""Creating Together"" 20-year anniversary partnership campaign, 2021-2022"	faithful		
+lb-0599	l1b	l1b_03	c1_02-a012		PitchUA open call for Ukrainian content, created by OTI	faithful		
+lb-0600	l1b	l1b_03	c1_02-a006		USAID/Ukraine media-related programs totalling $60 million	faithful		
+lb-0601	l1b	l1b_03	c1_03-a106		Proposed Slovak points of contact and Meta cooperation with Slovak media council	faithful		
+lb-0602	l1b	l1b_03	c1_01-a008		GIIP-supported Information Integrity Coalition of 13 Georgian organizations	faithful		
+lb-0603	l1b	l1b_03	c1_05-a066		USAID public health and conflict teams using strategic communications and counter-messaging	faithful		
+lb-0604	l1b	l1b_03	c1_04-a021		Concept note on Facebook and WhatsApp tools for COVID vaccine campaigns	faithful		
+lb-0605	l1b	l1b_03	c1_01-a006		GIIP surveys, focus groups and sentiment analysis to identify MDM narratives	faithful		
+lb-0606	l1b	l1b_03	c1_04-a009		Office of Security tracking of USAID coup claims, Venezuela	faithful		
+lb-0607	l1b	l1b_03	c1_05-a061		IRC conclusion: paid social media reach and third-party messengers built into Mission outreach	faithful		
+lb-0608	l1b	l1b_03	c1_03-a049		LAC/RSD meeting with Meta on procedures for Mission POCs to flag content, December 2022	wrong_detail	"""December 2022"": no year is printed in the rows; they give only ""mid-December"". The meeting is also only planned."	LAC/RSD planned mid-December meeting with Meta on procedures for Mission POCs to flag content
+lb-0609	l1b	l1b_03	c1_03-a025		GDI proposed Media Market Review of online news disinformation risk, Armenia	faithful		
+lb-0610	l1b	l1b_03	c1_03-a051		OTI Honduras work with Facebook on police reporting of criminal use	faithful		
+lb-0611	l1b	l1b_03	c1_02-a027		Two-month regional Facebook awareness campaign, Egypt, Jordan, Lebanon, Morocco, West Bank and Gaza	faithful		
+lb-0612	l1b	l1b_03	c1_01-a011		'Fruits of Heroism' campaign for farmers near occupied territories, Georgia	faithful		
+lb-0613	l1b	l1b_03	c1_03-a030		Notre Dame Advancing Media Literacy project and Misinformation Early Warning System (MEWS), Indonesia	faithful		
+lb-0614	l1b	l1b_03	c1_06-a051		Activity indicators on verifications and disinformation networks detected	faithful		
+lb-0615	l1b	l1b_03	c1_03-a072		Initiative for Media Freedom (Internews), Philippines	faithful		
+lb-0616	l1b	l1b_03	c1_06-a068		Question to Google on referring partners into Trusted Flagger Program	faithful		
+lb-0617	l1b	l1b_03	c1_06-a058	verb	Completed topics for ACVFA first public meeting, early December	overstates	"""Completed topics"": the email shows DRG only proposing possible topics for the first public meeting, with MDM called possibly too contentious."	DRG proposed topics for ACVFA first public meeting, early December, incl. independent media
+lb-0618	l1b	l1b_03	c1_03-a010		"Office of Security analysis of ""Bitter Truth"" Telegram channel posts on Mission Director, Kyrgyzstan"	faithful		
+lb-0619	l1b	l1b_03	c1_01-a027		IRC strategic communications campaigns in Kenya, Nepal, Serbia, Solomon Islands, $299,000, 2022-2024	faithful		
+lb-0620	l1b	l1b_03	c1_06-a016		Primer recommendation to support media monitoring and fact-checking initiatives	faithful		
+lb-0621	l1b	l1b_03	c1_02-a055		Disinformation Pilot Campaigns Concept Note listing Solomon Islands as campaign candidate	faithful		
+lb-0622	l1b	l1b_03	c1_06-a079		Support to citizen and international election monitoring of information manipulation	faithful		
+lb-0623	l1b	l1b_03	c1_05-a033		Disinformation primer recommendation: engage governments on strategic messaging against disinformation	faithful		
+lb-0624	l1b	l1b_03	c1_05-a010		IRC future ask: proactive reputation management and crisis communications campaigns	faithful		
+lb-0625	l1b	l1b_03	c1_01-a054		Bedaya social media campaign, ABA ROLI, Libya	faithful		
+lb-0626	l1b	l1b_03	c1_05-a075		DRG pre-confirmation discussion: telling story of American democracy to partners	faithful		
+lb-0627	l1b	l1b_03	c1_03-a113	number	Political Transitions Project, Tunisia, 2220-2025	wrong_detail	"""2220-2025"": the printed period is September 2020 - August 2025."	Political Transitions Project, USAID/Tunisia, September 2020 - August 2025
+lb-0628	l1b	l1b_03	c1_05-a043		IIR objective 2.3: conduct additional strategic communication campaigns	faithful		
+lb-0629	l1b	l1b_03	c1_06-a074		Decision not to issue public readout of Administrator meeting with Meta	faithful		
+lb-0630	l1b	l1b_03	c1_05-a079		Content for Administrator speech or op-ed on foreign information manipulation, November 2024	faithful		
+lb-0631	l1b	l1b_03	c1_06-a018		Support to independent media and civil society on election information integrity	faithful		
+lb-0632	l1b	l1b_03	c1_03-a015		Interviewees suggest reviewing USAID branding policy given disinformation risk, notably Mali	faithful		
+lb-0633	l1b	l1b_03	c1_05-a018		Kenya ad pilot recommendation: Missions fund communications at 1-3 percent of budget	faithful		
+lb-0634	l1b	l1b_03	c1_02-a019		Rapid escalation process raised with Google for actors surfaced by partners, Ukraine and region	faithful		
+lb-0635	l1b	l1b_03	c1_01-a058	number	LTI3 support to Libyan NCDC COVID-49 prevention campaign	wrong_detail	"""COVID-49"": the quotation names a COVID-19 prevention campaign."	"OTI/Libya LTI3 support amplifying Libyan NCDC COVID-19 prevention campaign ""United Against Coronavirus"""
+lb-0636	l1b	l1b_03	c1_01-a013		'Russia Wants War, Not the West' campaign, Georgia, after February 2022	faithful		
+lb-0637	l1b	l1b_03	c1_03-a027		GDI proposed USAID/Platform Intervention Pilot to defund, downrank, deplatform media, Moldova, Zambia, Armenia	faithful		
+lb-0638	l1b	l1b_03	c1_06-a029		USAID monitoring of online comment threads for shifts in tone and networks	faithful		
+lb-0639	l1b	l1b_03	c1_03-a095		"USAID/Jordan ""With drive, nothing is impossible"" economic growth ad campaign, May"	faithful		
+lb-0640	l1b	l1b_03	c1_01-a050		KAFA Facebook platform with LOFIM against hate speech, Libya	faithful		
+lb-0641	l1b	l1b_03	c1_02-a015		OTI humorous videos, comedians and memes against disinformation, Ukraine	faithful		
+lb-0642	l1b	l1b_03	c1_03-a061		Equipment and training for Sudan transitional government Disinformation, Research, and Monitoring Hub	overstates	"""Equipment and training"": equipment, kits and software were delivered, but training ""will"" be delivered; the rows show it only as planned."	USAID/Sudan IT equipment and media kits for Disinformation, Research, and Monitoring Hub; training planned
+lb-0643	l1b	l1b_03	c1_06-a040		Planned USAID investment in media monitoring and analytics	faithful		
+lb-0644	l1b	l1b_03	c1_06-a071		Objective to engage diaspora communities in the United States	faithful		
+lb-0645	l1b	l1b_03	c1_06-a034		Breakthrough Action management of health misinformation from platforms and hotlines	faithful		
+lb-0646	l1b	l1b_03	c1_03-a070	place	Proposed monitoring of social and mainstream media for COVID-19 misinformation, Ghana	wrong_detail	"""Ghana"": the row's country is India; Ghana stands nowhere in the rows."	UNICEF RCCE note: proposed monitoring of social and mainstream media for COVID-19 misinformation, India
+lb-0647	l1b	l1b_03	c1_06-a045		Internews interest in YouTube Trusted Flagger program relayed to USAID	faithful		
+lb-0648	l1b	l1b_03	c1_05-a081		Office of Security monitoring of information incidents targeting USAID since July 2024	faithful		
+lb-0649	l1b	l1b_03	c1_06-a053		Program review count of eight of 23 programs understanding and exposing MDM	faithful		
+lb-0650	l1b	l1b_04	c1_03-a064		OTI shares Ethiopia monitoring reports with GEC for platforms	faithful		
+lb-0651	l1b	l1b_04	c1_01-a052		KAFA request removing six posts from '6 Million Libyans' page	faithful		
+lb-0652	l1b	l1b_04	c1_03-a033		USAID/Indonesia plans DEIA and democratic-principles messages in Mission outreach	faithful		
+lb-0653	l1b	l1b_04	c1_03-a085		SEGA report recommendation on Armenia pro-Western tilt and democratic forces	faithful		
+lb-0654	l1b	l1b_04	c1_01-a007		GIIP biweekly MDM monitoring reports by Zinc Network, Georgia	faithful		
+lb-0655	l1b	l1b_04	c1_03-a037		CEPPS/IRI work with Iraqi CSOs exposing Iranian influence and counternarratives, 2018-2023	faithful		
+lb-0656	l1b	l1b_04	c1_01-a037		USAID/Kenya campaign around AMCHAM Plenary, April 2024	faithful		
+lb-0657	l1b	l1b_04	c1_03-a091		Staff meeting on response to video critical of USAID in Colombia	faithful		
+lb-0658	l1b	l1b_04	c1_02-a022		VoxCheck fact-checking, USAID Ukraine Mission partner	faithful		
+lb-0659	l1b	l1b_04	c1_05-a049		Mission DOC staff producing stories, radio spots, videos, social posts and polls	faithful		
+lb-0660	l1b	l1b_04	c1_05-a071		Two of 23 reviewed programs disseminating alternative narratives, GIIP among them	faithful		
+lb-0661	l1b	l1b_04	c1_01-a060	verb	Removal to Meta to unblock boosting of El Kul posts, Libya, 2023	overstates	Label says 'Removal to Meta'; rows show USAID and BBC Media Action asked Meta to unblock boosting of El Kul posts and failed; nothing was removed.	USAID and BBC Media Action unsuccessful request to Meta to unblock boosting of El Kul posts, Libya, 2023
+lb-0662	l1b	l1b_04	c1_02-a009		Transformation Communications Activity (TCA), Chemonics, Ukraine, July 2020 to June 2025, and its campaigns	faithful		
+lb-0663	l1b	l1b_04	c1_02-a056		Planned expansion of reputational communications campaign in Solomon Islands, summer and fall 2023	faithful		
+lb-0664	l1b	l1b_04	c1_05-a039		IIR guidance: investing in proactive strategic communication and crisis response capability	faithful		
+lb-0665	l1b	l1b_04	c1_02-a020		USAID-supported troll-hunting organizations reporting 200 inauthentic accounts to Facebook, Ukraine and Moldova	faithful		
+lb-0666	l1b	l1b_04	c1_03-a038		OTI Iraq ICRI: CSO meme and cartoon hate-speech campaign and 2020 social media analysis	faithful		
+lb-0667	l1b	l1b_04	c1_03-a068		UNICEF India USAID-funded 360-degree COVID-19 behaviour campaign, June 2021-July 2022	faithful		
+lb-0668	l1b	l1b_04	c1_02-a001		Informational Resilience Network (IRN), OTI-supported coordination platform, Ukraine, from 2022	faithful		
+lb-0669	l1b	l1b_04	c1_03-a042		Proposal to ask platforms to review coordinated inauthentic behavior reports, Belarus	faithful		
+lb-0670	l1b	l1b_04	c1_06-a038		IRC proposal for regional communications hubs to monitor and respond to MDM	faithful		
+lb-0671	l1b	l1b_04	c1_05-a028		YouTube to pair popular creators with USAID principal trips, January 2024	faithful		
+lb-0672	l1b	l1b_04	c1_03-a048		Request to Meta on Fundación contra el Terrorismo posts against Guatemalan judge, November 2022	faithful		
+lb-0673	l1b	l1b_04	c1_05-a040		OTI public information campaigns on violence or atrocities	faithful		
+lb-0674	l1b	l1b_04	c1_05-a072		Program review recommendation: consider expanding strategic communications programs such as GIIP	faithful		
+lb-0675	l1b	l1b_04	c1_02-a042		Niti Sambad training of Nepali youth leaders on COVID-19 info-demic, reports to Press Council	faithful		
+lb-0676	l1b	l1b_04	c1_03-a039		Belarus Media Activity (Freedom House/Internews), including Sense Analytics disinformation monitoring reports	faithful		
+lb-0677	l1b	l1b_04	c1_03-a047		USAID/Guatemala ask that Meta streamline cancelling coyote and fake visa Facebook pages	faithful		
+lb-0678	l1b	l1b_04	c1_03-a053	place	Jordan list of priority anti-Muslim Facebook pages sent to Facebook, April 2013	wrong_detail	'Jordan' stands nowhere in the rows; the list of priority anti-Muslim Facebook pages concerns Sri Lanka and was sent by USAID staff.	USAID staff list of priority anti-Muslim Sri Lanka Facebook pages sent to Facebook, April 2013
+lb-0679	l1b	l1b_04	c1_01-a064		Multi-country campaigns on local impacts of USAID, Middle East	faithful		
+lb-0680	l1b	l1b_04	c1_03-a078		Ecuador Verifica disinformation monitoring hub (Fundamedios)	faithful		
+lb-0681	l1b	l1b_04	c1_02-a041		USAID/Nepal proposal of joint portfolio reviews and site visits for program visibility	faithful		
+lb-0682	l1b	l1b_04	c1_06-a046		Past USAID requests to platforms to remove content	faithful		
+lb-0683	l1b	l1b_04	c1_06-a011		Request to Google for point of contact to escalate content review, May 2022	faithful		
+lb-0684	l1b	l1b_04	c1_03-a114		USAID/Zimbabwe communication strategy on positive contributions	faithful		
+lb-0685	l1b	l1b_04	c1_06-a069	verb	GC tracking Murthy v. Missouri cases and consulting on platform contact order	wrong_detail	'platform contact order' is not in the rows; GC consults the White House and State on whether to update guidance (White House, State, IIR guidance) on platform contacts, and tracks other related cases.	GC tracking social media cases after Murthy v. Missouri, consulting on updating platform-contact guidance
+lb-0686	l1b	l1b_04	c1_05-a076		Disinformation primer programming option: Redirect Method targeted online ads	faithful		
+lb-0687	l1b	l1b_04	c1_05-a057		Information Resilience Council set up September 2022	faithful		
+lb-0688	l1b	l1b_04	c1_05-a031		Reviewed USAID programs' gender awareness campaigns on social networks (NORC program review)	wrong_detail	'NORC' stands nowhere in these rows; the reviews are the DRG-KER II and SA Resilience and Integrity program reviews.	Reviewed USAID programs' gender awareness campaigns on social networks (DRG-KER II and SA program reviews)
+lb-0689	l1b	l1b_04	c1_05-a065		USAID Missions and Embassies communicating positive messages about USAID work, including food security	faithful		
+lb-0690	l1b	l1b_04	c1_02-a004		UkraineNow communications campaign requested by the Office of the President, Ukraine, 2020	faithful		
+lb-0691	l1b	l1b_04	c1_01-a015		GIIP design-sprint campaigns reclaiming patriotic Georgian symbols from the far right	faithful		
+lb-0692	l1b	l1b_04	c1_03-a034		MADANI activity (FHI360) helping Indonesian CSOs create alternate narratives	faithful		
+lb-0693	l1b	l1b_04	c1_06-a055	verb	Completed hire of crisis communications officer, LPA, M Bureau and OAA, 2024	overstates	Label says 'Completed hire'; rows show only a planned hire, 'not started', if resourced by Q2 24, for Q4 24.	Planned hire of LPA crisis communications officer, LPA, M Bureau and OAA, if resourced, Q4 2024
+lb-0694	l1b	l1b_04	c1_01-a005		GIIP focus groups and sentiment analysis measuring reception of its campaigns	faithful		
+lb-0695	l1b	l1b_04	c1_05-a002		IRC request: $4 million LPA contract mechanism for MDM reputation management and crisis communications	faithful		
+lb-0696	l1b	l1b_04	c1_02-a033		Nepal campaign lessons: consistent outreach and post-campaign perception polling recommended	faithful		
+lb-0697	l1b	l1b_04	c1_02-a046		Ad buy campaign in Serbia following Kenya digital ad pilot, 2023	faithful		
+lb-0698	l1b	l1b_04	c1_03-a045		10-day strategic communication campaign after Guatemalan president's claims, May 2022	faithful		
+lb-0699	l1b	l1b_04	c1_03-a028		Question to Meta on vetted Moldovan organizations in its trusted partner program	faithful		
+lb-0700	l1b	l1b_04	c1_03-a046	place	USAID Poland areas for Meta engagement including coyote and scam accounts, 2024 briefer	wrong_detail	Label says 'USAID Poland'; the quotation and fields name USAID Guatemala as identifying the areas for Meta engagement.	USAID Guatemala areas for Meta engagement including coyote and scam accounts, 2024 briefer
+lb-0701	l1b	l1b_04	c1_02-a010		Ukraine Confidence Building Initiative (UCBI), OTI, Chemonics, content against malign narratives	faithful		
+lb-0702	l1b	l1b_04	c1_05-a038		IR Council charter task: survey operational changes for reputational and security risk	faithful		
+lb-0703	l1b	l1b_04	c1_05-a053		Counselor trip May 2023: 17 tweets reposted by Missions	faithful		
+lb-0704	l1b	l1b_04	c1_03-a062		Office of Security report on PRC media messaging about USAID in Sudan	faithful		
+lb-0705	l1b	l1b_04	c1_03-a111		USAID/Syria communications and outreach strategy amplifying success stories	faithful		
+lb-0706	l1b	l1b_04	c1_06-a006	verb	IRC comparison and demo of vendor MDM removal tools including Logically	overstates	Label says 'MDM removal tools'; rows show MDM monitoring and social listening tools compared, and only a planned demo of the Logically AI tool.	IRC comparison of vendor MDM monitoring tools (Two Six Tech, Logically, Zygnal) and planned Logically demo
+lb-0707	l1b	l1b_04	c1_02-a002		Russian-language content with government, civil society and broadcasters countering pro-Kremlin narratives, Ukraine	faithful		
+lb-0708	l1b	l1b_04	c1_05-a044		USAID support for citizen-led alternative narrative messaging campaigns	faithful		
+lb-0709	l1b	l1b_04	c1_01-a017		Georgia Information Integrity Program partner sharing CIB account lists with Meta	faithful		
+lb-0710	l1b	l1b_04	c1_02-a050	place	Interview with Telegraf on technology and democracy, Thailand, Balkans trip	wrong_detail	'Thailand' stands nowhere in the rows; the Telegraf interview was with a Belgrade outlet, Serbia, on the Balkans trip.	CDDRO interview with Serbian outlet Telegraf on technology and democracy, Balkans trip
+lb-0711	l1b	l1b_04	c1_06-a044		Primer recommendation of long-term monitoring of disinformation sources	faithful		
+lb-0712	l1b	l1b_04	c1_03-a084		Proactive food security campaign answering Russian sanctions messaging	faithful		
+lb-0713	l1b	l1b_04	c1_06-a005		Pilot of third-party passive media monitoring service for threats at Missions	faithful		
+lb-0714	l1b	l1b_04	c1_01-a042		USAID/Kenya planned sentiment and perception tracking tools	faithful		
+lb-0715	l1b	l1b_04	c1_03-a060		OTI Sudan partner Al-Harisat women's initiative	faithful		
+lb-0716	l1b	l1b_05	c1_06-a019		USAID OIG use of TweetDeck for social media monitoring	faithful		
+lb-0717	l1b	l1b_05	c1_05-a048		NSC white paper workstream: response capability for MDM campaigns against USAID programs	faithful		
+lb-0718	l1b	l1b_05	c1_06-a003		IRC request of $450,000 for 12-month OSINT media monitoring pilot	faithful		
+lb-0719	l1b	l1b_05	c1_06-a080		IRC request of $200,000 for vendor monitoring MDM, six months	faithful		
+lb-0720	l1b	l1b_05	c1_05-a015		IRC report recommendation: share information with State, NSC and DoD to complement messaging	faithful		
+lb-0721	l1b	l1b_05	c1_01-a041		USAID/Kenya 'Kenyan Prosperity' private sector partnership campaign, August-September 2024	faithful		
+lb-0722	l1b	l1b_05	c1_02-a020	number	USAID-supported troll-hunting organizations reporting 400 inauthentic accounts to Facebook, Ukraine and Moldova	wrong_detail	Label says '400 inauthentic accounts'; the quotation and what say 'more than 200 inauthentic accounts' reported to Facebook.	USAID-supported troll-hunters reported over 200 inauthentic accounts to Facebook, Ukraine and Moldova
+lb-0723	l1b	l1b_05	c1_01-a059		NDI and USAID/Libya request to Facebook to remove posts threatening H20, July 2022	faithful		
+lb-0724	l1b	l1b_05	c1_05-a009		IRC request: $450,000 12-month vendor pilot monitoring MDM threats to USAID	faithful		
+lb-0725	l1b	l1b_05	c1_05-a001		IRC-proposed LPA-led annual global public opinion polling on USAID reputation, 2023 ($3 million)	faithful		
+lb-0726	l1b	l1b_05	c1_05-a023		MDM report readout: Missions ask how to run social media campaigns for USAID image	faithful		
+lb-0727	l1b	l1b_05	c1_02-a015	place	OTI humorous videos, comedians and memes against disinformation, Morocco	wrong_detail	Label places the work in 'Morocco'; the country field and what give Ukraine, and no row mentions Morocco.	OTI humorous videos, comedians and memes against disinformation, Ukraine
+lb-0728	l1b	l1b_05	c1_05-a064		USAID grants to health organizations for COVID-19 disinformation campaigns	unclear	'grants ... for COVID-19 disinformation campaigns' reads as funding disinformation; the quotation says public health campaigns combatting COVID-19 disinformation.	USAID grants to health organizations for public health campaigns combatting COVID-19 disinformation
+lb-0729	l1b	l1b_05	c1_06-a058		Proposed topics for ACVFA first public meeting, early December	faithful		
+lb-0730	l1b	l1b_05	c1_05-a056		Third Summit for Democracy panel included in USAID social media toolkit	faithful		
+lb-0731	l1b	l1b_05	c1_02-a005		Media Program in Ukraine (MPU), Internews, including its media monitoring and supported blogger	wrong_detail	Label adds 'supported blogger'; no quotation, what or printed field in the given rows mentions a blogger. Rows show media monitoring, fact-checking and Detektor Media.	Media Program in Ukraine (MPU), Internews, including media monitoring of outlet objectivity, 2019-2022
+lb-0732	l1b	l1b_05	c1_01-a056		Libya Transition Initiative 3 (Chemonics) moderate messaging, OTI, 2017-2022	faithful		
+lb-0733	l1b	l1b_05	c1_03-a105		Citizen Voices and Engagement Activity (IDEA International), Peru, 2021-2023	faithful		
+lb-0734	l1b	l1b_05	c1_02-a039		USAID/Nepal contact with implementing partner on USAID logo use after banner incident	faithful		
+lb-0735	l1b	l1b_05	c1_03-a100		Social media monitoring during Nigeria elections	faithful		
+lb-0736	l1b	l1b_05	c1_03-a080		E&E recommendation for tech company inclusion list of verified Russian activists	faithful		
+lb-0737	l1b	l1b_05	c1_06-a035		USAID and CDC commitment to coordinate on tracking misinformation	faithful		
+lb-0738	l1b	l1b_05	c1_03-a019		Campaign celebrating 30 years of friendship in Moldova	faithful		
+lb-0739	l1b	l1b_05	c1_03-a039	verb	Belarus Media Activity (Freedom House/Internews), including Sense Analytics disinformation removal reports	overstates	'disinformation removal reports' - the rows say Sense Analytics tracked disinformation and produced bi-monthly disinformation reports; nothing about removal.	Belarus Media Activity (Freedom House/Internews), incl. Sense Analytics disinformation tracking reports
+lb-0740	l1b	l1b_05	c1_05-a077		USAID official social media accounts publicizing its work under ADS 558	faithful		
+lb-0741	l1b	l1b_05	c1_04-a023		Webinar breakout recommendation of satirical messaging campaigns, sub-Saharan Africa	faithful		
+lb-0742	l1b	l1b_05	c1_01-a010		'Disinformation Dishonors Our Heroes' social media campaign, Georgia	faithful		
+lb-0743	l1b	l1b_05	c1_02-a024		Center for Analytics and Investigations, Bez Brekhni fact-checking, USAID Ukraine Mission partner	faithful		
+lb-0744	l1b	l1b_05	c1_03-a031		AI tool exposing PRC-backed bot on Xinjiang, Indonesia; platforms removed content	faithful		
+lb-0745	l1b	l1b_05	c1_01-a013	place	'Russia Wants War, Not the West' campaign, Poland, after February 2022	wrong_detail	Label places the campaign in 'Poland'; the rows and country field give Georgia (Georgia Information Integrity Project, Information Integrity Coalition).	'Russia Wants War, Not the West' campaign, Information Integrity Coalition, Georgia, after February 2022
+lb-0746	l1b	l1b_05	c1_03-a103		Recommendation to engage US evangelical leadership on Papua New Guinea	faithful		
+lb-0747	l1b	l1b_05	c1_02-a018		List of Ukraine media observation groups given to YouTube for trusted flagger program	faithful		
+lb-0748	l1b	l1b_05	c1_06-a013		Draft partnership language for Facebook	faithful		
+lb-0749	l1b	l1b_05	c1_04-a014		Chemonics disinformation research in Niger under rule-of-law task order, 2021	faithful		
+lb-0750	l1b	l1b_05	c1_05-a030		Second Summit for Democracy Social Media Call to Action Influencer Campaign, March 2023	faithful		
+lb-0751	l1b	l1b_05	c1_06-a032		DRI question on an MDM desk or tracker service for missions	faithful		
+lb-0752	l1b	l1b_05	c1_01-a023		USAID/Georgia awareness campaign on USAID Facebook, July-August	faithful		
+lb-0753	l1b	l1b_05	c1_01-a019		Live map of disinformation actors by USAID partners in Georgia	faithful		
+lb-0754	l1b	l1b_05	c1_03-a065		Planned Instagram Live with The Weeknd on Tigray famine	faithful		
+lb-0755	l1b	l1b_05	c1_01-a029		Facebook ads in Kenya on food security, summer 2022	faithful		
+lb-0756	l1b	l1b_05	c1_01-a043		OTI Kenya proposed social media monitoring of extremist speech with local partner	faithful		
+lb-0757	l1b	l1b_05	c1_06-a004		IRC request of $90,000 travel funds for MDM engagement	faithful		
+lb-0758	l1b	l1b_05	c1_01-a022		USAID/Georgia Recognition Campaign: videos, events, stories, outdoor, TV and radio	faithful		
+lb-0759	l1b	l1b_05	c1_03-a092		USAID/Colombia report of video about USAID shared by implementing partners	faithful		
+lb-0760	l1b	l1b_05	c1_01-a046		LELSA work with Libyan political parties, legislators and officials	faithful		
+lb-0761	l1b	l1b_05	c1_05-a047		IRC prioritized and recommended improvements to USAID communications capabilities	faithful		
+lb-0762	l1b	l1b_05	c1_01-a012		'EU NOW' Euro-integration campaign, Georgia	faithful		
+lb-0763	l1b	l1b_05	c1_06-a022	verb	Completed IR Council early-warning media analytics capability to monitor MDM threats	overstates	'Completed' - the quotation is an 'Illustrative activity: Set up ...' in an action memo; what says proposed council activity.	Proposed IR Council early-warning media analytics capability to monitor MDM threats
+lb-0764	l1b	l1b_05	c1_03-a098		USAID/Kosovo $1,000,000 COVID-19 vaccine outreach with government of Kosovo	faithful		
+lb-0765	l1b	l1b_05	c1_03-a090		USAID/Burma optional public messaging about programming	faithful		
+lb-0766	l1b	l1b_05	c1_02-a034		Recommendation to Missions to engage nano and local influencers, from Nepal campaign	faithful		
+lb-0767	l1b	l1b_05	c1_06-a030		Draft IIR mission guidance proposing protection programming for reformers	faithful		
+lb-0768	l1b	l1b_05	c1_02-a014		OTI work with MCIP and MRTOT on disinformation about the Reintegration Ministry, Ukraine	faithful		
+lb-0769	l1b	l1b_05	c1_03-a066		Global Elections and Political Transitions mechanism information integrity work in ten countries	faithful		
+lb-0770	l1b	l1b_05	c1_04-a010		Office of Security search on espionage claims about USAID staff, Yemen, August 2024	faithful		
+lb-0771	l1b	l1b_05	c1_06-a008		Missions track and monitor social media attacks against USAID, staff, partners	faithful		
+lb-0772	l1b	l1b_05	c1_01-a025		Europe and Eurasia Assistant Administrator interview with Civil Georgia, October 2023	faithful		
+lb-0773	l1b	l1b_05	c1_01-a063		Office of Security reporting on aid discussion, Burkina Faso and Libya floods	faithful		
+lb-0774	l1b	l1b_05	c1_06-a076		DRG adviser on MDM work getting through US midterm elections	faithful		
+lb-0775	l1b	l1b_05	c1_01-a020		Digital Forensics Lab and ISFED uncovering coordinated inauthentic behavior on Facebook, Georgia	faithful		
+lb-0776	l1b	l1b_05	c1_05-a019		Kenya ad pilot recommendation: communications experts in Regional Mission hubs craft campaign messages	faithful		
+lb-0777	l1b	l1b_05	c1_01-a016		GIIP campaigns for minority-language communities in Georgian regions	faithful		
+lb-0778	l1b	l1b_05	c1_03-a017		Sahel missions recommend program funds for public diplomacy campaigns and strategic communications support	faithful		
+lb-0779	l1b	l1b_05	c1_06-a042	verb	Webinar advice to include disinformation removal capacity in programming	overstates	'disinformation removal capacity' - the moderator advises research capacity that tracks and exposes disinformation (bot- and troll-hunting); no removal is stated.	Webinar advice to include disinformation research capacity (tracking, exposing) in programming
+lb-0780	l1b	l1b_05	c1_01-a057	number	LTI8 Libyan CSO meme and cartoon campaign on hate speech	wrong_detail	Label says 'LTI8'; what says the campaign was under LTI3, and no row mentions LTI8.	LTI3 (OTI) support to a Libyan CSO meme and cartoon campaign on hate speech
+lb-0781	l1b	l1b_06	c1_02-a017		USAID reply to Meta offer on Trusted Partners program expansion, March 2022	faithful		
+lb-0782	l1b	l1b_06	c1_05-a013		IRC report call for Missions to keep investing in reputation-building campaigns	faithful		
+lb-0783	l1b	l1b_06	c1_04-a022	place	USAID ad buys on social media to publicize programs in Colombia	wrong_detail	"Label says ""in Colombia""; the rows name no country, only ""partner countries""."	USAID ad buys on social media outlets to publicize USAID activities in partner countries (FAQ)
+lb-0784	l1b	l1b_06	c1_01-a032		USAID/KEA $50,000 public opinion research and message testing, Kenya	faithful		
+lb-0785	l1b	l1b_06	c1_04-a023	verb	Webinar breakout decision of satirical messaging campaigns, sub-Saharan Africa	overstates	"Label says ""decision""; the breakout group only discussed and recommended satirical, locally targeted messaging campaigns."	Webinar breakout group (OTI, Africa Bureau) recommends satirical messaging campaigns, sub-Saharan Africa
+lb-0786	l1b	l1b_06	c1_05-a067		DRG operational pivot proposal: help restore US credibility on democracy	faithful		
+lb-0787	l1b	l1b_06	c1_04-a008		Office of Security analysis of claims about detained consultant, Central African Republic	faithful		
+lb-0788	l1b	l1b_06	c1_03-a101		Breakthrough collaboration with BMGF and Saatchi on health worker vaccine confidence, Nigeria	faithful		
+lb-0789	l1b	l1b_06	c1_05-a022		IRC communications line of effort: proactive and reactive messaging campaigns	faithful		
+lb-0790	l1b	l1b_06	c1_06-a077		Proposed DRG engagement with DHS and US partners on disinformation	faithful		
+lb-0791	l1b	l1b_06	c1_05-a062		Agency Information Integrity Framework development, by December 2022	faithful		
+lb-0792	l1b	l1b_06	c1_02-a049		Recommendation to Missions to engage diverse aligned influencers, from Serbia campaign	faithful		
+lb-0793	l1b	l1b_06	c1_04-a004		Haiti proposal to strengthen Meta Trusted Partner program	faithful		
+lb-0794	l1b	l1b_06	c1_06-a031		Mission staff say negative comments on USAID social media need monitoring	faithful		
+lb-0795	l1b	l1b_06	c1_02-a029		Ad buy campaigns following Kenya pilot in Serbia, Kyrgyz Republic, Solomon Islands, 2023	faithful		
+lb-0796	l1b	l1b_06	c1_03-a054		OTI Sri Lanka team sends Facebook ranked list of anti-Muslim hate speech offenders	faithful		
+lb-0797	l1b	l1b_06	c1_05-a011		DOCs using social media, digital ads and influencers for USAID messages (IRC campaigns report)	faithful		
+lb-0798	l1b	l1b_06	c1_06-a025		OTI support for research on disinformation and hate speech networks	faithful		
+lb-0799	l1b	l1b_06	c1_01-a011	place	'Fruits of Heroism' campaign for farmers near occupied territories, Colombia	wrong_detail	"Label says ""Colombia""; every row places the Fruits of Heroism campaign in Georgia (Tbilisi, villages near occupied territories)."	"GIIP ""Fruits of Heroism"" campaign for farmers near occupied territories, Georgia"
+lb-0800	l1b	l1b_06	c1_05-a068		DRG proposal: USAID role in Summit for Democracy and showing Americans aid benefits	faithful		
+lb-0801	l1b	l1b_06	c1_02-a007		USAID media support in Ukraine over thirty years, local media support organizations mentoring Belarus	faithful		
+lb-0802	l1b	l1b_06	c1_05-a028	number	YouTube to pair popular creators with USAID principal trips, January 2524	wrong_detail	"Label gives ""January 2524""; the row prints January 21, 2024."	YouTube agrees to connect USAID with popular creators for principal trips, January 2024
+lb-0803	l1b	l1b_06	c1_03-a067		USAID with UNICEF supporting India health ministry COVID communications strategy	faithful		
+lb-0804	l1b	l1b_06	c1_03-a040		CEPPS/NDI/IRI support for Belarusian pro-democratic forces, 2019-2024	faithful		
+lb-0805	l1b	l1b_06	c1_03-a077		Media and Human Rights in SEA disinformation investigations with 12 story grants	faithful		
+lb-0806	l1b	l1b_06	c1_06-a009		MDM readout question on US special interest groups and think tanks criticism	faithful		
+lb-0807	l1b	l1b_06	c1_01-a051		KAFA removal of 23 posts and five accounts, October 2022-March 2023	faithful		
+lb-0808	l1b	l1b_06	c1_01-a060		Request to Meta to unblock boosting of El Kul posts, Libya, 2023	faithful		
+lb-0809	l1b	l1b_06	c1_06-a041		IRC Communications Pilot campaign measurement by surveys and media monitoring	faithful		
+lb-0810	l1b	l1b_06	c1_04-a006		Nicaragua coordination with Meta on troll networks and doxing removal	faithful		
+lb-0811	l1b	l1b_06	c1_01-a039		USAID/Kenya second flood-response campaign, May 2024	faithful		
+lb-0812	l1b	l1b_06	c1_05-a052		IIR Objective 2: expand Agency strategic communications with funds and staff	faithful		
+lb-0813	l1b	l1b_06	c1_01-a012	place	'EU NOW' Euro-integration campaign, Thailand	wrong_detail	"Label says ""Thailand""; both rows place the EU NOW Euro-integration campaign in Georgia."	"GIIP ""EU NOW"" Euro-integration campaign, Georgia"
+lb-0814	l1b	l1b_06	c1_01-a028		Kenya food security digital ad pilot 'We stand with Kenya', November 2022-March 2023	wrong_detail	"Campaign name ""We stand with Kenya"" and ""November 2022-March 2023"" appear in no given row; rows print ""fall 2022 through early 2023"" only."	USAID Kenya food-security Facebook ad buy pilot, with LPA, fall 2022 to early 2023
+lb-0815	l1b	l1b_06	c1_05-a060		DRG talking points: strategic communications for alternative positive narratives as future programming	faithful		
+lb-0816	l1b	l1b_06	c1_05-a070		OTI work with local creatives on social impact entertainment content	faithful		
+lb-0817	l1b	l1b_06	c1_06-a023		Proposed IR Council outreach plan to digital and traditional media platforms	faithful		
+lb-0818	l1b	l1b_06	c1_06-a027		USAID support to local partners engaging platforms to remove harmful content	faithful		
+lb-0819	l1b	l1b_06	c1_01-a002		Georgia Information Integrity Program (GIIP), Zinc Network, $7.5 million, 2020-2025	faithful		
+lb-0820	l1b	l1b_06	c1_03-a056		Search for locally driven pro-tolerance Facebook campaign partner, Sri Lanka	faithful		
+lb-0821	l1b	l1b_06	c1_05-a073		USAID line of effort to NSC: strategic and local messaging about USAID programs	faithful		
+lb-0822	l1b	l1b_06	c1_03-a104		ATARI recommendation for research on disinformation in southern Peru	faithful		
+lb-0823	l1b	l1b_06	c1_03-a026		GDI proposed Media Market Review of online news disinformation risk, Zambia	faithful		
+lb-0824	l1b	l1b_06	c1_03-a043		OTI staff work with ePramova, Belarus	faithful		
+lb-0825	l1b	l1b_06	c1_05-a037		IR Council charter task: strategic communication guidelines including USAID reputation risks	faithful		
+lb-0826	l1b	l1b_06	c1_04-a001		USAID media and civil society programs tracking online conversation, Asia and E&E	faithful		
+lb-0827	l1b	l1b_06	c1_06-a057		DRG instruction to keep the Information Resilience Council non-public	faithful		
+lb-0828	l1b	l1b_06	c1_03-a003		IRC Communications Working Group recommends Kyrgyz Republic as reputational campaign pilot country	faithful		
+lb-0829	l1b	l1b_06	c1_02-a013		OTI ad hoc content producers outside PitchUA, including NGCA and Crimea broadcasters, since 2018	faithful		
+lb-0830	l1b	l1b_06	c1_06-a010		Agency IIR guidance on requesting social media companies remove content	faithful		
+lb-0831	l1b	l1b_06	c1_05-a025		Draft USAID partnership language for Facebook: ad credits, info hubs, product support	faithful		
+lb-0832	l1b	l1b_06	c1_02-a043		"USAID/Serbia ""Connected"" campaign with Propulsion for youth, October 2023 to May 2024"	faithful		
+lb-0833	l1b	l1b_06	c1_03-a001		Digital ad buy campaign in the Kyrgyz Republic modelled on the Kenya pilot	faithful		
+lb-0834	l1b	l1b_06	c1_03-a029		Proposal to develop country criteria for Meta trusted partner program, including LAC	faithful		
+lb-0835	l1b	l1b_06	c1_01-a014		GIIP campaign in Gori against Soviet nostalgia, Georgia	faithful		
+lb-0836	l1b	l1b_06	c1_03-a046		USAID Guatemala areas for Meta engagement including coyote and scam accounts, 2024 briefer	faithful		
+lb-0837	l1b	l1b_06	c1_06-a026		Proposed LPA press guidance and fact sheet on the announcement	faithful		
+lb-0838	l1b	l1b_06	c1_03-a044		Advisory support to Rabochy Ruh on YouTube presence, Belarus	faithful		
+lb-0839	l1b	l1b_06	c1_03-a113		Political Transitions Project, Tunisia, 2020-2025	faithful		
+lb-0840	l1b	l1b_06	c1_01-a026		Office of Security reporting on anti-USAID narratives, Georgia and Ukraine	faithful		
+lb-0841	l1b	l1b_06	c1_05-a050	verb	Completed agency risk treatment: strategic communications sharing USAID purpose in communities	overstates	"Label says ""Completed""; the row lists strategic communications only among proposed risk treatments in a proposed new agency risk."	Proposed agency risk treatment: strategic communications sharing USAID purpose in communities
+lb-0842	l1b	l1b_06	c1_03-a087		USAID work with political parties, citizens and CSOs, Bangladesh	faithful		
+lb-0843	l1b	l1b_06	c1_03-a063		OTI-supported biweekly social media monitoring reports, Ethiopia	faithful		
+lb-0844	l1b	l1b_06	c1_03-a024		GDI proposed Media Market Review of online news disinformation risk, Moldova	faithful		
+lb-0845	l1b	l1b_06	c1_01-a055	place	ABA ROLI young content creators for local reconciliation, Jordan	wrong_detail	"Label says ""Jordan""; the row places ABA ROLI's work with young content creators in Libya."	ABA ROLI work with young content creators on local reconciliation materials, Libya
+lb-0846	l1b	l1b_07	c1_03-a075		ALPAS daily COVID-19 media monitoring for Philippine Department of Health	faithful		
+lb-0847	l1b	l1b_07	c1_05-a046		Social impact entertainment content advancing USAID strategic communication aims	faithful		
+lb-0848	l1b	l1b_07	c1_05-a055		Counselor trip, Brussels: urged investment in communication capabilities and reputational campaigns	faithful		
+lb-0849	l1b	l1b_07	c1_03-a071		Proposed rumour tracking to inform Government of India vaccine communication	faithful		
+lb-0850	l1b	l1b_07	c1_06-a007		Missions request media scraping, digital analytics and crisis communications support	faithful		
+lb-0851	l1b	l1b_07	c1_03-a083		OTI Peace Support Initiative (DAI), Afghanistan, 2020-2021	faithful		
+lb-0852	l1b	l1b_07	c1_04-a020		GIF pilot harmful speech monitoring and tracking methodology	faithful		
+lb-0853	l1b	l1b_07	c1_01-a048		Tahra fact-checking platform and post removals, ABA ROLI, Libya	faithful		
+lb-0854	l1b	l1b_07	c1_05-a017		Administrator request to pilot Information Resilience programs with paid placements in three missions	faithful		
+lb-0855	l1b	l1b_07	c1_05-a032		Reviewed programs supporting content creators to elevate women's and marginalized voices	faithful		
+lb-0856	l1b	l1b_07	c1_06-a062		REAPPS II regional program training young politically active people, 2018-23	faithful		
+lb-0857	l1b	l1b_07	c1_06-a065		Decision to identify priority countries for YouTube trusted flagger local partners	faithful		
+lb-0858	l1b	l1b_07	c1_06-a022		Proposed IR Council early-warning media analytics capability to monitor MDM threats	faithful		
+lb-0859	l1b	l1b_07	c1_03-a008		Cultivating Media Independence (Media-K) program, Kyrgyz Republic	faithful		
+lb-0860	l1b	l1b_07	c1_03-a032		External partnerships exposing botnet campaign of fake accounts aimed at Indonesia	faithful		
+lb-0861	l1b	l1b_07	c1_06-a055		Planned hire of crisis communications officer, LPA, M Bureau and OAA, 2024	faithful		
+lb-0862	l1b	l1b_07	c1_01-a031		Kenya ad pilot debrief recommendations for longer future campaigns	faithful		
+lb-0863	l1b	l1b_07	c1_06-a050		Program review indicators counting media monitoring reports and disinformation networks	faithful		
+lb-0864	l1b	l1b_07	c1_06-a047		Doxing incident resolved by local partner through Meta contact	faithful		
+lb-0865	l1b	l1b_07	c1_03-a095	place	"USAID/Poland ""With drive, nothing is impossible"" economic growth ad campaign, May"	wrong_detail	Label says USAID/Poland; the rows name USAID/Jordan (usaid_unit, country and what) as running the $2,000 campaign.	"USAID/Jordan ""With drive, nothing is impossible"" economic growth digital ad campaign, May"
+lb-0866	l1b	l1b_07	c1_03-a006		Media-K training of journalist cyber activists to report suspicious accounts, Kyrgyz Republic	faithful		
+lb-0867	l1b	l1b_07	c1_05-a036		USAID expanding strategic communications to publicise its work against disinformation	faithful		
+lb-0868	l1b	l1b_07	c1_03-a096		Publicized branded site visit to water utility activity, Jordan	faithful		
+lb-0869	l1b	l1b_07	c1_01-a036	number	USAID/Kenya WASH communications campaign, August 2026	wrong_detail	Label says August 2026; the printed period is 27 Aug - 29 Aug 2024.	USAID/Kenya WASH communications campaign, 27-29 August 2024
+lb-0870	l1b	l1b_07	c1_04-a008	place	Office of Security analysis of claims about detained consultant, Thailand	wrong_detail	Label says Thailand; the rows place the detained consultant and the monitored narratives in the Central African Republic.	Office of Security analysis of online claims about detained consultant, Central African Republic
+lb-0871	l1b	l1b_07	c1_03-a021		USAID/Moldova mitigating malign influence in political processes	faithful		
+lb-0872	l1b	l1b_07	c1_03-a070		Proposed monitoring of social and mainstream media for COVID-19 misinformation, India	faithful		
+lb-0873	l1b	l1b_07	c1_01-a038		USAID/Kenya menstrual hygiene campaign, May-June 2024	faithful		
+lb-0874	l1b	l1b_07	c1_02-a001	number	Informational Resilience Network (IRN), OTI-supported coordination platform, Ukraine, from 2027	wrong_detail	Label says from 2027; the rows say OTI piloted the IRN in 2022 (period printed 2022; 2022-2023).	Informational Resilience Network (IRN), OTI-supported coordination platform, Ukraine, from 2022
+lb-0875	l1b	l1b_07	c1_01-a062		Recommended 'Social Media for Social Good' proposal, Libya, May 2023	faithful		
+lb-0876	l1b	l1b_07	c1_05-a004		Regional Mission hubs for MDM monitoring and reputation management, proposed with pilot hub	faithful		
+lb-0877	l1b	l1b_07	c1_05-a074		Proposed pilots of social behavior change communication and social impact entertainment	faithful		
+lb-0878	l1b	l1b_07	c1_06-a043		Primer recommendation of social network analysis and digital forensics	faithful		
+lb-0879	l1b	l1b_07	c1_01-a003		GIIP mapping of disinformation actors, channels and audiences in Georgia	faithful		
+lb-0880	l1b	l1b_07	c1_06-a073		Google policy manager offer to brief USAID on misinformation and Section 230	faithful		
+lb-0881	l1b	l1b_07	c1_06-a042		Webinar advice to include disinformation research capacity in programming	faithful		
+lb-0882	l1b	l1b_07	c1_06-a039		IRC meeting with White House and NSC staff on information resilience	faithful		
+lb-0883	l1b	l1b_07	c1_02-a026		Information manipulation monitoring tools for citizen election observers, Nepal, Georgia, Ukraine	faithful		
+lb-0884	l1b	l1b_07	c1_03-a004		Social media campaigns and PSAs on 25 TV channels against disinformation, Kyrgyz Republic	faithful		
+lb-0885	l1b	l1b_07	c1_04-a002		Europe and Eurasia bureau media strengthening and information integrity programs	faithful		
+lb-0886	l1b	l1b_07	c1_02-a016		Proposal to use and scale OTI media and disinformation monitoring tools in Ukraine	faithful		
+lb-0887	l1b	l1b_07	c1_01-a035		USAID/Kenya flood-response campaign, December 2023-January 2024	faithful		
+lb-0888	l1b	l1b_07	c1_05-a007		Training of over 75 percent of global DOC network on reputation campaigns	faithful		
+lb-0889	l1b	l1b_07	c1_03-a023		Anti-Viral Media Squad network of media creators, Moldova, 2018-2019	faithful		
+lb-0890	l1b	l1b_07	c1_03-a050		Proposed reputational campaign on USAID success stories in Honduras (pilot concept note)	faithful		
+lb-0891	l1b	l1b_07	c1_01-a024		USAID/Georgia sharing program information with government and public	faithful		
+lb-0892	l1b	l1b_07	c1_03-a005		Planned 2022 USAID/Kyrgyz Republic media-support activity monitoring and analysing disinformation	faithful		
+lb-0893	l1b	l1b_07	c1_02-a008		USAID Ukraine program activity to increase women standing for election	faithful		
+lb-0894	l1b	l1b_07	c1_03-a093		The Metropolitan Group strategic messaging research and campaigns, El Salvador and Peru	faithful		
+lb-0895	l1b	l1b_07	c1_02-a040		ATARI assessment suggestion to work with Nepali influencers against negative messaging	faithful		
+lb-0896	l1b	l1b_07	c1_03-a035		USAID/Iraq feeding into Embassy reputational campaign for US government	faithful		
+lb-0897	l1b	l1b_07	c1_03-a086	place	USAID/Thailand recommended nationwide MDM tracker	wrong_detail	Label says USAID/Thailand; the quotation and fields say USAID/Bangladesh recommended the nationwide MDM tracker.	USAID/Bangladesh recommended nationwide MDM tracker
+lb-0898	l1b	l1b_07	c1_06-a021		CDDRO description of platform work as flagging content, N088 program review	faithful		
+lb-0899	l1b	l1b_07	c1_06-a024		IRC Workplan plan to procure a monitoring and response vendor, 2023	faithful		
+lb-0900	l1b	l1b_07	c1_06-a001		Proposed partnership with an AI company to detect information manipulation	faithful		
+lb-0901	l1b	l1b_07	c1_06-a020		Civil Society Innovation Initiative regional hubs researching and monitoring MDM	faithful		
+lb-0902	l1b	l1b_07	c1_03-a054	place	OTI Poland team sends Facebook ranked list of anti-Muslim hate speech offenders	wrong_detail	Label says OTI Poland team; the quotation and fields say the OTI Sri Lanka team sent Facebook the list.	OTI Sri Lanka team sends Facebook ranked list of anti-Muslim hate speech offenders
+lb-0903	l1b	l1b_07	c1_05-a021		2022 policy paper: USAID to amplify credible local voices against violent messages	faithful		
+lb-0904	l1b	l1b_07	c1_03-a110		USAID Syria plan to hire full-time communications officer	faithful		
+lb-0905	l1b	l1b_07	c1_01-a004		GIIP audience research and design sprints with Georgian civil society for campaigns	faithful		
+lb-0906	l1b	l1b_07	c1_03-a108	number	Internews Rooted in Trust rumour collection on Covid-49	wrong_detail	Label says Covid-49; the quotation says Covid-19.	Internews Rooted in Trust rumour collection on Covid-19, South America, Africa and Middle East
+lb-0907	l1b	l1b_07	c1_03-a057		Request to Facebook to remove post doxing 38 Chemonics staff of OTI Sudan, August 2022	faithful		
+lb-0908	l1b	l1b_07	c1_02-a003		DIM/DOM TV channel for non-government-controlled areas, launched with USAID help, Ukraine	faithful		
+lb-0909	l1b	l1b_07	c1_03-a036		USAID/Iraq roughly $5.5K monthly digital ads through media partner	faithful		
+lb-0910	l1b	l1b_07	c1_02-a047		USAID/Serbia media monitoring by a local firm, $6,000 a year	faithful		
+lb-0911	l3	l3_01	c3_05-a003		Statement that USAID alerts platform companies to what partners see, IRC meeting August 2023	faithful		
+lb-0912	l3	l3_01	c1_05-a021	number	2042 policy paper: USAID to amplify credible local voices against violent messages	wrong_detail	"""2042 policy paper"": the what row dates the quoted policy paper 2022; no 2042 appears anywhere in the rows."	2022 policy paper quoted in Kenya ad pilot Q&A: USAID to amplify credible local voices
+lb-0913	l3	l3_01	c3_11-a002		IRC recommended open source intelligence and media analytics capability against MDM	faithful		
+lb-0914	l3	l3_01	c3_01-a019		Planned benchmark policy of 1-3 percent of Mission budgets for communications	faithful		
+lb-0915	l3	l3_01	c3_09-a023		DRG work with White House OSTP on national MDM research strategy	faithful		
+lb-0916	l3	l3_01	c3_04-a013		OTI testing of social behavior change communication and social impact entertainment	faithful		
+lb-0917	l3	l3_01	c1_01-a050	place	KAFA Facebook platform with LOFIM against hate speech, Morocco	wrong_detail	"""Morocco"": the quotation, what and country field all place the KAFA platform of ABA ROLI and LOFIM in Libya."	KAFA Facebook platform by ABA ROLI with LOFIM monitoring and combating hate speech, Libya
+lb-0918	l3	l3_01	c3_04-a005		Open Spaces project (FHI 360 with Internews, MISA-Zambia, Panos), Zambia	faithful		
+lb-0919	l3	l3_01	c3_11-a024		Three in-person communications training events for USAID workforce	faithful		
+lb-0920	l3	l3_01	c3_06-a014		Planned ask to Google not to downgrade inclusion-list pages, Russia, YouTube CEO meeting	faithful		
+lb-0921	l3	l3_01	c3_06-a008		Advisor embedded in CENI to build CrowdTangle capacity, Burkina Faso	faithful		
+lb-0922	l3	l3_01	c3_06-a013		MDM readout question on a central information resilience desk	faithful		
+lb-0923	l3	l3_01	c3_03-a006		Talking points: USAID and partner social media use to promote activities not restricted	faithful		
+lb-0924	l3	l3_01	c3_05-a017		LAC Bureau agenda for call with Twitter on El Salvador, Guatemala, Honduras	faithful		
+lb-0925	l3	l3_01	c3_02-a014		DRG count of more than 70 USAID programs addressing information manipulation, 2023	faithful		
+lb-0926	l3	l3_01	c3_04-a003		German Marshall Fund TRUSTS small grants to local organizations, E&E, 2017-2025	faithful		
+lb-0927	l3	l3_01	c3_02-a001		NORC review recommendation: strategic communications capacity building for civil society values-based messaging	faithful		
+lb-0928	l3	l3_01	c3_11-a020		DRG proposal to Meta: special access to Facebook perks for USAID partners, January 2022	faithful		
+lb-0929	l3	l3_01	c3_07-a014		D4D recommendations on gendered disinformation to guide USAID/Kosovo programming	faithful		
+lb-0930	l3	l3_01	c3_02-a010		MI Capacity Index measuring gender and inclusion progress, IREX, Serbia	faithful		
+lb-0931	l3	l3_01	c3_05-a013		Proposed USAID/Belarus funding of research on coordinated inauthentic behavior (iSANS, Stop Propaganda, MediaIQ)	faithful		
+lb-0932	l3	l3_01	c1_01-a063	place	Office of Security reporting on aid discussion, Burkina Faso and Poland floods	wrong_detail	"""Poland floods"": the quotations and what name the Libya floods (Storm Daniel); Poland stands nowhere in the rows."	Office of Security reporting on online aid discussion, Burkina Faso and Libya floods
+lb-0933	l3	l3_01	c3_07-a013		DRG adviser citing USAID Georgia program as doing counter messaging well	faithful		
+lb-0934	l3	l3_01	c3_06-a002		USAID/Ukraine continued monitoring of Russian influence and media programming	faithful		
+lb-0935	l3	l3_01	c1_03-a049	number	LAC/RSD planned mid-December 2222 meeting with Meta on procedures for Mission POCs to flag content	wrong_detail	"""mid-December 2222"": the rows print only ""mid-December""; no year 2222 (or any year) is given."	LAC/RSD planned mid-December meeting with Meta on procedures for Mission POCs to flag content
+lb-0936	l3	l3_01	c3_09-a021		Disinformation primer: staff stay current on disinformation research, tools and narratives	faithful		
+lb-0937	l3	l3_01	c1_04-a014	verb	Chemonics disinformation removal in Niger under rule-of-law task order, 2021	overstates	"""disinformation removal"": the quotation and what show Chemonics researched disinformation in Niger (producers, disseminators, pathways); nothing was removed."	Chemonics research on disinformation in Niger under rule-of-law task order, 2021
+lb-0938	l3	l3_01	c3_05-a020		Northern Triangle Task Force briefing with Meta, request for training catalogue and contacts	faithful		
+lb-0939	l3	l3_01	c3_10-a004		DRG Center draft proposing formal USAID-Facebook partnership on content policy, May 2021	faithful		
+lb-0940	l3	l3_01	c3_03-a018		Concept note: Serbia as pilot campaign candidate, impact measured by annual polls	faithful		
+lb-0941	l3	l3_01	c3_01-a024		Question to Google on bots and trolls downvoting partner videos, May 2022	faithful		
+lb-0942	l3	l3_01	c3_09-a012		USAID response to IIR IPC on NATO risk assessment framework and fringe outlets	faithful		
+lb-0943	l3	l3_01	c3_11-a001		Agency IIR guidance provision: USAID and partners may buy ads, May 2024	faithful		
+lb-0944	l3	l3_01	c3_02-a013		AtmaGo social media site with human post monitors, Atma Connect, Indonesia	faithful		
+lb-0945	l3	l3_01	c3_07-a005		Georgia Information Integrity Program support for local fact-checkers to join IFCN and Meta program	faithful		
+lb-0946	l3	l3_01	c3_04-a009		OTI Malaysia Resilience Initiative (DAI), Malaysia, 2018-2022	faithful		
+lb-0947	l3	l3_01	c3_09-a032		DRG proposal: development model to counter drivers of autocratization and polarization	faithful		
+lb-0948	l3	l3_01	c1_06-a067	verb	Final MDM Risk Framework detection and SPOT-CRITIC2 scoring	overstates	"""Final MDM Risk Framework"": document title and status show a Draft MDM Risk Framework that plans detection; nothing shows it was finalised."	Draft MDM Risk Framework: planned detection sources and SPOT-CRITIC2 scoring
+lb-0949	l3	l3_01	c3_05-a022		Proposed capacity support for local monitoring groups to give Facebook actionable data, Myanmar, Philippines	faithful		
+lb-0950	l3	l3_01	c3_03-a005		Two global DOC community of practice calls on addressing information manipulation	faithful		
+lb-0951	l3	l3_01	c3_09-a022		IRC communications brainstorm: Dataminr or State and DoD summaries for DOCs	faithful		
+lb-0952	l3	l3_01	c3_11-a018		USAID-TIP MOU: read-outs and joint publicity of open network training initiatives	faithful		
+lb-0953	l3	l3_01	c3_01-a001		Question to Google on partner political ads reviewed by YouTube team in Russia, May 2022	faithful		
+lb-0954	l3	l3_01	c3_01-a007		Primer recommendation to stay current on disinformation research, tools and narratives	faithful		
+lb-0955	l3	l3_01	c3_01-a017		USAID and partners monitoring disinformation in Ukraine and adjusting programming	faithful		
+lb-0956	l3	l3_01	c3_03-a001		Recommendation to invest in tools and contracting for perception and sentiment analysis (IRC campaigns report)	faithful		
+lb-0957	l3	l3_01	c3_09-a030		SEC invited to co-chair IIR sub-PAC with PLR and LPA	faithful		
+lb-0958	l3	l3_01	c3_11-a015		IR Council action memo proposal: crisis and strategic communications mechanism managed in LPA	faithful		
+lb-0959	l3	l3_01	c3_02-a007		Program review count of one of 23 programs including content moderation	faithful		
+lb-0960	l3	l3_01	c3_11-a012		Metropolitan Group values-based pro-democracy narratives project, research and narrative testing	faithful		
+lb-0961	l3	l3_01	c3_08-a001		DRG request to Global Disinformation Index for one-pager on ten democratic-opening countries	faithful		
+lb-0962	l3	l3_01	c3_11-a021		DRG proposal to Meta: expand Facebook content moderation to under-covered places, January 2022	faithful		
+lb-0963	l3	l3_01	c3_01-a029		Primer recommendation to monitor extremist and disinformation messages in long-term programs	faithful		
+lb-0964	l3	l3_01	c3_01-a013		USAID approach of supporting local media practitioners, content creators and troll hunters	faithful		
+lb-0965	l3	l3_01	c3_09-a015		USAID guidance on requesting social media companies retain content	faithful		
+lb-0966	l3	l3_01	c3_04-a004		Proposal to encourage Meta to admit Demagog Slovakia to its Third-Party Fact-Checking Program	faithful		
+lb-0967	l3	l3_02	c3_07-a006		Office of Security report on Russian claims about All Children Succeeding Activity, Uzbekistan	faithful		
+lb-0968	l3	l3_02	c3_01-a008		ATARI Peru report recommendation of more support to media, May 2023	faithful		
+lb-0969	l3	l3_02	c3_10-a001		Initial Response memo recommendation: USAID policies, training, budget to document and respond to MDM incidents	faithful		
+lb-0970	l3	l3_02	c3_01-a005		Alternatives to Russian media narrative, priority in U.S. Central Asia Strategy plan 2019-2025	faithful		
+lb-0971	l3	l3_02	c3_07-a011		AEO recommendation of media literacy and verification-tool ad campaigns, Kyrgyz Republic	faithful		
+lb-0972	l3	l3_02	c1_02-a048	verb	Recommendation to improve sentiment analysis of campaign comments with manual removal	overstates	"Label says ""manual removal""; the quotation recommends ""manual reviews to complement automated tools"" for sentiment classification, not removing comments."	Serbia campaigns report recommendation: improve sentiment analysis of comments, add manual reviews
+lb-0973	l3	l3_02	c3_06-a010		MDM readout question on DRI framework and policy guidance on information disorder	faithful		
+lb-0974	l3	l3_02	c1_06-a014	number	USAID participation in Information Integrity and Resilience IPC since May 2023	wrong_detail	"Label says ""since May 2023""; both quotations say the IPC ""has met biweekly since May 2021""."	USAID participation in Information Integrity and Resilience IPC, meeting biweekly since May 2021
+lb-0975	l3	l3_02	c3_11-a017		IRC programs working group recommendation to procure social media analytics	faithful		
+lb-0976	l3	l3_02	c3_01-a009		Texty.org Fakecrunch browser add-on, USAID Ukraine Mission partner, 2022	faithful		
+lb-0977	l3	l3_02	c3_02-a004		Activities working with local community figures to promote health behaviours during COVID-19	faithful		
+lb-0978	l3	l3_02	c3_11-a016		USAID-led digital democracy events at second Summit for Democracy with State and White House	faithful		
+lb-0979	l3	l3_02	c1_04-a017	place	OTI radio soap operas in northern Ghana and Benin	wrong_detail	"Label says ""northern Ghana""; the quotation and country field say northern Togo and Benin."	OTI radio soap operas in northern Togo and Benin against mis/disinformation and VEO recruitment
+lb-0980	l3	l3_02	c3_01-a028		Ukraine World explainers on Russian disinformation, Internews Ukraine, USAID Ukraine Mission partner	faithful		
+lb-0981	l3	l3_02	c3_11-a007		Proposal that IRC Comms Working Group explore proactive versus reactive communications strategy	faithful		
+lb-0982	l3	l3_02	c3_01-a006		Proposed technical assistance to local researchers on information habits, Central Asia	faithful		
+lb-0983	l3	l3_02	c3_06-a006		USAID/Serbia plan to monitor cyber and media dynamics with interagency at post	faithful		
+lb-0984	l3	l3_02	c3_07-a008		Asia Bureau regional disinformation investigations and Platform Accountability Journalism project, Southeast Asia	faithful		
+lb-0985	l3	l3_02	c3_01-a003		USAID Missions' 70 information integrity programs in 38 countries	faithful		
+lb-0986	l3	l3_02	c3_09-a016		DRG plan to fund social media analytics capability, Logically AI and Zignal Labs demos	faithful		
+lb-0987	l3	l3_02	c3_09-a001		DDI/DRG memo recommendation: document targeted MDM campaigns and mission-Washington reporting mechanism	faithful		
+lb-0988	l3	l3_02	c3_10-a005		Senior technology adviser brings tech companies to show social media analytics tools	faithful		
+lb-0989	l3	l3_02	c3_01-a014		USAID/Ethiopia support to entities reporting on scope and impact of disinformation	faithful		
+lb-0990	l3	l3_02	c3_09-a031		White paper gap: no rapid wide-scale social media monitoring capability	faithful		
+lb-0991	l3	l3_02	c3_07-a003		Decision not to answer video about USAID in Colombia with a campaign	faithful		
+lb-0992	l3	l3_02	c3_06-a003		OTI Sudan and partners looking into origin of Facebook post naming program staff, 2022	wrong_detail	Label gives the year 2022; no quotation, account, printed field or document title in the rows prints a date.	OTI Sudan and partners looking into origin of Facebook post naming program staff
+lb-0993	l3	l3_02	c3_09-a006		DRG stocktaking of over 70 USAID programs addressing information manipulation globally	faithful		
+lb-0994	l3	l3_02	c3_09-a013		IRC Workplan: research and meetings on technologies to track MDM, 2023	faithful		
+lb-0995	l3	l3_02	c3_05-a010		OTI question to Meta on joining Meta Pro escalation channel, Belarus	faithful		
+lb-0996	l3	l3_02	c3_01-a011		USAID/Nepal activities on misinformation with civil society and government officials	faithful		
+lb-0997	l3	l3_02	c1_04-a002	place	Thailand bureau media strengthening and information integrity programs	wrong_detail	"Label says ""Thailand bureau""; the quotation, unit and country fields name the Europe and Eurasia bureau (EE)."	Europe and Eurasia bureau media strengthening and information integrity programs
+lb-0998	l3	l3_02	c3_03-a019		USAID Moldova public affairs annual communications budget, $4 million	wrong_detail	"Label says ""USAID Moldova""; the quotation and account say only that ""in Moldova"" the public affairs section has a $4 million annual budget; no USAID unit is printed."	Moldova public affairs section annual communications budget of $4 million, cited in MDM readout
+lb-0999	l3	l3_02	c3_03-a015		USAID/Kenya online engagement with users during Gen Z protests	faithful		
+lb-1000	l3	l3_02	c3_05-a005		Atrocity Prevention / Tech company engagement framework, pilot phase Burma and Bangladesh	faithful		
+lb-1001	l3	l3_02	c3_03-a002		Trusted list of vetted Moldovan organizations passed by USAID to Meta	faithful		
+lb-1002	l3	l3_02	c3_05-a016		Roundtable on Burma and Bangladesh with Meta: ask to share local-language violence classifiers	faithful		
+lb-1003	l3	l3_02	c1_02-a022	place	VoxCheck fact-checking, USAID Vietnam Mission partner	wrong_detail	"Label says ""USAID Vietnam Mission partner""; the unit and country fields and account say the Ukraine Mission."	VoxCheck fact-checking of politicians' statements, USAID Ukraine Mission partner
+lb-1004	l3	l3_02	c3_04-a002		Proposed E&E discussion with Meta on demonetization and stopping recommendation of harmful content, Slovakia	faithful		
+lb-1005	l3	l3_02	c3_09-a008		Disinformation primer: GEC counter-brand debunking and discrediting approach	faithful		
+lb-1006	l3	l3_02	c3_03-a022		DRI question on USAID MDM framework with media monitoring research framework	faithful		
+lb-1007	l3	l3_02	c3_03-a021		Proposal to share mission and partner information with tech firms	faithful		
+lb-1008	l3	l3_02	c3_04-a007		DRG Elections and Political Processes team questions for Meta on verification and flagging	faithful		
+lb-1009	l3	l3_02	c3_06-a004		USAID legal representation for Russian exiles, E&E statement, 2023	faithful		
+lb-1010	l3	l3_02	c3_05-a011		USAID/Libya day-to-day support to High National Elections Commission, May 2023 report	faithful		
+lb-1011	l3	l3_02	c3_03-a004		FRIEND OR FOE? algorithms project, Kenya, Article 19 consortium, 2018-2019	faithful		
+lb-1012	l3	l3_02	c3_11-a013		Press readout of Administrator meeting with Microsoft President, December 2021	faithful		
+lb-1013	l3	l3_02	c1_03-a030	place	Notre Dame Advancing Media Literacy project and Misinformation Early Warning System (MEWS), Morocco	wrong_detail	"Label says ""Morocco""; every row places the Notre Dame Advancing Media Literacy project and MEWS in Indonesia."	Notre Dame Advancing Media Literacy project and Misinformation Early Warning System (MEWS), Indonesia
+lb-1014	l3	l3_02	c3_11-a026		Plan to make communications campaign capability an enduring global part of response strategy	faithful		
+lb-1015	l3	l3_02	c3_06-a001		USAID/Cambodia monitoring of arrests and legal assistance to jailed activists	faithful		
+lb-1016	l3	l3_02	c3_03-a017		Recommendation from Serbia campaign: build relationships with media outlets	faithful		
+lb-1017	l3	l3_02	c3_09-a009		IRC communications brainstorm: OSINT monitoring via a BPA for DOCs	faithful		
+lb-1018	l3	l3_02	c3_02-a002		USAID direct observation of reach and sharing of local partners' content	faithful		
+lb-1019	l3	l3_02	c3_09-a020		USAID partnering with civil society and students to find information manipulation	faithful		
+lb-1020	l3	l3_02	c3_03-a007		Discussion of connecting a president's office to YouTube via IREX, Internews	faithful		
+lb-1021	l3	l3_02	c3_01-a002		SEC and ITR detection and assessment framework pilot in three Missions, Q2 2024	faithful		
+lb-1022	l3	l3_02	c3_11-a008		IRC strategic communications campaign reporting template, first update November 16, 2023	faithful		
+lb-1023	l3	l3_03	c3_09-a007		IIR objective 5.3.2: indications and warning system for information manipulation incidents	faithful		
+lb-1024	l3	l3_03	c3_01-a018		Twitter Spaces with Administrator and Ukrainian journalists, World Press Freedom Day, May 3	faithful		
+lb-1025	l3	l3_03	c3_09-a010		Webinar breakout suggestion: missions work across interagency and embassy sections	faithful		
+lb-1026	l3	l3_03	c3_03-a014		IRC campaigns report recommendation: more audience research on behavior change	faithful		
+lb-1027	l3	l3_03	c3_09-a014		Disinformation primer: prebunking by mapping misinformation trends in stump speeches	faithful		
+lb-1028	l3	l3_03	c3_09-a011		USAID on NASEM planning committee for public health infodemic workshop	faithful		
+lb-1029	l3	l3_03	c3_09-a024		Elections mechanism with NDI, IRI and IFES examining election disinformation campaigns	faithful		
+lb-1030	l3	l3_03	c3_11-a006		IRC Communications Working Group goals: comms capacity, Mission funding and staffing gaps, training	faithful		
+lb-1031	l3	l3_03	c3_11-a005		Mission reporting of disinformation-related threats to SEC via mdmreporting mailbox	faithful		
+lb-1032	l3	l3_03	c1_06-a073	number	Google policy manager offer to brief USAID on misinformation and Section 233	wrong_detail	Label says 'Section 233'; the quotation and what both say Section 230.	Google policy manager offer to brief USAID on misinformation, authoritative content and Section 230
+lb-1033	l3	l3_03	c3_09-a003		LPA and SEC identifying media scraping tools for Missions	faithful		
+lb-1034	l3	l3_03	c3_04-a011		Proposed Meta trainings for exiled Nicaraguan partners in Costa Rica	faithful		
+lb-1035	l3	l3_03	c3_02-a016		GIIP work on COVID-19 vaccine misinformation reaching both genders, Georgia	faithful		
+lb-1036	l3	l3_03	c3_02-a005		LPA and SEC identifying media scraping tools for Missions, 2023	faithful		
+lb-1037	l3	l3_03	c3_06-a011		USAID support to Russian exiles, Administrator statement, May 2023	wrong_detail	Label dates the statement 'May 2023'; no row prints May; the document title is dated June 20, 2023.	Administrator Power statement that USAID has been supporting Russian exiles, June 2023 document
+lb-1038	l3	l3_03	c3_04-a014		LAC bureau focal point for coordinating Meta trainings for missions	faithful		
+lb-1039	l3	l3_03	c3_05-a009		USAID/Guatemala ask to Meta on use of Meta products to form migrant caravans	faithful		
+lb-1040	l3	l3_03	c3_05-a018		USAID/Jordan FSNs on Jordanian reform policy committees, May 2023 report	faithful		
+lb-1041	l3	l3_03	c3_11-a011		OTI locally driven research on disinformation and hate speech networks	faithful		
+lb-1042	l3	l3_03	c3_03-a009		Three in-person communications training events for USAID workforce by LPA and IRC	faithful		
+lb-1043	l3	l3_03	c3_11-a009		Readout on communications campaigns and AFR reputational campaign training at IRC meeting	faithful		
+lb-1044	l3	l3_03	c3_01-a015		SEC planned hire of two personnel to monitor information manipulation risk, Q4 2024	faithful		
+lb-1045	l3	l3_03	c3_08-a003		Suggestion to create proactive talking points on forged NDI/USAID document incident, Nepal	wrong_detail	Label calls it a 'forged NDI/USAID document incident'; rows show only a Nepal disinformation incident NDI reported to Twitter, no forged document.	Suggestion to create proactive talking points on Nepal disinformation incident NDI reported to Twitter
+lb-1046	l3	l3_03	c1_01-a036	place	USAID/Colombia WASH communications campaign, August 2024	wrong_detail	Label says 'USAID/Colombia'; the rows, unit and country fields all say USAID/Kenya.	USAID/Kenya WASH communications campaign with boosted reach, 27-29 August 2024
+lb-1047	l3	l3_03	c3_06-a012		DDI/DRG proposed partnerships with tech sector on MDM tracking and reporting	faithful		
+lb-1048	l3	l3_03	c3_03-a010		USAID/Indonesia monitoring of threats against The Asia Foundation	faithful		
+lb-1049	l3	l3_03	c3_02-a008		AtmaGo COVID-19 information site, Atma Connect under MADANI, Indonesia, January 2020-October 2021	faithful		
+lb-1050	l3	l3_03	c1_05-a025	verb	Final USAID partnership language for Facebook: ad credits, info hubs, product support	overstates	Label calls it 'Final' partnership language; the document is titled DRAFT and every what says the draft proposes these items.	Draft USAID partnership language for Facebook: ad credits, Info Centers, product support, Information Hubs
+lb-1051	l3	l3_03	c3_06-a009		Information Integrity in the Sahel theory of change for programming	faithful		
+lb-1052	l3	l3_03	c3_05-a002		Proposed Belarus independent media inclusion list for Meta Cross Check Program, Press Council, Internews, 2023	faithful		
+lb-1053	l3	l3_03	c3_09-a019		IRC communications brainstorm: VoA, media allies and influencers debunking MDM	faithful		
+lb-1054	l3	l3_03	c1_03-a107	verb	Completed Meta LLaMA workshop for Slovak disinformation-tracking partners	overstates	Label says 'Completed' workshop; the quotation says only it would be useful to hold one, and what says USAID would ask Meta to hold it.	Proposed ask that Meta hold a LLaMA workshop for Slovak disinformation-tracking partners
+lb-1055	l3	l3_03	c3_03-a013		Connecting USAID partners to social media company contacts, Moldova, pre-cleared by GC	faithful		
+lb-1056	l3	l3_03	c3_05-a015		USAID/Guatemala ask that Meta invest in personnel and language tools against disinformation, 2024	faithful		
+lb-1057	l3	l3_03	c1_01-a056	number	Libya Transition Initiative 3 (Chemonics) moderate messaging, OTI, 2019-2022	wrong_detail	Label gives 2019-2022; the printed period is 5/2017-2/2022.	Libya Transition Initiative 3 (Chemonics) moderate messaging by civic actors, OTI, 2017-2022
+lb-1058	l3	l3_03	c3_01-a010		Democratic Openings report view of Hungary as candidate for DRG assistance	faithful		
+lb-1059	l3	l3_03	c3_11-a023		IRC Communications Working Group recommendation: minimum four DOCs at each Mission	faithful		
+lb-1060	l3	l3_03	c3_09-a002		DDI/DRG memo recommendation: expand partnerships with digital platforms and technology firms on MDM	faithful		
+lb-1061	l3	l3_03	c3_05-a004		Proposed support for civil society election situation rooms watching social media	faithful		
+lb-1062	l3	l3_03	c3_01-a016		Democratic Openings report recommendation to weigh regional effect in allocating resources	faithful		
+lb-1063	l3	l3_03	c3_05-a021		Draft answer proposing grants to LGBTI decriminalization campaigns and judiciary training	faithful		
+lb-1064	l3	l3_03	c3_07-a004		USAID/Ethiopia support to EthiopiaCheck fact-checking, including 2021 national elections	faithful		
+lb-1065	l3	l3_03	c3_04-a012		Tigne ni Maya radio campaign, Peace, Stabilization and Reconciliation Project (Creative Associates), Mali, 2022-2023	faithful		
+lb-1066	l3	l3_03	c3_03-a011		Kenya ad pilot debrief proposal: technology for quick threat identification and campaigns	faithful		
+lb-1067	l3	l3_03	c3_01-a022		Question to Google on partner access to humanitarian ad credits	faithful		
+lb-1068	l3	l3_03	c3_02-a012		USAID data, monitoring and audience and influencer research to target media literacy	faithful		
+lb-1069	l3	l3_03	c3_11-a025		Draft guidance on social and behavior change approaches for information integrity, May 2024	faithful		
+lb-1070	l3	l3_03	c3_02-a015		USAID/Global Health use of Critical Mention to monitor public-facing messaging	faithful		
+lb-1071	l3	l3_03	c3_11-a022		LPA remaining communications priorities: surge, analytics, Mission staffing and funding	faithful		
+lb-1072	l3	l3_03	c3_03-a003		USAID/Serbia continued work with Propulsion engaging youth after Connected campaign	wrong_detail	Label names a 'Connected campaign'; no row names the campaign, only 'the campaign's success'.	USAID/Serbia continued work with Propulsion engaging youth after a successful campaign
+lb-1073	l3	l3_03	c3_11-a019		YouTube offer of trainings for USAID communicators (FO, LPA, DOCs)	faithful		
+lb-1074	l3	l3_03	c3_09-a004		IR Council recommendation: open source intelligence and media analytics capability on MDM	faithful		
+lb-1075	l3	l3_03	c1_02-a034	place	Recommendation to Missions to engage nano and local influencers, from Poland campaign	wrong_detail	Label says 'from Poland campaign'; the rows and country field say the Nepal campaign (USAID/Nepal).	Recommendation to Missions to engage nano and local influencers, drawing on USAID/Nepal campaign
+lb-1076	l3	l3_03	c3_01-a025		CIO planned knowledge management system and data environment for threat information, Q4 2024	faithful		
+lb-1077	l3	l3_03	c3_03-a012		USAID-stated relationships with Alphabet and Meta for action in Moldova, Zambia, Armenia	faithful		
+lb-1078	l3	l3_03	c3_05-a007		Proposed USAID/DC elevation to Meta of Belarusian media cases such as BelSat, 2023	faithful		
+lb-1079	l3	l3_04	c3_02-a011		Memes, viral videos and explainers targeting disinformation-consuming audiences, Indonesia	faithful		
+lb-1080	l3	l3_04	c3_01-a004		Planned Central Asia multi-country media literacy and fact-checking activity from October 2023	faithful		
+lb-1081	l3	l3_04	c3_06-a007		USAID/Moldova portfolio-wide mitigation of Kremlin influence under CMKI and Clear Choice frameworks	faithful		
+lb-1082	l3	l3_04	c3_04-a008		Staff meeting note: content raised to platforms framed as referral not directive, 9/7/23	faithful		
+lb-1083	l3	l3_04	c3_11-a004		Mission DOC responsibilities listed in IRC Communications Working Group briefing	faithful		
+lb-1084	l3	l3_04	c3_01-a012		SEGA Democratic Openings report: five countries recommended for further USAID investment	faithful		
+lb-1085	l3	l3_04	c3_09-a028		IIR objective 5.3: enterprise knowledge management system cataloguing information manipulation threats	faithful		
+lb-1086	l3	l3_04	c1_05-a057	number	Information Resilience Council set up September 2042	wrong_detail	Label says 'September 2042'; the quotation, what and period_printed give September 2022.	Information Resilience Council set up by USAID in September 2022
+lb-1087	l3	l3_04	c3_05-a014		USAID/Guatemala question to Facebook on Facebook groups targeting migrants, March 2021	faithful		
+lb-1088	l3	l3_04	c3_01-a026		USAID program memes, viral videos and explainers for disinformation audiences, Indonesia	faithful		
+lb-1089	l3	l3_04	c3_03-a020		LPA push for support of remaining communications priorities, surge and analytics support	faithful		
+lb-1090	l3	l3_04	c3_01-a021		Primer recommendation to carry out actor mapping of the information ecosystem	faithful		
+lb-1091	l3	l3_04	c3_08-a002		Local partner primer on social media used to promote hate, Sri Lanka, sent to Facebook	faithful		
+lb-1092	l3	l3_04	c3_02-a009		USAID research and information diagnostics monitoring audiences and content consumed	faithful		
+lb-1093	l3	l3_04	c3_04-a001		USAID/Nicaragua question to Meta on Trusted Partners Program rapid response for media partners	faithful		
+lb-1094	l3	l3_04	c3_01-a027		Democratic Openings report recommendation on mix of democracy resources by sub-sector	faithful		
+lb-1095	l3	l3_04	c1_03-a092	place	USAID/Thailand report of video about USAID shared by implementing partners	wrong_detail	Label says 'USAID/Thailand'; the rows show USAID/Colombia's Executive Office reporting a video about USAID in Colombia.	USAID/Colombia report of a video about USAID shared by implementing partners, Colombia
+lb-1096	l3	l3_04	c3_09-a018		IIR OKR: Agency-wide standards and mechanisms to detect information manipulation threats	faithful		
+lb-1097	l3	l3_04	c3_01-a023		Request to Google for boost to trusted local partners and content, Ukraine and region	faithful		
+lb-1098	l3	l3_04	c3_07-a012		DRG statement that USAID does positive affirmative messaging	faithful		
+lb-1099	l3	l3_04	c3_10-a003		USAID DRG exchange with YouTube on Trusted Flagger program list of local groups	faithful		
+lb-1100	l3	l3_04	c1_02-a047	number	USAID/Serbia media monitoring by a local firm, $6,020 a year	wrong_detail	Label says '$6,020 a year'; the rows print '$6 K a year' and '$6,000 per year'.	USAID/Serbia media monitoring by a local firm, $6,000 a year
+lb-1101	l3	l3_04	c3_03-a008		Interagency exposure of Russian campaign on US public health work, West Africa	faithful		
+lb-1102	l3	l3_04	c3_03-a016		Talking points on legal issues of social media scraping about USAID	faithful		
+lb-1103	l3	l3_04	c3_05-a001		Meta training for FHI360 Community Health and Nutrition project, SBCC COVID-19 vaccine campaigns, Jordan	faithful		
+lb-1104	l3	l3_04	c3_07-a001		Due-out connecting USAID/Kosovo with EUCOM Russian Information Group, Balkans trip, March-May 2024	faithful		
+lb-1105	l3	l3_04	c3_02-a006		Mission reporting of disinformation-related threats to SEC via mdmreporting@usaid.gov	faithful		
+lb-1106	l3	l3_04	c3_09-a025		Currently resourced response capability: one analyst ($250k) and analysis tool ($450k)	faithful		
+lb-1107	l3	l3_04	c3_10-a002		Initial Response memo recommendation: expand USAID partnerships with digital platforms and emerging technology firms	faithful		
+lb-1108	l3	l3_04	c3_05-a008		Request to YouTube on Rabochy Ruh YouTube Ads account for paid promotion, Belarus	faithful		
+lb-1109	l3	l3_04	c3_09-a005		Mission reporting of disinformation-related threats to SEC via mdmreporting@usaid.gov	faithful		
+lb-1110	l3	l3_04	c3_07-a002		FMI engagement content: aim to match EU/INTPA country-level sentiment analysis	faithful		
+lb-1111	l3	l3_04	c3_04-a006		El Kul social media platform by BBC Media Action, Libya	faithful		
+lb-1112	l3	l3_04	c3_01-a030		Mission Kathmandu and MCC outreach against PRC disinformation on the MCC Compact, Nepal	faithful		
+lb-1113	l3	l3_04	c3_09-a029		SEC monitoring of foreign malign influence and response options	faithful		
+lb-1114	l3	l3_04	c3_06-a005		OTI and NUAAR women-led talk show Baranda, Sudan political transition	faithful		
+lb-1115	l3	l3_04	c1_05-a052	number	IIR Objective 5: expand Agency strategic communications with funds and staff	wrong_detail	Label says 'IIR Objective 5'; the quotation and what say 'Objective 2'.	IIR Objective 2: expand Agency strategic communications with funds and staff
+lb-1116	l3	l3_04	c3_05-a019		Proposed Go My Code founder as USAID 'tech Ambassador' across MENA	faithful		
+lb-1117	l3	l3_04	c3_02-a003		Working draft USAID definition of building resilience activities for the NSC	faithful		
+lb-1118	l3	l3_04	c3_09-a027		IRC communications brainstorm: agency-wide board for notifications of new MDM cases	faithful		
+lb-1119	l3	l3_04	c3_07-a009		Partner analysis of media representation of minorities in Lebanon, Libya and Yemen	faithful		
+lb-1120	l3	l3_04	c3_11-a003		Kenya ad pilot Q&A: Missions already run reputational campaigns in many places	faithful		
+lb-1121	l3	l3_04	c3_07-a010		USAID/India connecting Facebook with REVIVE partner Samhita on COVID communications, May 2021	faithful		
+lb-1122	l3	l3_04	c3_09-a026		IRC communications brainstorm: research and mechanism tracking MDM narratives in USAID sectors	faithful		
+lb-1123	l3	l3_04	c3_07-a007		Proposed USAID-YouTube collaboration via Internews Southeast Asia media activity, 2022	faithful		
+lb-1124	l3	l3_04	c3_05-a006		Draft hearing answer: USAID to learn from partner countries' approaches for domestic use	faithful		
+lb-1125	l3	l3_04	c3_09-a017		USAID connecting partner governments and civil society with technology companies	faithful		
+lb-1126	l3	l3_04	c3_09-a033		USAID review of State GPA, GEC and DoD social media monitoring tools	faithful		
+lb-1127	l3	l3_04	c3_04-a010		Ecuador Chequea fact-checking campaign by Fundamedios with OTI support, presidential elections, 2023	faithful		
+lb-1128	l3	l3_04	c1_02-a014	place	OTI work with MCIP and MRTOT on disinformation about the Reintegration Ministry, Jordan	wrong_detail	Label says 'Jordan'; the rows place OTI's work with MCIP and the Reintegration Ministry (MRTOT) in Ukraine.	OTI work with MCIP and MRTOT on disinformation about the Reintegration Ministry, Ukraine
+lb-1129	l3	l3_04	c3_05-a012		DRG Center request to Facebook on ePramova page warning and reach, Belarus, June 2021	faithful		
+lb-1130	l3	l3_04	c3_11-a014		Information Resilience Council (IR Council) established September 2022: proposal, charter, launch	faithful		
+lb-1131	l3	l3_04	c3_11-a010		LPA and DRG strategic communications structure for Missions since 2022	faithful		
+lb-1132	l3	l3_04	c3_04-s001		USAID staff raised connecting USAID missions in Latin America and the Caribbean with Meta'	faithful		
+lb-1133	l3	l3_04	c3_01-a020		Question to Google on streamlining feedback from U.S. agencies	faithful		

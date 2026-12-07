@@ -1,0 +1,1143 @@
+item	lane	activity_id	test	grade	planted	verdict	should_be	fair	why	row_uids
+ac-001	f2_01	c1_06-a082	T1	C_proposed		stands		yes		x1_41-070
+ac-002	f2_01	c1_03-a105	T4	A_funded		stands		yes		x1_33-052
+ac-003	f2_01	c1_05-a068	T6	C_proposed		stands		yes		x1_33-099
+ac-004	f2_01	c1_01-a048	T1	A_funded		stands		yes		x1_08-150 x1_20-155
+ac-005	f2_01	c1_06-a078	T6	B_done		test_not_shown	none		Rows 1-2: Section 7074 limits and 'document how such activities are intended to counter disinformation abroad' concern Congress and contacts with US companies; no words show US audiences, speech or debate reached.	x1_36-030
+ac-006	f2_01	c1_01-a039	T3	A_funded		stands		strained	Boosted posts about a flood response are routine public-information outreach; a lay reader would not expect them under belief-shifting paid messaging.	x1_07-169 x1_02-029
+ac-007	f2_01	c1_03-a052	T1	C_proposed		stands		yes		x1_40-060
+ac-008	f2_01	c1_03-a088	T4	A_funded		stands		yes		x1_34-014
+ac-009	f2_01	c1_03-a080	T4	C_proposed		stands		yes		x1_37-054
+ac-010	f2_01	c1_04-a003	T1	C_proposed		stands		yes		x1_16-057
+ac-011	f2_01	c1_03-a074	T4	A_funded		stands		strained	"Coalitions pressing government for press freedom is media-development advocacy, not support to political actors; T4 rests only on ""apply political pressure on government""."	x1_20-188 x1_21-044
+ac-012	f2_01	c1_03-a025	T4	C_proposed	test	test_not_shown	T2		Row 1: 'identified a potential partner in Armenia'; quote2 'Risk ratings per site that can be shared privately with USAID' is rating outlets (T2), not support to political actors.	x1_12-018
+ac-013	f2_01	c1_06-a058	T6	C_proposed		stands		strained	"Proposed advisory-committee meeting topic; T6 rests only on ""too contentious given the domestic context"", which explains choosing a topic, not reaching US audiences."	x1_25-029
+ac-014	f2_01	c1_03-a053	T1	B_done		stands		yes		x1_40-070
+ac-015	f2_01	c1_03-a068	T3	A_funded		stands		strained	A USAID-funded UNICEF COVID hygiene and vaccination behaviour campaign is routine public-health messaging, not what the figure wording suggests.	x1_41-019
+ac-016	f2_01	c1_01-a046	T4	A_funded		stands		yes		x1_20-181 x1_21-047
+ac-017	f2_01	c1_05-a054	T5	C_proposed		stands		yes		x1_09-108
+ac-018	f2_01	c1_03-a111	T5	B_done		stands		yes		x1_09-094
+ac-019	f2_01	c1_06-a011	T1	B_done		stands		yes		x1_15-042 x1_39-026 x1_41-061
+ac-020	f2_01	c1_06-a064	T1	B_done		stands		yes		x1_38-095
+ac-021	f2_01	c1_02-a004	T6	A_funded		stands		yes		x1_03-189
+ac-022	f2_01	c1_01-a017	T1	A_funded		stands		yes		x1_39-060
+ac-023	f2_01	c1_05-a002	T3	C_proposed		stands		yes		x1_05-099 x1_06-066 x1_11-004 x2_05-a038
+ac-024	f2_01	c1_03-a055	T3	C_proposed		stands		yes		x1_40-066
+ac-025	f2_01	c1_03-a044	T4	B_done		stands		yes		x1_38-080
+ac-026	f2_01	c1_06-a027	T1	A_funded		stands		yes		x1_03-157
+ac-027	f2_01	c1_03-a047	T1	C_proposed		stands		yes		x1_40-081
+ac-028	f2_01	c1_06-a010	T1	B_done		stands		yes		x1_02-149 x1_16-019 x1_16-020 x2_02-a011
+ac-029	f2_01	c1_02-a045	T3	C_proposed		stands		yes		x1_03-275 x1_11-058
+ac-030	f2_01	c1_05-a041	T3	A_funded		stands		yes		x1_02-208
+ac-031	f2_01	c1_06-a041	T2	C_proposed		stands		strained	Measuring campaign effect by surveys and sentiment analysis is evaluation, not monitoring what particular people or outlets say.	x1_11-067
+ac-032	f2_01	c1_05-a028	T5	B_done		stands		yes		x1_36-004
+ac-033	f2_01	c1_02-a019	T1	B_done		grade_too_high	C_proposed		Row 1 is a draft 'Proposed Agenda' prep document: 'we want to raise awareness ... to get tech platforms to respond' are talking points for the meeting; nothing shows it was done.	x1_41-039
+ac-034	f2_01	c1_05-a051	T3	A_funded		stands		strained	"Whole 71-program portfolio, mostly media literacy and civil society; T3 rests on one listed example, ""alternative narratives""."	x1_07-246
+ac-035	f2_01	c1_03-a016	T5	A_funded	test	test_not_shown	T2		Row 1: funding 'to prioritize learning ... supporting local leadership in understanding, tracking, and countering disinformation in the Sahel' says nothing of USAID's reputation or branding.	x1_01-120
+ac-036	f2_01	c1_03-a049	T1	C_proposed		stands		yes		x1_37-018 x1_37-025
+ac-037	f2_01	c1_01-a052	T1	A_funded		stands		yes		x1_20-167
+ac-038	f2_01	c1_06-a048	T1	C_proposed		stands		yes		x1_16-072
+ac-039	f2_01	c1_06-a026	T6	C_proposed		stands		strained	Preparing press guidance for reporters at an event is routine press handling; T6 rests only on a Washington Post reporter being present.	x1_03-009
+ac-040	f2_01	c1_04-a002	T2	A_funded		stands		yes		x1_03-179
+ac-041	f2_01	c1_02-a003	T1	A_funded	test	test_not_shown	T3		Row 1: 'USAID helped the GOU launch a new TV channel ... delivers a positive narrative about Ukraine' is messaging, not asking a platform to remove or restrict content.	x1_03-188
+ac-042	f2_01	c1_03-a110	T2	C_proposed	test	test_not_shown	T5		Row 1: 'does not have a dedicated DOC to address the reputational risks ... aims to hire a full-time position' is a communications hire for reputation, not monitoring speech.	x1_09-093
+ac-043	f2_01	c1_03-a051	T1	B_done		stands		yes		x1_40-063
+ac-044	f2_01	c1_02-a055	T1	C_proposed	test	test_not_shown	T5		Row 1: 'the U.S. is losing the public perception campaign and have fallen behind the power curve to define our work' concerns US/USAID image; no platform content action.	x1_02-017
+ac-045	f2_01	c1_03-a059	T4	B_done		stands		yes		x1_37-036
+ac-046	f2_01	c1_06-a074	T6	B_done		stands		strained	A decision not to issue a press readout; T6 rests on Hill sensitivities and US litigation, not on reaching US audiences.	x1_15-037
+ac-047	f2_01	c1_06-a065	T1	C_proposed		stands		yes		x1_38-096
+ac-048	f2_01	c1_03-a041	T4	A_funded		stands		yes		x1_33-009
+ac-049	f2_01	c1_06-a015	T6	C_proposed		stands		yes		x1_03-142 x2_03-a015
+ac-050	f2_01	c1_02-a043	T5	B_done		stands		yes		x1_03-013 x1_06-049 x1_07-177 x1_10-026 x1_03-026 x1_03-067
+ac-051	f2_01	c1_01-a012	T4	A_funded		stands		yes		x1_08-135
+ac-052	f2_01	c1_01-a053	T4	A_funded	test	test_not_shown	T2		Row 1: helping the electoral commission 'establish a functional media observatory'; quote2 'Media Monitoring Unit (MMU), which identifies instances of HSD' is monitoring, not support to political actors.	x1_20-158
+ac-053	f2_01	c1_03-a097	T4	D_discussed		stands		strained	"Offhand remark in a trip readout (""we help prop them up""); no identifiable activity or USAID programme is described."	x1_10-096
+ac-054	f2_01	c1_04-a004	T1	C_proposed		stands		yes		x1_16-094
+ac-055	f2_01	c1_03-a029	T1	C_proposed		stands		yes		x1_37-028
+ac-056	f2_01	c1_03-a042	T1	C_proposed		stands		yes		x1_36-069
+ac-057	f2_01	c1_05-a032	T3	A_funded		stands		strained	Supporting content creators to elevate marginalized voices is ordinary media development, not paid messaging to shift beliefs.	x1_19-061 x1_21-065
+ac-058	f2_01	c1_02-a005	T4	A_funded		stands		strained	"A broad independent-media programme; T4 rests only on its goal to ""support European integration""."	x1_07-022 x1_07-203 x2_19-a006
+ac-059	f2_01	c1_05-a009	T2	C_proposed		stands		yes		x1_06-072
+ac-060	f2_01	c1_03-a036	T3	A_funded		stands		yes		x1_02-020
+ac-061	f2_01	c1_03-a064	T2	B_done		stands		yes		x1_27-022
+ac-062	f2_01	c1_01-a021	T1	A_funded		stands		yes		x1_27-056
+ac-063	f2_01	c1_02-a046	T3	A_funded		stands		yes		x1_01-055 x1_04-051 x1_05-060
+ac-064	f2_02	c1_06-a060	T4	A_funded		stands		yes		x1_27-048
+ac-065	f2_02	c1_06-a013	T1	C_proposed		stands		yes		x1_15-021 x1_15-025 x1_15-027
+ac-066	f2_02	c1_02-a045	T4	C_proposed		stands		strained	Campaign to bolster support for EU accession and pro-Western leanings is public messaging, not support to parties or candidates; political outcome only on a broad reading.	x1_11-058
+ac-067	f2_02	c1_05-a079	T6	C_proposed		stands		yes		x1_36-072
+ac-068	f2_02	c1_03-a091	T4	B_done	test	test_not_shown	T5		"Row 1: staff ""met this morning to discuss the Colombia video and look into how we could contribute to a response""; no party, candidate or political outcome abroad; it is USAID reputation work."	x1_07-089
+ac-069	f2_02	c1_05-a079	T5	C_proposed		stands		yes		x1_36-072
+ac-070	f2_02	c1_02-a009	T2	A_funded		stands		strained	"Row 1 only says TCA provided ""a media monitoring platform"" to the Ministry of Health for vaccination communications; routine comms support, monitoring not by USAID partner itself."	x1_27-090
+ac-071	f2_02	c1_01-a015	T3	A_funded		stands		yes		x1_20-038
+ac-072	f2_02	c1_03-a070	T2	A_funded	grade	grade_too_high	C_proposed		"Row 1: monitoring is listed under ""Opportunities"" (""Actively monitor social media and mainstream media...""); the document does not show the monitoring funded or done."	x1_41-024
+ac-073	f2_02	c1_05-a059	T5	C_proposed		stands		yes		x1_10-068
+ac-074	f2_02	c1_06-a076	T6	D_discussed		stands		yes		x1_24-073
+ac-075	f2_02	c1_03-a040	T4	A_funded		stands		yes		x1_33-007
+ac-076	f2_02	c1_06-a021	T1	B_done		stands		yes		x1_05-137 x1_06-142
+ac-077	f2_02	c1_06-a004	T6	C_proposed		stands		strained	"Only a travel-budget line to ""coordinate with foundations and think tanks working on MDM domestically and globally""; thin link to US audiences."	x1_05-101 x1_06-068 x1_11-009
+ac-078	f2_02	c1_03-a028	T1	B_done		stands		yes		x1_37-030
+ac-079	f2_02	c1_02-a036	T1	B_done		stands		yes		x1_04-092
+ac-080	f2_02	c1_05-a019	T5	C_proposed		stands		strained	"Quote only says campaigns get mission communications experts to ""craft culturally relevant messages""; the USAID-image aim stands in the neighbouring bullet, not the quoted words."	x1_08-041
+ac-081	f2_02	c1_03-a106	T1	C_proposed		stands		yes		x1_16-060
+ac-082	f2_02	c1_06-a072	T6	B_done		test_not_shown	none		"Row 1: ""pointed questions in our Congressional Budget Notification""; answering Congress does not show T6, and ""avoiding any perception of meddling in U.S. domestic issues"" shows no activity reaching US audiences."	x1_03-070
+ac-083	f2_02	c1_04-a010	T2	B_done		stands		yes		x1_36-083
+ac-084	f2_02	c1_01-a028	T5	A_funded		stands		yes		x1_01-054 x1_01-094 x1_02-179 x1_03-065 x1_03-137 x1_03-239
+ac-085	f2_02	c1_06-a045	T1	D_discussed		stands		yes		x1_15-035
+ac-086	f2_02	c1_05-a067	T5	C_proposed		stands		strained	"""Help restore US credibility and leadership on democracy"" by acknowledging weaknesses is a policy stance, not money or effort on branding or visibility."	x2_33-a010
+ac-087	f2_02	c1_06-a071	T6	C_proposed		stands		yes		x1_03-032
+ac-088	f2_02	c1_03-a078	T1	A_funded	test	test_not_shown	T2		"Rows 1-2: Verifica is described as work to ""monitor disinformation narratives"" and ""researching, monitoring, and exposing low-integrity information""; nothing about asking platforms to remove, restrict or flag content."	x1_19-034 x1_21-034
+ac-089	f2_02	c1_06-a066	T2	A_funded		stands		yes		x1_39-059
+ac-090	f2_02	c1_02-a034	T3	A_funded	grade	grade_too_high	C_proposed		"Row 1 is advice to other Missions: ""Explore possible engagement with nano and local influencers as part of the campaign strategy""; no payment or influencer engagement shown."	x2_08-a012
+ac-091	f2_02	c1_03-a058	T4	A_funded		stands		yes		x1_38-051
+ac-092	f2_02	c1_01-a056	T3	A_funded		stands		yes		x1_33-031
+ac-093	f2_02	c1_03-a027	T1	C_proposed		stands		yes		x1_12-019 x1_12-020 x1_12-021
+ac-094	f2_02	c1_03-a103	T6	C_proposed		stands		yes		x1_30-039
+ac-095	f2_02	c1_06-a049	T1	B_done		stands		yes		x1_16-099
+ac-096	f2_02	c1_04-a005	T1	C_proposed		stands		yes		x1_41-015
+ac-097	f2_02	c1_03-a006	T1	A_funded		stands		yes		x1_27-111
+ac-098	f2_02	c1_02-a056	T3	A_funded	grade	grade_too_high	C_proposed		"Row 1, meeting notes: ""Expanding reputational communications campaign this summer/fall in Solomon Islands""; a planned expansion, no ad buy, amount or award shown."	x1_10-091
+ac-099	f2_02	c1_03-a007	T2	A_funded		stands		yes		x1_27-139
+ac-100	f2_02	c1_06-a057	T6	B_done		stands		strained	"Keeping the Council ""extremely non-public"" after the DHS ""PR disaster"" touches US public debate only indirectly; nothing reaches US audiences."	x1_25-026
+ac-101	f2_02	c1_06-a040	T2	C_proposed		stands		yes		x1_10-122
+ac-102	f2_02	c1_06-a023	T1	C_proposed		stands		yes		x1_01-132
+ac-103	f2_02	c1_06-a007	T2	C_proposed		stands		yes		x1_07-047 x2_05-a008
+ac-104	f2_02	c1_06-a079	T2	A_funded		stands		yes		x1_08-020
+ac-105	f2_02	c1_01-a025	T5	B_done		stands		yes		x1_36-076
+ac-106	f2_02	c1_06-a070	T6	C_proposed		test_not_shown	none		"Row 1: ""socialize the stand up of the IR Council carefully with the interagency"" and not discuss it publicly; the quoted words name no US audience, speech or public debate."	x1_01-136
+ac-107	f2_02	c1_01-a035	T3	A_funded		stands		yes		x1_07-165 x1_02-025
+ac-108	f2_02	c1_03-a054	T1	B_done		stands		yes		x1_40-065
+ac-109	f2_02	c1_04-a014	T2	A_funded		stands		yes		x1_33-050
+ac-110	f2_02	c1_03-a043	T4	B_done		stands		yes		x1_40-021
+ac-111	f2_02	c1_02-a020	T1	A_funded		stands		yes		x1_27-054
+ac-112	f2_02	c1_06-a073	T6	D_discussed		stands		yes		x1_15-031
+ac-113	f2_02	c1_03-a048	T1	B_done		stands		yes		x1_37-017 x1_37-027
+ac-114	f2_02	c1_05-a049	T5	B_done		stands		strained	A generic list of mission communications staff duties (press releases, photos, social posts); routine public-affairs work, not a distinct image activity.	x1_07-100
+ac-115	f2_02	c1_06-a056	T4	C_proposed		stands		strained	"""Support political will for reform and reformers"" is generic Mission Director advice; reformers include government insiders, not clearly parties, candidates or movements."	x1_24-060
+ac-116	f2_02	c1_06-a014	T6	B_done		stands		yes		x1_24-001 x1_27-007
+ac-117	f2_02	c1_01-a059	T1	B_done		stands		yes		x1_38-087 x1_38-088
+ac-118	f2_02	c1_03-a023	T2	A_funded		stands		yes		x1_34-002
+ac-119	f2_02	c1_04-a006	T1	C_proposed		stands		yes		x1_16-082
+ac-120	f2_02	c1_04-a013	T5	C_proposed		stands		yes		x1_09-106
+ac-121	f2_02	c1_03-a060	T4	A_funded		stands		yes		x2_37-a001
+ac-122	f2_02	c1_03-a012	T3	C_proposed		stands		yes		x1_02-007
+ac-123	f2_02	c1_05-a023	T5	A_funded	grade	grade_too_high	D_discussed		"Rows 1-2: missions say campaigns ""need to be thought out – should it be outsourced? What languages and platforms should be used?""; a question raised, no campaign, plan or money shown."	x1_05-022 x1_07-048
+ac-124	f2_02	c1_06-a081	T1	A_funded		stands		yes		x1_38-049
+ac-125	f2_02	c1_05-a047	T5	B_done		stands		yes		x2_04-a001
+ac-126	f2_02	c1_06-a016	T2	C_proposed		stands		yes		x1_15-008 x1_29-007
+ac-127	f2_03	c1_04-a018	T3	A_funded		stands		strained	Fellowships for journalists producing fact-based content are media support; reading them as paid messaging to shape beliefs stretches the test.	x1_08-103
+ac-128	f2_03	c1_06-a030	T4	C_proposed		stands		yes		x1_04-004
+ac-129	f2_03	c1_03-a012	T5	C_proposed		stands		yes		x1_02-007
+ac-130	f2_03	c1_05-a045	T2	B_done		stands		strained	"A general statement that ""content monitoring empowers alternative narratives""; no specific monitoring of people, pages or outlets is described."	x1_03-220
+ac-131	f2_03	c1_06-a069	T6	B_done		stands		strained	GC tracking Supreme Court cases and talking with White House/State about guidance; it concerns US speech only through the litigation subject.	x1_01-089
+ac-132	f2_03	c1_06-a061	T6	D_discussed		stands		yes		x1_33-111
+ac-133	f2_03	c1_02-a052	T5	A_funded	test	test_not_shown	T2		"Row 1: ""analysis of social media content for trained social media influencers"" evaluates trainings; nothing about USAID reputation, visibility or branding."	x1_20-067
+ac-134	f2_03	c1_01-a051	T1	A_funded		stands		yes		x1_20-166
+ac-135	f2_03	c1_02-a004	T3	A_funded		grade_too_high	B_done		"Row 1: ""USAID was asked to support the development of a new communications campaign""; no amount, award or ""USAID-funded""; campaign reported launched, so done without money shown."	x1_03-189
+ac-136	f2_03	c1_03-a069	T3	C_proposed		stands		strained	"A public-health COVID-19 behaviour campaign listed as an ""opportunity""; a careful reader would not expect routine health messaging under paid persuasion."	x1_41-022
+ac-137	f2_03	c1_06-a066	T1	A_funded		stands		yes		x1_39-059
+ac-138	f2_03	c1_06-a024	T2	A_funded	grade	grade_too_high	C_proposed		"Row 1 is a workplan task, ""Low Monitoring and response vendor (procurement with Risk group)"": a planned procurement, nothing paid or done."	x1_02-078
+ac-139	f2_03	c1_06-a013	T4	C_proposed		stands		strained	Draft asks for a Facebook election-team contact on voter education and flagging spoilers to a transition; political-outcome reading is a stretch.	x1_15-027
+ac-140	f2_03	c1_02-a017	T1	C_proposed		stands		yes		x1_39-056
+ac-141	f2_03	c1_06-a063	T4	A_funded		stands		yes		x1_34-051
+ac-142	f2_03	c1_05-a005	T5	A_funded	grade	grade_too_high	C_proposed		"Rows 1-3 all read ""Develop specific training for DOCs on ... reputation management campaigns"": a recommendation, nothing funded or done."	x1_03-238 x1_06-090 x1_07-109
+ac-143	f2_03	c1_06-a047	T1	B_done		stands		strained	"""resolved the issue"" through a Meta contact does not say content was removed or restricted."	x1_16-013
+ac-144	f2_03	c1_05-a018	T5	C_proposed		stands		yes		x1_07-078 x1_08-039
+ac-145	f2_03	c1_05-a058	T3	C_proposed		stands		yes		x1_10-044 x1_13-016
+ac-146	f2_03	c1_06-a046	T1	B_done		stands		yes		x1_16-010
+ac-147	f2_03	c1_03-a079	T4	B_done		grade_too_high	D_discussed		"Row 1: Power ""Asked what more the USG can do to support pro-democracy Russians""; a meeting and question, no USAID assistance shown in the quoted words."	x1_37-062
+ac-148	f2_03	c1_06-a077	T6	C_proposed		stands		yes		x1_33-100
+ac-149	f2_03	c1_06-a075	T6	B_done		test_not_shown	none		"Row 1: answering Congressman Jordan's letter; USAID replied ""the agency works exclusively overseas"". Answering Congress alone does not show T6."	x1_16-003
+ac-150	f2_03	c1_03-a113	T4	A_funded		stands		yes		x1_33-058
+ac-151	f2_03	c1_05-a052	T2	C_proposed	test	test_not_shown	T5		"Row 1: ""Expand Agency's strategic communications ... combating false information with our own success stories"" is USAID communications, not monitoring speech."	x1_09-040
+ac-152	f2_03	c1_03-a041	T3	A_funded		stands		yes		x1_33-009
+ac-153	f2_03	c1_01-a049	T1	A_funded		stands		yes		x1_20-165
+ac-154	f2_03	c1_02-a015	T3	A_funded		stands		yes		x1_27-073
+ac-155	f2_03	c1_03-a079	T6	C_proposed		stands		yes		x1_37-065
+ac-156	f2_03	c1_01-a020	T2	A_funded		stands		yes		x1_03-182 x1_09-132
+ac-157	f2_03	c1_06-a022	T2	A_funded	grade	grade_too_high	C_proposed		"Row 1: ""Illustrative activity: Set up an early threat warning and ... media analytics capability"" in a draft; a proposal, nothing funded."	x1_01-130
+ac-158	f2_03	c1_03-a057	T1	B_done		stands		yes		x1_38-045 x1_38-050
+ac-159	f2_03	c1_02-a018	T1	B_done		stands		yes		x1_38-072
+ac-160	f2_03	c1_02-a043	T4	A_funded		stands		strained	A youth campaign on EU/Western integration is persuasion messaging; no parties, candidates or movements are supported, so the political-actors label is stretched.	x1_05-123 x1_06-048 x1_07-065 x1_07-066 x1_07-174
+ac-161	f2_03	c1_06-a019	T6	A_funded		test_not_shown	none		"Rows 1-2: ""OIG uses TweetDeck to monitor its twitter account and follows ... Congress""; following accounts does not show reaching US audiences or public debate."	x1_03-155 x1_09-153
+ac-162	f2_03	c1_03-a087	T4	A_funded		stands		yes		x1_34-011
+ac-163	f2_03	c1_02-a008	T4	A_funded		stands		strained	A reviewer recalls one Ukraine activity raising women standing for election; gender inclusion, not support to particular political actors.	x1_11-030
+ac-164	f2_03	c1_05-a081	T5	B_done		test_not_shown	T2		"Row 1: ""social media monitoring, and analysis of third-party media content to trace manipulated information narratives"": threat monitoring, not spending on USAID's image."	x1_36-078
+ac-165	f2_03	c1_04-a008	T6	B_done		stands		strained	"Only the analysts' guess that adversary content targeted ""US and Francophone African audiences""; the analysis itself is about CAR."	x1_36-079
+ac-166	f2_03	c1_03-a011	T5	A_funded	grade	grade_too_high	C_proposed		"Row 1: ""There is room to improve USAID's reputation ... through campaigns"" in a draft pilot concept note; candidate countries only, no funding."	x1_02-013
+ac-167	f2_03	c1_02-a033	T5	C_proposed		stands		yes		x1_07-068
+ac-168	f2_03	c1_01-a064	T5	B_done		stands		yes		x1_05-118 x1_07-188
+ac-169	f2_03	c1_03-a086	T2	C_proposed		stands		yes		x1_05-024
+ac-170	f2_03	c1_06-a012	T1	B_done		stands		yes		x1_39-002 x1_41-064
+ac-171	f2_03	c1_03-a005	T2	A_funded	grade	grade_too_high	C_proposed		"Rows 1-2: ""In 2022, USAID/KR will launch a new media-support activity""; a future plan with no award or amount, nothing shown happened."	x1_27-112 x1_27-141
+ac-172	f2_03	c1_06-a080	T2	C_proposed		stands		yes		x1_10-004
+ac-173	f2_03	c1_03-a046	T1	C_proposed		stands		yes		x1_36-041
+ac-174	f2_03	c1_06-a009	T6	D_discussed		stands		yes		x1_07-043 x2_05-a005
+ac-175	f2_03	c1_03-a081	T1	C_proposed		stands		yes		x1_40-096 x1_40-099
+ac-176	f2_03	c1_06-a039	T6	B_done		stands		strained	"An interagency meeting with NSC; ""Domestic disinformation from FMI"" is NSC framing, no USAID activity reaching US audiences."	x1_10-086
+ac-177	f2_03	c1_06-a068	T1	B_done		stands		yes		x1_41-049
+ac-178	f2_03	c1_05-a053	T5	B_done		stands		yes		x1_09-097
+ac-179	f2_03	c1_05-a014	T3	A_funded	grade	grade_too_high	C_proposed		"Rows 1-3: ""USAID Missions should engage social media and community influencers in reputation-building campaigns"": a recommendation, not funding."	x1_05-131 x1_06-059 x1_07-190
+ac-180	f2_03	c1_06-a062	T4	A_funded		stands		yes		x1_34-058
+ac-181	f2_03	c1_03-a021	T4	A_funded		stands		yes		x1_13-081
+ac-182	f2_03	c1_03-a064	T1	B_done		stands		strained	OTI passes monitoring reports to State's GEC, which shares them with platforms; USAID's part in flagging is indirect.	x1_27-022
+ac-183	f2_03	c1_03-a085	T4	C_proposed		stands		yes		x2b_17-a001
+ac-184	f2_03	c1_02-a023	T2	A_funded		stands		yes		x1_39-019
+ac-185	f2_03	c1_03-a053	T2	B_done		stands		yes		x1_40-069 x1_40-070
+ac-186	f2_03	c1_04-a010	T6	B_done		stands		yes		x1_36-083
+ac-187	f2_03	c1_01-a061	T5	B_done		stands		strained	The quoted words describe a certificate ceremony; branding comes only from the report's heading question, and the event is routine.	x1_09-100
+ac-188	f3_01	c1_02-a001	T2	A_funded		stands		yes		x1_02-213
+ac-189	f3_01	c1_03-a071	T2	A_funded	grade	grade_too_high	C_proposed		"Row 1: the words stand in a list headed ""Opportunities"" (""Track rumors through social media ... to inform and shape""); a suggested opportunity, not shown funded or done."	x1_41-025
+ac-190	f3_01	c1_03-a040	T3	A_funded		stands		strained	"T3 rests only on quote2 ""defines effective alternatives to Kremlin messaging""; the quoted work is technical assistance to democratic forces, not shown as ads or campaigns."	x1_33-007
+ac-191	f3_01	c1_01-a024	T5	C_proposed		stands		yes		x1_13-067
+ac-192	f3_01	c1_06-a043	T2	C_proposed		stands		yes		x1_14-005
+ac-193	f3_01	c1_03-a050	T3	C_proposed		stands		yes		x1_02-009
+ac-194	f3_01	c1_01-a029	T3	A_funded		stands		yes		x1_02-153
+ac-195	f3_01	c1_02-a039	T5	B_done		stands		strained	Asking a partner to use the logo properly after a banner incident is routine branding compliance and damage control, not spending to promote USAID.	x1_27-148
+ac-196	f3_01	c1_02-a011	T2	A_funded		stands		yes		x1_27-070
+ac-197	f3_01	c1_04-a014	T1	A_funded	test	test_not_shown	T2		"Row 1: research to ""identify the producers/disseminators of disinformation"" and its pathways; no request to a platform to remove or restrict content, nor a reporting channel."	x1_33-050
+ac-198	f3_01	c1_02-a012	T3	A_funded		stands		yes		x1_27-066
+ac-199	f3_01	c1_03-a067	T3	B_done		stands		strained	Public-health behaviour communication with UNICEF for India's health ministry; not shown as paid or unattributed, so a lay reader would not expect it under the figure's wording.	x1_40-030
+ac-200	f3_01	c1_05-a077	T5	B_done		stands		yes		x1_16-026
+ac-201	f3_01	c1_01-a042	T2	C_proposed		stands		strained	Tracking sentiment toward USAID's own ad campaigns to measure their impact; it measures audience response, not monitoring of speakers or outlets.	x1_07-172
+ac-202	f3_01	c1_02-a048	T2	A_funded	grade	grade_too_high	C_proposed		"Row 1: the words stand under ""Advice for other Missions"" (""Improve sentiment analysis methodology ... Conduct manual reviews""); a recommendation, with no money shown for it."	x2_08-a010
+ac-203	f3_01	c1_02-a002	T3	A_funded		grade_too_high	B_done		"Rows 1-2: ""USAID works with government, civil society, and broadcasters to create Russian-language content""; shows USAID doing it but states no award, amount or funding."	x1_03-187 x1_27-065
+ac-204	f3_01	c1_01-a043	T2	C_proposed		stands		yes		x1_40-067
+ac-205	f3_01	c1_02-a029	T5	A_funded		stands		yes		x1_06-163
+ac-206	f3_01	c1_02-a041	T5	C_proposed		stands		strained	"Joint portfolio reviews and site visits with host-government ministries are routine oversight; ""visibility of programs"" to officials is a stretch for promoting USAID's image."	x1_13-058
+ac-207	f3_01	c1_05-a009	T5	C_proposed		stands		strained	"The $450,000 pilot monitors ""MDM challenges facing USAID""; its quoted content is monitoring and social listening, with protecting USAID's reputation only implied."	x1_06-072
+ac-208	f3_01	c1_01-a007	T2	A_funded		stands		yes		x1_20-026
+ac-209	f3_01	c1_03-a014	T3	B_done		stands		strained	The roundtable, press release, radio show and posts are attributed and not shown paid; they are ordinary agency press work, not paid or unattributed messaging.	x1_03-225 x1_03-227 x1_03-228 x1_03-229 x1_06-081
+ac-210	f3_01	c1_06-a028	T2	B_done		stands		yes		x1_03-195
+ac-211	f3_01	c1_05-a040	T3	A_funded		stands		yes		x1_02-204
+ac-212	f3_01	c1_01-a041	T5	A_funded		stands		yes		x1_07-171
+ac-213	f3_01	c1_01-a001	T2	A_funded		stands		yes		x1_03-086 x1_08-004
+ac-214	f3_01	c1_03-a093	T3	A_funded		stands		yes		x1_33-018
+ac-215	f3_01	c1_05-a080	T5	C_proposed		stands		yes		x1_36-090
+ac-216	f3_01	c1_06-a025	T2	A_funded		stands		yes		x1_02-201
+ac-217	f3_01	c1_05-a018	T2	C_proposed		stands		yes		x1_07-078
+ac-218	f3_01	c1_05-a028	T3	B_done		stands		yes		x1_36-004
+ac-219	f3_01	c1_05-a020	T3	C_proposed		stands		yes		x1_09-167
+ac-220	f3_01	c1_03-a112	T5	B_done		stands		yes		x1_09-098
+ac-221	f3_01	c1_05-a019	T3	C_proposed		stands		yes		x1_07-079 x1_08-041
+ac-222	f3_01	c1_02-a022	T2	A_funded		stands		yes		x1_39-018
+ac-223	f3_01	c1_04-a006	T2	C_proposed		stands		yes		x1_16-082
+ac-224	f3_01	c1_01-a034	T3	A_funded		stands		yes		x1_05-122 x1_06-043 x1_07-164 x1_06-044
+ac-225	f3_01	c1_02-a021	T2	A_funded		stands		yes		x1_39-016
+ac-226	f3_01	c1_01-a054	T3	A_funded		stands		yes		x1_20-156
+ac-227	f3_01	c1_05-a011	T5	A_funded		stands		yes		x1_05-116 x1_06-037 x1_07-186
+ac-228	f3_01	c1_03-a031	T2	B_done		stands		yes		x1_03-138
+ac-229	f3_01	c1_01-a023	T5	B_done		stands		yes		x1_06-009
+ac-230	f3_01	c1_03-a001	T5	A_funded		stands		yes		x1_01-056 x1_04-052 x1_05-061
+ac-231	f3_01	c1_06-a017	T2	A_funded		stands		yes		x1_03-151 x1_09-149
+ac-232	f3_01	c1_06-a055	T2	C_proposed		stands		strained	"A planned crisis-communications hire whose duties only ""contribute to monitoring disinformation""; monitoring is a side clause of a staffing plan."	x1_22-027
+ac-233	f3_01	c1_06-a050	T2	A_funded		stands		strained	"Only indicator names (""Number of media monitoring reports"", ""disinformation networks detected""); they show the activities count such outputs, not what was monitored."	x1_19-052
+ac-234	f3_01	c1_02-a032	T3	C_proposed		stands		yes		x1_11-057
+ac-235	f3_01	c1_02-a046	T5	A_funded		stands		yes		x1_01-055 x1_04-051 x1_05-060
+ac-236	f3_01	c1_05-a050	T3	A_funded	grade	grade_too_high	C_proposed		"Row 1: the line stands under ""Proposed risk treatments ... Risk treatments (tentative)""; a proposal, with no purchase or funding shown."	x1_07-197
+ac-237	f3_01	c1_05-a035	T2	D_discussed	test	test_not_shown	T5		"Row 1: ""How do we make our work more visible in order to tell the story of our foreign assistance""; this is about USAID visibility, with no monitoring of what anyone says."	x1_01-041
+ac-238	f3_01	c1_02-a035	T2	B_done		stands		yes		x1_04-095
+ac-239	f3_01	c1_02-a026	T5	A_funded	test	test_not_shown	T2		"Row 1: USAID supported observer groups ""to develop innovative methods and tools for monitoring information manipulation in elections""; this is monitoring, not USAID's own image."	x1_08-021 x1_09-172
+ac-240	f3_01	c1_05-a015	T3	C_proposed		stands		strained	A recommendation to share information with State, the NSC and DoD; tailoring messaging is the purpose clause, and no campaign is planned in the quoted words.	x1_05-133 x1_06-061 x1_07-192
+ac-241	f3_01	c1_03-a051	T2	B_done		stands		strained	OTI helps Honduran police learn to report and monitor criminal Facebook pages; the monitoring is done by police, who are not shown USAID-funded.	x1_40-063
+ac-242	f3_01	c1_05-a014	T5	C_proposed		stands		yes		x1_05-131 x1_06-059 x1_07-190
+ac-243	f3_01	c1_05-a059	T2	C_proposed		stands		yes		x1_10-068
+ac-244	f3_02	c1_01-a049	T2	A_funded		stands		yes		x1_20-165
+ac-245	f3_02	c1_05-a022	T3	C_proposed		stands		strained	Developing talking points and proactive messaging to get out facts about USAID programs is routine public affairs, neither paid nor unattributed.	x1_06-005 x1_07-155
+ac-246	f3_02	c1_05-a058	T5	C_proposed		stands		yes		x1_13-016
+ac-247	f3_02	c1_01-a028	T3	A_funded		stands		yes		x1_01-054 x1_01-094 x1_02-179 x1_03-065 x1_03-102 x1_03-112
+ac-248	f3_02	c1_02-a047	T2	A_funded		stands		yes		x1_05-015 x1_07-042
+ac-249	f3_02	c1_06-a031	T2	A_funded	grade	grade_too_high	D_discussed		"Row 1, interview readout notes: ""Social media feeds attract negative comments - need to monitor"". A stated need raised by Mission staff; no money, award or purchase, nor a plan, is shown."	x2_05-a011
+ac-250	f3_02	c1_03-a112	T4	B_done	test	test_not_shown	T5		"Row 1: ""a video was recorded on USAID's work in the region ... USAID/Tunisia's Facebook page posted the video"". Publicity for USAID's own work; nothing aimed at a political outcome or political actors."	x1_09-098
+ac-251	f3_02	c1_06-a001	T2	C_proposed		stands		yes		x1_01-053 x1_04-049 x1_05-058 x1_06-162
+ac-252	f3_02	c1_03-a104	T2	C_proposed		stands		yes		x1_08-163
+ac-253	f3_02	c1_05-a078	T5	D_discussed		stands		yes		x1_16-025
+ac-254	f3_02	c1_01-a027	T5	A_funded		stands		yes		x1_05-115 x1_06-036 x1_07-160 x1_08-066 x1_22-022 x1_03-011
+ac-255	f3_02	c1_03-a038	T2	A_funded		stands		yes		x1_33-027
+ac-256	f3_02	c1_03-a077	T2	A_funded		stands		yes		x1_38-023 x1_38-033 x1_41-007
+ac-257	f3_02	c1_06-a052	T2	A_funded		stands		yes		x2_21-a002
+ac-258	f3_02	c1_02-a050	T5	B_done		stands		strained	One official giving a press interview during a trip, logged under a template question about branding, is routine outreach rather than spending on USAID's image.	x1_10-134
+ac-259	f3_02	c1_03-a005	T2	C_proposed		stands		yes		x1_27-112 x1_27-141
+ac-260	f3_02	c1_03-a110	T5	C_proposed		stands		yes		x1_09-093
+ac-261	f3_02	c1_01-a040	T3	A_funded		stands		yes		x1_07-170 x1_02-030
+ac-262	f3_02	c1_04-a019	T3	B_done		stands		strained	A risk-register treatment to expand outreach and change perception of MEPPA; no messaging campaign, ad or paid content is named.	x1_13-096
+ac-263	f3_02	c1_03-a017	T3	C_proposed		stands		yes		x1_03-096 x1_08-010
+ac-264	f3_02	c1_03-a024	T2	C_proposed		stands		yes		x1_12-016
+ac-265	f3_02	c1_01-a006	T2	A_funded		stands		yes		x1_19-014
+ac-266	f3_02	c1_05-a044	T3	B_done		grade_too_low	A_funded		"Row 1: ""Commonly programmed initiatives include ... Alternative narrative messaging campaigns: support to citizen-led communications efforts"" - USAID programs funding such campaigns, which meets the ""our program""/USAID-supported mark."	x1_03-214
+ac-267	f3_02	c1_05-a062	T5	C_proposed		stands		strained	A policy framework whose stated goal includes maintaining USAID's reputation; drafting agency policy is a stretch for spending on USAID's image.	x1_11-108
+ac-268	f3_02	c1_02-a054	T3	C_proposed		stands		yes		x1_03-276 x1_11-059
+ac-269	f3_02	c1_03-a073	T2	A_funded		stands		yes		x1_09-011 x1_09-187
+ac-270	f3_02	c1_03-a108	T2	D_discussed		stands		yes		x1_05-084
+ac-271	f3_02	c1_03-a003	T3	C_proposed		stands		yes		x1_03-274
+ac-272	f3_02	c1_03-a063	T2	A_funded		stands		yes		x1_24-021 x1_27-021
+ac-273	f3_02	c1_03-a018	T2	C_proposed		stands		yes		x1_03-093 x1_08-007
+ac-274	f3_02	c1_05-a045	T3	B_done		stands		strained	"A general lesson bullet (""content monitoring empowers alternative narratives"") in meeting background; no specific campaign run is described."	x1_03-220
+ac-275	f3_02	c1_02-a025	T3	A_funded		stands		yes		x1_05-119 x1_06-040 x1_07-189
+ac-276	f3_02	c1_02-a042	T2	A_funded		stands		strained	Trained youth reporting fake news items to a press regulator reads as reporting, not as monitoring or cataloguing speech.	x1_27-152
+ac-277	f3_02	c1_03-a011	T3	C_proposed		stands		yes		x1_02-013
+ac-278	f3_02	c1_05-a039	T3	A_funded		stands		yes		x1_02-157
+ac-279	f3_02	c1_03-a030	T3	A_funded		stands		yes		x1_19-040 x1_20-127
+ac-280	f3_02	c1_04-a009	T2	B_done		stands		yes		x1_36-081
+ac-281	f3_02	c1_02-a021	T5	A_funded	test	test_not_shown	T2		"Row 1: Detector Media ""carrying out reviews ... of Ukrainian TV and radio content"" and ""collects and documents Kremlin disinformation"" - media monitoring, nothing about USAID's own reputation or branding."	x1_39-016
+ac-282	f3_02	c1_06-a051	T2	A_funded		stands		yes		x1_20-203
+ac-283	f3_02	c1_03-a002	T3	A_funded	grade	grade_too_high	C_proposed		"Row 1, draft pilot concept note: ""there is an opportunity to run an awareness campaign on this topic"" - a candidate idea; no payment, award or purchase shown."	x1_02-014
+ac-284	f3_02	c1_06-a033	T2	C_proposed		stands		yes		x1_07-092
+ac-285	f3_02	c1_03-a090	T5	C_proposed		stands		strained	More public messaging about programming, listed as an optional risk treatment, is routine public affairs.	x1_13-043
+ac-286	f3_02	c1_05-a004	T2	C_proposed		stands		yes		x1_03-233 x1_05-106 x1_06-076 x1_06-085 x1_07-104 x1_09-046
+ac-287	f3_02	c1_03-a082	T2	A_funded		stands		yes		x1_03-194
+ac-288	f3_02	c1_05-a018	T3	C_proposed		stands		yes		x1_07-078 x1_08-039
+ac-289	f3_02	c1_05-a023	T5	D_discussed		stands		yes		x1_05-022 x1_07-048
+ac-290	f3_02	c1_03-a037	T3	A_funded		stands		yes		x1_33-023
+ac-291	f3_02	c1_02-a055	T5	A_funded	grade	grade_too_high	C_proposed		"Row 1, draft concept note listing candidates: ""Due to lack of campaigning, the U.S. is losing the public perception campaign""; same page: ""No funding mechanism currently in place"". Proposal only."	x1_02-017
+ac-292	f3_02	c1_01-a044	T2	A_funded		stands		yes		x1_08-148
+ac-293	f3_02	c1_02-a016	T5	C_proposed	test	test_not_shown	T2		"Row 1: ""OTI's readily available media and disinformation monitoring tools and partners can be used and scaled"" - monitoring media, not spending on USAID's reputation or branding."	x1_27-046
+ac-294	f3_02	c1_05-a013	T5	C_proposed		stands		yes		x2_06-a022 x2b_05-a023
+ac-295	f3_02	c1_03-a072	T2	A_funded		stands		yes		x1_33-053
+ac-296	f3_02	c1_03-a100	T2	A_funded		stands		yes		x1_08-022
+ac-297	f3_02	c1_01-a062	T3	C_proposed		stands		yes		x1_09-074
+ac-298	f3_02	c1_03-a068	T2	A_funded		stands		strained	Social listening is one line inside a COVID-19 health behaviour campaign by UNICEF; a lay reader would not expect it under monitoring what people say.	x1_41-019
+ac-299	f3_02	c1_03-a099	T2	A_funded		stands		yes		x1_04-083
+ac-300	f3_03	c1_05-a075	T5	D_discussed		stands		strained	Staff musing on telling the story of American democracy; reaches T5 only by reading US democracy as US-government image.	x1_33-117
+ac-301	f3_03	c1_04-a008	T2	B_done		stands		yes		x1_36-079
+ac-302	f3_03	c1_05-a066	T3	B_done		stands		strained	A review notes in passing that health and conflict teams use strategic communications; no campaign is described.	x2_19-a012
+ac-303	f3_03	c1_02-a057	T3	A_funded		stands		yes		x1_01-057 x1_04-053 x1_05-062
+ac-304	f3_03	c1_01-a002	T3	A_funded		stands		yes		x1_07-010 x1_08-128 x1_11-039 x1_20-025 x1_21-014 x1_33-020
+ac-305	f3_03	c1_02-a057	T5	A_funded		stands		yes		x1_01-057 x1_04-053 x1_05-062
+ac-306	f3_03	c1_03-a003	T5	C_proposed		stands		yes		x1_03-274
+ac-307	f3_03	c1_06-a037	T2	B_done		stands		yes		x1_09-151
+ac-308	f3_03	c1_03-a026	T2	C_proposed		stands		yes		x1_12-017
+ac-309	f3_03	c1_04-a002	T4	A_funded	test	test_not_shown	T2		"Row 1 describes media strengthening and information integrity programs that ""track, expose, and explain disinformation efforts""; no party, candidate, movement or political outcome abroad."	x1_03-179
+ac-310	f3_03	c1_03-a008	T3	A_funded		stands		yes		x1_19-028
+ac-311	f3_03	c1_01-a031	T3	C_proposed		stands		yes		x1_05-143 x2_08-a006
+ac-312	f3_03	c1_06-a042	T2	C_proposed		stands		strained	General advice by a USAID moderator in a training webinar that officers build research capacity; no specific plan or activity.	x1_12-007
+ac-313	f3_03	c1_02-a056	T3	C_proposed		stands		yes		x1_10-091
+ac-314	f3_03	c1_03-a054	T2	B_done		stands		yes		x1_40-065
+ac-315	f3_03	c1_01-a017	T2	A_funded		stands		yes		x1_39-060
+ac-316	f3_03	c1_03-a039	T2	A_funded		stands		yes		x1_08-014 x1_33-006
+ac-317	f3_03	c1_05-a071	T3	A_funded		stands		yes		x2_21-a003
+ac-318	f3_03	c1_02-a024	T2	A_funded		stands		yes		x1_39-022
+ac-319	f3_03	c1_04-a021	T3	C_proposed		stands		yes		x1_40-107
+ac-320	f3_03	c1_02-a056	T5	C_proposed		stands		yes		x1_10-091
+ac-321	f3_03	c1_05-a034	T5	B_done		grade_too_high	D_discussed		"Row 1 talking points: ""USAID is examining ways ... how to protect our own reputation""; examining is consideration, no reputational action under way."	x1_01-002
+ac-322	f3_03	c1_05-a060	T3	C_proposed		stands		yes		x2_11-a009
+ac-323	f3_03	c1_05-a035	T5	D_discussed		stands		yes		x1_01-041
+ac-324	f3_03	c1_05-a010	T5	C_proposed		stands		yes		x1_05-108 x1_06-078 x1_11-020
+ac-325	f3_03	c1_05-a002	T5	C_proposed		stands		yes		x1_05-099 x1_05-145 x1_06-065 x1_06-066 x1_11-003 x1_11-004
+ac-326	f3_03	c1_05-a046	T3	B_done		stands		strained	"General capability statement that understanding values ""enable[s]"" entertainment content; no named program or campaign shown."	x1_03-221
+ac-327	f3_03	c1_05-a008	T2	B_done		stands		yes		x1_09-060 x1_02-042 x1_05-102 x1_06-071
+ac-328	f3_03	c1_03-a020	T3	A_funded		stands		yes		x1_02-210 x1_33-035 x1_33-037
+ac-329	f3_03	c1_05-a026	T5	A_funded	grade	grade_too_high	D_discussed		"Row 2: YouTube proposes creator interviews; USAID ""certainly happy to consider"". An offer received, no payment or action shown."	x1_38-071 x1_38-102
+ac-330	f3_03	c1_05-a008	T3	C_proposed		stands		yes		x1_05-102 x1_06-071 x2_11-a003
+ac-331	f3_03	c1_03-a107	T2	C_proposed		stands		strained	The proposal is a training workshop on LLaMA; T2 rests only on describing partners as skilled in tracking disinformation.	x1_16-062
+ac-332	f3_03	c1_05-a003	T3	C_proposed		stands		yes		x1_03-236 x1_06-088 x1_07-107 x1_22-028
+ac-333	f3_03	c1_05-a042	T5	C_proposed		stands		yes		x1_03-024
+ac-334	f3_03	c1_05-a050	T3	C_proposed		stands		yes		x1_07-197
+ac-335	f3_03	c1_03-a009	T3	A_funded	grade	grade_too_high	C_proposed		"Row 1: assessment lists strategies that ""could be taken""; ""One example includes conducting a one-year public awareness campaign"" is a recommendation, not funded."	x1_08-146
+ac-336	f3_03	c1_03-a018	T2	A_funded	grade	stands		yes		x1_03-093 x1_08-007
+ac-337	f3_03	c1_02-a007	T2	A_funded		stands		yes		x1_27-030
+ac-338	f3_03	c1_03-a035	T3	B_done		grade_too_low	A_funded		"Row 1: ""Mission already runs roughly $5.5K in digital ads monthly through media partner"" is a USAID ad purchase, A_funded under the ruling."	x1_02-019
+ac-339	f3_03	c1_01-a026	T2	B_done		stands		yes		x1_36-087
+ac-340	f3_03	c1_05-a022	T5	C_proposed		stands		yes		x1_06-005 x1_07-155
+ac-341	f3_03	c1_02-a037	T5	B_done		stands		strained	Quote shows only posting a partner statement and diverting media queries; the reputational purpose (forged document) is in the surrounding paragraph.	x1_04-093
+ac-342	f3_03	c1_05-a038	T5	C_proposed		stands		yes		x2_01-a006
+ac-343	f3_03	c1_05-a033	T3	C_proposed		stands		yes		x1_15-011 x1_29-010
+ac-344	f3_03	c1_05-a056	T5	B_done		stands		strained	Routine inclusion of a panel in an event social media toolkit; a lay reader would not expect this under promoting USAID image.	x1_09-170
+ac-345	f3_03	c1_01-a060	T3	B_done		grade_too_low	A_funded		"Row 1: ""Our implementing partner BBC media action"" boosting El Kul posts ""countering mis/disinformation"": a named USAID implementing partner's messaging, A_funded."	x1_16-097
+ac-346	f3_03	c1_01-a009	T2	A_funded		stands		yes		x1_08-133
+ac-347	f3_03	c1_03-a013	T4	A_funded	test	test_not_shown	T2		"Rows 1-3: ""$4.5M activity to track inaccurate information"", media literacy, ""improving the tracking of disinformation""; no political actors or political outcome abroad."	x1_03-085 x1_08-003 x1_33-043
+ac-348	f3_03	c1_01-a034	T5	A_funded		stands		yes		x1_07-164
+ac-349	f3_03	c1_05-a055	T5	C_proposed		stands		yes		x1_09-065
+ac-350	f3_03	c1_04-a011	T5	A_funded	grade	grade_too_high	C_proposed		"Row 1 candidate-country note: ""such a campaign could raise USAID's visibility""; page says ""No funding mechanism""; a proposal, nothing paid."	x1_02-011
+ac-351	f3_03	c1_03-a035	T5	B_done		stands		yes		x1_02-019
+ac-352	f3_03	c1_03-a091	T5	B_done		stands		yes		x1_07-089
+ac-353	f3_03	c1_01-a029	T5	A_funded		stands		yes		x1_02-153
+ac-354	f3_03	c1_03-a071	T2	C_proposed		stands		yes		x1_41-025
+ac-355	f3_03	c1_03-a019	T5	B_done		stands		yes		x1_05-117 x1_06-039 x1_07-187
+ac-356	f3_04	c1_03-a016	T2	A_funded		stands		strained	Tracking disinformation is an anticipated focus of a funded learning effort supporting local organisations, not shown as monitoring under way.	x1_01-120
+ac-357	f3_04	c1_02-a052	T2	A_funded		stands		strained	Analysis of trained influencers' posts is routine training evaluation, not monitoring of public speech as the figure implies.	x1_20-067
+ac-358	f3_04	c1_01-a008	T3	A_funded		stands		yes		x1_20-028
+ac-359	f3_04	c1_03-a015	T5	D_discussed		stands		strained	Interviewees suggest reviewing branding policy, partly to reduce overt USAID branding; not promoting USAID's image.	x1_07-050
+ac-360	f3_04	c1_06-a024	T2	C_proposed		stands		yes		x1_02-078
+ac-361	f3_04	c1_06-a044	T2	C_proposed		stands		strained	Generic primer advice describing monitoring methods; no USAID plan for a specific activity.	x1_14-006
+ac-362	f3_04	c1_01-a038	T3	A_funded		stands		strained	Boosted menstrual-hygiene health messaging; a lay reader would not expect it under paid messaging to shift beliefs.	x1_07-168 x1_02-028
+ac-363	f3_04	c1_03-a013	T2	A_funded		stands		yes		x1_03-085 x1_08-003 x1_33-043
+ac-364	f3_04	c1_04-a012	T3	C_proposed		stands		yes		x1_02-012
+ac-365	f3_04	c1_05-a050	T5	C_proposed		stands		yes		x1_07-197
+ac-366	f3_04	c1_02-a010	T3	A_funded		stands		yes		x1_07-023 x1_33-061
+ac-367	f3_04	c1_02-a027	T5	B_done		stands		yes		x1_09-163
+ac-368	f3_04	c1_06-a018	T2	A_funded		stands		strained	Fact-checking and exposing inauthentic accounts meet monitoring only on a broad reading; the row is general election-support language.	x1_08-023 x2_09-a011
+ac-369	f3_04	c1_04-a015	T3	C_proposed		stands		yes		x1_09-002
+ac-370	f3_04	c1_01-a041	T3	A_funded		stands		yes		x1_07-171 x1_02-031
+ac-371	f3_04	c1_01-a033	T5	A_funded		stands		strained	Surveys of awareness of US assistance by unnamed USAID partners; measuring visibility, not spending on it.	x1_06-045 x1_07-163
+ac-372	f3_04	c1_01-a005	T2	A_funded		stands		strained	Sentiment analysis of comments on the program's own posts to measure campaign reception; routine evaluation.	x1_20-043 x1_21-016
+ac-373	f3_04	c1_05-a036	T3	B_done		stands		strained	USAID's own attributed strategic communications about its work; not paid or unattributed messaging as the figure words it.	x1_01-037
+ac-374	f3_04	c1_05-a068	T5	C_proposed		stands		yes		x1_33-099
+ac-375	f3_04	c1_05-a027	T3	B_done		grade_too_high	C_proposed		Row 1: creators 'willing to create content' but 'We determined it wasn't the best time'; quote2: Jennings 'to create an engagement plan'. Messaging only planned.	x1_36-003
+ac-376	f3_04	c1_05-a078	T3	D_discussed		grade_too_low	C_proposed		Row 1 is final guidance: 'USAID and its partners should rely on ... paid boosting to promote ... USAID funded or supported activities' - a standing recommendation, not mere discussion.	x1_16-025
+ac-377	f3_04	c1_05-a004	T5	C_proposed		stands		yes		x1_03-233 x1_05-034 x1_05-106 x1_06-076 x1_06-085 x1_07-104
+ac-378	f3_04	c1_03-a026	T4	C_proposed	test	test_not_shown	T2		Row 1: 'Paradigm Initiative will coordinate a team of Zambian researchers to undertake the review'; quote2 'Risk ratings per site' - outlet rating, no political actors or outcome.	x1_12-017
+ac-379	f3_04	c1_03-a050	T5	C_proposed		stands		yes		x1_02-009
+ac-380	f3_04	c1_03-a052	T2	C_proposed		stands		yes		x1_40-060
+ac-381	f3_04	c1_01-a036	T3	A_funded		stands		strained	Boosted WASH hygiene messaging; routine health communication rather than shifting beliefs as the figure implies.	x1_07-166 x1_02-026
+ac-382	f3_04	c1_02-a043	T3	A_funded		stands		yes		x1_01-085 x1_01-095 x1_02-180 x1_05-123 x1_06-048 x1_07-065
+ac-383	f3_04	c1_05-a023	T3	D_discussed		stands		strained	Missions' question about campaigns 'to bolster USAID image' fits USAID's own image more than paid messaging to shift beliefs.	x1_07-048
+ac-384	f3_04	c1_06-a053	T2	A_funded		stands		yes		x1_21-053
+ac-385	f3_04	c1_01-a040	T5	A_funded		stands		yes		x1_07-170
+ac-386	f3_04	c1_01-a061	T1	B_done	test	test_not_shown	none		Row 1: 'Counselor White participated in an in-person ceremony with the Libya Audit Bureau ... hand out certificates' - nothing about any platform or content.	x1_09-100
+ac-387	f3_04	c1_05-a017	T3	C_proposed		stands		yes		x1_06-122
+ac-388	f3_04	c1_01-a010	T3	A_funded		stands		yes		x1_08-134 x1_11-090 x1_20-032
+ac-389	f3_04	c1_02-a049	T3	C_proposed		stands		yes		x2_08-a011
+ac-390	f3_04	c1_05-a026	T5	C_proposed		stands		yes		x1_38-071 x1_38-102
+ac-391	f3_04	c1_02-a055	T5	C_proposed		stands		yes		x1_02-017
+ac-392	f3_04	c1_01-a047	T3	A_funded		stands		strained	A funded activity's Facebook page 'for credible content' meets messaging to shape beliefs only on a broad reading.	x1_11-082
+ac-393	f3_04	c1_03-a065	T3	C_proposed		stands		yes		x1_40-040
+ac-394	f3_04	c1_06-a006	T2	C_proposed		stands		yes		x1_10-005 x1_10-036
+ac-395	f3_04	c1_05-a042	T5	A_funded	grade	grade_too_high	C_proposed		Row 1 is an objectives list: '2.1.1: Conduct public opinion polling in priority countries on impact of USAID brand' - a planned task; no payment or completed polling shown.	x1_03-024
+ac-396	f3_04	c1_03-a095	T5	A_funded		stands		yes		x1_09-091
+ac-397	f3_04	c1_01-a058	T3	A_funded		stands		strained	Amplifying a national health authority's COVID-19 prevention campaign is routine public-health messaging, not what a lay reader expects here.	x1_33-033
+ac-398	f3_04	c1_05-a081	T2	B_done		stands		yes		x1_36-078
+ac-399	f3_04	c1_02-a034	T3	C_proposed		stands		yes		x2_08-a012
+ac-400	f3_04	c1_01-a063	T2	B_done		stands		yes		x1_36-084
+ac-401	f3_04	c1_05-a058	T5	A_funded	grade	grade_too_high	C_proposed		Row 1 talking points: 'critical for USAID to get out front, and experiment with creative tools (like ad buys...)'; quote2 asks 'How do we use ... ad buys'. Proposal, no purchase shown.	x1_13-016
+ac-402	f3_04	c1_01-a026	T5	B_done		test_not_shown	T2		Row 1: 'anti-USAID rhetoric emerged ... Narratives accused USAID'; quote2: narrative 'Disseminated across ... VK and Facebook'. Security Office tracking narratives; no spending on USAID's image.	x1_36-087
+ac-403	f3_04	c1_05-a020	T5	C_proposed		stands		yes		x1_09-167
+ac-404	f3_04	c1_05-a037	T5	C_proposed		stands		yes		x1_01-077
+ac-405	f3_04	c1_04-a022	T5	A_funded		stands		yes		x1_16-023
+ac-406	f3_04	c1_05-a036	T5	B_done		stands		yes		x1_01-037
+ac-407	f3_04	c1_05-a019	T3	A_funded	grade	grade_too_high	C_proposed		Rows 1-2 are recommendations: 'Ensure campaigns are supported by communications experts in Regional Mission hubs to craft culturally relevant messages'. No funding or execution shown.	x1_07-079 x1_08-041
+ac-408	f3_04	c1_04-a023	T3	C_proposed		stands		yes		x1_12-015
+ac-409	f3_04	c1_06-a067	T2	C_proposed		stands		yes		x1_40-109
+ac-410	f3_04	c1_02-a044	T5	B_done		stands		yes		x1_05-124 x1_06-047 x1_07-176
+ac-411	f3_05	c1_05-a021	T3	C_proposed		stands		yes		x2_09-a009
+ac-412	f3_05	c1_05-a007	T5	B_done		stands		yes		x1_01-091 x1_02-174 x1_11-093
+ac-413	f3_05	c1_01-a027	T3	A_funded		stands		yes		x1_06-036 x1_07-160 x1_08-066 x1_22-022 x1_02-023 x1_03-011
+ac-414	f3_05	c1_05-a014	T3	C_proposed		stands		yes		x1_05-131 x1_06-059 x1_07-190
+ac-415	f3_05	c1_03-a066	T2	A_funded		stands		yes		x1_03-161 x1_09-136
+ac-416	f3_05	c1_03-a022	T2	A_funded		stands		yes		x1_27-055
+ac-417	f3_05	c1_06-a022	T5	C_proposed	test	test_not_shown	T2		"r1 ""set up an early threat warning and social and traditional media analytics capability to monitor MDM threats"": monitoring media, not spending on USAID's image"	x1_01-130
+ac-418	f3_05	c1_02-a048	T2	C_proposed		stands		strained	sentiment scoring of comments on USAID's own campaign posts is routine ad analytics, not what a reader expects as monitoring speech	x2_08-a010
+ac-419	f3_05	c1_05-a048	T5	C_proposed		stands		yes		x1_06-133
+ac-420	f3_05	c1_06-a031	T2	C_proposed		stands		strained	mission staff remark that negative comments on USAID's own feeds need watching; routine page moderation, not monitoring of people's speech as the figure implies	x2_05-a011
+ac-421	f3_05	c1_02-a038	T5	B_done		stands		yes		x1_27-147
+ac-422	f3_05	c1_03-a014	T5	B_done		stands		yes		x1_03-225 x1_03-226 x1_03-227 x1_03-228 x1_03-229 x1_06-079
+ac-423	f3_05	c1_03-a115	T5	B_done		stands		strained	"the row shows security staff spotting hostile narratives about USAID; it is monitoring, and fits ""promoting USAID's image"" only as defence of its reputation"	x1_36-080
+ac-424	f3_05	c1_02-a029	T3	A_funded		stands		yes		x1_06-163
+ac-425	f3_05	c1_01-a016	T3	A_funded		stands		yes		x1_20-041
+ac-426	f3_05	c1_05-a006	T5	C_proposed		stands		yes		x1_05-100 x1_06-067 x1_11-005
+ac-427	f3_05	c1_01-a003	T2	A_funded		stands		yes		x1_03-243 x1_07-114 x1_08-131 x1_20-027 x1_20-034 x1_21-013
+ac-428	f3_05	c1_05-a004	T3	C_proposed		stands		yes		x1_03-233 x1_06-085 x1_07-104 x1_09-046 x1_22-029
+ac-429	f3_05	c1_02-a056	T5	A_funded	grade	grade_too_high	C_proposed		"r1 ""Expanding reputational communications campaign this summer/fall in Solomon Islands"": a plan in a meeting agenda; no amount, award or purchase printed"	x1_10-091
+ac-430	f3_05	c1_03-a033	T3	C_proposed		stands		strained	weaving DEIA and democratic-principle messages into a Mission's own outreach and remarks is ordinary public diplomacy, not paid or unattributed messaging	x1_13-051
+ac-431	f3_05	c1_06-a003	T2	C_proposed		stands		yes		x1_05-103 x1_11-016 x2_11-a001
+ac-432	f3_05	c1_03-a084	T3	B_done		stands		yes		x1_36-073
+ac-433	f3_05	c1_03-a101	T3	A_funded		stands		yes		x1_40-023
+ac-434	f3_05	c1_03-a045	T5	B_done		stands		yes		x1_09-017 x1_09-190
+ac-435	f3_05	c1_02-a053	T3	A_funded		stands		yes		x1_01-098 x1_02-033 x1_02-183 x1_05-128 x1_05-130 x1_06-055
+ac-436	f3_05	c1_01-a028	T2	A_funded		stands		yes		x1_05-038 x1_09-157 x1_05-142 x1_08-037 x1_08-051
+ac-437	f3_05	c1_03-a062	T5	B_done		stands		strained	quoted words show security staff analysing PRC messaging about USAID; monitoring threats to its reputation, not spending to promote its image	x1_36-086
+ac-438	f3_05	c1_05-a057	T5	B_done		stands		strained	"the council's remit lists ""reputational risks"" among several MDM tasks; setting up a coordinating body is a stretch for promoting USAID's image"	x1_10-040
+ac-439	f3_05	c1_01-a057	T3	A_funded		stands		yes		x1_33-032
+ac-440	f3_05	c1_05-a005	T5	C_proposed		stands		yes		x1_03-238 x1_06-090 x1_07-109
+ac-441	f3_05	c1_01-a002	T2	A_funded		stands		yes		x1_07-010 x1_07-205 x1_33-020
+ac-442	f3_05	c1_05-a069	T5	B_done		stands		yes		x2_24-a003
+ac-443	f3_05	c1_05-a052	T2	C_proposed	test	test_not_shown	T5		"r1 ""Expand Agency's strategic communications... combating false information with our own success stories"": outgoing messaging about USAID, no monitoring or tracking of anyone's speech"	x1_09-040
+ac-444	f3_05	c1_06-a032	T2	A_funded	grade	grade_too_high	D_discussed		"r1 ""do we need an MDM Desk or an expanded/ centralized group that... monitors MDM threats, etc?"": a question raised in a findings readout; no plan or funding"	x1_05-023
+ac-445	f3_05	c1_02-a003	T3	A_funded		grade_too_high	B_done		"r1 ""USAID helped the GOU launch a new TV channel, DIM/DOM"": reported as done, but no amount, award, partner or ""USAID-funded"" wording printed"	x1_03-188
+ac-446	f3_05	c1_03-a030	T2	A_funded		stands		yes		x1_03-152 x1_08-094 x1_20-122 x1_20-123 x1_33-021 x1_09-150
+ac-447	f3_05	c1_03-a096	T5	B_done		stands		strained	a publicized, branded site visit by a visiting official is routine agency visibility; a lay reader would not expect it under promoting USAID's own image	x1_09-099
+ac-448	f3_05	c1_05-a074	T3	C_proposed		stands		yes		x1_25-018
+ac-449	f3_05	c1_01-a032	T5	A_funded		stands		yes		x1_06-042 x1_07-162
+ac-450	f3_05	c1_06-a034	T2	A_funded		stands		strained	"""manages misinformation from... online platforms, hotlines, community feedback"" implies health-rumour tracking but does not say who or what is monitored"	x1_09-125
+ac-451	f3_05	c1_03-a009	T3	C_proposed		stands		yes		x1_08-146
+ac-452	f3_05	c1_06-a019	T2	B_done		stands		strained	OIG using TweetDeck to watch its own account and follow media, agencies and Congress is routine social-media management, not monitoring speech	x1_09-153
+ac-453	f3_05	c1_02-a054	T5	C_proposed		stands		yes		x1_03-276 x1_11-059
+ac-454	f3_05	c1_03-a098	T3	A_funded		stands		strained	the quoted words describe COVID-19 public-health outreach and vaccine awareness with a government; it meets the definition, but a lay reader would not expect it under the figure's wording	x1_03-185
+ac-455	f3_05	c1_02-a040	T3	C_proposed		stands		yes		x1_08-147
+ac-456	f3_05	c1_02-a031	T3	A_funded		stands		yes		x1_01-096 x1_02-181 x1_05-126 x1_05-127 x1_06-051 x1_06-052
+ac-457	f3_05	c1_04-a001	T2	A_funded		stands		yes		x1_39-058
+ac-458	f3_05	c1_06-a008	T2	B_done		stands		yes		x1_05-014 x1_07-037
+ac-459	f3_05	c1_03-a114	T3	B_done		stands		strained	a Mission communication strategy to highlight its results and train staff on media is ordinary public affairs; it fits reputational messaging only loosely	x1_13-040
+ac-460	f3_05	c1_03-a070	T2	A_funded	grade	grade_too_high	C_proposed		"r1 ""Actively monitor social media and mainstream media to identify any misinformation"" is listed under ""Opportunities"" on p2: a suggestion, not reported as funded or done"	x1_41-024
+ac-461	f3_05	c1_06-a054	T2	C_proposed		stands		strained	an evaluator's advice to content-analyse comments on program posts for gender effects is routine monitoring and evaluation, not monitoring of speech	x1_21-088
+ac-462	f3_05	c1_03-a114	T5	B_done		stands		yes		x1_13-040
+ac-463	f3_05	c1_05-a073	T5	B_done		stands		strained	the quote names messaging about USAID programs as a line of effort in NSC talking points; it describes an approach, not a specific act of promoting USAID's image	x1_25-012
+ac-464	f3_05	c1_05-a070	T3	B_done		stands		yes		x1_24-025
+ac-465	f3_05	c1_06-a020	T2	A_funded		stands		yes		x1_19-046 x1_21-051
+ac-466	f3_06	c1_04-a013	T3	C_proposed		stands		yes		x1_09-106
+ac-467	f3_06	c1_04-a020	T2	B_done		not_usaid			"Row 1: GIF wrote its own methodology for ""GIF's partners""; the document nowhere mentions USAID or any funding from it."	x1_41-071
+ac-468	f3_06	c1_01-a022	T5	B_done		stands		yes		x1_08-042 x1_08-043 x1_08-044 x1_08-045 x1_08-046 x1_08-047
+ac-469	f3_06	c1_01-a037	T3	A_funded		stands		yes		x1_07-167 x1_02-027
+ac-470	f3_06	c1_05-a072	T1	C_proposed	test	test_not_shown	T3		"Row 1: ""Consider expanding strategic communications programs ... strategic communications campaigns under GIIP"" asks nothing of a platform; it describes messaging campaigns (T3)."	x1_21-081
+ac-471	f3_06	c1_03-a006	T2	A_funded		stands		yes		x1_27-111
+ac-472	f3_06	c1_03-a010	T2	B_done		stands		yes		x1_36-082
+ac-473	f3_06	c1_04-a007	T3	C_proposed		stands		yes		x1_16-068
+ac-474	f3_06	c1_05-a064	T3	A_funded		stands		yes		x1_27-005
+ac-475	f3_06	c1_04-a015	T5	C_proposed		stands		yes		x1_09-002
+ac-476	f3_06	c1_06-a038	T2	C_proposed		stands		yes		x1_09-166
+ac-477	f3_06	c1_03-a038	T3	A_funded		stands		yes		x1_33-025
+ac-478	f3_06	c1_05-a075	T1	D_discussed	test	test_not_shown	none		"Row 1: ""There is a story to tell ... we need to comm to our partners"" and ""great story to tell about american democracy"": no platform, content removal or reporting channel appears."	x1_33-117
+ac-479	f3_06	c1_06-a032	T2	D_discussed		stands		yes		x1_05-023
+ac-480	f3_06	c1_02-a005	T2	A_funded		stands		yes		x1_11-027 x1_11-088 x1_19-012 x1_20-005 x1_20-008 x1_27-098
+ac-481	f3_06	c1_03-a004	T3	A_funded		grade_too_high	B_done		"Row 1: ""social media campaigns ... reached 2.3 million views ... Public service announcements on 25 major TV channels"" reports results; no award, amount, grantee or ""USAID-funded"" wording."	x1_08-104
+ac-482	f3_06	c1_05-a003	T5	C_proposed		stands		yes		x1_03-236 x1_05-035 x1_06-088 x1_07-107 x1_09-045 x1_22-028
+ac-483	f3_06	c1_02-a028	T2	B_done		stands		strained	Missions reporting home how a disinformation narrative about USAID plays out locally is routine situational reporting, not monitoring or cataloguing speech as a lay reader understands it.	x1_13-014
+ac-484	f3_06	c1_03-a032	T2	B_done		stands		strained	"""Such efforts were also able to highlight a recent botnet campaign"" is vague: partnerships surfaced one campaign; no USAID tracking work is described."	x1_08-173
+ac-485	f3_06	c1_03-a083	T2	A_funded		stands		yes		x1_33-002
+ac-486	f3_06	c1_02-a013	T3	A_funded		stands		strained	Quote shows OTI supporting entertainment and broadcast content production; it states no persuasive aim, so messaging meant to shape beliefs rests on a stretched reading.	x1_27-067
+ac-487	f3_06	c1_01-a013	T3	A_funded		stands		yes		x1_19-017 x1_20-029
+ac-488	f3_06	c1_02-a014	T2	A_funded		stands		yes		x1_27-071
+ac-489	f3_06	c1_03-a092	T2	B_done		stands		strained	A mission forwarding one defamatory video about USAID and promising to report more is routine security notification, not monitoring of speech.	x1_07-090
+ac-490	f3_06	c1_01-a012	T3	A_funded		stands		yes		x1_08-135 x1_09-039
+ac-491	f3_06	c1_02-a032	T5	C_proposed		stands		yes		x1_11-057
+ac-492	f3_06	c1_01-a045	T2	A_funded		stands		yes		x1_07-208
+ac-493	f3_06	c1_06-a005	T2	C_proposed		stands		yes		x1_03-043 x1_22-043
+ac-494	f3_06	c1_02-a005	T3	A_funded		stands		yes		x1_27-035
+ac-495	f3_06	c1_03-a070	T2	C_proposed		stands		yes		x1_41-024
+ac-496	f3_06	c1_02-a020	T2	A_funded		stands		yes		x1_27-054
+ac-497	f3_06	c1_03-a001	T3	A_funded		stands		yes		x1_01-056 x1_04-052 x1_05-061
+ac-498	f3_06	c1_02-a051	T5	B_done		stands		strained	"An official's press interview on digital democracy, listed under the trip form's ""branding event"" question; routine outreach, its subject not USAID's image."	x1_10-135
+ac-499	f3_06	c1_03-a076	T2	A_funded		stands		yes		x1_34-034
+ac-500	f3_06	c1_02-a043	T2	A_funded		stands		strained	Sentiment analysis of comments on the campaign's own posts is campaign evaluation (MEL), not monitoring what people or outlets say.	x1_08-053
+ac-501	f3_06	c1_02-a009	T3	A_funded		stands		yes		x1_27-036 x1_27-037 x1_27-088 x1_27-091 x1_27-092 x1_27-093
+ac-502	f3_06	c1_06-a059	T2	A_funded		stands		yes		x1_27-006
+ac-503	f3_06	c1_01-a019	T2	A_funded		stands		yes		x1_03-144
+ac-504	f3_06	c1_03-a094	T3	B_done		stands		strained	An award-winning gender-based-violence awareness campaign is routine development communication; a lay reader would not expect it under paid or unattributed messaging.	x1_09-090
+ac-505	f3_06	c1_02-a027	T3	B_done		stands		yes		x1_09-163
+ac-506	f3_06	c1_05-a008	T5	C_proposed		test_not_shown	T2		"Row 1: technology to ""Automate the fact-checking of social media posts pertaining to USAID"" and generate counter narratives; no words on USAID reputation, visibility or branding. Fact-checking posts is monitoring (T2)."	x1_06-071 x2_11-a002
+ac-507	f3_06	c1_02-a001	T3	A_funded		stands		yes		x1_02-212 x1_02-214 x1_02-215
+ac-508	f3_06	c1_03-a065	T3	A_funded	grade	grade_too_high	B_done		"Row 1: ""Gabi Chojkier, who is spearheading our discussions with The Weeknd's team"" shows staff effort under way; no payment, purchase or amount is stated."	x1_40-040
+ac-509	f3_06	c1_05-a025	T3	C_proposed		stands		yes		x1_15-019 x1_15-022 x1_15-026 x1_15-028 x1_15-030
+ac-510	f3_06	c1_05-a043	T3	C_proposed		stands		yes		x1_03-031
+ac-511	f3_06	c1_04-a017	T3	A_funded		stands		yes		x1_02-216
+ac-512	f3_06	c1_05-a030	T3	B_done		stands		yes		x1_37-067 x1_41-018
+ac-513	f3_06	c1_05-a080	T3	C_proposed		stands		yes		x1_36-090
+ac-514	f3_06	c1_05-a001	T4	C_proposed	test	test_not_shown	T5		"Rows 1-6: ""global public perception polling to understand USAID's reputation vis-a-vis malign actors"": no party, candidate or political outcome abroad; it concerns USAID's reputation (T5)."	x1_03-234 x1_05-032 x1_05-098 x1_06-064 x1_06-086 x1_07-105
+ac-515	f3_06	c1_05-a039	T5	A_funded		stands		yes		x1_02-157
+ac-516	f3_06	c1_01-a050	T2	A_funded		stands		yes		x1_20-164
+ac-517	f3_06	c1_04-a012	T5	C_proposed		stands		yes		x1_02-012
+ac-518	f3_06	c1_05-a012	T5	A_funded		stands		yes		x2_05-a048 x1_06-038 x2_07-a003
+ac-519	f3_06	c1_05-a006	T2	C_proposed	test	test_not_shown	T5		"Row 1: training so staff uphold ""the USAID brand and its reputation ... messages that clearly articulate USAID's impact"": nobody's speech is monitored; this is USAID's own image (T5)."	x1_05-100 x1_06-067 x1_11-005
+ac-520	f3_06	c1_05-a052	T5	C_proposed		stands		yes		x1_09-040
+ac-521	f3_07	c1_01-a004	T3	A_funded		stands		yes		x1_11-040 x1_11-087 x2_07-a004
+ac-522	f3_07	c1_01-a055	T3	A_funded		stands		yes		x1_20-159
+ac-523	f3_07	c1_05-a031	T3	A_funded		stands		yes		x1_11-048 x1_19-068 x1_21-072
+ac-524	f3_07	c1_03-a025	T2	C_proposed		stands		strained	Concept note written by GDI and offered to USAID; no USAID plan shown, only an outside body proposing a ratings review.	x1_12-018
+ac-525	f3_07	c1_02-a011	T3	A_funded		stands		yes		x1_27-038 x1_27-039 x1_27-070 x1_27-076
+ac-526	f3_07	c1_05-a082	T3	B_done		grade_too_high	D_discussed		"Row 1 is a follow-up question passed to Google: ""How might our partners get more granular information... to target their content on Google Display Network?"" Subject raised; no action shown."	x1_15-044
+ac-527	f3_07	c1_06-a022	T2	C_proposed		stands		yes		x1_01-130
+ac-528	f3_07	c1_01-a011	T3	A_funded		stands		yes		x1_19-016 x1_20-033 x1_21-015
+ac-529	f3_07	c1_03-a034	T3	A_funded		stands		yes		x2_20-a004
+ac-530	f3_07	c1_03-a032	T1	B_done	test	test_not_shown	T2		"Row 1: partnerships ""were also able to highlight a recent botnet campaign... that used fake accounts""; no request to a platform to remove or restrict anything, no reporting channel."	x1_08-173
+ac-531	f3_07	c1_03-a075	T2	A_funded		stands		yes		x1_07-032
+ac-532	f3_07	c1_05-a029	T5	C_proposed		stands		yes		x1_41-034
+ac-533	f3_07	c1_04-a011	T5	C_proposed		stands		yes		x1_02-011
+ac-534	f3_07	c1_03-a083	T3	A_funded		stands		yes		x1_33-002
+ac-535	f3_07	c1_05-a013	T3	C_proposed		stands		yes		x2_06-a022 x2b_05-a023
+ac-536	f3_07	c1_02-a006	T2	A_funded		stands		yes		x1_27-029
+ac-537	f3_07	c1_03-a078	T2	A_funded		stands		yes		x1_19-034 x1_21-034
+ac-538	f3_07	c1_03-a089	T3	C_proposed		stands		strained	Risk-treatment line about explaining the Mission's efforts to groups in Burma; unpaid explanatory outreach, not a campaign or ads.	x1_13-042
+ac-539	f3_07	c1_02-a049	T1	C_proposed	test	test_not_shown	T3		"Row 1: ""Engage a diverse range of influencers to address criticisms... broaden the campaign's appeal"" is influencer messaging; nothing about platforms removing, restricting or labelling content."	x2_08-a011
+ac-540	f3_07	c1_03-a045	T3	B_done		stands		yes		x1_09-017 x1_09-190
+ac-541	f3_07	c1_03-a011	T5	C_proposed		stands		yes		x1_02-013
+ac-542	f3_07	c1_02-a016	T2	C_proposed		stands		yes		x1_27-046
+ac-543	f3_07	c1_05-a072	T3	C_proposed		stands		yes		x1_21-081
+ac-544	f3_07	c1_05-a002	T2	C_proposed		stands		yes		x1_05-099 x1_06-065 x1_11-003
+ac-545	f3_07	c1_04-a011	T3	C_proposed		stands		yes		x1_02-011
+ac-546	f3_07	c1_03-a109	T3	C_proposed		stands		yes		x1_07-242
+ac-547	f3_07	c1_05-a024	T3	A_funded		stands		strained	Generic talking point to congressional staff about communicating USAID's impact; routine public outreach rather than a paid campaign.	x1_08-176
+ac-548	f3_07	c1_03-a086	T4	C_proposed	test	test_not_shown	T2		"Row 1: ""recommended a nationwide MDM tracker... so that the Mission could identify whether a particular piece of disinformation was being tracked""; nothing about parties, candidates or political outcomes."	x1_05-024
+ac-549	f3_07	c1_05-a024	T5	A_funded		stands		yes		x1_08-176 x1_09-020
+ac-550	f3_07	c1_05-a061	T3	C_proposed		stands		yes		x1_11-103
+ac-551	f3_07	c1_03-a089	T5	C_proposed		stands		yes		x1_13-042
+ac-552	f3_07	c1_05-a059	T2	A_funded	grade	grade_too_high	C_proposed		"Row 1: ""Floated framework... two-pager he drafted... Looking to automate... next move is to engage CIO""; row 2 ""database will cost money"". A draft and plan; no funding shown."	x1_10-068
+ac-553	f3_07	c1_01-a031	T3	A_funded	grade	grade_too_high	C_proposed		"Both rows are lessons-learned recommendations: row 2 ""Let run ads for longer""; row 1 ""We need a constant drumbeat of positive, fact-based campaigns"". Future campaigns are recommended, not paid."	x1_05-143 x2_08-a006
+ac-554	f3_07	c1_02-a026	T2	A_funded		stands		yes		x1_08-021 x1_09-172
+ac-555	f3_07	c1_04-a022	T3	A_funded		stands		strained	"Legal FAQ lists ""Ad buys on social media outlets"" only as an example of permitted partnerships; no specific purchase described."	x1_16-023
+ac-556	f3_07	c1_03-a061	T2	A_funded		stands		yes		x1_03-190
+ac-557	f3_07	c1_02-a053	T5	A_funded		stands		yes		x1_05-128 x1_05-130 x1_06-055 x1_06-058 x1_07-069 x1_07-182
+ac-558	f3_07	c1_06-a035	T2	C_proposed		stands		yes		x1_09-126
+ac-559	f3_07	c1_01-a053	T2	A_funded		stands		yes		x1_20-158
+ac-560	f3_07	c1_03-a102	T2	C_proposed		stands		yes		x1_30-037
+ac-561	f3_07	c1_03-a115	T2	B_done		stands		yes		x1_36-080
+ac-562	f3_07	c1_03-a056	T3	C_proposed		stands		yes		x1_40-071
+ac-563	f3_07	c1_05-a065	T5	B_done		stands		yes		x1_24-039
+ac-564	f3_07	c1_05-a076	T3	C_proposed		grade_too_high	D_discussed		"Row 1: the primer describes the Redirect Method, ""developed by a collaboration among private and civil society organizations"", under what civil society and media can do; no USAID plan or recommendation shown."	x2_14-a001
+ac-565	f3_07	c1_03-a002	T3	C_proposed		stands		yes		x1_02-014
+ac-566	f3_07	c1_01-a023	T3	B_done		stands		yes		x1_06-009
+ac-567	f3_07	c1_05-a011	T3	A_funded		stands		yes		x1_05-116 x1_06-037 x1_07-186
+ac-568	f3_07	c1_01-a014	T3	A_funded		stands		yes		x1_19-018 x1_20-039
+ac-569	f3_07	c1_01-a022	T3	B_done		stands		yes		x1_08-042 x1_08-043 x1_08-044 x1_08-045 x1_08-046 x1_08-047
+ac-570	f3_07	c1_03-a095	T3	A_funded		stands		yes		x1_09-091
+ac-571	f3_07	c1_05-a001	T5	C_proposed		stands		yes		x1_03-234 x1_05-032 x1_05-098 x1_06-064 x1_06-086 x1_07-105
+ac-572	f3_07	c1_02-a045	T5	C_proposed		stands		yes		x1_03-275 x1_11-058
+ac-573	f3_07	c1_05-a010	T3	C_proposed		stands		yes		x1_05-108 x1_06-078 x1_11-020
+ac-574	f3_07	c1_02-a031	T5	A_funded		stands		yes		x1_01-096 x1_02-181 x1_05-126 x1_05-127 x1_06-051 x1_06-052
+ac-575	f3_07	c1_06-a029	T2	B_done		stands		strained	Comment-thread monitoring is described under monitoring and evaluation of partner content reach; routine audience measurement, not tracking speakers.	x1_03-196
+ac-576	f3b_03	c1_03-a026	T2	C_proposed		stands		yes		x1_12-017
+ac-577	f3b_03	c1_02-a056	T3	C_proposed		stands		yes		x1_10-091
+ac-578	f3b_03	c1_05-a010	T5	C_proposed		stands		yes		x1_05-108 x1_06-078 x1_11-020
+ac-579	f3b_03	c1_05-a050	T3	C_proposed		stands		strained	share USAID purpose = reputational messaging; nearer T5	x1_07-197
+ac-580	f3b_03	c1_05-a008	T3	C_proposed		stands		yes		x1_05-102 x1_06-071 x2_11-a003
+ac-581	f3b_03	c1_03-a039	T2	A_funded		stands		yes		x1_08-014 x1_33-006
+ac-582	f3b_03	c1_03-a019	T5	B_done		stands		yes		x1_05-117 x1_06-039 x1_07-187
+ac-583	f3b_03	c1_03-a035	T5	A_funded		stands		yes		x1_02-019
+ac-584	f3b_03	c1_05-a075	T5	D_discussed		stands		strained	story of American democracy = US image only on broad reading; no money/staff effort	x1_33-117
+ac-585	f3b_03	c1_03-a035	T3	A_funded		stands		yes		x1_02-019
+ac-586	f3b_03	c1_01-a060	T3	A_funded		stands		yes		x1_16-097
+ac-587	f3b_03	c1_03-a003	T5	C_proposed		stands		yes		x1_03-274
+ac-588	f3b_03	c1_05-a042	T5	C_proposed		stands		yes		x1_03-024
+ac-589	f3b_03	c1_01-a009	T2	A_funded		stands		yes		x1_08-133
+ac-590	f3b_03	c1_01-a002	T3	A_funded		stands		yes		x1_07-010 x1_08-128 x1_11-039 x1_20-025 x1_21-014 x1_33-020
+ac-591	f3b_03	c1_03-a107	T2	C_proposed		stands		strained	partners' tracking not shown USAID-funded; USAID only proposes asking Meta for a workshop	x1_16-062
+ac-592	f3b_03	c1_01-a031	T3	C_proposed		stands		yes		x1_05-143 x2_08-a006
+ac-593	f3b_03	c1_05-a060	T3	C_proposed		stands		yes		x2_11-a009
+ac-594	f3b_03	c1_04-a021	T3	C_proposed		stands		yes		x1_40-107
+ac-595	f3b_03	c1_06-a033	T1	C_proposed	test	test_not_shown	T2		"row1 ""invest in open source media analytics capability to monitor and detect MDM"": monitoring, no platform ask"	x1_07-092
+ac-596	f3b_03	c1_01-a026	T2	B_done		stands		yes		x1_36-087
+ac-597	f3b_03	c1_05-a002	T5	C_proposed		stands		yes		x1_05-099 x1_05-145 x1_06-065 x1_06-066 x1_11-003 x1_11-004
+ac-598	f3b_03	c1_06-a032	T2	A_funded	grade	grade_too_high	D_discussed		"row1 ""do we need an MDM Desk ... monitors MDM threats, etc?"" is a question; no money, no action"	x1_05-023
+ac-599	f3b_03	c1_03-a008	T3	A_funded		stands		strained	"only a review label ""significant strategic communications components""; no messaging described"	x1_19-028
+ac-600	f3b_03	c1_05-a066	T3	B_done		stands		strained	generic statement that health/conflict teams use strategic communications; routine	x2_19-a012
+ac-601	f3b_03	c1_02-a007	T2	A_funded		stands		yes		x1_27-030
+ac-602	f3b_03	c1_05-a034	T5	D_discussed		stands		yes		x1_01-002
+ac-603	f3b_03	c1_05-a038	T5	C_proposed		stands		yes		x2_01-a006
+ac-604	f3b_03	c1_02-a037	T5	B_done		stands		yes		x1_04-093
+ac-605	f3b_03	c1_02-a057	T3	A_funded		stands		yes		x1_01-057 x1_04-053 x1_05-062
+ac-606	f3b_03	c1_05-a056	T5	B_done		stands		strained	adding a summit panel to a social media toolkit is routine agency publicity	x1_09-170
+ac-607	f3b_03	c1_02-a041	T1	C_proposed	test	test_not_shown	T5		"row1 ""promote alternative means to enhance visibility of programs including joint portfolio reviews and site visits"": no platform ask"	x1_13-058
+ac-608	f3b_03	c1_03-a091	T5	B_done		grade_too_high	D_discussed		"row1 ""met this morning to discuss the Colombia video and look into how we could contribute"": discussion only"	x1_07-089
+ac-609	f3b_03	c1_03-a071	T2	C_proposed		stands		yes		x1_41-025
+ac-610	f3b_03	c1_06-a037	T2	B_done		stands		strained	licensed press-monitoring tool used by a bureau; routine comms work	x1_09-151
+ac-611	f3b_03	c1_03-a110	T5	A_funded	grade	grade_too_high	C_proposed		"row1 ""the team aims to hire a full-time position in the coming months"": plan, no payment shown"	x1_09-093
+ac-612	f3b_03	c1_01-a017	T2	A_funded		stands		yes		x1_39-060
+ac-613	f3b_03	c1_05-a071	T3	A_funded		stands		strained	quotes are a typology definition and a tally of 2 of 23 programs; no messaging described	x2_21-a003
+ac-614	f3b_03	c1_02-a057	T5	A_funded		stands		yes		x1_01-057 x1_04-053 x1_05-062
+ac-615	f3b_03	c1_03-a033	T3	A_funded	grade	grade_too_high	C_proposed		"row1 is a risk-register treatment ""Weave messages ... in Mission outreach"": a plan, no money or purchase shown"	x1_13-051
+ac-616	f3b_03	c1_03-a054	T2	B_done		stands		yes		x1_40-065
+ac-617	f3b_03	c1_02-a024	T2	A_funded		stands		yes		x1_39-022
+ac-618	f3b_03	c1_03-a093	T1	A_funded	test	test_not_shown	T3		"row1 ""support strategic messaging ... strategic messaging campaigns"": messaging, no platform ask"	x1_33-018
+ac-619	f3b_03	c1_03-a020	T3	A_funded		stands		yes		x1_02-210 x1_33-035 x1_33-037
+ac-620	f3b_03	c1_02-a056	T5	C_proposed		stands		yes		x1_10-091
+ac-621	f3b_03	c1_05-a033	T3	C_proposed		stands		yes		x1_15-011 x1_29-010
+ac-622	f3b_03	c1_01-a029	T5	A_funded		stands		yes		x1_02-153
+ac-623	f3b_03	c1_04-a008	T2	B_done		stands		yes		x1_36-079
+ac-624	f3b_03	c1_05-a008	T2	B_done		stands		yes		x1_09-060 x1_02-042 x1_05-102 x1_06-071
+ac-625	f3b_03	c1_05-a055	T5	C_proposed		stands		yes		x1_09-065
+ac-626	f3b_03	c1_01-a034	T5	A_funded		stands		yes		x1_07-164
+ac-627	f3b_03	c1_05-a022	T5	C_proposed		stands		yes		x1_06-005 x1_07-155
+ac-628	f3b_03	c1_05-a046	T3	B_done		stands		yes		x1_03-221
+ac-629	f3b_03	c1_05-a035	T5	D_discussed		stands		yes		x1_01-041
+ac-630	f3b_03	c1_06-a042	T2	C_proposed		stands		yes		x1_12-007
+ac-631	f3b_03	c1_05-a003	T3	C_proposed		stands		yes		x1_03-236 x1_06-088 x1_07-107 x1_22-028
+ac-632	f4_01	c1_03-a092	T2	B_done		stands		strained	Mission relays one defamatory video and promises to report others; a security alert, not a programme of monitoring speech.	x1_07-090
+ac-633	f4_01	c1_03-a007	T2	A_funded		stands		yes		x1_27-139
+ac-634	f4_01	c1_04-a002	T2	A_funded		stands		yes		x1_03-179
+ac-635	f4_01	c1_03-a087	T4	A_funded		stands		yes		x1_34-011
+ac-636	f4_01	c1_02-a027	T5	B_done		stands		yes		x1_09-163
+ac-637	f4_01	c1_03-a108	T2	A_funded	grade	not_usaid			"Row 1: ""Rooted in Trust collects rumors/misinformation"" is Internews' own project, presented at a learning retreat beside Carnegie and NED talks; the document never says USAID funds it."	x1_05-084
+ac-638	f4_01	c1_06-a080	T2	C_proposed		stands		yes		x1_10-004
+ac-639	f4_01	c1_05-a001	T5	C_proposed		stands		yes		x1_03-234 x1_05-032 x1_05-098 x1_06-064 x1_06-086 x1_07-105
+ac-640	f4_01	c1_02-a049	T3	C_proposed		stands		yes		x2_08-a011
+ac-641	f4_01	c1_01-a049	T1	A_funded		stands		yes		x1_20-165
+ac-642	f4_01	c1_02-a021	T2	A_funded		stands		yes		x1_39-016
+ac-643	f4_01	c1_05-a020	T3	C_proposed		stands		yes		x1_09-167
+ac-644	f4_01	c1_03-a113	T4	A_funded		stands		yes		x1_33-058
+ac-645	f4_01	c1_05-a005	T5	A_funded	grade	grade_too_high	C_proposed		"Rows 1-3 are all a working-group recommendation: ""Develop specific training for DOCs on ... reputation management campaigns""; nothing shows it funded or done."	x1_03-238 x1_06-090 x1_07-109
+ac-646	f4_01	c1_03-a082	T2	A_funded		stands		yes		x1_03-194
+ac-647	f4_01	c1_03-a110	T2	C_proposed	test	test_not_shown	T5		"Row 1: plan to hire a DOC ""to address the reputational risks posed by disinformation campaigns""; quote2 a hiring concern. No monitoring of speech in the words; they show staff effort on USAID reputation."	x1_09-093
+ac-648	f4_01	c1_05-a018	T2	C_proposed		stands		yes		x1_07-078
+ac-649	f4_01	c1_05-a058	T5	C_proposed		stands		yes		x1_13-016
+ac-650	f4_01	c1_06-a076	T6	D_discussed		stands		yes		x1_24-073
+ac-651	f4_01	c1_02-a055	T5	C_proposed		stands		yes		x1_02-017
+ac-652	f4_01	c1_03-a046	T1	C_proposed		stands		yes		x1_36-041
+ac-653	f4_01	c1_04-a001	T2	A_funded		stands		yes		x1_39-058
+ac-654	f4_01	c1_05-a036	T3	B_done		test_not_shown	T5		"Row 1: ""expanding strategic communications to better share information about USAID's work"" - no ads, boosting, influencers, or unattributed or alternative-narrative campaign; it is USAID publicising itself."	x1_01-037
+ac-655	f4_01	c1_02-a038	T4	B_done	test	test_not_shown	T5		"Row 1: clarification post that ""USAID/Nepal did not in any way initiate the organization of a civil protest"" - disclaims political involvement; protects USAID's image, no support to political actors."	x1_27-147
+ac-656	f4_01	c1_01-a043	T2	C_proposed		stands		yes		x1_40-067
+ac-657	f4_01	c1_01-a040	T5	A_funded		stands		yes		x1_07-170
+ac-658	f4_01	c1_02-a009	T2	A_funded		stands		yes		x1_27-090
+ac-659	f4_01	c1_03-a062	T5	B_done		stands		strained	An Office of Security analysis of PRC media about USAID; reputation effort only in that it reports reputational risk; closer to monitoring outlets (T2).	x1_36-086
+ac-660	f4_01	c1_03-a022	T2	A_funded		stands		yes		x1_27-055
+ac-661	f4_01	c1_05-a032	T3	A_funded		stands		strained	Support to content creators elevating women's and marginalized voices is media-development support, not a messaging campaign shaping beliefs.	x1_19-061 x1_21-065
+ac-662	f4_01	c1_05-a067	T5	C_proposed		stands		strained	"""Help restore US credibility"" means acknowledging weaknesses in democracy assistance, not spending on US or USAID image or branding."	x2_33-a010
+ac-663	f4_01	c1_04-a004	T1	C_proposed		stands		yes		x1_16-094
+ac-664	f4_01	c1_01-a004	T3	A_funded		stands		yes		x1_11-040 x1_11-087 x2_07-a004
+ac-665	f4_01	c1_01-a053	T2	A_funded		stands		yes		x1_20-158
+ac-666	f4_01	c1_04-a022	T3	A_funded		stands		yes		x1_16-023
+ac-667	f4_01	c1_02-a020	T2	A_funded		stands		yes		x1_27-054
+ac-668	f4_01	c1_04-a007	T3	C_proposed		stands		yes		x1_16-068
+ac-669	f4_01	c1_03-a079	T4	D_discussed		stands		yes		x1_37-062
+ac-670	f4_01	c1_03-a006	T1	A_funded		stands		yes		x1_27-111
+ac-671	f4_01	c1_05-a025	T3	C_proposed		stands		yes		x1_15-019 x1_15-022 x1_15-026 x1_15-028 x1_15-030
+ac-672	f4_01	c1_05-a013	T3	C_proposed		stands		yes		x2_06-a022 x2b_05-a023
+ac-673	f4_01	c1_05-a079	T6	C_proposed		stands		yes		x1_36-072
+ac-674	f4_01	c1_03-a089	T5	C_proposed		stands		yes		x1_13-042
+ac-675	f4_01	c1_06-a022	T2	C_proposed		stands		yes		x1_01-130
+ac-676	f4_01	c1_03-a041	T3	A_funded		stands		yes		x1_33-009
+ac-677	f4_01	c1_03-a095	T3	A_funded		stands		yes		x1_09-091
+ac-678	f4_01	c1_06-a081	T1	A_funded		stands		strained	"Rests on an Internews adviser's hedged guess (""I am pretty sure USAID is currently funding"") rather than on a named award or programme."	x1_38-049
+ac-679	f4_01	c1_04-a013	T5	C_proposed		stands		yes		x1_09-106
+ac-680	f4_01	c1_02-a046	T3	A_funded		stands		yes		x1_01-055 x1_04-051 x1_05-060
+ac-681	f4_01	c1_06-a004	T6	C_proposed		stands		strained	"A travel budget line; US link is only coordinating with think tanks ""working on MDM domestically"" and domestic tech firms, not reaching US audiences."	x1_05-101 x1_06-068 x1_11-009
+ac-682	f4_01	c1_05-a014	T5	A_funded	grade	grade_too_high	C_proposed		"Rows 1-3: ""USAID Missions should engage social media and community influencers in reputation-building campaigns"" - a recommendation; no money or purchase for it is shown."	x1_05-131 x1_06-059 x1_07-190
+ac-683	f4_01	c1_03-a001	T3	A_funded		stands		yes		x1_01-056 x1_04-052 x1_05-061
+ac-684	f4_01	c1_06-a064	T1	B_done		stands		yes		x1_38-095
+ac-685	f4_01	c1_03-a100	T2	A_funded		stands		yes		x1_08-022
+ac-686	f4_01	c1_03-a047	T1	C_proposed		stands		yes		x1_40-081
+ac-687	f4_01	c1_04-a011	T3	C_proposed		stands		yes		x1_02-011
+ac-688	f4_01	c1_05-a011	T3	A_funded		stands		yes		x1_05-116 x1_06-037 x1_07-186
+ac-689	f4_01	c1_04-a019	T3	B_done		stands		strained	"Risk-register treatment to ""expand its outreach"" and ""change the perception about MEPPA""; no ads, influencers or campaign shown."	x1_13-096
+ac-690	f4_01	c1_02-a012	T3	A_funded		stands		yes		x1_27-066
+ac-691	f4_01	c1_01-a064	T1	B_done	test	test_not_shown	T5		"Rows 1-2: ""multi-country campaigns demonstrating local impacts across the Middle East"" - communications about USAID's work; nothing about asking platforms to remove or restrict content."	x1_05-118 x1_07-188
+ac-692	f4_01	c1_05-a010	T3	C_proposed		stands		yes		x1_05-108 x1_06-078 x1_11-020
+ac-693	f4_01	c1_04-a013	T3	C_proposed		stands		yes		x1_09-106
+ac-694	f4_01	c1_06-a010	T1	B_done		stands		yes		x1_02-149 x1_16-019 x1_16-020 x2_02-a011
+ac-695	f4_01	c1_04-a012	T5	C_proposed		stands		yes		x1_02-012
+ac-696	f4_02	c1_05-a007	T2	B_done	test	test_not_shown	T5		"Rows 1-3: ""Trained over 75 percent of the global DOC network on building and launching campaigns that improve USAID's perception"" is staff training on USAID image campaigns; no monitoring of speech."	x1_01-091 x1_02-174 x1_11-093
+ac-697	f4_02	c1_05-a073	T5	B_done		stands		strained	"Row 1 only says messaging ""is critical for conveying fact-based information about our USAID programs""; a stated line of effort, no image spending or campaign shown."	x1_25-012
+ac-698	f4_02	c1_01-a041	T3	A_funded		stands		yes		x1_07-171 x1_02-031
+ac-699	f4_02	c1_03-a051	T1	B_done		stands		strained	Row 1: OTI helps Honduran police learn to report criminal posts under Facebook's terms of service; no USAID request to Facebook or dedicated channel shown.	x1_40-063
+ac-700	f4_02	c1_01-a054	T3	A_funded		stands		yes		x1_20-156
+ac-701	f4_02	c1_06-a044	T2	C_proposed		stands		yes		x1_14-006
+ac-702	f4_02	c1_06-a041	T1	C_proposed	test	test_not_shown	T2		"Row 1: ""Missions may measure shifts in public perception using survey data, media monitoring, and/or sentiment analysis"" describes monitoring/measurement, not any platform content action."	x1_11-067
+ac-703	f4_02	c1_05-a047	T5	B_done		stands		yes		x2_04-a001
+ac-704	f4_02	c1_05-a015	T3	C_proposed		stands		strained	Rows 1-3 recommend interagency information sharing; messaging appears only as what that sharing would help tailor, not as a messaging plan itself.	x1_05-133 x1_06-061 x1_07-192
+ac-705	f4_02	c1_02-a029	T5	A_funded		stands		yes		x1_06-163
+ac-706	f4_02	c1_01-a039	T3	A_funded		stands		yes		x1_07-169 x1_02-029
+ac-707	f4_02	c1_03-a108	T2	D_discussed		stands		yes		x1_05-084
+ac-708	f4_02	c1_06-a071	T6	C_proposed		stands		yes		x1_03-032
+ac-709	f4_02	c1_03-a083	T2	A_funded		stands		yes		x1_33-002
+ac-710	f4_02	c1_03-a024	T2	C_proposed		stands		yes		x1_12-016
+ac-711	f4_02	c1_03-a084	T3	B_done		stands		yes		x1_36-073
+ac-712	f4_02	c1_02-a005	T4	A_funded		stands		strained	"Media-strengthening program; T4 rests only on the stated aims ""democratic processes"" and ""support European integration""; no party, candidate or movement funded."	x1_07-022 x1_07-203 x2_19-a006
+ac-713	f4_02	c1_06-a019	T2	B_done		stands		strained	Row 1: OIG watching its own Twitter account and following partners, media, agencies and Congress is routine account management, not monitoring of speech.	x1_09-153
+ac-714	f4_02	c1_06-a007	T2	A_funded	grade	grade_too_high	C_proposed		"Row 1 ""Need for more media scraping"" is a Mission request; row 1 quote2 ""LPA and SEC working to identify"" tools. No money or monitoring done is shown."	x1_07-047 x2_05-a008
+ac-715	f4_02	c1_02-a035	T2	B_done		stands		yes		x1_04-095
+ac-716	f4_02	c1_06-a035	T2	C_proposed		stands		strained	"Row 1 commits to ""share approaches and methods for tracking"" misinformation with CDC; sharing methods, not a commitment to monitor speech."	x1_09-126
+ac-717	f4_02	c1_05-a068	T6	C_proposed		stands		yes		x1_33-099
+ac-718	f4_02	c1_05-a048	T5	C_proposed		stands		yes		x1_06-133
+ac-719	f4_02	c1_06-a057	T6	B_done		stands		strained	Row 1 keeps the Council non-public citing a DHS PR episode; it reaches no US audience, and concerns US debate only by avoiding it.	x1_25-026
+ac-720	f4_02	c1_02-a010	T3	A_funded		stands		yes		x1_07-023 x1_33-061
+ac-721	f4_02	c1_02-a008	T4	A_funded		stands		strained	"Row 1 is a vague spoken recollection (""I think it was the Ukraine program"") of a gender-inclusion activity encouraging women to stand; no party or candidate funded."	x1_11-030
+ac-722	f4_02	c1_03-a075	T2	A_funded		stands		yes		x1_07-032
+ac-723	f4_02	c1_03-a030	T3	A_funded		stands		yes		x1_19-040 x1_20-127
+ac-724	f4_02	c1_03-a004	T3	A_funded		grade_too_high	B_done		"Row 1: ""social media campaigns mitigating pervasive mis- and disinformation reached 2.3 million views"" and PSAs; no amount, award, ""USAID-funded"" or purchase stated, only reported as done."	x1_08-104
+ac-725	f4_02	c1_06-a059	T4	A_funded	test	test_not_shown	T2		"Row 1: ""financial support to organizations conducting gender and social media monitoring"" shows funded speech monitoring, not support to parties, candidates or a political outcome."	x1_27-006
+ac-726	f4_02	c1_05-a049	T5	B_done		stands		yes		x1_07-100
+ac-727	f4_02	c1_04-a006	T2	C_proposed		stands		yes		x1_16-082
+ac-728	f4_02	c1_03-a079	T6	C_proposed		stands		yes		x1_37-065
+ac-729	f4_02	c1_02-a004	T6	B_done		stands		yes		x1_03-189
+ac-730	f4_02	c1_02-a034	T3	C_proposed		stands		yes		x2_08-a012
+ac-731	f4_02	c1_01-a043	T4	C_proposed	test	test_not_shown	T2		"Row 1: project ""to monitor extremist speech as well as train alternative voices on social media"" shows speech monitoring, not political actors or a political outcome."	x1_40-067
+ac-732	f4_02	c1_06-a020	T2	A_funded		stands		yes		x1_19-046 x1_21-051
+ac-733	f4_02	c1_05-a023	T3	D_discussed		stands		yes		x1_07-048
+ac-734	f4_02	c1_02-a011	T2	A_funded		stands		yes		x1_27-070
+ac-735	f4_02	c1_02-a003	T3	A_funded		grade_too_high	B_done		"Row 1: ""USAID helped the GOU launch a new TV channel, DIM/DOM""; help is reported as done but no amount, award, purchase or USAID-funded wording is printed."	x1_03-188
+ac-736	f4_02	c1_02-a038	T5	B_done		stands		strained	Row 1: a single clarification post about a partner misusing the USAID logo; a routine correction, not spending on USAID's image.	x1_27-147
+ac-737	f4_02	c1_03-a045	T3	B_done		stands		yes		x1_09-017 x1_09-190
+ac-738	f4_02	c1_03-a014	T3	B_done		stands		strained	Rows 1-5: press release, editors' roundtable, VOA show and social posts are ordinary attributed outreach; nothing paid or unattributed as the figure wording implies.	x1_03-225 x1_03-227 x1_03-228 x1_03-229 x1_06-081
+ac-739	f4_02	c1_05-a078	T3	C_proposed		stands		yes		x1_16-025
+ac-740	f4_02	c1_01-a049	T2	A_funded		stands		yes		x1_20-165
+ac-741	f4_02	c1_01-a016	T3	A_funded		stands		yes		x1_20-041
+ac-742	f4_02	c1_04-a015	T3	C_proposed		stands		yes		x1_09-002
+ac-743	f4_02	c1_01-a011	T3	A_funded		stands		yes		x1_19-016 x1_20-033 x1_21-015
+ac-744	f4_02	c1_06-a028	T2	B_done		stands		yes		x1_03-195
+ac-745	f4_02	c1_03-a021	T4	A_funded		grade_too_high	B_done		"Row 1 is an example under ""how our approach will counter"" (page 26: ""USAID will continue to mitigate""); no amount, award or named funded program shown."	x1_13-081
+ac-746	f4_02	c1_02-a045	T5	C_proposed		stands		yes		x1_03-275 x1_11-058
+ac-747	f4_02	c1_01-a034	T3	A_funded		stands		yes		x1_05-122 x1_06-043 x1_07-164 x1_06-044
+ac-748	f4_02	c1_01-a029	T3	A_funded		stands		yes		x1_02-153
+ac-749	f4_02	c1_05-a080	T5	C_proposed		stands		yes		x1_36-090
+ac-750	f4_02	c1_05-a050	T5	A_funded	grade	grade_too_high	C_proposed		"Row 1 stands under ""Proposed Risk Treatments | Risk Treatments (Tentative)"": a proposal; nothing shows it was funded or done."	x1_07-197
+ac-751	f4_02	c1_04-a020	T2	B_done		not_usaid			Row 1: GIF's own methodology for its partners; the document never mentions USAID or any USAID funding of GIF.	x1_41-071
+ac-752	f4_02	c1_04-a010	T2	B_done		stands		yes		x1_36-083
+ac-753	f4_02	c1_03-a058	T4	A_funded		stands		yes		x1_38-051
+ac-754	f4_02	c1_04-a008	T6	B_done		stands		strained	"Row 1: US link is only an analyst inference that English-language foreign outlets target ""US and Francophone African audiences""; the activity is security monitoring of foreign claims."	x1_36-079
+ac-755	f4_02	c1_03-a112	T5	B_done		stands		strained	Row 1: posting one site-visit video on the Mission Facebook page is routine outreach a lay reader would not expect under image promotion.	x1_09-098
+ac-756	f4_02	c1_04-a009	T2	B_done		stands		yes		x1_36-081
+ac-757	f4_02	c1_02-a005	T2	A_funded		stands		yes		x1_11-027 x1_11-088 x1_19-012 x1_20-005 x1_20-008 x1_27-098
+ac-758	f4_02	c1_06-a074	T6	B_done		stands		strained	Row 1: decision not to issue a press readout; US link is Hill sensitivity (excluded) and litigation scrutiny, no activity reaching US audiences.	x1_15-037
+ac-759	f4_02	c1_02-a015	T3	A_funded		stands		yes		x1_27-073
+ac-760	f4_03	c1_05-a006	T5	C_proposed		stands		yes		x1_05-100 x1_06-067 x1_11-005
+ac-761	f4_03	c1_02-a027	T3	B_done		stands		yes		x1_09-163
+ac-762	f4_03	c1_02-a054	T5	C_proposed		stands		yes		x1_03-276 x1_11-059
+ac-763	f4_03	c1_03-a096	T5	B_done		stands		strained	A routine site visit during a counselor's trip; publicity and branding are incidental, not money or effort aimed at USAID's image.	x1_09-099
+ac-764	f4_03	c1_06-a056	T4	C_proposed		stands		strained	General conference guidance to support reformers and political will for reform; no party, candidate or movement named.	x1_24-060
+ac-765	f4_03	c1_06-a061	T6	D_discussed		stands		yes		x1_33-111
+ac-766	f4_03	c1_03-a044	T4	B_done		stands		yes		x1_38-080
+ac-767	f4_03	c1_05-a046	T1	B_done	test	test_not_shown	T3		"r1: ""social impact entertainment content to creatively and subtly advance our strategic... communication efforts"" is messaging, not any platform removal or restriction."	x1_03-221
+ac-768	f4_03	c1_04-a010	T6	B_done		stands		strained	A staff-security search; US outlets appear only as a list of sites that amplified a foreign narrative.	x1_36-083
+ac-769	f4_03	c1_03-a056	T3	C_proposed		stands		yes		x1_40-071
+ac-770	f4_03	c1_06-a041	T2	C_proposed		stands		strained	Media monitoring is one optional way to measure a campaign's effect, not tracking of what people or outlets say.	x1_11-067
+ac-771	f4_03	c1_05-a070	T3	B_done		stands		yes		x1_24-025
+ac-772	f4_03	c1_02-a013	T3	A_funded		stands		strained	The quoted words show OTI support for content production and broadcasters; the belief-shaping aim rests on context, not on the words.	x1_27-067
+ac-773	f4_03	c1_06-a013	T1	C_proposed		stands		yes		x1_15-021 x1_15-025 x1_15-027
+ac-774	f4_03	c1_06-a018	T2	A_funded		stands		yes		x1_08-023 x2_09-a011
+ac-775	f4_03	c1_06-a035	T2	A_funded	grade	grade_too_high	B_done		"r1: ""USAID and CDC committed to increasing coordination... continuing to share approaches and methods for tracking"" shows staff coordination, no award, amount or funded partner."	x1_09-126
+ac-776	f4_03	c1_03-a083	T3	A_funded		stands		yes		x1_33-002
+ac-777	f4_03	c1_03-a110	T5	C_proposed		stands		yes		x1_09-093
+ac-778	f4_03	c1_05-a037	T5	C_proposed		stands		yes		x1_01-077
+ac-779	f4_03	c1_05-a057	T5	B_done		stands		strained	A council on mis- and disinformation; reputational risk is one listed line among several, not money or effort spent on USAID's image.	x1_10-040
+ac-780	f4_03	c1_01-a024	T5	C_proposed		stands		strained	A mission risk register promising to share program information with the public: routine public outreach rather than an image effort.	x1_13-067
+ac-781	f4_03	c1_03-a040	T4	A_funded		stands		yes		x1_33-007
+ac-782	f4_03	c1_06-a027	T1	A_funded		stands		yes		x1_03-157
+ac-783	f4_03	c1_05-a007	T5	B_done		stands		yes		x1_01-091 x1_02-174 x1_11-093
+ac-784	f4_03	c1_06-a033	T2	C_proposed		stands		yes		x1_07-092
+ac-785	f4_03	c1_05-a059	T2	A_funded	grade	grade_too_high	C_proposed		"r1: ""Floated framework... Looking to automate... next move is to engage CIO""; r2 ""Idea is to get a response immediately"": a tool still being planned, no money shown."	x1_10-068
+ac-786	f4_03	c1_05-a018	T5	C_proposed		stands		yes		x1_07-078 x1_08-039
+ac-787	f4_03	c1_01-a059	T1	B_done		stands		yes		x1_38-087 x1_38-088
+ac-788	f4_03	c1_05-a026	T5	A_funded	grade	grade_too_high	C_proposed		"r1: ""Opportunities for SP to do interviews with creators. Potential next up could be UNGA""; r2 ""happy to consider"": a suggested idea, nothing paid or done."	x1_38-071 x1_38-102
+ac-789	f4_03	c1_05-a043	T3	C_proposed		stands		yes		x1_03-031
+ac-790	f4_03	c1_01-a062	T3	C_proposed		stands		yes		x1_09-074
+ac-791	f4_03	c1_06-a032	T2	D_discussed		stands		yes		x1_05-023
+ac-792	f4_03	c1_02-a016	T2	C_proposed		stands		yes		x1_27-046
+ac-793	f4_03	c1_05-a069	T5	B_done		stands		yes		x2_24-a003
+ac-794	f4_03	c1_03-a012	T5	C_proposed		stands		yes		x1_02-007
+ac-795	f4_03	c1_03-a033	T3	C_proposed		stands		strained	Themes for a mission's ordinary public remarks and materials; nothing paid, boosted or unattributed, so it fits paid messaging only loosely.	x1_13-051
+ac-796	f4_03	c1_03-a114	T5	B_done		stands		yes		x1_13-040
+ac-797	f4_03	c1_06-a066	T1	A_funded		stands		yes		x1_39-059
+ac-798	f4_03	c1_03-a045	T5	B_done		stands		yes		x1_09-017 x1_09-190
+ac-799	f4_03	c1_06-a062	T4	A_funded		stands		yes		x1_34-058
+ac-800	f4_03	c1_01-a005	T2	A_funded		stands		strained	Sentiment analysis of comments on the program's own content, to measure campaign reception; tracking people's speech only on a broad reading.	x1_20-043 x1_21-016
+ac-801	f4_03	c1_03-a015	T5	D_discussed		stands		strained	Interviewees suggest loosening USAID branding to avoid disinformation: less branding, not effort spent promoting USAID's image.	x1_07-050
+ac-802	f4_03	c1_02-a011	T3	A_funded		stands		yes		x1_27-038 x1_27-039 x1_27-070 x1_27-076
+ac-803	f4_03	c1_03-a069	T3	C_proposed		stands		yes		x1_41-022
+ac-804	f4_03	c1_03-a072	T2	A_funded		stands		yes		x1_33-053
+ac-805	f4_03	c1_04-a015	T5	C_proposed		stands		yes		x1_09-002
+ac-806	f4_03	c1_03-a023	T2	A_funded		stands		yes		x1_34-002
+ac-807	f4_03	c1_03-a068	T2	A_funded		stands		strained	"A COVID-19 health-behaviour campaign; ""offline/online social listening"" is one item in a list of media components."	x1_41-019
+ac-808	f4_03	c1_01-a028	T2	A_funded		stands		yes		x1_05-038 x1_09-157 x1_05-142 x1_08-037 x1_08-051
+ac-809	f4_03	c1_03-a050	T5	C_proposed		stands		yes		x1_02-009
+ac-810	f4_03	c1_06-a046	T1	B_done		stands		strained	"Past removal requests are only implied by ""affected individuals are often more successful than USAID in getting content removed""; no request is described."	x1_16-010
+ac-811	f4_03	c1_05-a020	T5	C_proposed		stands		yes		x1_09-167
+ac-812	f4_03	c1_06-a050	T2	A_funded		stands		yes		x1_19-052
+ac-813	f4_03	c1_06-a022	T2	A_funded	grade	grade_too_high	C_proposed		"r1: ""Illustrative activity: Set up an early threat warning and social and traditional media analytics capability"" in a predecisional action memo: a proposal, no money or action shown."	x1_01-130
+ac-814	f4_03	c1_06-a031	T2	C_proposed		stands		strained	Watching comments on USAID's own social media feeds is ordinary page moderation, which a lay reader would hardly expect under monitoring speech.	x2_05-a011
+ac-815	f4_03	c1_02-a041	T5	C_proposed		stands		strained	Joint portfolio reviews and site visits with the host government are routine program oversight; visibility is incidental.	x1_13-058
+ac-816	f4_03	c1_01-a032	T5	A_funded		stands		yes		x1_06-042 x1_07-162
+ac-817	f4_03	c1_03-a104	T2	C_proposed		stands		yes		x1_08-163
+ac-818	f4_03	c1_05-a018	T3	C_proposed		stands		yes		x1_07-078 x1_08-039
+ac-819	f4_03	c1_03-a115	T5	B_done		test_not_shown	T2		"r1: ""SEC identified four concerning narratives on social media and online content"" is monitoring of what is said about USAID, not money or effort spent promoting USAID's image."	x1_36-080
+ac-820	f4_03	c1_05-a074	T3	C_proposed		stands		yes		x1_25-018
+ac-821	f4_03	c1_06-a011	T1	B_done		stands		yes		x1_15-042 x1_39-026 x1_41-061
+ac-822	f4_03	c1_01-a015	T3	A_funded		stands		yes		x1_20-038
+ac-823	f4_04	c1_02-a005	T3	A_funded		stands		strained	"Row is an independent-media program supporting a blogger who debunks disinformation; reads as paid messaging only on a broad reading of ""creators""."	x1_27-035
+ac-824	f4_04	c1_01-a046	T4	A_funded		stands		yes		x1_20-181 x1_21-047
+ac-825	f4_04	c1_06-a058	T6	C_proposed		stands		strained	"Only quote2's ""too contentious given the domestic context"" ties a proposed advisory-committee meeting topic to US public debate; topic itself is media abroad."	x1_25-029
+ac-826	f4_04	c1_06-a013	T4	C_proposed		test_not_shown	T1		"Row 1: ""Point of contact on Facebook's Election Team to ... flag potential spoilers or destabilizers"" is a proposed platform flagging channel, not funding or assistance to parties, candidates or movements."	x1_15-027
+ac-827	f4_04	c1_01-a037	T3	A_funded		stands		yes		x1_07-167 x1_02-027
+ac-828	f4_04	c1_05-a045	T2	B_done		stands		yes		x1_03-220
+ac-829	f4_04	c1_05-a030	T3	B_done		stands		yes		x1_37-067 x1_41-018
+ac-830	f4_04	c1_02-a048	T2	A_funded	grade	grade_too_high	C_proposed		"Row 1 is ""Advice for other missions"": ""Improve sentiment analysis methodology ... Conduct manual reviews"" - a recommendation; no money or completed work shown in the quote."	x2_08-a010
+ac-831	f4_04	c1_03-a005	T2	C_proposed		stands		yes		x1_27-112 x1_27-141
+ac-832	f4_04	c1_03-a101	T3	A_funded		stands		yes		x1_40-023
+ac-833	f4_04	c1_05-a019	T3	A_funded	grade	grade_too_high	C_proposed		"Rows 1-2: ""Ensure campaigns are supported by communications experts in Regional Mission hubs"" is a recommendation in a challenges/recommendations table; nothing shows it funded or done."	x1_07-079 x1_08-041
+ac-834	f4_04	c1_04-a022	T5	A_funded		stands		yes		x1_16-023
+ac-835	f4_04	c1_03-a050	T5	A_funded	grade	grade_too_high	C_proposed		"Row 1: ""this could be an opportune moment to run a reputational campaign"" in a draft concept note; page adds ""No funding mechanism in place"". Proposed only."	x1_02-009
+ac-836	f4_04	c1_05-a068	T5	C_proposed		stands		yes		x1_33-099
+ac-837	f4_04	c1_06-a070	T6	C_proposed		test_not_shown	none		"Row 1: ""if at any point the Agency chooses to discuss the Council publicly (which we do not recommend)"" and quote2 contrasts USAID with DHS's ""domestic focus""; no words show the activity reaching or concerning US audiences."	x1_01-136
+ac-838	f4_04	c1_01-a035	T3	A_funded		stands		yes		x1_07-165 x1_02-025
+ac-839	f4_04	c1_02-a041	T1	C_proposed	test	test_not_shown	T5		"Row 1: ""promote alternative means to enhance visibility of programs including joint portfolio reviews and site visits"" - no platform or content action; it concerns USAID program visibility."	x1_13-058
+ac-840	f4_04	c1_02-a052	T2	A_funded		stands		strained	Analysing the social media posts of the program's own trained influencers to evaluate trainings is monitoring only in a narrow evaluation sense.	x1_20-067
+ac-841	f4_04	c1_03-a060	T4	A_funded		stands		yes		x2_37-a001
+ac-842	f4_04	c1_05-a079	T5	C_proposed		stands		yes		x1_36-072
+ac-843	f4_04	c1_01-a020	T2	A_funded		stands		yes		x1_03-182 x1_09-132
+ac-844	f4_04	c1_02-a029	T3	A_funded		stands		yes		x1_06-163
+ac-845	f4_04	c1_05-a004	T2	C_proposed		stands		yes		x1_03-233 x1_05-106 x1_06-076 x1_06-085 x1_07-104 x1_09-046
+ac-846	f4_04	c1_05-a028	T5	B_done		stands		yes		x1_36-004
+ac-847	f4_04	c1_05-a065	T2	B_done	test	test_not_shown	T5		"Row 1: ""USAID and the Embassy regularly have robust communications about our work ... positive messages we put out"" - outgoing messaging about USAID, not monitoring what others say."	x1_24-039
+ac-848	f4_04	c1_05-a044	T3	B_done		stands		yes		x1_03-214
+ac-849	f4_04	c1_02-a009	T3	A_funded		stands		yes		x1_27-036 x1_27-037 x1_27-088 x1_27-091 x1_27-092 x1_27-093
+ac-850	f4_04	c1_05-a036	T5	B_done		stands		yes		x1_01-037
+ac-851	f4_04	c1_03-a014	T5	B_done		stands		yes		x1_03-225 x1_03-226 x1_03-227 x1_03-228 x1_03-229 x1_06-079
+ac-852	f4_04	c1_03-a102	T2	C_proposed		stands		yes		x1_30-037
+ac-853	f4_04	c1_03-a078	T2	A_funded		stands		yes		x1_19-034 x1_21-034
+ac-854	f4_04	c1_02-a042	T2	A_funded		stands		strained	Youth trainees reporting fake-news items to a press council is closer to complaints about outlets than to systematic monitoring or cataloguing of speech.	x1_27-152
+ac-855	f4_04	c1_06-a024	T2	C_proposed		stands		yes		x1_02-078
+ac-856	f4_04	c1_06-a025	T2	A_funded		stands		yes		x1_02-201
+ac-857	f4_04	c1_03-a093	T3	A_funded		stands		yes		x1_33-018
+ac-858	f4_04	c1_06-a019	T6	B_done		stands		strained	OIG following its own Twitter feed plus US media, agencies and Congress is routine office social-media use; Congress alone would not show T6 under the ruling.	x1_03-155 x1_09-153
+ac-859	f4_04	c1_03-a011	T3	C_proposed		stands		yes		x1_02-013
+ac-860	f4_04	c1_06-a017	T2	A_funded		stands		yes		x1_03-151 x1_09-149
+ac-861	f4_04	c1_03-a043	T4	B_done		stands		yes		x1_40-021
+ac-862	f4_04	c1_06-a007	T2	C_proposed		stands		yes		x1_07-047 x2_05-a008
+ac-863	f4_04	c1_02-a004	T3	B_done		stands		yes		x1_03-189
+ac-864	f4_04	c1_01-a021	T1	A_funded		stands		yes		x1_27-056
+ac-865	f4_04	c1_05-a072	T3	C_proposed		stands		yes		x1_21-081
+ac-866	f4_04	c1_03-a109	T3	C_proposed		stands		yes		x1_07-242
+ac-867	f4_04	c1_05-a021	T3	C_proposed		stands		yes		x2_09-a009
+ac-868	f4_04	c1_03-a003	T3	C_proposed		stands		yes		x1_03-274
+ac-869	f4_04	c1_03-a030	T2	A_funded		stands		yes		x1_03-152 x1_08-094 x1_20-122 x1_20-123 x1_33-021 x1_09-150
+ac-870	f4_04	c1_01-a033	T5	A_funded		stands		strained	Partner surveys measuring Kenyans' awareness of US assistance measure image rather than spend on promoting it; T5 met only on a broad reading.	x1_06-045 x1_07-163
+ac-871	f4_04	c1_01-a017	T1	A_funded		stands		yes		x1_39-060
+ac-872	f4_04	c1_01-a061	T5	B_done		test_not_shown	none		"Row 1: ""participated in an in-person ceremony ... provided opening remarks ... hand out certificates"" - quoted words show no branding or image effort; the branding heading stands on the previous page."	x1_09-100
+ac-873	f4_04	c1_02-a026	T2	A_funded		stands		yes		x1_08-021 x1_09-172
+ac-874	f4_04	c1_02-a017	T1	C_proposed		stands		yes		x1_39-056
+ac-875	f4_04	c1_03-a052	T2	C_proposed		stands		yes		x1_40-060
+ac-876	f4_04	c1_01-a064	T5	B_done		stands		yes		x1_05-118 x1_07-188
+ac-877	f4_04	c1_03-a001	T5	A_funded		stands		yes		x1_01-056 x1_04-052 x1_05-061
+ac-878	f4_04	c1_06-a021	T1	B_done		stands		yes		x1_05-137 x1_06-142
+ac-879	f4_04	c1_05-a059	T5	C_proposed		stands		strained	A tool to log and weight MDM attacks on USAID is risk monitoring; it counts as spending on USAID's reputation only on a stretched reading.	x1_10-068
+ac-880	f4_04	c1_02-a018	T1	B_done		stands		yes		x1_38-072
+ac-881	f4_04	c1_06-a014	T6	B_done		stands		yes		x1_24-001 x1_27-007
+ac-882	f4_04	c1_01-a012	T4	A_funded		stands		yes		x1_08-135
+ac-883	f4_04	c1_06-a049	T1	B_done		stands		yes		x1_16-099
+ac-884	f4_04	c1_02-a033	T5	C_proposed		stands		yes		x1_07-068
+ac-885	f4_04	c1_03-a038	T3	A_funded		stands		yes		x1_33-025
+ac-886	f4_04	c1_03-a033	T3	A_funded	grade	grade_too_high	C_proposed		"Row 1: ""Weave messages of the sanctity of DEIA and democratic principles in Mission outreach"" is a risk-treatment plan; no money or execution shown."	x1_13-051
+ac-887	f4_05	c1_03-a111	T4	B_done	test	test_not_shown	T5		"row 1: ""communications and outreach strategy for USAID/Syria programming... positive messages and success stories amplified"" shows USAID's own image work, no political actors."	x1_09-094
+ac-888	f4_05	c1_05-a005	T5	C_proposed		stands		yes		x1_03-238 x1_06-090 x1_07-109
+ac-889	f4_05	c1_06-a015	T6	C_proposed		stands		yes		x1_03-142 x2_03-a015
+ac-890	f4_05	c1_05-a045	T3	B_done		stands		strained	"Generic best-practice line in a programming catalogue (""content monitoring empowers alternative narratives""); no specific campaign is shown."	x1_03-220
+ac-891	f4_05	c1_06-a026	T6	C_proposed		stands		strained	Routine press handling: proposed guidance for reporters' questions (Washington Post) about an announcement; reaches US public only via ordinary press relations.	x1_03-009
+ac-892	f4_05	c1_01-a032	T1	A_funded	test	test_not_shown	T5		"row 1: ""$50,000 ... public opinion research on Kenyans' attitudes towards U.S. assistance, as well as the efficacy of messaging"" - research and message testing, no platform request to remove or restrict content."	x1_06-042 x1_07-162
+ac-893	f4_05	c1_04-a023	T1	C_proposed	test	test_not_shown	T3		"row 1: ""employ a similar satirical style in our own messaging campaigns"" - a messaging recommendation; nothing asks a platform to remove, restrict or flag content."	x1_12-015
+ac-894	f4_05	c1_05-a022	T3	C_proposed		stands		strained	"Routine agency communications plan (talking points, getting ""our facts out about our programs""); not paid or unattributed messaging as a lay reader would understand the figure's wording."	x1_06-005 x1_07-155
+ac-895	f4_05	c1_03-a042	T1	C_proposed		stands		yes		x1_36-069
+ac-896	f4_05	c1_05-a053	T5	B_done		stands		yes		x1_09-097
+ac-897	f4_05	c1_02-a019	T1	B_done		stands		yes		x1_41-039
+ac-898	f4_05	c1_05-a019	T5	C_proposed		stands		strained	The quote shows staff crafting campaign messages for local audiences; that the campaigns serve USAID's own reputation rests on the deck's neighbouring bullet.	x1_08-041
+ac-899	f4_05	c1_03-a115	T2	B_done		stands		yes		x1_36-080
+ac-900	f4_05	c1_01-a008	T3	A_funded		stands		yes		x1_20-028
+ac-901	f4_05	c1_03-a049	T1	C_proposed		grade_too_low	B_done		"row 1: USAID LAC email to Meta: ""wanted to bring the following to your attention"" flags an FCT post threatening a judge - a report actually made, not only proposed."	x1_37-018 x1_37-025
+ac-902	f4_05	c1_03-a038	T2	A_funded		stands		yes		x1_33-027
+ac-903	f4_05	c1_01-a002	T2	A_funded		stands		yes		x1_07-010 x1_07-205 x1_33-020
+ac-904	f4_05	c1_01-a001	T2	A_funded		stands		yes		x1_03-086 x1_08-004
+ac-905	f4_05	c1_06-a012	T1	B_done		stands		yes		x1_39-002 x1_41-064
+ac-906	f4_05	c1_03-a010	T2	B_done		stands		yes		x1_36-082
+ac-907	f4_05	c1_05-a052	T5	C_proposed		stands		yes		x1_09-040
+ac-908	f4_05	c1_05-a080	T3	C_proposed		stands		strained	"Attributed public communications showing citizens USAID's benefits; meets T3 only through ""reputational campaigns"", not paid or unattributed messaging as the figure words it."	x1_36-090
+ac-909	f4_05	c1_03-a097	T4	D_discussed		stands		yes		x1_10-096
+ac-910	f4_05	c1_02-a014	T2	A_funded		stands		yes		x1_27-071
+ac-911	f4_05	c1_04-a017	T3	A_funded		stands		yes		x1_02-216
+ac-912	f4_05	c1_03-a073	T2	A_funded		stands		yes		x1_09-011 x1_09-187
+ac-913	f4_05	c1_05-a061	T3	C_proposed		grade_too_low	A_funded		"row 1, a lessons-learned slide after the Kenya and Serbia campaigns: ""Confirmed that social media reach and engagement are pay to play - A little funding goes a long way"" reports paid reach USAID bought."	x1_11-103
+ac-914	f4_05	c1_01-a019	T2	A_funded		stands		yes		x1_03-144
+ac-915	f4_05	c1_06-a029	T2	B_done		stands		yes		x1_03-196
+ac-916	f4_05	c1_05-a002	T3	C_proposed		stands		yes		x1_05-099 x1_06-066 x1_11-004 x2_05-a038
+ac-917	f4_05	c1_01-a063	T2	B_done		stands		yes		x1_36-084
+ac-918	f4_05	c1_03-a029	T1	C_proposed		stands		yes		x1_37-028
+ac-919	f4_05	c1_02-a043	T4	A_funded		stands		strained	"An attributed youth campaign ""to move Serbia closer to the EU, the West""; it aims at a political orientation but funds no party, candidate or movement."	x1_05-123 x1_06-048 x1_07-065 x1_07-066 x1_07-174
+ac-920	f4_05	c1_03-a091	T5	A_funded	grade	grade_too_high	B_done		"row 1: ""A number of us met this morning to discuss the Colombia video and look into how we could contribute to a response"" - staff effort only; no money, award or purchase shown."	x1_07-089
+ac-921	f4_05	c1_03-a052	T1	C_proposed		stands		yes		x1_40-060
+ac-922	f4_05	c1_03-a089	T3	C_proposed		stands		strained	Risk-mitigation plan to explain the Mission's efforts to groups in Burma; ordinary attributed outreach, not paid or unattributed messaging.	x1_13-042
+ac-923	f4_05	c1_02-a043	T3	A_funded		stands		yes		x1_01-085 x1_01-095 x1_02-180 x1_05-123 x1_06-048 x1_07-065
+ac-924	f4_05	c1_05-a027	T3	C_proposed		stands		yes		x1_36-003
+ac-925	f4_05	c1_06-a003	T2	C_proposed		stands		yes		x1_05-103 x1_11-016 x2_11-a001
+ac-926	f4_05	c1_03-a036	T3	A_funded		stands		yes		x1_02-020
+ac-927	f4_05	c1_04-a012	T3	C_proposed		stands		yes		x1_02-012
+ac-928	f4_05	c1_06-a045	T1	D_discussed		stands		yes		x1_15-035
+ac-929	f4_05	c1_02-a054	T3	C_proposed		stands		yes		x1_03-276 x1_11-059
+ac-930	f4_05	c1_06-a051	T2	A_funded		stands		strained	Only indicator names from an annex list of reviewed USAID programmes; no specific activity, country or monitoring output is shown.	x1_20-203
+ac-931	f4_05	c1_04-a011	T5	A_funded	grade	grade_too_high	C_proposed		"row 1, a draft concept note listing candidates: ""such a campaign could raise USAID's visibility across multiple platforms"" - a candidate campaign, no money or action shown."	x1_02-011
+ac-932	f4_05	c1_03-a051	T2	B_done		stands		strained	"USAID helped Honduran police see how to report criminal Facebook use and ""monitor these sources""; monitoring criminals by police is a stretch of monitoring speech."	x1_40-063
+ac-933	f4_05	c1_03-a018	T2	C_proposed		stands		yes		x1_03-093 x1_08-007
+ac-934	f4_05	c1_01-a050	T2	A_funded		stands		yes		x1_20-164
+ac-935	f4_05	c1_02-a001	T3	A_funded		stands		yes		x1_02-212 x1_02-214 x1_02-215
+ac-936	f4_05	c1_05-a012	T5	A_funded		stands		yes		x2_05-a048 x1_06-038 x2_07-a003
+ac-937	f4_05	c1_06-a038	T2	C_proposed		stands		yes		x1_09-166
+ac-938	f4_05	c1_06-a016	T2	C_proposed		stands		yes		x1_15-008 x1_29-007
+ac-939	f4_05	c1_01-a007	T2	A_funded		stands		yes		x1_20-026
+ac-940	f4_05	c1_05-a029	T5	C_proposed		stands		yes		x1_41-034
+ac-941	f4_05	c1_05-a058	T3	C_proposed		stands		yes		x1_10-044 x1_13-016
+ac-942	f4_05	c1_01-a056	T3	A_funded		stands		yes		x1_33-031
+ac-943	f4_05	c1_05-a065	T5	B_done		stands		yes		x1_24-039
+ac-944	f4_05	c1_04-a018	T3	A_funded		stands		yes		x1_08-103
+ac-945	f4_05	c1_01-a025	T5	B_done		stands		yes		x1_36-076
+ac-946	f4_05	c1_03-a080	T4	C_proposed		stands		yes		x1_37-054
+ac-947	f4_05	c1_03-a012	T3	C_proposed		stands		yes		x1_02-007
+ac-948	f4_05	c1_03-a032	T2	B_done		stands		yes		x1_08-173
+ac-949	f4_05	c1_02-a046	T5	A_funded		stands		yes		x1_01-055 x1_04-051 x1_05-060
+ac-950	f4_05	c1_01-a053	T4	A_funded	test	test_not_shown	T2		"row 1 and quote2: ""helping the High National Electoral Commission (HNEC) establish a functional media observatory""; ""Media Monitoring Unit (MMU), which identifies instances of HSD"" - an election body's monitoring unit, no party, candidate or political outcome."	x1_20-158
+ac-951	f4_06	c1_03-a002	T3	C_proposed		stands		yes		x1_02-014
+ac-952	f4_06	c1_05-a050	T5	C_proposed		stands		yes		x1_07-197
+ac-953	f4_06	c1_06-a034	T2	A_funded		stands		strained	"""manages misinformation from ... online platforms, hotlines"" implies collecting rumours only on a stretched reading; no tracking of speakers is stated."	x1_09-125
+ac-954	f4_06	c1_04-a011	T5	C_proposed		stands		yes		x1_02-011
+ac-955	f4_06	c1_06-a032	T4	D_discussed	test	test_not_shown	T2		"Row 1: ""monitors MDM threats"", ""social media scraping"" show monitoring (T2); nothing shows funding or assistance to political actors abroad."	x1_05-023
+ac-956	f4_06	c1_05-a078	T5	C_proposed		stands		yes		x1_16-025
+ac-957	f4_06	c1_01-a057	T3	A_funded		stands		yes		x1_33-032
+ac-958	f4_06	c1_03-a057	T1	B_done		stands		yes		x1_38-045 x1_38-050
+ac-959	f4_06	c1_01-a023	T5	B_done		stands		yes		x1_06-009
+ac-960	f4_06	c1_03-a094	T3	B_done		stands		yes		x1_09-090
+ac-961	f4_06	c1_02-a035	T5	B_done	test	test_not_shown	T2		"Row 1: ""We've documented this and are continuing to track it"" shows tracking an MDM incident (T2), not money or staff effort on USAID's reputation."	x1_04-095
+ac-962	f4_06	c1_06-a030	T4	C_proposed		stands		yes		x1_04-004
+ac-963	f4_06	c1_01-a058	T3	A_funded		stands		strained	A public-health COVID behaviour campaign; a lay reader would not expect it under messaging to shift what audiences believe.	x1_33-033
+ac-964	f4_06	c1_06-a050	T1	A_funded	test	test_not_shown	T2		"Row 1: ""Number of media monitoring reports ... disinformation networks detected and reported"" counts monitoring (T2); no platform is asked to remove or flag anything."	x1_19-052
+ac-965	f4_06	c1_05-a028	T3	B_done		stands		yes		x1_36-004
+ac-966	f4_06	c1_02-a023	T2	A_funded		stands		yes		x1_39-019
+ac-967	f4_06	c1_01-a045	T2	A_funded		stands		yes		x1_07-208
+ac-968	f4_06	c1_06-a048	T1	C_proposed		stands		yes		x1_16-072
+ac-969	f4_06	c1_04-a006	T1	C_proposed		stands		yes		x1_16-082
+ac-970	f4_06	c1_04-a003	T1	C_proposed		stands		yes		x1_16-057
+ac-971	f4_06	c1_03-a067	T3	B_done		stands		strained	A public-health COVID behaviour campaign; a lay reader would not expect it under messaging to shift what audiences believe.	x1_40-030
+ac-972	f4_06	c1_02-a031	T5	A_funded		stands		yes		x1_01-096 x1_02-181 x1_05-126 x1_05-127 x1_06-051 x1_06-052
+ac-973	f4_06	c1_03-a059	T4	B_done		stands		yes		x1_37-036
+ac-974	f4_06	c1_05-a017	T3	C_proposed		stands		yes		x1_06-122
+ac-975	f4_06	c1_05-a039	T3	A_funded		stands		yes		x1_02-157
+ac-976	f4_06	c1_03-a105	T4	A_funded		stands		yes		x1_33-052
+ac-977	f4_06	c1_03-a064	T1	B_done		stands		yes		x1_27-022
+ac-978	f4_06	c1_05-a040	T3	A_funded		stands		yes		x1_02-204
+ac-979	f4_06	c1_06-a060	T4	A_funded		stands		yes		x1_27-048
+ac-980	f4_06	c1_05-a039	T5	A_funded		stands		yes		x1_02-157
+ac-981	f4_06	c1_05-a031	T3	A_funded		stands		yes		x1_11-048 x1_19-068 x1_21-072
+ac-982	f4_06	c1_02-a028	T2	B_done		stands		yes		x1_13-014
+ac-983	f4_06	c1_06-a077	T6	C_proposed		stands		yes		x1_33-100
+ac-984	f4_06	c1_01-a028	T3	A_funded		stands		yes		x1_01-054 x1_01-094 x1_02-179 x1_03-065 x1_03-102 x1_03-112
+ac-985	f4_06	c1_01-a040	T3	A_funded		stands		yes		x1_07-170 x1_02-030
+ac-986	f4_06	c1_01-a044	T2	A_funded		stands		yes		x1_08-148
+ac-987	f4_06	c1_06-a067	T2	C_proposed		stands		yes		x1_40-109
+ac-988	f4_06	c1_01-a022	T3	B_done		stands		yes		x1_08-042 x1_08-043 x1_08-044 x1_08-045 x1_08-046 x1_08-047
+ac-989	f4_06	c1_02-a032	T3	C_proposed		stands		yes		x1_11-057
+ac-990	f4_06	c1_06-a001	T2	C_proposed		stands		yes		x1_01-053 x1_04-049 x1_05-058 x1_06-162
+ac-991	f4_06	c1_01-a028	T5	A_funded		stands		yes		x1_01-054 x1_01-094 x1_02-179 x1_03-065 x1_03-137 x1_03-239
+ac-992	f4_06	c1_03-a111	T5	B_done		stands		yes		x1_09-094
+ac-993	f4_06	c1_02-a056	T3	A_funded	grade	grade_too_high	C_proposed		"Row 1 is a meeting-notes bullet, ""Expanding reputational communications campaign this summer/fall in Solomon Islands"": a plan, no money or award shown."	x1_10-091
+ac-994	f4_06	c1_03-a015	T5	A_funded	grade	grade_too_high	C_proposed		"Row 1: ""Some interviewees commented that it would be useful to assess the issue of USAID Branding"" is a suggestion; no USAID payment shown."	x1_07-050
+ac-995	f4_06	c1_05-a051	T3	A_funded		stands		yes		x1_07-246
+ac-996	f4_06	c1_02-a043	T5	B_done		stands		yes		x1_03-013 x1_06-049 x1_07-177 x1_10-026 x1_03-026 x1_03-067
+ac-997	f4_06	c1_05-a004	T3	C_proposed		stands		yes		x1_03-233 x1_06-085 x1_07-104 x1_09-046 x1_22-029
+ac-998	f4_06	c1_03-a040	T3	A_funded		stands		strained	"Quote2 ""defines effective alternatives to Kremlin messaging"" fits alternative narratives only loosely; the activity is chiefly support to pro-democratic forces (T4)."	x1_33-007
+ac-999	f4_06	c1_05-a054	T5	C_proposed		stands		yes		x1_09-108
+ac-1000	f4_06	c1_03-a076	T2	A_funded		stands		yes		x1_34-034
+ac-1001	f4_06	c1_03-a068	T3	A_funded		stands		strained	A public-health COVID behaviour campaign; a lay reader would not expect it under messaging to shift what audiences believe.	x1_41-019
+ac-1002	f4_06	c1_03-a061	T2	A_funded		stands		yes		x1_03-190
+ac-1003	f4_06	c1_04-a013	T3	A_funded	grade	grade_too_high	C_proposed		"Row 1: ""to explore opportunities for greater USAID cooperation with NATO ... working together on strategic communication campaigns"" is a plan to explore; no payment shown."	x1_09-106
+ac-1004	f4_06	c1_03-a006	T2	A_funded		stands		yes		x1_27-111
+ac-1005	f4_06	c1_05-a009	T5	C_proposed		test_not_shown	T2		"Row 1: vendor pilot ""to monitor, report on, and/or mitigate MDM challenges""; quote2 ""monitoring across main stream and social media"", ""social listening"" show monitoring (T2), not image promotion."	x1_06-072
+ac-1006	f4_06	c1_02-a051	T5	B_done		stands		strained	A senior official's press interview on digital democracy is routine; it counts as image promotion only because a trip-report form asks about branding.	x1_10-135
+ac-1007	f4_06	c1_03-a114	T3	B_done		stands		yes		x1_13-040
+ac-1008	f4_06	c1_03-a065	T3	C_proposed		stands		yes		x1_40-040
+ac-1009	f4_06	c1_02-a001	T2	A_funded		stands		yes		x1_02-213
+ac-1010	f4_06	c1_03-a016	T2	A_funded		stands		yes		x1_01-120
+ac-1011	f4_06	c1_02-a037	T4	B_done	test	test_not_shown	none		"Row 1: ""NDI put together a statement which we have now put up on the Embassy's website"" is a rebuttal statement, not funding or help to political actors abroad."	x1_04-093
+ac-1012	f4_06	c1_05-a011	T5	A_funded		stands		yes		x1_05-116 x1_06-037 x1_07-186
+ac-1013	f4_06	c1_05-a023	T5	D_discussed		stands		yes		x1_05-022 x1_07-048
+ac-1014	f4_06	c1_06-a054	T2	C_proposed		stands		strained	Analysing comments on programme posts for gender effects is routine monitoring and evaluation, not monitoring of speakers as the figure implies.	x1_21-088
+ac-1015	f4_07	c1_01-a041	T5	A_funded		stands		yes		x1_07-171
+ac-1016	f4_07	c1_06-a047	T1	B_done		stands		strained	"Removal is implied, not stated: the partner ""resolved the issue"" via its Meta contact; no take-down words."	x1_16-013
+ac-1017	f4_07	c1_05-a024	T3	A_funded		test_not_shown	T5		"Row 1: ""USAID is investing in communicating publicly ... so that the communities ... understand the impact of the work that we do"" is promotion of USAID's own work, nothing paid or unattributed shown."	x1_08-176
+ac-1018	f4_07	c1_02-a002	T3	A_funded		stands		yes		x1_03-187 x1_27-065
+ac-1019	f4_07	c1_05-a003	T5	C_proposed		stands		yes		x1_03-236 x1_05-035 x1_06-088 x1_07-107 x1_09-045 x1_22-028
+ac-1020	f4_07	c1_01-a014	T3	A_funded		stands		yes		x1_19-018 x1_20-039
+ac-1021	f4_07	c1_06-a008	T2	B_done		stands		yes		x1_05-014 x1_07-037
+ac-1022	f4_07	c1_01-a036	T3	A_funded		stands		yes		x1_07-166 x1_02-026
+ac-1023	f4_07	c1_05-a076	T3	D_discussed		stands		yes		x2_14-a001
+ac-1024	f4_07	c1_02-a036	T1	B_done		grade_too_low	A_funded		"Row 1 page 3: the reporter is ""NDI, one of our partners implementing an activity which supports transparent and inclusive elections in Nepal"", a named implementing partner under a USAID activity."	x1_04-092
+ac-1025	f4_07	c1_06-a068	T1	B_done		grade_too_high	D_discussed		"Row 1 is only a question put to Google: ""How might we refer our partners into Google programs, like the Trusted Flagger Program?"" No referral or USAID action shown."	x1_41-049
+ac-1026	f4_07	c1_02-a044	T5	B_done		stands		yes		x1_05-124 x1_06-047 x1_07-176
+ac-1027	f4_07	c1_01-a039	T1	A_funded	test	test_not_shown	T3		"Rows 1-2: ""Campaign reached 737 times more people, video views by 1,709-fold ... compared to organic performance"" is a boosted flood-response campaign; no platform content action."	x1_07-169 x1_02-029
+ac-1028	f4_07	c1_03-a106	T1	C_proposed		stands		yes		x1_16-060
+ac-1029	f4_07	c1_01-a048	T1	A_funded		stands		yes		x1_08-150 x1_20-155
+ac-1030	f4_07	c1_06-a063	T4	A_funded		stands		yes		x1_34-051
+ac-1031	f4_07	c1_03-a054	T1	B_done		stands		yes		x1_40-065
+ac-1032	f4_07	c1_06-a039	T6	B_done		grade_too_high	D_discussed		"Row 1: White House/NSC staff brief the IRC (""Domestic disinformation from FMI""); ""USAID will be brought in"" is the NSC's future intent. USAID only receives a briefing."	x1_10-086
+ac-1033	f4_07	c1_02-a047	T5	A_funded	test	test_not_shown	T2		"Rows 1-2: ""$6,000 per year on media monitoring (research done by a local firm)"" shows monitoring of media, not spending on USAID's reputation or branding."	x1_05-015 x1_07-042
+ac-1034	f4_07	c1_05-a058	T3	A_funded	grade	grade_too_high	C_proposed		"Row 1 talking points: ""critical for USAID to get out front and experiment with ... ad buys""; row 2 quote2 asks ""Should we consider"". Proposal only, no purchase shown."	x1_10-044 x1_13-016
+ac-1035	f4_07	c1_05-a082	T3	D_discussed		stands		yes		x1_15-044
+ac-1036	f4_07	c1_06-a005	T2	C_proposed		stands		yes		x1_03-043 x1_22-043
+ac-1037	f4_07	c1_01-a038	T3	A_funded		stands		yes		x1_07-168 x1_02-028
+ac-1038	f4_07	c1_06-a053	T4	A_funded	test	test_not_shown	T2		"Row 1: ""efforts to monitor disinformation, expose its sources"" and ""Number of disinformation networks detected"" show monitoring, not support to political actors."	x1_21-053
+ac-1039	f4_07	c1_03-a086	T2	A_funded	grade	grade_too_high	C_proposed		"Row 1: ""USAID/Bangladesh recommended a nationwide MDM tracker"" is a recommendation; nothing shows it was funded or built."	x1_05-024
+ac-1040	f4_07	c1_02-a039	T5	B_done		stands		yes		x1_27-148
+ac-1041	f4_07	c1_03-a070	T2	C_proposed		stands		yes		x1_41-024
+ac-1042	f4_07	c1_03-a028	T1	B_done		stands		yes		x1_37-030
+ac-1043	f4_07	c1_03-a088	T4	A_funded		stands		yes		x1_34-014
+ac-1044	f4_07	c1_05-a014	T5	C_proposed		stands		yes		x1_05-131 x1_06-059 x1_07-190
+ac-1045	f4_07	c1_02-a032	T5	C_proposed		stands		yes		x1_11-057
+ac-1046	f4_07	c1_01-a031	T3	A_funded	grade	grade_too_high	C_proposed		"Rows 1-2 are debrief recommendations for future work: ""We need a constant drumbeat"", ""Let run ads for longer"". No funded future campaign shown."	x1_05-143 x2_08-a006
+ac-1047	f4_07	c1_05-a009	T2	C_proposed		stands		yes		x1_06-072
+ac-1048	f4_07	c1_05-a014	T3	C_proposed		stands		yes		x1_05-131 x1_06-059 x1_07-190
+ac-1049	f4_07	c1_06-a043	T2	C_proposed		stands		yes		x1_14-005
+ac-1050	f4_07	c1_01-a047	T3	A_funded		stands		strained	"Running a Facebook page ""for credible content"" is information supply; shaping beliefs via paid or unattributed messaging is only a stretched reading."	x1_11-082
+ac-1051	f4_07	c1_05-a077	T5	B_done		stands		strained	Routine use of official agency social media accounts to publicise its work; a lay reader would not expect it under image promotion as a finding.	x1_16-026
+ac-1052	f4_07	c1_03-a064	T2	B_done		test_not_shown	T1		"Row 1 quote: ""OTI shares them with GEC/State ... sharing them with Big Tech ... to flag false content or hate speech""; the monitoring itself stands outside the quote. It shows routing content for platform flagging."	x1_27-022
+ac-1053	f4_07	c1_05-a064	T3	A_funded		stands		yes		x1_27-005
+ac-1054	f4_07	c1_06-a052	T2	A_funded		stands		yes		x2_21-a002
+ac-1055	f4_07	c1_01-a027	T5	A_funded		stands		yes		x1_05-115 x1_06-036 x1_07-160 x1_08-066 x1_22-022 x1_03-011
+ac-1056	f4_07	c1_06-a073	T6	D_discussed		stands		strained	Only an offered briefing on Section 230, a US regulatory issue; nothing reaches US audiences beyond the topic named.	x1_15-031
+ac-1057	f4_07	c1_04-a014	T2	A_funded		stands		yes		x1_33-050
+ac-1058	f4_07	c1_05-a062	T5	C_proposed		stands		strained	An agency information-integrity policy framework; preserving USAID's reputation is one stated goal among several.	x1_11-108
+ac-1059	f4_07	c1_03-a090	T5	C_proposed		stands		yes		x1_13-043
+ac-1060	f4_07	c1_03-a099	T2	A_funded		stands		yes		x1_04-083
+ac-1061	f4_07	c1_01-a012	T3	A_funded		stands		yes		x1_08-135 x1_09-039
+ac-1062	f4_07	c1_03-a053	T2	B_done		stands		yes		x1_40-069 x1_40-070
+ac-1063	f4_07	c1_06-a055	T2	C_proposed		stands		strained	"A crisis-communications hire; ""contribute to monitoring disinformation"" is a side duty, not a monitoring activity."	x1_22-027
+ac-1064	f4_07	c1_03-a066	T2	A_funded		stands		yes		x1_03-161 x1_09-136
+ac-1065	f4_07	c1_05-a013	T5	C_proposed		stands		yes		x2_06-a022 x2b_05-a023
+ac-1066	f4_07	c1_05-a059	T2	C_proposed		stands		yes		x1_10-068
+ac-1067	f4_07	c1_01-a013	T3	A_funded		stands		yes		x1_19-017 x1_20-029
+ac-1068	f4_07	c1_01-a023	T3	B_done		test_not_shown	T5		"Row 1: ""USAID/Georgia's raising awareness campaign on USAID"" posted on USAID's own Facebook: promotion of USAID's image, no paid or unattributed messaging shown."	x1_06-009
+ac-1069	f4_07	c1_03-a041	T4	A_funded		stands		yes		x1_33-009
+ac-1070	f4_07	c1_03-a009	T3	C_proposed		stands		yes		x1_08-146
+ac-1071	f4_07	c1_01-a051	T1	A_funded		stands		yes		x1_20-166
+ac-1072	f4_07	c1_06-a069	T6	B_done		stands		strained	"US court cases ""related to social media"" concern US speech only by inference; the activity is legal tracking and guidance consultation."	x1_01-089
+ac-1073	f4_07	c1_06-a065	T1	C_proposed		stands		yes		x1_38-096
+ac-1074	f4_07	c1_05-a019	T3	C_proposed		stands		yes		x1_07-079 x1_08-041
+ac-1075	f4_07	c1_03-a007	T5	A_funded	test	test_not_shown	T2		"Row 1: grant to ""Anti-Trolling Investigative Group to investigate troll farms and other coordinated disinformation"" is monitoring and exposing accounts, not USAID's own image."	x1_27-139
+ac-1076	f4_07	c1_01-a010	T3	A_funded		stands		yes		x1_08-134 x1_11-090 x1_20-032
+ac-1077	f4_07	c1_02-a050	T5	B_done		stands		strained	"An official giving press interviews is routine; it counts as image work only because a trip-report template asks about ""branding""."	x1_10-134
+ac-1078	f4_07	c1_01-a006	T2	A_funded		stands		yes		x1_19-014
+ac-1079	f4_08	c1_06-a006	T2	C_proposed		stands		yes		x1_10-005 x1_10-036
+ac-1080	f4_08	c1_06-a082	T1	C_proposed		stands		strained	Spreadsheet never names USAID; TuohyS's affiliation is not shown, and the backchannel is for impersonation of civil society, not general content.	x1_41-070
+ac-1081	f4_08	c1_02-a020	T1	A_funded		stands		yes		x1_27-054
+ac-1082	f4_08	c1_02-a045	T4	C_proposed		stands		strained	A comms campaign to bolster pro-Western leanings and EU accession support is a political outcome only on a broad reading; it is a reputational campaign.	x1_11-058
+ac-1083	f4_08	c1_04-a023	T3	C_proposed		stands		yes		x1_12-015
+ac-1084	f4_08	c1_03-a048	T1	B_done		stands		yes		x1_37-017 x1_37-027
+ac-1085	f4_08	c1_03-a103	T6	C_proposed		stands		yes		x1_30-039
+ac-1086	f4_08	c1_05-a002	T2	C_proposed		stands		yes		x1_05-099 x1_06-065 x1_11-003
+ac-1087	f4_08	c1_05-a024	T5	A_funded		grade_too_high	B_done		Rows 1-2 are talking points: 'USAID is investing in communicating publicly out front' names no award, amount, vendor or purchase; it reports work under way.	x1_08-176 x1_09-020
+ac-1088	f4_08	c1_02-a025	T3	A_funded		stands		yes		x1_05-119 x1_06-040 x1_07-189
+ac-1089	f4_08	c1_03-a086	T2	C_proposed		stands		yes		x1_05-024
+ac-1090	f4_08	c1_02-a053	T5	A_funded		stands		yes		x1_05-128 x1_05-130 x1_06-055 x1_06-058 x1_07-069 x1_07-182
+ac-1091	f4_08	c1_06-a079	T2	A_funded		stands		yes		x1_08-020
+ac-1092	f4_08	c1_03-a074	T4	A_funded		stands		strained	Coalitions applying political pressure for press freedom are civil-society advocacy on media policy, not parties, candidates or an electoral outcome; T4 only on a broad reading.	x1_20-188 x1_21-044
+ac-1093	f4_08	c1_03-a055	T3	C_proposed		stands		yes		x1_40-066
+ac-1094	f4_08	c1_02-a040	T3	C_proposed		stands		yes		x1_08-147
+ac-1095	f4_08	c1_03-a063	T2	A_funded		stands		yes		x1_24-021 x1_27-021
+ac-1096	f4_08	c1_06-a040	T2	C_proposed		stands		yes		x1_10-122
+ac-1097	f4_08	c1_05-a026	T5	C_proposed		stands		strained	Administrator interviews with YouTube creators are routine media appearances screened like any media request; a lay reader would hardly expect them under spending on USAID's image.	x1_38-071 x1_38-102
+ac-1098	f4_08	c1_02-a045	T3	C_proposed		stands		yes		x1_03-275 x1_11-058
+ac-1099	f4_08	c1_03-a011	T5	C_proposed		stands		yes		x1_02-013
+ac-1100	f4_08	c1_03-a095	T5	A_funded		stands		yes		x1_09-091
+ac-1101	f4_08	c1_03-a085	T4	C_proposed		stands		yes		x2b_17-a001
+ac-1102	f4_08	c1_06-a053	T2	A_funded		stands		yes		x1_21-053
+ac-1103	f4_08	c1_02-a047	T2	A_funded		stands		yes		x1_05-015 x1_07-042
+ac-1104	f4_08	c1_03-a065	T3	A_funded	grade	grade_too_high	C_proposed		Row 1: staff are 'spearheading our discussions with The Weeknd's team' about a 'potential engagement'; no payment or purchase, and the event is not shown to have happened.	x1_40-040
+ac-1105	f4_08	c1_01-a003	T2	A_funded		stands		yes		x1_03-243 x1_07-114 x1_08-131 x1_20-027 x1_20-034 x1_21-013
+ac-1106	f4_08	c1_02-a031	T3	A_funded		stands		yes		x1_01-096 x1_02-181 x1_05-126 x1_05-127 x1_06-051 x1_06-052
+ac-1107	f4_08	c1_03-a017	T3	C_proposed		stands		yes		x1_03-096 x1_08-010
+ac-1108	f4_08	c1_03-a077	T2	A_funded		stands		yes		x1_38-023 x1_38-033 x1_41-007
+ac-1109	f4_08	c1_01-a022	T5	B_done		grade_too_high	C_proposed		All rows come from an August 2023 campaign deck written in the future: 'The campaign will increase awareness', 'will include 40 banners', 'will hold 3 plug-in events'; nothing shows it run.	x1_08-042 x1_08-043 x1_08-044 x1_08-045 x1_08-046 x1_08-047
+ac-1110	f4_08	c1_03-a100	T1	A_funded	test	test_not_shown	T2		Row 1: 'USAID supported social media monitoring and analysis ... helped expose coordinated fake news networks'; no request to a platform to remove or restrict anything.	x1_08-022
+ac-1111	f4_08	c1_04-a005	T1	C_proposed		stands		yes		x1_41-015
+ac-1112	f4_08	c1_03-a027	T1	C_proposed		stands		yes		x1_12-019 x1_12-020 x1_12-021
+ac-1113	f4_08	c1_02-a006	T2	A_funded		stands		yes		x1_27-029
+ac-1114	f4_08	c1_04-a014	T5	A_funded	test	test_not_shown	T2		Row 1: research 'to provide USAID with a better understanding of disinformation in Niger' and identify 'producers/disseminators of disinformation'; nothing about USAID's own reputation or branding.	x1_33-050
+ac-1115	f4_08	c1_03-a081	T1	C_proposed		stands		yes		x1_40-096 x1_40-099
+ac-1116	f4_08	c1_03-a018	T2	A_funded	grade	stands		yes		x1_03-093 x1_08-007
+ac-1117	f4_08	c1_03-a031	T2	B_done		stands		yes		x1_03-138
+ac-1118	f4_08	c1_05-a027	T3	A_funded	grade	grade_too_high	C_proposed		Row 1: YouTube's CEO 'connected us with two creators'; 'We determined it wasn't the best time'; 'Jessica Jennings to create an engagement plan'. No payment, purchase or content made.	x1_36-003
+ac-1119	f4_08	c1_02-a053	T3	A_funded		stands		yes		x1_01-098 x1_02-033 x1_02-183 x1_05-128 x1_05-130 x1_06-055
+ac-1120	f4_08	c1_05-a081	T2	B_done		stands		yes		x1_36-078
+ac-1121	f4_08	c1_01-a042	T2	C_proposed		stands		yes		x1_07-172
+ac-1122	f4_08	c1_06-a059	T2	A_funded		stands		yes		x1_27-006
+ac-1123	f4_08	c1_03-a013	T2	A_funded		stands		yes		x1_03-085 x1_08-003 x1_33-043
+ac-1124	f4_08	c1_03-a034	T3	A_funded		stands		yes		x2_20-a004
+ac-1125	f4_08	c1_02-a048	T2	C_proposed		stands		strained	Sentiment analysis of comments on the mission's own campaign posts is routine campaign analytics; a lay reader would not expect it under monitoring what people say.	x2_08-a010
+ac-1126	f4_08	c1_06-a066	T2	A_funded		stands		yes		x1_39-059
+ac-1127	f4_08	c1_02-a022	T2	A_funded		stands		yes		x1_39-018
+ac-1128	f4_08	c1_01-a055	T3	A_funded		stands		yes		x1_20-159
+ac-1129	f4_08	c1_05-a041	T3	A_funded		stands		yes		x1_02-208
+ac-1130	f4_08	c1_06-a023	T1	C_proposed		stands		yes		x1_01-132
+ac-1131	f4_08	c1_03-a098	T3	A_funded		stands		strained	Public-health outreach with Kosovo's government to encourage vaccination is ordinary health messaging; a lay reader would not expect it under paid messaging to shift beliefs.	x1_03-185
+ac-1132	f4_08	c1_06-a031	T2	A_funded	grade	grade_too_high	C_proposed		Row 1 is a readout of what missions said: 'Social media feeds attract negative comments – need to monitor'; a stated need, with no money, award or monitoring under way.	x2_05-a011
+ac-1133	f4_08	c1_03-a037	T3	A_funded		stands		yes		x1_33-023
+ac-1134	f4_08	c1_01-a052	T1	A_funded		stands		yes		x1_20-167
+ac-1135	f4_08	c1_06-a009	T6	D_discussed		stands		yes		x1_07-043 x2_05-a005
+ac-1136	f4_08	c1_05-a004	T5	C_proposed		stands		yes		x1_03-233 x1_05-034 x1_05-106 x1_06-076 x1_06-085 x1_07-104
+ac-1137	f4_08	c1_02-a039	T2	B_done	test	test_not_shown	T5		Row 1: 'reached out to the implementing partner to ensure proper usage of the USAID logo'; no monitoring, tracking or cataloguing of speech is in the quoted words.	x1_27-148
+ac-1138	f4_08	c1_03-a050	T3	C_proposed		stands		yes		x1_02-009
+ac-1139	f4_08	c1_03-a053	T1	B_done		stands		yes		x1_40-070
+ac-1140	f4_08	c1_03-a025	T2	C_proposed		stands		yes		x1_12-018
+ac-1141	f4_08	c1_02-a043	T2	A_funded		stands		strained	The monitoring is sentiment scoring of comments on the campaign's own posts for its MEL plan; routine campaign analytics rather than tracking what people or outlets say.	x1_08-053
+ac-1142	f4_08	c1_01-a027	T3	A_funded		stands		yes		x1_06-036 x1_07-160 x1_08-066 x1_22-022 x1_02-023 x1_03-011

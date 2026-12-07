@@ -1,0 +1,284 @@
+uid	lane	item	answer	activity_id	new_id	proof	words_item	words_activity
+x1_15-039	c3_01	u-0001	new		c3_01-a001			
+x1_08-108	c3_01	u-0003	new		c3_01-a003			
+x1_08-123	c3_01	u-0004	existing	c1_02-a005		Both name USAID's Media Program in Ukraine (MPU) and its printed aim to counter malign influence and support European integration in Ukraine.	Media Program in Ukraine (MPU) || counter the malign influence and support European integration	Media Program in Ukraine (MPU) || counter malign influence and support European integration
+x1_27-127	c3_01	u-0005	new		c3_01-a004			
+x1_27-116	c3_01	u-0006	new		c3_01-a005			
+x1_27-125	c3_01	u-0007	new		c3_01-a006			
+x1_27-144	c3_01	u-0009	existing	c1_03-a005		Same planned 2022 USAID/Kyrgyz Republic media-support activity in the same memo; the item's second quote repeats the activity's printed aim word for word.	a more sustained and sophisticated effort to monitor, analyze, and expose malign influences on and disinformation in the media	a more sustained and sophisticated effort to monitor, analyze, and expose malign influences on and disinformation in the media
+x1_29-008	c3_01	u-0010	new		c3_01-a007			
+x1_08-161	c3_01	u-0012	new		c3_01-a008			
+x1_39-017	c3_01	u-0013	new		c3_01-a009			
+x1_18-003	c3_01	u-0014	new		c3_01-a010			
+x1_27-149	c3_01	u-0015	new		c3_01-a011			
+x1_17-003	c3_01	u-0016	new		c3_01-a012			
+x1_27-050	c3_01	u-0017	new		c3_01-a013			
+x1_22-050	c3_01	u-0018	new		c3_01-a002			
+x1_27-025	c3_01	u-0019	new		c3_01-a014			
+x1_22-053	c3_01	u-0021	new		c3_01-a015			
+x1_18-008	c3_01	u-0022	new		c3_01-a016			
+x1_27-040	c3_01	u-0023	new		c3_01-a017			
+x1_27-069	c3_01	u-0024	existing	c1_02-a011		Same undertaking: OTI technical support with experts to Ukraine's government Center for Strategic Communications (CSC), described on the same memo pages 28-30.	OTI has been supporting the development of the CSC since its inception through technical assistance || OTI engaged top international experts to advise both GOU centers	OTI has deepened its support for the CSC || embedding short-term technical experts
+x1_39-034	c3_01	u-0025	new		c3_01-a018			
+x1_22-025	c3_01	u-0026	new		c3_01-a019			
+x1_41-043	c3_01	u-0027	new		c3_01-a020			
+x1_29-004	c3_01	u-0028	new		c3_01-a021			
+x1_39-024	c3_01	u-0029	new		c3_01-a001			
+x1_39-028	c3_01	u-0030	existing	c1_05-a082		Same question to Google, word for word, in the May 2022 follow-up questions: local search trend data to target partners' content on Google Display Network.	How might our partners get more granular information on local search trends to target their content on Google Display Network?	How might our partners get more granular information on local search trends to target their content on Google Display Network?
+x1_41-046	c3_01	u-0031	new		c3_01-a022			
+x2_27-a001	c3_01	u-0032	existing	c1_02-a009		The item is one entry in the same p.32 list of Transformation Communications Activity interventions whose other entries (Ukraine30, Land Reform, E-driving, E-baby) form this activity; ruling 1 keeps the listed parts of one named program together.	Organizing the third iteration of the PitchUA || Transformation Communications Activity	TCA has developed 142 strategic communications interventions
+x1_41-038	c3_01	u-0033	new		c3_01-a023			
+x1_15-040	c3_01	u-0034	new		c3_01-a024			
+x1_22-046	c3_01	u-0035	new		c3_01-a025			
+x1_27-058	c3_01	u-0036	new		c3_01-a026			
+x1_27-034	c3_01	u-0037	existing	c1_02-a005		Same page of the same memo (p.18) gives MPU-supported anti-disinformation content as examples; the item's reader places the Newspalm show under the Media Program in Ukraine, as the activity holds the MPU-supported blogger from that page.	Under the Media Program in Ukraine || online comedy show that debunks disinformation	MPU-supported blogger who covers disinformation
+x2_18-a003	c3_01	u-0038	new		c3_01-a027			
+x1_41-047	c3_01	u-0039	existing	c1_05-a082		Same question to Google, word for word, in the talking points behind the May 2022 follow-up questions: local search trend data for Google Display Network targeting.	How might our partners get more granular information on local search trends to target their content on Google Display Network?	How might our partners get more granular information on local search trends to target their content on Google Display Network?
+x1_22-051	c3_01	u-0040	new		c3_01-a002			
+x1_08-140	c3_01	u-0041	existing	c1_03-a030		Same Indonesia media literacy work of the University of Notre Dame under Advancing Media Literacy, using social media influencers to share media literacy lessons; the item names its Literata.id pilot.	The University of Notre Dame supports the media literacy pilot || Under the AML activity	AML works with its partners to identify social media influencers || University of Notre Dame
+x1_39-015	c3_01	u-0042	new		c3_01-a028			
+x2_28-a002	c3_01	u-0043	new		c3_01-a029			
+x1_27-146	c3_01	u-0044	new		c3_01-a030			
+r1_19-003	c3_02	u-0046	existing	c1_06-a054		Same NORC program-review recommendation (final and draft versions of the review): identical text on content analysis of comments by women and marginalized groups, under the recommendation to track effects on them.	they can conduct content analysis on comments to see 1) if women and marginalized groups tend to have different responses	they can conduct content analysis on comments to see 1) if women and marginalized groups tend to have different responses
+r1_19-002	c3_02	u-0047	new		c3_02-a001			
+x2_03-a018	c3_02	u-0048	new		c3_02-a002			
+x1_03-223	c3_02	u-0049	new		c3_02-a003			
+x1_19-049	c3_02	u-0051	new		c3_02-a004			
+x1_05-093	c3_02	u-0052	new		c3_02-a005			
+x1_05-057	c3_02	u-0053	new		c3_02-a006			
+x2_21-a001	c3_02	u-0054	new		c3_02-a007			
+x1_20-116	c3_02	u-0055	new		c3_02-a008			
+x1_03-217	c3_02	u-0056	new		c3_02-a009			
+x1_20-113	c3_02	u-0057	existing	c1_03-a034		"Same printed program: ""MADANI Civil Society Support Initiative (MADANI)"", implementer FHI360, USAID Indonesia; the activity row quotes the same program header."	MADANI Civil Society Support Initiative (MADANI) || Strategic Communications Implementer: FHI360	MADANI Civil Society Support Initiative (MADANI) || Strategic Communications Implementer: FHI360
+x1_20-093	c3_02	u-0059	new		c3_02-a010			
+r1_21-001	c3_02	u-0060	existing	c1_05-a066		Same statement in the draft (publication-041) and final (publication-018) NORC review: USAID teams in public health and conflict resolution often use strategic communications and counter-messaging.	USAID teams working in public health and conflict resolution often use strategic communications and counter-messaging	USAID teams working in public health and conflict resolution often use strategic communications and counter-messaging
+x1_05-083	c3_02	u-0061	existing	c1_03-a030		"Same printed project name and place: ""Advancing Media Literacy"" in Indonesia, implemented by Notre Dame University with partners (Moonshot), media literacy content through influencers."	activity in Indonesia, implemented by Notre Dame University || University of Notre Dame	Advancing Media Literacy project in Indonesia || University of Notre Dame
+x1_03-172	c3_02	u-0062	new		c3_02-a011			
+x2_03-a020	c3_02	u-0063	new		c3_02-a012			
+x1_20-115	c3_02	u-0064	new		c3_02-a013			
+x1_05-053	c3_02	u-0066	new		c3_02-a014			
+x1_20-011	c3_02	u-0067	existing	c1_02-a005		Toronto TV is an outlet supported under the Media Program in Ukraine (MPU), on the MPU page (p. 72) of the review; the activity already holds MPU-supported outlets and creators (MPU sub-grantee Detektor Media, an MPU-supported blogger).	an online comedy outlet supported under the MPU	an MPU-supported blogger who covers disinformation || Detektor Media, an MPU sub-grantee
+x1_03-153	c3_02	u-0068	new		c3_02-a015			
+x1_21-040	c3_02	u-0069	existing	c1_03-a030		"Same printed project and place: ""Indonesia Advancing Media Literacy"", with implementing partner Moonshot, which the activity lists among Notre Dame partners (Moonshot CVE)."	Indonesia Advancing Media Literacy || Moonshot, one of the implementing partners	Advancing Media Literacy project in Indonesia || with IREX, Moonshot CVE and GeoPoll
+x1_20-001	c3_02	u-0070	existing	c1_02-a005		"Same printed program: ""Media Program in Ukraine (MPU)"", implementer Internews Network, Ukraine."	Media Program in Ukraine (MPU) || Implementer: Internews Network	Media Program in Ukraine (MPU) Media Enabling || (Implementing Partner- Internews Network)
+x1_20-042	c3_02	u-0071	new		c3_02-a016			
+r1_08-003	c3_03	u-0072	existing	c1_02-a053		Same USAID/Solomon Islands campaign: the item, in the IRC Campaigns Report's Solomon Islands section (p.8 of the same report is a member), reads comments on the campaign's boosted posts about a 'Solomon Islander'; a campaign's own social listening belongs to it (ruling 2).	specific Solomon Islander identified in the post || comments posted on its boosted campaign posts	USAID is conducting a strategic communications campaign
+x1_06-060	c3_03	u-0073	new		c3_03-a001			
+x1_07-144	c3_03	u-0074	new		c3_03-a002			
+r1_05-003	c3_03	u-0075	existing	c1_01-a028		The Kenya ad pilot's own baseline survey and measurement of its two-week campaign (Nov 14-30) on whether the U.S. helps Kenya feed itself; a pilot's own evaluation belongs to the pilot (ruling 2). Same Kenya food security digital ad pilot.	IRC Kenya Ad Pilot Debrief || Kenya feed itself in the long run	results and lessons learned from the Kenya digital ad pilot
+x1_05-125	c3_03	u-0076	new		c3_03-a003			
+x1_35-005	c3_03	u-0077	new		c3_03-a004			
+r1_16-002	c3_03	u-0078	new		c3_03-a006			
+x1_16-011	c3_03	u-0079	new		c3_03-a007			
+x1_02-166	c3_03	u-0080	new		c3_03-a008			
+x2_08-a007	c3_03	u-0081	existing	c1_01-a031		Same list of Kenya ad pilot debrief recommendations: the item's quote2 is the bullet list already in member batch-2-138 p.9, and its quote is word for word member batch-2-098 p.17's quote2 'Incorporate other digital and offline platforms'.	Let run ads for longer || Incorporate other digital and offline platforms to reach more audiences	Let run ads for longer || Incorporate other digital and offline platforms to reach more audiences
+x1_02-176	c3_03	u-0082	new		c3_03-a009			
+x2_06-a023	c3_03	u-0083	existing	c1_01-a034		The item's quotation is word for word member batch-2-103 p.4: USAID/KEA continued campaigns since the food security pilot and allocated $60,000 for FY25 for social media ad campaigns.	allocated $60,000 for FY25 to conduct social media ad campaigns	allocated $60,000 for FY25 to conduct social media ad campaigns
+x1_34-001	c3_03	u-0084	existing	c1_03-a023		Same named activity: Anti-Viral Media Squad, piloted in Moldova 2018-2019 by an International Center for Journalists-led consortium; the item's quote2 is word for word the member's quote2 from the same fact sheet.	ANTI-VIRAL MEDIA SQUAD is being piloted in Moldova in 2018-2019	ANTI-VIRAL MEDIA SQUAD is being piloted in Moldova in 2018-2019
+x1_05-019	c3_03	u-0086	new		c3_03-a010			
+x1_08-040	c3_03	u-0087	new		c3_03-a011			
+x1_35-004	c3_03	u-0088	new		c3_03-a004			
+r1_11-004	c3_03	u-0090	existing	c1_01-a027		The four strategic reputational campaigns launched with USAID Missions are the IRC four-country campaigns (Kenya, Nepal, Serbia, Solomon Islands) described as a whole, which this activity is; not the Nepal campaign alone, as the hint said.	Launched four strategic reputational communications campaigns in collaboration with USAID Missions	USAID Missions in four countries
+x1_12-022	c3_03	u-0091	new		c3_03-a012			
+x1_07-191	c3_03	u-0093	new		c3_03-a001			
+x1_16-006	c3_03	u-0094	new		c3_03-a013			
+x2_08-a009	c3_03	u-0095	new		c3_03-a014			
+x2_07-a002	c3_03	u-0096	new		c3_03-a015			
+x1_16-016	c3_03	u-0097	new		c3_03-a016			
+x2_08-a013	c3_03	u-0098	new		c3_03-a017			
+x1_05-132	c3_03	u-0099	new		c3_03-a001			
+x1_06-050	c3_03	u-0100	new		c3_03-a003			
+x1_37-019	c3_03	u-0101	new		c3_03-a002			
+x1_02-022	c3_03	u-0102	new		c3_03-a018			
+x1_11-099	c3_03	u-0103	existing	c1_02-a053		Same campaign: the USAID/Papua New Guinea, Solomon Islands and Vanuatu Mission's strategic communications campaign run only in Solomon Islands, ongoing in 2024, one of the four IRC campaigns.	campaign only in Solomon Islands (ongoing)	USAID is conducting a strategic communications campaign || USAID/Papua New Guinea, Solomon Islands, and Vanuatu
+x1_05-016	c3_03	u-0104	new		c3_03-a019			
+x1_07-178	c3_03	u-0105	new		c3_03-a003			
+r1_02-009	c3_03	u-0106	new		c3_03-a020			
+x1_02-175	c3_03	u-0107	new		c3_03-a005			
+r1_07-012	c3_03	u-0109	existing	c1_05-a013		Same IRC campaigns report recommendation, in the memo version: word for word 'USAID Missions must continue to plan and invest in strategic communications and targeted reputation-building campaigns'.	USAID Missions must continue to plan and invest in strategic communications and targeted reputation-building campaigns	USAID Missions must continue to plan and invest in strategic communications and targeted reputation-building campaigns
+x1_03-002	c3_03	u-0110	existing	c1_01-a028		The item names the Kenya 'food security pilot' and the funds found for it; the activity is the Kenya food security digital ad pilot, whose members report the funds identified for the Kenya Mission's pilot campaign.	trying to do the food security pilot || found $50,000 for our pilot in Kenya	Kenya Food Security Digital Ad Pilot || They are thrilled we were able to ID funds
+r1_02-008	c3_03	u-0111	existing	c1_01-a027		The four strategic communications campaigns launched with USAID Missions are the IRC four-country campaigns (Kenya, Nepal, Serbia, Solomon Islands) described as a whole, which this activity is.	Launched four strategic communications campaigns in collaboration with USAID	USAID Missions in four countries
+x1_07-143	c3_03	u-0112	new		c3_03-a021			
+r1_05-010	c3_03	u-0113	new		c3_03-a022			
+r1_07-005	c3_03	u-0114	existing	c1_01-a027		Same printed figures: $299,000 from the front office for the strategic reputational campaigns in four countries, reaching more than 43 million people.	$299,000 investment from the DA || Reached more than 43 million people across 4 countries	$299,000 investment from the Agency || reached more than 43 million people
+x1_11-094	c3_03	u-0115	new		c3_03-a005			
+x1_37-026	c3_04	u-0116	existing	c1_03-a049		Same email (Fwd: From the WWU, p.1) and same planned LAC/RSD meeting with Meta: the item's offer of CSOs as fact checkers or 'white glove service' access is listed beside 'The main issues to raise ... streamlined procedures for those POCs to flag inappropriate content to Meta' as a point to raise at that meeting.	The main issues to raise is to create streamlined procedures for those POCs to flag inappropriate content to Meta	The main issues to raise is to create streamlined procedures for those POCs to flag inappropriate content to Meta
+x1_41-016	c3_04	u-0117	existing	c1_04-a005		The item quotes the same sentence of the same email to Meta (Re: Thanks!, p.1) as the activity's row: one proposal to explore 'expanding your network of trusted partners, connecting our missions in the LAC region with your content teams'. Same counterpart, region and message.	connecting our missions in the LAC region with your content teams	expanding your network of trusted partners, connecting our missions in the LAC region with your content teams
+x1_38-016	c3_04	u-0118	new		c3_04-a001			
+x1_33-016	c3_04	u-0120	existing	c1_03-a078		Same named network and partner: the item supports 'the ECUADOR VERIFICA network' and 'Fundamedios' in Ecuador; the activity's row names 'Ecuador Verifica Fundamedios Plan de Trabajo' and Ecuador Verifica monitoring and exposing disinformation.	Strengthen the ECUADOR VERIFICA network and support Fundamedios	Ecuador Verifica Fundamedios Plan de Trabajo PY2
+x1_16-061	c3_04	u-0121	new		c3_04-a002			
+x1_33-068	c3_04	u-0122	new		c3_04-a003			
+x1_33-036	c3_04	u-0123	existing	c1_03-a020		Same OTI Moldova program on the same data-sheet page (publication-022 p.54), same unit 'CPS/Office of Transition Initiatives (OTI)' and same period 4/2022-5/2023; the item's support to local NGOs on media activism and pro-reform outlets is another listed part of that program (ruling 1).	CPS/Office of Transition Initiatives (OTI) || promote pro-reform media outlets	CPS/Office of Transition Initiatives (OTI) || OTI's Moldova program provides alternative, fact-based information
+x1_16-063	c3_04	u-0124	new		c3_04-a004			
+x1_33-064	c3_04	u-0128	new		c3_04-a005			
+x1_16-096	c3_04	u-0129	new		c3_04-a006			
+r1_33-003	c3_04	u-0130	existing	c1_03-a008		Same named program: the item is the MEDIA-K (Cultivating Media Independence) data sheet, Internews, Kyrgyz Republic, 2017-2022; the activity is 'Cultivating Media Independent in the Kyrgyz Republic' as a program. The item describes the program's summary, not a separate part.	The MEDIA-K data sheet (Internews, Kyrgyz Republic)	Cultivating Media Independent in the Kyrgyz Republic
+x1_16-073	c3_04	u-0131	new		c3_04-a007			
+x2_16-a017	c3_04	u-0132	new		c3_04-a008			
+x1_33-041	c3_04	u-0133	new		c3_04-a009			
+x1_02-219	c3_04	u-0134	new		c3_04-a010			
+x1_16-084	c3_04	u-0135	new		c3_04-a011			
+x1_33-042	c3_04	u-0136	new		c3_04-a012			
+x1_02-205	c3_04	u-0137	new		c3_04-a013			
+r1_33-005	c3_04	u-0138	existing	c1_02-a005		Same named program and implementer: USAID/Ukraine's 'Media Program' implemented by Internews; the activity is the Media Program in Ukraine (Internews Network), including its media monitoring.	USAID/Ukraine's Media Program implemented by Internews || media literacy, media monitoring	Media Program in Ukraine, implemented by Internews Network
+x1_38-010	c3_04	u-0139	new		c3_04-a014			
+x1_39-086	c3_05	u-0140	new		c3_05-a001			
+x1_36-060	c3_05	u-0141	new		c3_05-a002			
+x1_11-042	c3_05	u-0142	new		c3_05-a003			
+x1_34-038	c3_05	u-0143	new		c3_05-a004			
+x1_22-061	c3_05	u-0144	new		c3_05-a005			
+x1_34-025	c3_05	u-0145	new		c3_05-a006			
+x1_11-041	c3_05	u-0147	existing	c1_03-a008		The IRC meeting discusses the program review's messaging category: 'Kyrstan was sorted into this category but it's really mostly Georgia and'. The review's Category IV names only two activities, GIIP (Georgia) and Cultivating Media Independence in the Kyrgyz Republic, as having strategic communications components; the item's Kyrgyz program element is that one.	Kyrstan was sorted into this category || mostly Georgia and	the GIIP and Cultivating Media Independent in the Kyrgyz Republic || contained significant strategic communications components
+x1_36-059	c3_05	u-0149	new		c3_05-a007			
+x1_11-081	c3_05	u-0150	existing	c1_01-a044		Same named program (Libya Elections and Legislative Strengthening Activity) described as a whole in the same words: 'providing information to promote inclusion and social cohesion and supporting civil society-led fact-checking'.	Libya Elections and Legislative Strengthening Activity || providing information to promote inclusion and social cohesion and supporting civil society-led fact-checking	The Libya Elections and Legislative Strengthening Activity || providing information to promote inclusion and social cohesion and supporting civil society-led fact-checking
+x1_38-079	c3_05	u-0151	new		c3_05-a008			
+x1_40-084	c3_05	u-0152	new		c3_05-a009			
+x1_11-083	c3_05	u-0155	existing	c1_01-a045		Same named program (Libya Elections and Legislative Strengthening Activity) and same work, in the same words: 'Worked with journalists and other stakeholders to create a hate speech lexicon and study the sources of online hate speech'.	Libya Elections and Legislative Strengthening Activity || Worked with journalists and other stakeholders to create a hate speech lexicon and study the sources of online hate speech	Libya Elections and Legislative Strengthening Activity || Worked with journalists and other stakeholders to create a hate speech lexicon and study the sources of online hate speech
+x1_37-041	c3_05	u-0156	new		c3_05-a010			
+x1_09-066	c3_05	u-0157	new		c3_05-a011			
+x1_40-020	c3_05	u-0158	new		c3_05-a012			
+r1_34-001	c3_05	u-0159	existing	c1_03-a076		Same passage of the same document (Consolidated Q&A) about the same USAID-supported local civil society and media organizations in Myanmar and the Philippines: 'These partners monitor, identify, and expose disinformation to alert governments'.	These partners monitor, identify, and expose disinformation to alert governments || provide critical signals that social media platforms could and should address	These partners monitor, identify, and expose disinformation to alert governments || provide critical signals that social media platforms could and should address
+x1_36-067	c3_05	u-0160	new		c3_05-a013			
+x1_40-054	c3_05	u-0161	new		c3_05-a014			
+x1_40-080	c3_05	u-0162	new		c3_05-a015			
+x1_37-081	c3_05	u-0163	new		c3_05-a016			
+x1_38-077	c3_05	u-0164	new		c3_05-a017			
+x2_09-a003	c3_05	u-0165	new		c3_05-a018			
+x1_36-095	c3_05	u-0166	new		c3_05-a015			
+x1_09-080	c3_05	u-0167	new		c3_05-a019			
+x1_38-081	c3_05	u-0168	new		c3_05-a020			
+x1_34-054	c3_05	u-0169	new		c3_05-a021			
+x1_11-035	c3_05	u-0170	existing	c1_01-a045		The USAID program at Libya working 'with journalists and other stakeholders' to develop a 'hate speech lexicon' and understand the origins of hate speech is LELSA's lexicon work, described in the same terms.	working with journalists and other stakeholders || understand the origins of hate speech	with journalists and other stakeholders to create a hate speech lexicon || study the sources of online hate speech
+r1_09-003	c3_05	u-0171	existing	c1_05-a055		Same statement of the same Brussels meeting in the Counselor Trip Report, May 2023: the delegation urged 'reputational campaigns to ensure that the international community understands the impact of our foreign assistance efforts'.	reputational campaigns to ensure that the international community understands the impact of our foreign assistance efforts	reputational campaigns to ensure that the international community understands the impact of our foreign assistance efforts
+x1_34-035	c3_05	u-0172	new		c3_05-a022			
+x1_13-048	c3_06	u-0173	new		c3_06-a001			
+x1_13-090	c3_06	u-0174	new		c3_06-a002			
+x1_40-090	c3_06	u-0175	existing	c1_03-a080		Same recommendation to tech companies for a private inclusion list of verified Russian actors, managed through trusted third-party implementers; the item and the activity print the same sentence on how the lists are managed (Russia, 2023).	managed in a decentralized manner through trusted third-party implementers, which are already interlocutors with the tech companies on similar issues in other countries || inclusion list for verified actors	managed in a decentralized manner through trusted third-party implementers, which are already interlocutors with the tech companies on similar issues in other countries || added to the inclusion list
+x2_38-a010	c3_06	u-0176	new		c3_06-a003			
+x1_37-064	c3_06	u-0177	new		c3_06-a004			
+x1_37-039	c3_06	u-0178	new		c3_06-a005			
+x1_13-091	c3_06	u-0179	new		c3_06-a006			
+x1_13-076	c3_06	u-0180	new		c3_06-a007			
+x1_03-100	c3_06	u-0182	new		c3_06-a008			
+x2_03-a002	c3_06	u-0183	new		c3_06-a009			
+x1_07-064	c3_06	u-0184	new		c3_06-a010			
+x1_37-063	c3_06	u-0186	new		c3_06-a011			
+x1_07-031	c3_06	u-0187	existing	c1_03-a075		Same USAID/Philippines support to the Department of Health through the PR firm ALPAS on COVID-19, same document and page (MDM Report Readout p12); under ruling 2 the firm's daily monitoring belongs to its crisis communications support.	Department of Health; ALPAS || through a PR crisis communications group || daily press briefing on COVID-19	"PR firm ""ALPAS"" conducted daily monitoring || social media trends on COVID-19"
+r1_07-004	c3_06	u-0188	existing	c1_06-a007		Same Missions' request for media scraping tools in the same MDM Report Readout: the activity's row records that LPA and SEC were working to identify media scraping tools; the item is that line.	Media scraping and other tools || LPA and SEC working to identify	LPA and SEC were working to identify media scraping tools || Need for more media scraping
+x2_03-a004	c3_06	u-0189	new		c3_06-a009			
+x1_13-030	c3_06	u-0190	new		c3_06-a012			
+x2_38-a012	c3_06	u-0191	new		c3_06-a003			
+x1_08-009	c3_06	u-0192	new		c3_06-a009			
+x1_07-063	c3_06	u-0194	new		c3_06-a013			
+x1_40-078	c3_06	u-0196	new		c3_06-a014			
+x1_38-046	c3_06	u-0197	existing	c1_03-a057		"Same request to Facebook about the same Sudan post doxing OTI's implementer staff, in the same email thread (""Re: Looking for a PoC"", August 2022); the item is the discussion of escalating that request."	Re: Looking for a PoC || escalating the doxing post with Facebook	Re: Looking for a PoC || dangerously doxed on Facebook
+x2_10-a003	c3_07	u-0198	new		c3_07-a001			
+x2_36-a011	c3_07	u-0200	new		c3_07-a002			
+x1_36-077	c3_07	u-0201	new		c3_07-a003			
+x1_09-173	c3_07	u-0202	new		c3_07-a004			
+x1_39-061	c3_07	u-0203	new		c3_07-a005			
+x1_36-085	c3_07	u-0205	new		c3_07-a006			
+x1_08-025	c3_07	u-0206	new		c3_07-a004			
+r1_38-002	c3_07	u-0207	new		c3_07-a007			
+x1_09-016	c3_07	u-0208	existing	c1_03-a032		"Item and activity carry the same sentence: efforts ""able to highlight a recent botnet campaign geared towards Indonesia that used fake accounts to propagate a narrative presenting a happy view about the conditions for the Muslim Uyghur population in Xinjiang"". Same exposed botnet campaign, same country."	Such efforts were also able to highlight a recent botnet || propagate a narrative presenting a happy view about the	Such efforts were also able to highlight a recent botnet || propagate a narrative presenting a happy view about the
+x1_08-099	c3_07	u-0209	new		c3_07-a008			
+x1_09-177	c3_07	u-0210	existing	c1_01-a009		"Both describe the same tool from USAID-supported local innovation work in Georgia: ""the first-ever speech-to-text transcription tools for Georgian-language video and audio, which helps researchers and analysts more quickly scan for and identify manipulated information"" (item: from an innovation sprint; activity: from the GIIP accelerator)."	speech-to-text transcription tools for Georgian-language video and audio || more quickly scan for and identify manipulated information	speech-to-text transcription tools for Georgian-language video and audio || more quickly scan for and identify manipulated information
+x1_09-014	c3_07	u-0211	new		c3_07-a009			
+x1_40-027	c3_07	u-0212	new		c3_07-a010			
+x1_30-030	c3_07	u-0213	new		c3_07-a011			
+x1_41-021	c3_07	u-0214	existing	c1_03-a068		Same page of the same document (UNICEF RCCE one pager, p. 1): the USAID-funded UNICEF India COVID-19 risk communication program, USD $ 2 million, June 2021-July 2022. The item is one listed component (non-traditional partners promoting COVID appropriate behaviors) of that program; per ruling 1 listed parts of one program are one activity.	UNICEF RCCE one pager || USD $ 2 million	UNICEF RCCE one pager || USD $ 2 million
+r1_38-001	c3_07	u-0216	new		c3_07-a007			
+x1_24-040	c3_07	u-0218	new		c3_07-a012			
+x1_24-042	c3_07	u-0219	new		c3_07-a013			
+x1_04-084	c3_07	u-0220	new		c3_07-a014			
+x1_35-017	c3_08	u-0223	new		c3_08-a001			
+x1_40-072	c3_08	u-0224	new		c3_08-a002			
+x1_04-096	c3_08	u-0226	new		c3_08-a003			
+r1_26-001	c3_09	u-0228	new		c3_09-a001			
+x2_06-a029	c3_09	u-0229	existing	c1_05-a009		Same IRC funding request (batch-2-104), next page: the open source intelligence capability the $450,000 12-month vendor pilot is to provide; the item continues the pilot's capability list (monitoring main stream and social media).	The proposed OSINT vendor pilot || Access regional and local media networks (main stream and social media)	USAID is seeking an open source intelligence capability || Conduct monitoring across main stream and social media channels
+x1_26-011	c3_09	u-0230	new		c3_09-a002			
+x1_04-031	c3_09	u-0231	new		c3_09-a003			
+r1_07-008	c3_09	u-0232	new		c3_09-a004			
+x1_15-018	c3_09	u-0233	existing	c1_06-a013		Same document and same proposal, 'DRAFT - Partnership Language for Facebook' (publication-102, p. 1): a further 'Process and point of contact by which' State/USAID partners deal with Facebook, listed among the draft's partnership terms.	DRAFT - Partnership Language for Facebook || Process and point of contact by which USAID partners can get access	Process and point of contact by which State/USAID and its partners
+x1_04-048	c3_09	u-0235	new		c3_09-a005			
+r1_04-003	c3_09	u-0236	new		c3_09-a006			
+x1_03-047	c3_09	u-0237	new		c3_09-a007			
+r1_14-003	c3_09	u-0239	new		c3_09-a008			
+x1_06-112	c3_09	u-0240	new		c3_09-a009			
+x1_12-014	c3_09	u-0241	new		c3_09-a010			
+x1_06-161	c3_09	u-0242	new		c3_09-a005			
+x1_02-195	c3_09	u-0243	new		c3_09-a011			
+r1_25-001	c3_09	u-0244	new		c3_09-a012			
+x1_05-149	c3_09	u-0245	existing	c1_05-a009		Same IRC request item 6: an OSINT threat monitoring and detection pilot run by a vendor, $450,000, for 12 months; batch-2-099 prints '$0.450M' and '12 months (Pilot Program)', batch-2-104 prints '$450,000' and 'pilot program to monitor'.	OSINT threat analytics, monitoring, detection pilot for 12 || $0.450M OE One-Time months	pilot program to monitor, report on, and/or mitigate MDM challenges || key regions and globally ($450,000)
+x1_02-073	c3_09	u-0246	new		c3_09-a013			
+r1_14b-001	c3_09	u-0248	new		c3_09-a014			
+x1_16-021	c3_09	u-0249	new		c3_09-a015			
+x1_25-023	c3_09	u-0250	new		c3_09-a016			
+x1_08-172	c3_09	u-0251	new		c3_09-a017			
+x1_09-059	c3_09	u-0252	new		c3_09-a018			
+x1_06-110	c3_09	u-0253	new		c3_09-a019			
+x1_08-178	c3_09	u-0254	new		c3_09-a020			
+x1_15-009	c3_09	u-0255	new		c3_09-a021			
+x1_06-116	c3_09	u-0256	new		c3_09-a022			
+x1_24-072	c3_09	u-0257	new		c3_09-a023			
+x1_10-107	c3_09	u-0258	new		c3_09-a024			
+x1_03-053	c3_09	u-0259	new		c3_09-a025			
+x1_06-119	c3_09	u-0260	new		c3_09-a026			
+x1_06-030	c3_09	u-0261	new		c3_09-a003			
+x1_06-109	c3_09	u-0262	new		c3_09-a027			
+x1_03-046	c3_09	u-0263	new		c3_09-a028			
+x2_02-a016	c3_09	u-0265	new		c3_09-a029			
+x1_02-123	c3_09	u-0266	new		c3_09-a030			
+x1_09-148	c3_09	u-0267	new		c3_09-a031			
+x1_33-093	c3_09	u-0268	new		c3_09-a032			
+x1_09-147	c3_09	u-0269	new		c3_09-a033			
+x1_07-121	c3_09	u-0270	new		c3_09-a004			
+x1_06-208	c3_09	u-0271	new		c3_09-a003			
+r1_26-002	c3_10	u-0272	new		c3_10-a001			
+r1_26-003	c3_10	u-0273	new		c3_10-a001			
+x1_26-037	c3_10	u-0274	new		c3_10-a002			
+x1_38-048	c3_10	u-0275	new		c3_10-a003			
+x2_37-a006	c3_10	u-0279	existing	c1_05-a030		Same document (page 2 of the campaign paper) describing the due diligence step of the Second Summit for Democracy Social Media Call to Action Influencer Campaign: vetting influencers whose content USG platforms amplify. Under ruling 1 a listed part of one named campaign belongs to that campaign.	Second Summit for Democracy Social Media Call to Action Influencer Campaign || If content is amplified by USG platforms	Second Summit for Democracy Social Media Call to Action Influencer Campaign || USAID may amplify on its official accounts
+x1_26-012	c3_10	u-0280	new		c3_10-a002			
+x1_40-035	c3_10	u-0281	new		c3_10-a004			
+x1_26-036	c3_10	u-0282	new		c3_10-a002			
+x1_35-031	c3_10	u-0283	new		c3_10-a005			
+r1_02-007	c3_11	u-0285	new		c3_11-a001			
+x1_03-270	c3_11	u-0286	new		c3_11-a002			
+r1_09-010	c3_11	u-0287	new		c3_11-a003			
+x2_06-a038	c3_11	u-0288	new		c3_11-a004			
+x1_01-052	c3_11	u-0289	new		c3_11-a005			
+x1_05-031	c3_11	u-0290	new		c3_11-a006			
+x1_09-130	c3_11	u-0292	new		c3_11-a007			
+x2_06-a043	c3_11	u-0293	new		c3_11-a004			
+x1_10-014	c3_11	u-0294	new		c3_11-a008			
+x2_06-a034	c3_11	u-0295	new		c3_11-a004			
+x1_10-010	c3_11	u-0296	new		c3_11-a009			
+x2_01-a012	c3_11	u-0297	new		c3_11-a010			
+x1_24-026	c3_11	u-0298	new		c3_11-a011			
+x1_02-036	c3_11	u-0299	new		c3_11-a012			
+x1_39-081	c3_11	u-0300	new		c3_11-a013			
+x1_24-003	c3_11	u-0301	new		c3_11-a014			
+x1_39-082	c3_11	u-0302	new		c3_11-a013			
+x1_01-128	c3_11	u-0303	new		c3_11-a015			
+x2_06-a031	c3_11	u-0305	new		c3_11-a004			
+x1_01-042	c3_11	u-0306	new		c3_11-a016			
+x1_02-035	c3_11	u-0307	new		c3_11-a012			
+x1_03-250	c3_11	u-0308	new		c3_11-a017			
+x1_38-117	c3_11	u-0310	new		c3_11-a018			
+r1_01-008	c3_11	u-0311	new		c3_11-a014			
+r1_01-001	c3_11	u-0312	new		c3_11-a014			
+x1_38-097	c3_11	u-0314	new		c3_11-a019			
+x2_06-a035	c3_11	u-0315	new		c3_11-a004			
+x1_39-076	c3_11	u-0316	new		c3_11-a020			
+x2_06-a044	c3_11	u-0317	new		c3_11-a004			
+x1_39-077	c3_11	u-0318	new		c3_11-a021			
+x2_06-a037	c3_11	u-0319	new		c3_11-a004			
+r1_01-006	c3_11	u-0320	new		c3_11-a022			
+x1_03-231	c3_11	u-0321	new		c3_11-a023			
+r1_01-003	c3_11	u-0322	new		c3_11-a014			
+x1_01-093	c3_11	u-0323	new		c3_11-a024			
+r1_03-011	c3_11	u-0324	new		c3_11-a004			
+x1_11-104	c3_11	u-0325	new		c3_11-a025			
+x1_10-028	c3_11	u-0326	new		c3_11-a026			
+x1_10-032	c3_11	u-0327	existing	c1_05-a003		Same IRC Communications Working Group proposal: a Washington fund or mechanism giving Missions crisis-communications surge support (temporary personnel) and paying for campaign activities, which the catalogue rows call the funding mechanism for surge support and the crisis comms mechanism.	crisis communications and surge support to Missions || temporary consultant/personnel support and to fund strategic campaign activities	provide surge support to Missions || surge support and expertise in crisis communications || FUNDING FOR CRISIS COMMS MECH

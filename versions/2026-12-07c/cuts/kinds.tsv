@@ -1,0 +1,20 @@
+code	kind_of_activity	rows	rows_with_a_test	T1	T2	T3	T4	T5	T6	paid_for	done	proposed	discussed
+internal_coordination	USAID's own councils, guidance, staffing, budgets	946	54	1	15	8	2	30	1	0	422	488	36
+other	Other	483	15	0	5	4	6	0	2	155	134	171	23
+research_analysis	Research and analysis	451	51	0	30	3	0	16	2	115	171	156	9
+media_development	Support to outlets and journalists	417	27	0	16	4	7	0	0	333	30	53	1
+platform_policy_engagement	Meetings and asks with platform companies about their rules and tools	407	61	52	8	4	3	0	1	7	184	194	22
+interagency_coordination	Work with other U.S. agencies	280	23	2	6	4	0	2	11	0	162	100	18
+counter_messaging	Counter-messaging and strategic communications	260	165	0	9	161	12	16	1	126	49	73	12
+civil_society_support	Support to civil-society groups	214	14	0	4	4	6	0	0	128	30	54	2
+usaid_image_campaign	Communications about USAID's own reputation	211	185	0	4	115	0	176	3	23	87	89	12
+speech_monitoring	Monitoring of social media and speech	211	193	3	192	6	0	11	6	72	46	85	8
+media_literacy	Media literacy	165	11	0	3	9	0	0	0	101	30	32	2
+paid_promotion	Ads, boosted posts, influencers	127	122	0	1	122	4	71	0	85	15	24	3
+fact_checking	Support to fact-checkers	79	21	4	12	4	1	0	0	41	6	31	1
+platform_request	Requests or reports to platforms about specific content	60	53	50	11	4	0	0	0	12	30	12	6
+election_support	Election support	59	13	2	9	0	2	0	0	38	12	9	0
+law_or_regulation_support	Help to foreign governments on laws about online content or media	49	0	0	0	0	0	0	0	30	7	10	2
+congress_or_us_public	Congress, U.S. press, U.S. audiences	46	11	0	0	0	0	2	9	0	20	20	6
+political_actor_support	Assistance to parties, candidates, movements	26	20	0	1	2	20	0	0	14	3	5	4
+ALL	All rows	4491	1039	114	326	454	63	324	36	1280	1438	1606	167
