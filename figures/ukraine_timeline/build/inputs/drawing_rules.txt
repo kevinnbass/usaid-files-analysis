@@ -1,0 +1,14 @@
+Copied as text from the drawing lane's STORY.md (written before the drawing, 2026-12-07), the section(s) "Rules that bind every mark...": the written rules of selection and drawing that the build and the record follow. "The owner" is the compiler of the catalogue. The rest of STORY.md is a working file of the drawing and is not published.
+
+## Rules that bind every mark (owner, version 2026-12-07c)
+Dates only as the page or the document prints them ("Reported in ...", "Listed in ...", "Proposed in ..."), the attached memo's
+date (February 14, 2022) for its pages and never the cover's; an undated item beside the line; proposals hollow and labelled,
+the legend saying a proposal is not an act; never both members of a kept-apart pair (checked against
+merge_decisions.version-2026-12-07c.tsv); plain fit under the test each move is shown for; outcomes only in the document's
+words, credited as the page credits them (Facebook disabled the accounts); no arrow of cause; no person named; organisations as
+the labels and pages name them; amounts only as printed, from amounts.tsv, with their scope, never summed or called spent;
+the selection sentence and the programs sentence in the foot exactly; the subtitle's count from places.tsv; the foot says 13 of
+the 36 take a passage from publication-003 and that the count includes parts of Ukraine.
+
+Round 2 (owner's check of the Ukraine timeline): red only on move 8; the invasion marker says moves 9, 11, 12 and 15 are placed by
+the date of the document that reports them; the parts-of-Ukraine sentence is gone from the foot.

@@ -1,0 +1,10 @@
+Copied as text from the drawing lane's STORY.md (written before the drawing, 2026-12-07), the section(s) "What it must not do...": the written rules of selection and drawing that the build and the record follow. "The owner" is the compiler of the catalogue. The rest of STORY.md is a working file of the drawing and is not published.
+
+## What it must not do (owner's rulings, read twice)
+- Name only the 85 plain fits; the other 24 counted, not named ("24 more are a strained or split fit under this test").
+- Kept-apart pairs: members side by side, joined by a bracket, or (where their grades differ) marked with the same small number in their own grade groups; legend "may be the same activity; the documents do not prove it"; foot "109 activities under this test; 83 if every such pair were one." The roster's length is never a count of separate campaigns.
+- The selection sentence in the foot exactly: "The administration chose which files to post, so nothing here is a share of USAID's work or budget."
+- No bars or sizes for dollars; an amount inside a label is not enlarged and not summed; no sum of the two priced items.
+- No statement of cause, motive or what the public believes; no address or repository for the catalogue; no individual person named.
+- Counts only from the owner's tables (count line from figure_table.tsv; 85, 24, 83 and the group sizes recomputed from the extract and equal to the owner's message).
+- Drafts called drafts; a document of status `unknown` never called final; the talking points (status final in the extract) are not called a draft.

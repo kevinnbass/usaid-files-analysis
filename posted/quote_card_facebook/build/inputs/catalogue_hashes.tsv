@@ -1,0 +1,7 @@
+# The drawing lane's own list of the files it read and their sha256 (catalogue_hashes.txt), with its paths made relative to the project it read; same_bytes_in_repository: every file of the analysis or data repository whose MANIFEST.sha256 gives the same sha256 (written by scripts/make_figure_packs.py).
+sha256	path_as_the_lane_read_it	same_bytes_in_repository
+42f7f3d6ea8eb7b4793803cf08b5ad7d0f2a8f148517022251612fe880a629e9	out/CATALOGUE.md	analysis:versions/2026-12-07a/CATALOGUE.md
+b9125ab17c652fc9b0ecf2611cb8f648695f22fa66163b227ea7ed0cd3b5e385	out/catalogue_activities.tsv	analysis:versions/2026-12-07a/catalogue_activities.tsv
+9f64a4b07f9ba7ed6b82fe1f1ec8d787fa22ff1c0e1ec10709d2ee517557c501	out/catalogue_rows.tsv	analysis:versions/2026-12-07a/catalogue_rows.tsv
+0e0080580237535c4b2af8dca19d8925d2d856c0932fd167d16a60e0fef49c54	out/figure_table.tsv	analysis:versions/2026-12-07a/figure_table.tsv
+a816a595a79ba89b2dea3c4c3aab767456b8870df82ad8b8e0e18150b1688b2d	out/figure_table_plain_fit.tsv	analysis:versions/2026-12-07a/figure_table_plain_fit.tsv

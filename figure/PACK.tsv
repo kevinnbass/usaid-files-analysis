@@ -1,0 +1,20 @@
+path	sha256	from	published
+REPRODUCE.md	1729189f51d92d7cdf0878a7e292e2c584cc2ca96bb36c3013f19699e6356031	written by figpack_c	no
+RUN.txt	c10486d5ae58555f022dcbb7fa7d63ae3170a6e2f298718ca8e3225e5359ff8f	written by figpack_c	no
+build/INPUTS.tsv	ebfa2a7629b2779debe893559b5c98e3a15d234020c3a597fdbc4d4282fe1787	written by figpack_c; staged for release v1.4 by scripts/stage_figure_packs_v14.py: the sha256 of TESTS.md and of the data README.md updated to the releases this one is built against (analysis v1.4, data-v1.2)	no
+build/build_figure.py	1fa46511853df2d9f2469eb48e3e8afe54868fd34e6062644f2e33e2defa67db	written by figpack_c: the compiler's scripts/build_figure.py (and its copy build_figure.v2-20261207.py.txt for version 2026-12-07a) repackaged to read the two repositories; drawing code unchanged	no
+build/compare_svg.py	3bf1e8f05c32d78b71292ccee6d9fce2664c6052595761728872028b88e8c8cc	written by figpack_c	no
+build/inputs/examples.tsv	ea164866d838825e27552d33637af15107711c56696bb5db2af986c46abd2809	copied by scripts/figpack_c_inputs.py from the compiler's data/figure/examples.tsv	no
+build/inputs/merge_decisions_2026-12-07a.tsv	855c8a513b2627c64c8cfee03f47c6585ad20923565760d591b61cd1b0bbc396	copied by scripts/figpack_c_inputs.py from the compiler's data/rows/merge_decisions.before-additions-20261207.tsv	no
+build/inputs/polls_page_file.tsv	a5ac4b6e84b65e3ea2932c02531abdbb018613735a8fc59618d3a0bac04e8473	derived by scripts/figpack_c_inputs.py: columns row_id and page_file of the baseline lane's polls.tsv (sha256 333c3a794bc212f58ccd3c2af870223ea33dcdff0096f0859e035c8a543fa3c3)	no
+check_figure.py	fad2941d62b58fb88445cd59ec1ca106c111b4f9eb321dae171c5d45c0af4baf	written by figpack_c (rules: the compiler's build guards and the final check's questions; see its header)	no
+figure_elements.tsv	31dc0de0a7a5eb133ab66c64d702b70dba3881d7c5c043ec9fe7395835bf248b	copied from the analysis repository, figure/figure_elements.tsv (release analysis-v1.2)	yes
+figure_elements_plain_fit.tsv	8ed134c2616c5b3c33fa79bcb3f6bfc96622d6657c7b5a05be3e6d0246052eb0	copied from the analysis repository, figure/figure_elements_plain_fit.tsv (release analysis-v1.2)	yes
+figure_rows.tsv	0d0b02720df2a3bb5bf9f7323308bd1098d8f23ff7191d3afc9db2978e3145b8	copied from the analysis repository, figure/figure_rows.tsv (release analysis-v1.2)	yes
+figure_rows_plain_fit.tsv	2b649e9648d1085138ed9e98f6f8abbbc1d9ce533a37e631e693302acd3be3f7	copied from the analysis repository, figure/figure_rows_plain_fit.tsv (release analysis-v1.2)	yes
+figure_table.tsv	0c29504dfe94ccdf6d47a7b380a0f1e0ec533b5a41b60f07cc6d322b38210425	copied from the analysis repository, figure/figure_table.tsv (release analysis-v1.2)	yes
+figure_table_plain_fit.tsv	d42116e7d716a2e1b59279deeee9e0c87b8af6fd9d23be1689ee5857655389cd	copied from the analysis repository, figure/figure_table_plain_fit.tsv (release analysis-v1.2)	yes
+usaid_files_figure.png	bcdbef4e747708ecae6753fc8742c90920ba27b0ec5f7b40b5a38508e6a8efba	copied from the analysis repository, figure/usaid_files_figure.png (release analysis-v1.2)	yes
+usaid_files_figure.svg	45da72afdd698ef20c35eb30e684383961d2714c6ffa6691d4df64b0a679ff09	copied from the analysis repository, figure/usaid_files_figure.svg (release analysis-v1.2)	yes
+usaid_files_figure_plain_fit.png	b77a253e647a05b28abb63a12d74a6b8e5fe0a077c9b26502f327eca0241c3fe	copied from the analysis repository, figure/usaid_files_figure_plain_fit.png (release analysis-v1.2)	yes
+usaid_files_figure_plain_fit.svg	590de870139f3830ffbea0419daca9f4dcc6c894ba066260fb892c8c7969fe3f	copied from the analysis repository, figure/usaid_files_figure_plain_fit.svg (release analysis-v1.2)	yes

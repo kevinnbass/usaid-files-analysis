@@ -1,5 +1,94 @@
 # Changes
 
+## v1.4 (2026-12-08)
+- **Every picture can be rebuilt and checked from the two repositories.** Each folder of a picture now holds a pack: `build/` (the
+  scripts and the inputs found in neither repository's tables), `REPRODUCE.md` (the command, the software, and what the last rebuild
+  gave), `RUN.txt` (the record of that rebuild), `PACK.tsv` (every file of the pack) and `check_figure.py` (every element checked
+  against the two repositories; `--control` plants two changes and must report both): `figure/` (the two main figures of both
+  versions), `cuts/` (the count tables; no picture, so the byte comparison is the check), the seven folders of `figures/` and the
+  three of `posted/`: 174 files. No published picture, element table, claim table, count table or frozen file changed (two
+  claim tables only in the names of the author's working notes, below).
+  In the trials (12 packs; each folder's `RUN.txt`, summed up in `figures/README.md`), every PNG picture came out with the published bytes, and so did every element table of `figure/` and `figures/`, the tables of the main figures and every count table; the SVG files of
+  the main figures differ only in their build time and two random names, which `figure/build/compare_svg.py` sets aside; the rebuilt
+  `CUTS.md` of version 2026-12-07a lacks its last section, which the compiler wrote by hand after an independent recount; and for the
+  three posted pictures the trials compared the element texts with each pack's own tables (in `build/` where they differ from the
+  published ones, next item; the card's build writes no element table). Four software stacks are needed (`AGENTS.md`).
+- The three packs of `posted/` were first tried at `figures/<name>/` of release v1.2 (that record is kept as `RUN.figures-trial.txt`) and
+  tried again where they stand (`RUN.txt`); their paths were changed to `posted/<name>/`. Where a pack's own tables differ from those
+  published in v1.3 (the claim tables of all three, the element tables of `platforms_90` and the card), they stand in its `build/`
+  (each `REPRODUCE.md`, "Where this pack stands", says how they differ and why); the published ones stay as they were, but for the
+  names of the author's working notes (below).
+- `figure/build/INPUTS.tsv` now gives the sha256 of `TESTS.md` and of the data repository's `README.md` of the releases this one is
+  built against (this release, whose `TESTS.md` has the same bytes as v1.3's, and data release v1.2, which it pins); the pack was first
+  tried with those of releases v1.2 and data-v1.1, which give the same six names and the same two dates.
+- `AGENTS.md` added, and a paragraph of `README.md` points to it: the route from the data repository's rows to every table and picture,
+  each command with the line it ends with, the software stacks, what not to conclude, and how to cite a row. `method/scripts/check_route.py`
+  added: it checks the first four steps of the route (rows, tests, activities, the frozen versions) from the two repositories alone.
+- **The posts.** `posted/served/` holds the 12 pictures as X served them for the 11 posts that `POSTED.md` lists
+  (`posted/served/SERVED.tsv`; 1 served with the bytes of the file here, 9 as JPEG, the others as PNG with
+  other bytes);
+  `posted/match.tsv` gives each one's correlation with every PNG here (240 pairs); `method/scripts/match_posted.py`
+  recomputes all of it from this repository, the post times from the post ids, and checks every line of `POSTED.md`. `POSTED.md` now
+  prints the UTC time to the second, says in one sentence what stays the author's record (that these are all his posts of those days
+  showing a file here, and which images each post attached), says the card was built on version 2026-12-07a and that its
+  4 rows read the same in both versions (recounted column by column), and its last paragraph points to each `REPRODUCE.md`
+  and to `AGENTS.md`.
+- `method/checks/doc_status_recheck.tsv` added: for the two documents of the known errors below (batch-2-153, batch-2-172) and two
+  others the same status readings judged (batch-2-037, batch-2-140), each further reader's answer on the document's status, the words it cites, and
+  the basis found (struck text on page 1 of batch-2-037; an editing note on page 7 of batch-2-140, by the compiler's decision where the
+  two readers split; none for the other two).
+- **Wording on figures that rests on the author's reading, not on a table** (the pictures stay as posted; listed from the reports of the
+  packs' builders; where a message of the compiler to the drawing project gave the basis, the rows and pages it names):
+  - `posted/platforms_90/`, four sentences whose only source is a check message of the compiler (in neither repository): c01.x1 "The
+    catalogue has no passage showing such a list handed over in Georgia." (the message names the passage of the step, row x1_39-060,
+    publication-237, p. 2, and the briefer's page, batch-2-066, p. 17); c17.x2 "The June 29 notes on the Ukraine card name the same
+    YouTube contact; the two cards may show one meeting." and c23.x1 "The July 5 e-mail on the "No place named" card names the same
+    YouTube contact; the two cards may show one meeting." (the message names publication-227, p. 1 and publication-230, p. 2; the pair
+    c1_06-a064, c1_02-a018 goes to the next version's pair decisions); c25.x2 "The page sets out what staff may do; it does not record
+    a request." (the message names no row or page; the card's row is x1_02-149, batch-2-030, p. 7). In all, 18 elements of
+    `posted/platforms_90/build/claims.tsv` cite such a message: these four, and on each image the two legend lines (PROPOSED, Red) and
+    five foot lines (`i1.lg.prop`, `i1.lg.red`, `f1.sel`, `f1.red`, `f1.prog`, `f1.ver`, `f1.src`, and the same on image 2), wording the
+    compiler required; their counts are recounted from the tables and no message names rows or pages for them.
+  - `figure/`, both main figures: the title's "most of kinds that polls on foreign aid do not name" (a reading of the bars against the
+    poll purposes; the compiler's ruling that the figure says only that polls on foreign aid do not name these activities names no
+    rows); the subtitle's "in late November and early December 2026" (from the first-capture dates in the data repository's README,
+    which `figure/check_figure.py` compares, not from a table); the poll note "The nearest questions ..." (baseline rows P032, P105, P062
+    and P040; no table marks them as nearest); the grade note (wording of `CATALOGUE.md`, also on the platforms figure).
+  - `figures/map/`: the foot's "Russia (4) is there because audiences in Russia are named, not because USAID worked there" (the count
+    is that of `versions/2026-12-07a/cuts/places.tsv`, which the compiler's check of the map confirmed; the reason stands in no table and
+    the message names no rows); the sources line's "Crimea drawn with Ukraine" (`figures/map/build/build_cut1_map.py` moves Crimea's shape from
+    Russia to Ukraine; `method/checks/place_mapping.tsv` counts Crimea under Ukraine and says nothing of the drawing).
+  - `figures/overlaps/`: the foot's "The largest pair is partly by definition: ..." and the short names of the test key (Platforms,
+    Monitoring, ...), which are not those of `TESTS.md`; no message names rows or pages.
+  - `figures/own_image/` (found after the packs were built): element E018 reads "Two drafts of a funding request, "Information Resilience Council Preliminary Discussion Document to Address MDM," p. 2 of each." The two files it cites (batch-2-104 and
+    batch-2-204, both posted as "IRC Operating Expense and Program Funding Request") hold the same text: compared page by page in the
+    data repository's `text/` (5 pages each), with runs of white space read as one space, they differ only in 21
+    zero-width spaces, each after a bullet mark, in batch-2-104, and in one space, where batch-2-204 breaks a line inside "(1-3%"
+    (p. 5). They are one document posted twice, not two versions of it; the picture stays as posted.
+- The fourth check of the texts (wave rc4, 2026-12-08, of release v1.3: 138 statements; its findings in
+  `method/checks/readme_check4_findings.tsv`, each with its disposition in `method/checks/readme_check4_dispositions.tsv`). `POSTED.md`,
+  the README row of `posted/`, `figures/README.md`, `method/keys/README.md` and the README's limit "Planted faults and hidden passages"
+  are reworded to what now holds: the lane folders and the readers' reports "are not in the two repositories (the author keeps them)";
+  `method/keys/README.md` says that a planted value was false against the row as it then stood and counts the key lines whose row was
+  changed later (`python3 -I method/scripts/recount_keys.py present`), and that the rates of `r1_score.tsv` include the two weak
+  controls. Statements of the entries below that were corrected (before, after):
+  - v1.3, the second check: "and of the hidden passages are and that the lane folders and the readers' own reports are kept by the author outside the two repositories." -> "and of the hidden passages are and that the lane folders and the readers' own reports are not in the two repositories (the author keeps them)."
+  - v1.3, the second check: "the plain fits, how many elements name their source, and which records of the figures' checks are kept by the author outside this repository." -> "the plain fits, how many elements name their source, and which records of the figures' checks are not in this repository (the author keeps them)."
+  - v1.3, `posted/`: "four quotations. `POSTED.md` lists each post of 2026-12-07 with the file of this repository its picture shows and how the match was measured. The scripts that drew the figures, their inputs and directions to rebuild each picture are not in this release; they follow in the next one." -> "four quotations. `POSTED.md` lists the posts of 2026-12-07 that show a file of this repository (from the author's own record), with the file and how the match was measured. The scripts that drew the topic figures and the posted pictures, their inputs and directions to rebuild each picture are not in this release (the two main figures come from `method/scripts/build_figure.py`); release v1.4 adds them."
+  - v1.3, known errors in posted figures: "of two topic figures call a document "a draft" where neither its posted title nor any of its pages gives a basis for the word (two readers judged the status of each file separately and both found none):" -> "of two topic figures call a document "a draft". The posted titles do not print the word, and the page texts print it only once, as a verb ("helping draft and get passed a new Law on Media", batch-2-153, p. 2); the rows' `doc_status` in version 2026-12-07c reads `draft` (59 of its 59 rows of batch-2-153, 14 of its 15 rows of batch-2-172: the first readers' judgment); two further readers of each document found no basis for it (`method/checks/doc_status_recheck.tsv`); the field is corrected in the next catalogue version:"
+  - v1.2, the pin: "changed no document, page text or row: the data repository's CHANGES.md, v1.1)." -> "changed no document, page text or row: the data repository's CHANGES.md, v1.1). That file can be read in this repository's history: `git show 2fca7ab8:DATA_PIN.txt`."
+- In `posted/places_68/claims.tsv`, `posted/places_68/record.tsv`, `posted/platforms_90/claims.tsv`, `posted/platforms_90/record.tsv`
+  and `method/checks/readme_check_dispositions.tsv` (published in v1.3), and in the files this release adds, references to the author's
+  working notes (which are not in the two repositories; the author keeps them) are written `owner-message-<time>-<subject>.txt`; no
+  claim, row, page, number or picture changed. The trials of `posted/platforms_90/` and `posted/places_68/` were run again with those
+  names (`RUN.txt`; the earlier trial at each place is kept as `RUN.posted-trial-20261208T071233Z.txt`).
+- No row, document, text, activity or count of the catalogue changed; no table of version 2026-12-07c and no file of version 2026-12-07a
+  changed. Release v1.3 is commit b9febda24895ccc932415cd5cbc7ca8853285506 of this repository.
+- Released before its last check: an independent reader's check of the statements of `AGENTS.md`, `POSTED.md`, `figures/README.md` and
+  the twelve `REPRODUCE.md` had not ended when this release went out. Every command those texts give was run by the build on copies of
+  the two repositories (67 commands, 67 giving what the text says; the record of that run is not in the two
+  repositories: the author keeps it). What the reader finds enters the next release.
+
 ## v1.3 (2026-12-08)
 - README.md, FIELDS.md and TESTS.md corrected after an independent check of every statement of the published texts against the
   tables (the statements it found not to hold, the figures planted to test it left out, are in `method/checks/readme_check_findings.tsv`,
@@ -27,10 +116,10 @@
   `method/checks/readme_check2_dispositions.tsv`). README.md: the element tables of the two main figures list every text, bar, cell
   and number but not the axis ticks and the axis title; step 6 counts the hidden passages as 139 entries of
   128 distinct passages; a new limit, "Planted faults and hidden passages", says where the keys of the planted faults
-  and of the hidden passages are and that the lane folders and the readers' own reports are kept by the author outside the two
-  repositories. FIELDS.md: the values of `quotations_stand_in`. `figures/README.md`: which main figure shows every activity and which
-  the plain fits, how many elements name their source, and which records of the figures' checks are kept by the author outside this
-  repository. The v1.2 entry below now says that 5 of the figures have a claim table (it said every one had) and which
+  and of the hidden passages are and that the lane folders and the readers' own reports are not in the two repositories (the
+  author keeps them). FIELDS.md: the values of `quotations_stand_in`. `figures/README.md`: which main figure shows every activity and which
+  the plain fits, how many elements name their source, and which records of the figures' checks are not in this repository (the
+  author keeps them). The v1.2 entry below now says that 5 of the figures have a claim table (it said every one had) and which
   data release that version pinned.
 - Then a third check (2026-12-08; lane wave rc3 in `method/models.tsv`; its findings in `method/checks/readme_check3_findings.tsv`, each
   with its disposition in `method/checks/readme_check3_dispositions.tsv`). `method/keys/` added: the keys and scores of the checks
@@ -84,12 +173,15 @@
 - `posted/` and `POSTED.md` added (2026-12-08): the pictures the author posted that were not in this repository, as posted, each with
   `elements.tsv` and `claims.tsv`: the platforms test on version 2026-12-07c (two images; `figures/platforms/` is the earlier figure,
   on version 2026-12-07a), every place the activities name on version 2026-12-07c (`figures/map/` is the earlier one), and a card of
-  four quotations. `POSTED.md` lists each post of 2026-12-07 with the file of this repository its picture shows and how the match was
-  measured. The scripts that drew the figures, their inputs and directions to rebuild each picture are not in this release; they
-  follow in the next one.
+  four quotations. `POSTED.md` lists the posts of 2026-12-07 that show a file of this repository (from the author's own record), with
+  the file and how the match was measured. The scripts that drew the topic figures and the posted pictures, their inputs and
+  directions to rebuild each picture are not in this release (the two main figures come from `method/scripts/build_figure.py`);
+  release v1.4 adds them.
 - Known errors in posted figures (a picture stays as it was posted; the error is listed here): five strings in the element tables
-  of two topic figures call a document "a draft" where neither its posted title nor any of its pages gives a basis for the word (two
-  readers judged the status of each file separately and both found none):
+  of two topic figures call a document "a draft". The posted titles do not print the word, and the page texts print it only once,
+  as a verb ("helping draft and get passed a new Law on Media", batch-2-153, p. 2); the rows' `doc_status` in version 2026-12-07c
+  reads `draft` (59 of its 59 rows of batch-2-153, 14 of its 15 rows of batch-2-172: the first readers' judgment); two further readers of each
+  document found no basis for it (`method/checks/doc_status_recheck.tsv`); the field is corrected in the next catalogue version:
   - `figures/georgia_timeline/`: "(a draft primer, p. 4)", "Primer: Regional Best Practices (a draft), p. 4", "A draft primer that
     prints no date of its own" and "Primer: Regional Best Practices (a draft), pp. 3-4" should each read without the word (the
     document is the primer "Primer: Regional Best Practices").
@@ -105,7 +197,8 @@
   No file of that version is changed.
 - In this release (commit 2fca7ab8cb4fc22bb7a9b9a0206283ceab337816 of this repository) `DATA_PIN.txt` named data release data-v1.1 and the sha256 of its
   MANIFEST.sha256, dde2b0a36abad7a5c2b48d4dcb4f0107d3b6d9c4882e65a3096c57dd98e3ab8e (commit 84a30e9c9421644987951cd25decfb30335ee373 of the data repository; that release added the files for querying and
-  changed no document, page text or row: the data repository's CHANGES.md, v1.1).
+  changed no document, page text or row: the data repository's CHANGES.md, v1.1). That file can be read in this repository's
+  history: `git show 2fca7ab8:DATA_PIN.txt`.
 - No count of activities, rows or tests changes; no table of version 2026-12-07c changes.
 
 ## v1.1 (2026-12-07)

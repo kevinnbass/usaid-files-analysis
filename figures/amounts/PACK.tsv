@@ -1,0 +1,27 @@
+path	sha256	bytes	copied_from_or_written	published_already
+figures/amounts/amounts_1_paid_for.png	5505575623823d96e5ddee939a9583a65372fa96baf3f418fafe8902d930a059	2486771	copied byte for byte from the published release analysis-v1.2, figures/amounts/amounts_1_paid_for.png	yes
+figures/amounts/amounts_2_proposed.png	9c02c5cfc34db0bb7417fb231085367a407286d48c074898129b483fae1306be	1279645	copied byte for byte from the published release analysis-v1.2, figures/amounts/amounts_2_proposed.png	yes
+figures/amounts/claims.tsv	d64388a6bb773ea3fd7fa9ea54c365cb24b0af69f074bf8134d89b4d31792c28	51721	copied byte for byte from the published release analysis-v1.2, figures/amounts/claims.tsv	yes
+figures/amounts/elements.tsv	7a9a14979e9aed527aad18416f6e8c0f79dd6647a066c7afc142a4e6c3a7f18a	91334	copied byte for byte from the published release analysis-v1.2, figures/amounts/elements.tsv	yes
+figures/amounts/REPRODUCE.md	32e6d630845848f0769d13dc023d3d05ea1164a61424c38317dc8d10ddb8f167	13040	written by figpack_b	no
+figures/amounts/RUN.txt	351134f82cde8ea380daba7c6aa3556d0e0658b4f5b1beaf492770d94113c56d	16610	written by figpack_b: the record of the trial	no
+figures/amounts/check_figure.py	9f6601f18a65ce8ef68c88bcb560cebc4ecfe30d77ef0977e2989983b64e2cd2	28114	written by figpack_b: the checks of the drawing lane's check.py and verify.py against the two repositories only	no
+figures/amounts/build/INPUTS.tsv	fad409020790de07cbf3540331bf10b7549d6750fa5fd9d803a94014c40a55ba	15075	written by figpack_b from the files the trial's build and check opened (strace)	no
+figures/amounts/build/build.py	ae22c721578129410e387292cb1abb799f2fdafb061773b9adaebb05e040d554	28526	written by figpack_b: the drawing lane's build.py repackaged (paths, arguments, fonts, comparison new)	no
+figures/amounts/build/lib.py	3590068ea41d558f74caf548b218249beb91d4e7e21660ebd7686ded6ef8ac6b	25442	written by figpack_b: the drawing lane's lib.py repackaged (paths set by set_paths; one pin of a working file dropped)	no
+figures/amounts/build/fonts/Inter-Bold.otf	9fc6261e817d0b1b2bf1953d8799bb1c837d11aeebbf83ae352e7b4d6de6425d	631880	copied unchanged from the Debian package fonts-inter 4.1+ds-1 (/usr/share/fonts/opentype/inter/Inter-Bold.otf)	no
+figures/amounts/build/fonts/Inter-ExtraBold.otf	db2643a54b9c2492e99cd70f73702906d1677aedde969f63bffd4cbc3789ad6d	633580	copied unchanged from the Debian package fonts-inter 4.1+ds-1 (/usr/share/fonts/opentype/inter/Inter-ExtraBold.otf)	no
+figures/amounts/build/fonts/Inter-Italic.otf	3bdf49f72ad2f2959a2619ceef700784504f6d17f502e2e2bc6edce5d43ca631	589784	copied unchanged from the Debian package fonts-inter 4.1+ds-1 (/usr/share/fonts/opentype/inter/Inter-Italic.otf)	no
+figures/amounts/build/fonts/Inter-Medium.otf	6c222ed2c3660524dd0c14fb745e00fee65c5361ab28f60fba6730bf4e648763	627988	copied unchanged from the Debian package fonts-inter 4.1+ds-1 (/usr/share/fonts/opentype/inter/Inter-Medium.otf)	no
+figures/amounts/build/fonts/Inter-Regular.otf	d4f2b9e148059a15f014cb0f0b8fea8cd11bfa447dd483bedf1b0adc0e2ba799	609600	copied unchanged from the Debian package fonts-inter 4.1+ds-1 (/usr/share/fonts/opentype/inter/Inter-Regular.otf)	no
+figures/amounts/build/fonts/Inter-SemiBold.otf	0a4d30778fa2dc239368d90fd854b88b27e7ede737450da72686a90eca66f02c	629912	copied unchanged from the Debian package fonts-inter 4.1+ds-1 (/usr/share/fonts/opentype/inter/Inter-SemiBold.otf)	no
+figures/amounts/build/fonts/LICENSE-Inter.txt	515619401e1161475fe8f74885e0f97238230a7793e50ad4386f3012b7435e6e	16745	written by the staging script (scripts/stage_figure_packs_b.py) from the copyright file of the Debian package fonts-inter and the Apache-2.0 text it names	no
+figures/amounts/build/fonts/LICENSE-Noto.txt	dc25bd7c360ef83bbd04727977fd7c6c5ff5d869d8a64d08969552148f2187cc	4367	written by the staging script (scripts/stage_figure_packs_b.py) from the copyright file of the Debian package fonts-noto-core	no
+figures/amounts/build/fonts/NotoSans-Regular.ttf	89c3c497f618fdaa0b2d1e98fef93582f28c71debd2c4a8cdf41f190ced2909d	512672	copied unchanged from the Debian package fonts-noto-core 20201225-2build1 (/usr/share/fonts/truetype/noto/NotoSans-Regular.ttf)	no
+figures/amounts/build/fonts/NotoSerif-Regular.ttf	9d7583b7dc9e812afd32a14280c5cac3160012efe50c8d08938f4fea266ff67f	588876	copied unchanged from the Debian package fonts-noto-core 20201225-2build1 (/usr/share/fonts/truetype/noto/NotoSerif-Regular.ttf)	no
+figures/amounts/build/inputs/drawing_rules.txt	2a1a4bf5d8803aa508cb19e0155bb6c1a2e23e197bc7c7feca7b8b5d31a3f624	1707	written by the staging script: the drawing lane's written rules of selection and drawing, copied as text from its STORY.md	no
+figures/amounts/build/inputs/fold.tsv	ec03ebabb9f579d942ebcb04f6bf68053fd8672f7679781cab7d282b8f7b80e2	444	copied byte for byte from the drawing lane's fold.tsv	no
+figures/amounts/build/inputs/left_out_lines.tsv	a4180299164083852d3f3e82e067fb825570a51d41cbc356e2dbefe98a5ba446	11	copied byte for byte from the drawing lane's left_out_lines.tsv	no
+figures/amounts/build/inputs/quotes.tsv	f8c830f1dc8aac13cc75c82a8a1fb33020bdc49307c60067e5df738dbe2b75ca	14590	copied byte for byte from the drawing lane's quotes.tsv	no
+figures/amounts/build/inputs/record.tsv	15fef9a29d69a983b403bfe2b21cd318d1259809dc335f765db9beac4681d93a	96876	copied byte for byte from the drawing lane's record.tsv	no
+figures/amounts/build/inputs/scope_reasons.tsv	336945e776b00cf06883625aa5a351c5790b68fb03c2447886800711bcd3da51	220	copied byte for byte from the drawing lane's scope_reasons.tsv	no

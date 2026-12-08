@@ -1,0 +1,16 @@
+Copied as text from the drawing lane's STORY.md (written before the drawing, 2026-12-07), the section(s) "Rules that shape the drawing...", "Round 3...": the written rules of selection and drawing that the build and the record follow. "The owner" is the compiler of the catalogue. The rest of STORY.md is a working file of the drawing and is not published.
+
+## Rules that shape the drawing (owner)
+- One line per distinct printed amount of an activity (13 of the 54 activities print more than one); the same amount in several
+  rows is one line, "in N documents". An activity's lines stand together under its label.
+- Badge: the grade of the row drawn for the line. Scope mark from the row's scope: own amount / for part of it / the budget of the
+  larger program or award it sits in (lighter ink). Rows of scope `unclear` are never drawn.
+- Ordered (largest first) only: a single dollar figure with the dollar sign printed and scope "this activity". Everything else is
+  set apart, unordered, with its reason. A part sits under its program; members of a kept-apart pair sit together with one number.
+- Plain fits only (45 of 54); no person named; no sum; no "spent" in my words; the selection sentence and the owner's order sentence
+  in the foot exactly.
+
+## Round 3 (the owner's corrected table amounts.v2.tsv and its twelve rebuild rules)
+Scope marks now come from `scope_for_the_catalogue_activity` (own total / own, not its total / part / larger / a recurring cost);
+only a single dollar figure that is the activity's own total is ordered; the same figure printed two ways is one line; image B
+lists amounts printed in plans, drafts and requests (never "only proposed"); texts say "an amount for 45".

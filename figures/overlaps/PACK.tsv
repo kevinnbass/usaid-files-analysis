@@ -1,0 +1,9 @@
+path	sha256	from	published
+REPRODUCE.md	6a8b82c2b57144ea3b36e1f880a2f7add5edc611559c832bbbefdb1a5dc7e870	written by figpack_c	no
+RUN.txt	c94ff9581ff4c1334300f3b0f718a1229c93994397b12d3a7cdf9b46d374840f	written by figpack_c	no
+build/INPUTS.tsv	029e826d957e00a1a93db7c92ee23cd4b62ad5999dfbcad350910f3adb353fb6	written by figpack_c	no
+build/build_cut8_overlaps.py	52b7c62b38aebc5b1b7213e25c6f8419544bf5da5f49d6b25145cb1432676cc2	written by figpack_c from the drawing house's scripts/build_cut8_overlaps.py (sha256 f576aa411668c3c28bdab41037e40d1f1c4efca2d4c9285d864de42db20a9b44): repackaged to read the analysis repository; the text written for a post (not on the picture) removed; drawing code unchanged	no
+build/house.py	e8b005e8d02f99f882ec0ea4bc626bd87d4d55c31157f13eb39f6c94ca40da59	written by figpack_c from the drawing house's scripts/house.py (sha256 4d0c017698ea77fd2f82d94242bb28d62a03ab2761cb575a6aaafa2ad5a5b725): repackaged: finds the analysis repository, reads the pins of build/INPUTS.tsv, writes to --out	no
+check_figure.py	6a638754d049452798b6709f89c7498b718a356677895e5ce9ec54dd4d836b49	written by figpack_c, with the rules of the drawing house's check.py (sha256 eadb2c2891606a45189466901aed1c95019d5dcead06857e4622e54ec1345fa2; planted faults left out)	no
+elements.tsv	3e6fc75097c0ef891635da4ff447b964f965c5f28e05ee8ff39762c7760aa5d4	copied from the analysis repository, figures/overlaps/elements.tsv (release analysis-v1.2)	yes
+overlaps.png	d105fe5002b9c4c14b29ceec6cb7b496dc72ad6f65db02140d82c8e92bc27efc	copied from the analysis repository, figures/overlaps/overlaps.png (release analysis-v1.2)	yes

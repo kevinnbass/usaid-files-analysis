@@ -1,0 +1,111 @@
+RUN.txt: the trial of this pack (platforms), 2026-12-08T06:26:22Z (UTC, from date -u)
+
+Where: a copy of the analysis repository (release analysis-v1.2, without .git) and a copy of the data repository (release
+data-v1.1: README.md, documents.tsv, rows.tsv, MANIFEST.sha256, text/) side by side in a scratch folder, written <trial> below,
+as usaid-files-analysis and usaid-files-data; this pack put in place at figures/platforms/ (every pack file that was already published
+there had the published bytes). Each command of REPRODUCE.md was run, exactly as written there, from the root of
+usaid-files-analysis in a shell started with an empty environment (env -i) and only HOME, PATH and LANG set (listed in the log
+below); no path of the compiler's project was in the environment.
+python3 = Python 3.14.4 in a virtual environment (<trial>/venv_mpl3111, first on PATH) holding matplotlib 3.11.1, numpy 2.5.3, Pillow 12.3.0, shapely 2.1.2 and their dependencies (REPRODUCE.md, Software).
+
+Result: the picture (3000 x 3040) and elements.tsv have the published bytes. check_figure.py: CHECK PASS 47 elements
+(claims.tsv: 53 lines, 43 numbers checked); --control: CONTROL PASS 2 of 2 changes reported.
+
+The same commands, run the same way on copies of analysis-v1.3 and data-v1.2 (released while this pack was built) at
+2026-12-08T06:26:35Z: every comparison, check and control printed the same result.
+
+Files written by the commands (6), sha256:
+4431624efddf41fdd4ba71fa3d10731e53230629fd0108125d14567af4827752  ../rebuilt_platforms/build.json  (1456 bytes)
+9b205d78e0230b225e3b07a0249ce22c00c679a11676f39edb7edfe5ededfbad  ../rebuilt_platforms/cut3_platforms.png  (738400 bytes)
+a3e16666f01506281f8e113df35999f9482f168cbd04aa2ba2b89ad133ac169f  ../rebuilt_platforms/cut3_platforms.svg  (13164 bytes)
+f53d3ec1b3a6d5620413d41e7fa73e6e77d199be56b65f94d3ecd51f12435013  ../rebuilt_platforms/cut3_platforms_1200.png  (441874 bytes)
+64f9d6310dec052760ceaf9560f3b02ba87afe13e52db116229ae0e8bba72211  ../rebuilt_platforms/cut3_platforms_560.png  (163687 bytes)
+27dabaf3bb3e68c0076b29b0dd4f808e4cd837a6f6fbe1ad10fc6408640f3908  ../rebuilt_platforms/elements.tsv  (5719 bytes)
+
+---- the log, verbatim (with <trial> for the scratch folder) ----
+# releases: analysis-v1.2, data-v1.1
+# trial of pack platforms, 2026-12-08T06:26:22Z
+# shell: env -i HOME=<trial>/home PATH=<trial>/venv_mpl3111/bin:/usr/bin:/bin LANG=C.UTF-8 bash --noprofile --norc, in <trial>/usaid-files-analysis
+# environment:
+#   HOME=<trial>/home
+#   LANG=C.UTF-8
+#   PATH=<trial>/venv_mpl3111/bin:/usr/bin:/bin
+#   PWD=<trial>
+#   SHLVL=1
+#   _=/usr/bin/env
+# python3: <trial>/venv_mpl3111/bin/python3 3.14.4 matplotlib 3.11.1
+$ python3 -I -B figures/platforms/build/build_cut3_platforms.py --final --out ../rebuilt_platforms
+table <trial>/usaid-files-analysis/versions/2026-12-07a/cuts/platforms.v2.tsv sha256 e71704377b2026165b33b6e023885d04cb93d1b410bf4a989db570ac1e163ebb (matches its pin in build/INPUTS.tsv)
+table <trial>/usaid-files-analysis/versions/2026-12-07a/programs_and_parts.tsv sha256 4aa7b61b02ff69954494ed16a0f615cf9aa7d643ea86aadd5f6f42997ee05cfe (matches its pin in build/INPUTS.tsv)
+table <trial>/usaid-files-analysis/versions/2026-12-07a/catalogue_activities.tsv sha256 b9125ab17c652fc9b0ecf2611cb8f648695f22fa66163b227ea7ed0cd3b5e385 (matches its pin in build/INPUTS.tsv)
+sources end at 14.90 in: too low
+table <trial>/usaid-files-analysis/versions/2026-12-07a/cuts/platforms.v2.tsv sha256 e71704377b2026165b33b6e023885d04cb93d1b410bf4a989db570ac1e163ebb (matches its pin in build/INPUTS.tsv)
+table <trial>/usaid-files-analysis/versions/2026-12-07a/programs_and_parts.tsv sha256 4aa7b61b02ff69954494ed16a0f615cf9aa7d643ea86aadd5f6f42997ee05cfe (matches its pin in build/INPUTS.tsv)
+table <trial>/usaid-files-analysis/versions/2026-12-07a/catalogue_activities.tsv sha256 b9125ab17c652fc9b0ecf2611cb8f648695f22fa66163b227ea7ed0cd3b5e385 (matches its pin in build/INPUTS.tsv)
+cut3_platforms: read table <trial>/usaid-files-analysis/versions/2026-12-07a/cuts/platforms.v2.tsv sha256 e71704377b2026165b33b6e023885d04cb93d1b410bf4a989db570ac1e163ebb
+cut3_platforms: wrote <trial>/rebuilt_platforms/cut3_platforms.png (3000 x 3040), 34 text elements, 13 marks
+cut3_platforms: lines 4; sources end at 14.90 of 15.2 in
+# exit 0
+$ sha256sum ../rebuilt_platforms/cut3_platforms.png figures/platforms/platforms.png
+9b205d78e0230b225e3b07a0249ce22c00c679a11676f39edb7edfe5ededfbad  ../rebuilt_platforms/cut3_platforms.png
+9b205d78e0230b225e3b07a0249ce22c00c679a11676f39edb7edfe5ededfbad  figures/platforms/platforms.png
+# exit 0
+$ cmp ../rebuilt_platforms/cut3_platforms.png figures/platforms/platforms.png && echo "same bytes: picture"
+same bytes: picture
+# exit 0
+$ cmp ../rebuilt_platforms/elements.tsv figures/platforms/elements.tsv && echo "same bytes: elements.tsv"
+same bytes: elements.tsv
+# exit 0
+$ python3 -I -B figures/platforms/check_figure.py
+platforms: elements.tsv 47 elements; table versions/2026-12-07a/cuts/platforms.v2.tsv sha256 e71704377b202616; persons' names checked against 654
+title: 1 elements, 4 numbers checked against their sources, ok
+subtitle: 1 elements, 1 numbers checked against their sources, ok
+legend: 4 elements, 0 numbers checked against their sources, ok
+legend title: 1 elements, 0 numbers checked against their sources, ok
+bar label: 4 elements, 0 numbers checked against their sources, ok
+bar total: 4 elements, 4 numbers checked against their sources, ok
+cell: 16 elements, 16 numbers checked against their sources, ok
+grade note: 1 elements, 0 numbers checked against their sources, ok
+foot: 1 elements, 3 numbers checked against their sources, ok
+sources: 1 elements, 2 numbers checked against their sources, ok
+mark: bar segment: 13 elements, 13 numbers checked against their sources, ok
+claims.tsv: 53 lines, 43 numbers checked against their sources
+CHECK PASS 47 elements
+# exit 0
+$ python3 -I -B figures/platforms/check_figure.py --control
+control: changed E001 title number 51 -> 52: reported
+control: changed the word "files" in E033 foot (required wording "activities documented in the posted files"): reported
+  reported: E001 title: 52 but CUTS.md says 51 (cuts|among the N activities under the platforms test)
+  reported: required wording missing: activities documented in the posted files
+  reported: claims.tsv E001: text differs from elements.tsv
+  reported: claims.tsv E033: text differs from elements.tsv
+CONTROL PASS 2 of 2 changes reported
+# exit 0
+
+---- experiment: the same commands under the other Python stack ----
+The cut pictures under the system Python (matplotlib 3.10.7+dfsg1): the map cannot be built there (no shapely);
+overlaps and platforms come out 3000 x 3000, not the published pictures (another size, so no pixel comparison), with elements.tsv
+of the published bytes. All three lines are shown.
+# 2026-12-08T06:18:12Z cut pictures under the system python3 (matplotlib 3.10.7+dfsg1), same commands otherwise
+$ python3 -I -B figures/map/build/build_cut1_map.py --final --out ../experiment_map_mpl3107
+    ~~~~^^
+  File "<trial>/usaid-files-analysis/figures/map/build/build_cut1_map.py", line 98, in main
+    from shapely.geometry import Point, Polygon
+ModuleNotFoundError: No module named 'shapely'
+# exit 1
+$ python3 -I -B figures/overlaps/build/build_cut8_overlaps.py --final --out ../experiment_overlaps_mpl3107
+cut8_overlaps: read table <trial>/usaid-files-analysis/versions/2026-12-07a/cuts/overlaps.tsv sha256 c8dc8f237accfb80f3d939bff8f3249147af27bd33b31972c2432667f4825449
+cut8_overlaps: wrote <trial>/experiment_overlaps_mpl3107/cut8_overlaps.png (3000 x 3000), 32 text elements, 11 marks
+cut8_overlaps: pairs with a count 11, without 4; sources end at 12.68 of 15.0 in
+# exit 0
+db8e84c54c8a0cd9f9f778f8acda9e78ed57eeeab4fd20b5e407da528836d916  experiment_overlaps_mpl3107/cut8_overlaps.png
+size (3000, 3000)
+elements.tsv: same bytes as published
+$ python3 -I -B figures/platforms/build/build_cut3_platforms.py --final --out ../experiment_platforms_mpl3107
+cut3_platforms: read table <trial>/usaid-files-analysis/versions/2026-12-07a/cuts/platforms.v2.tsv sha256 e71704377b2026165b33b6e023885d04cb93d1b410bf4a989db570ac1e163ebb
+cut3_platforms: wrote <trial>/experiment_platforms_mpl3107/cut3_platforms.png (3000 x 3000), 34 text elements, 13 marks
+cut3_platforms: lines 4; sources end at 12.94 of 15.0 in
+# exit 0
+531d845057da3d383756db3dc90924986f2a1411a2ab8fb92d18f9658c433450  experiment_platforms_mpl3107/cut3_platforms.png
+size (3000, 3000)
+elements.tsv: same bytes as published

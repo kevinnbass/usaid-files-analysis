@@ -1,0 +1,121 @@
+path	repository	sha256	what	catalogue_version
+activities/pairs_kept_apart_or_merged.tsv	analysis	e93e0386d76a5de1a27733b41e820fcf28c264c09da22b3710bffbd7b80b5dbe	the kept-apart and merged pairs of version 2026-12-07c (the 391 count; no kept-apart pair quoted twice)	2026-12-07c (the frozen outputs of analysis-v1.2)
+method/checks/place_mapping.tsv	analysis	887a232f5625246b5f7170c98ea8c83be1e3fe19769dd163ac046feac3ebe151	how each place string of the catalogue maps to a place (country, territory, region, group, global)	2026-12-07c (the frozen outputs of analysis-v1.2)
+versions/2026-12-07c/CATALOGUE.md	analysis	31579e6b97bcabbadcb1c208cedca67fcbc813dc57ccef946223efa9a4b3b634	check: the catalogue's own description of the version (pinned)	2026-12-07c
+versions/2026-12-07c/catalogue_activities.tsv	analysis	e1d9857b677701cc0b4a3f68ecdd290047c1afb06465be05427ae86fe725b9d0	the activities, their places, grades and fits	2026-12-07c
+versions/2026-12-07c/catalogue_rows.tsv	analysis	e0c249ea1603527b5acb575c6a69f0e63cd6107dc721e26381b1e199c7b164bc	the rows: quotation, document, page	2026-12-07c
+versions/2026-12-07c/cuts/CUTS.md	analysis	89c87b5386e39bd5881ea1225118a597515a71b5a210fcd223977aa5f4f39cb0	the cut rules (the count sentences)	2026-12-07c
+versions/2026-12-07c/cuts/places.tsv	analysis	faa9cd2bc8078d978b72885ad5200d54370490621c2b8c6d11d73ef37d00453c	the places cut (the 68 places and their counts)	2026-12-07c
+versions/2026-12-07c/figure_elements.tsv	analysis	31dc0de0a7a5eb133ab66c64d702b70dba3881d7c5c043ec9fe7395835bf248b	the catalogue figure's element counts (the head counts)	2026-12-07c
+versions/2026-12-07c/figure_elements_plain_fit.tsv	analysis	8ed134c2616c5b3c33fa79bcb3f6bfc96622d6657c7b5a05be3e6d0246052eb0	the same, plain fit	2026-12-07c
+versions/2026-12-07c/figure_table.tsv	analysis	0c29504dfe94ccdf6d47a7b380a0f1e0ec533b5a41b60f07cc6d322b38210425	check: the catalogue figure table	2026-12-07c
+versions/2026-12-07c/figure_table_plain_fit.tsv	analysis	d42116e7d716a2e1b59279deeee9e0c87b8af6fd9d23be1689ee5857655389cd	check: the same, plain fit	2026-12-07c
+text/batch-2-011.txt	data	678c123296b2561d69a181b7d7006dc289f080803ffb576d965a812ff75559d6	page text of a document cited or searched	data-v1.1
+text/batch-2-013.txt	data	59aa0f24e41db513281444d0b00844f1fe599d1e064e87777087c8eb56beb3b1	page text of a document cited or searched	data-v1.1
+text/batch-2-014.txt	data	aa788c78ee2fc77b7c889050811c1752ed3927aa47fe0b09a1dfcdf6f7f2371c	page text of a document cited or searched	data-v1.1
+text/batch-2-024.txt	data	408f9ebbdacd23c23dd251b82864e9c962c5212541c816794dc1a7c9bf3b1a71	page text of a document cited or searched	data-v1.1
+text/batch-2-025.txt	data	441103a46a975ce5e25d29887c0f9ea3e3e9135a200e20a50fda561c8132952e	page text of a document cited or searched	data-v1.1
+text/batch-2-028.txt	data	d3fc156672784d27990baa26175e59342699821de6f54aa8f29c5f0972fce03f	page text of a document cited or searched	data-v1.1
+text/batch-2-030.txt	data	a2536adaad40f4d7acf905565b97f919e4678b090708e4d6b0eb709bcd6e357d	page text of a document cited or searched	data-v1.1
+text/batch-2-033.txt	data	d271014b81a1b1598e25ff572f9ad56f9d0f6041106a1ee29cf88f68b4d3e87a	page text of a document cited or searched	data-v1.1
+text/batch-2-037.txt	data	bbfd8b1174be70df4c70ea0b214b00a4524df066ff0027fd90163c3a04a37d25	page text of a document cited or searched	data-v1.1
+text/batch-2-040.txt	data	8a332487c940583c0b0a294ad1915d8c78bdec4bd61e919cbc26fb428bd41125	page text of a document cited or searched	data-v1.1
+text/batch-2-044.txt	data	39928291000e4a0c889e54660f31738dc9e9013720820afae3aa104413f4e21e	page text of a document cited or searched	data-v1.1
+text/batch-2-045.txt	data	113b9be56a9d6086a99eac55b7de264beafb063a7be3d239401c25a7cb312934	page text of a document cited or searched	data-v1.1
+text/batch-2-046.txt	data	54ef9fcf8baec2a21035e3605bad7fb501a7ea98fa5f41e42f3f3a3e3779a8a0	page text of a document cited or searched	data-v1.1
+text/batch-2-051.txt	data	0ebc2be66a7dcb52a1c6250d660da870898a613e5ec4002ead5e826fff782a9d	page text of a document cited or searched	data-v1.1
+text/batch-2-063.txt	data	28f485e22f1b5cf1215264452c0cb9f1bb969286995a3b6339c531edb41c62f8	page text of a document cited or searched	data-v1.1
+text/batch-2-064.txt	data	dd13cfa7045098214168c500389a74388e8bf1d4d8045e42bb656df960627320	page text of a document cited or searched	data-v1.1
+text/batch-2-066.txt	data	f453cff469050cbf42934a52c16e37caccc1ec66667e2619e91b1ea218efd76b	page text of a document cited or searched	data-v1.1
+text/batch-2-067.txt	data	848a3aca0b24c29e352c832d018b39dc908d34f72b3584b9e2f3164ff6bdeefa	page text of a document cited or searched	data-v1.1
+text/batch-2-069.txt	data	b4819f08ee30cde490aeff5c0d7cec64f3b8c9714cc3b0db3a379a37de429cc5	page text of a document cited or searched	data-v1.1
+text/batch-2-070.txt	data	0f7531a0d1bcd5acb3d2f99d9fddd4f8058a89c0e06c03834f262727262051fa	page text of a document cited or searched	data-v1.1
+text/batch-2-080.txt	data	c16233dc370911479ceb0fdaecff9c9fdfd0667f255d378a21189bbafda6df51	page text of a document cited or searched	data-v1.1
+text/batch-2-089.txt	data	d1fb57801b4cdaa2bbe512c990f9612f85b6b2e3c664170cf86f44ac49f6f1a2	page text of a document cited or searched	data-v1.1
+text/batch-2-090.txt	data	a6738639ac51ec5e5077549b2a24e000223115e6564ebf85f3d452102bb69bd1	page text of a document cited or searched	data-v1.1
+text/batch-2-092.txt	data	e7a200d7d34060783291fee5e4936c1a96c55b9f07d6187aeca06f881812c71c	page text of a document cited or searched	data-v1.1
+text/batch-2-095.txt	data	3e17bbfe8bfaad7af547f2ec72eb0f9288cd90a19a8f14cc1cfa490a03197737	page text of a document cited or searched	data-v1.1
+text/batch-2-098.txt	data	432a3a3803edbc05ae941842543dfc06ee8c95e89c8427008947b79c0b56f3a0	page text of a document cited or searched	data-v1.1
+text/batch-2-103.txt	data	e3b89758d487a2d56972476aef81c027a420ea23999edf2c30b1df38a5f5131c	page text of a document cited or searched	data-v1.1
+text/batch-2-105.txt	data	f507372053af449af459acde8863646de8a5285c6654fefff9656ad6d008765a	page text of a document cited or searched	data-v1.1
+text/batch-2-111.txt	data	ef20204cb843ac409c9d26f5bf91e845c57b324b408891d12be868f29c2ec934	page text of a document cited or searched	data-v1.1
+text/batch-2-114.txt	data	4f40b8a315188f3a98c474ee412936dd94767d820670a81af5472221272fe907	page text of a document cited or searched	data-v1.1
+text/batch-2-116.txt	data	204ce0ee9ce5aba926f94d0f776302f3f5045ad254555fd9c61db9bdb1dee204	page text of a document cited or searched	data-v1.1
+text/batch-2-117.txt	data	8f44526ad235bde8d85c92962b04ce8ac5f4f6f50169b0a4f7b1eab735989b43	page text of a document cited or searched	data-v1.1
+text/batch-2-122.txt	data	7ef017caf57d2e0c4209acbffb1ac0c6bfc43c92a37e9b34500adbe1ce9b9c96	page text of a document cited or searched	data-v1.1
+text/batch-2-124.txt	data	de8ae2a72f47ee941270b65e46c36f13aaffb9fe57d4acd1026531e92584c48c	page text of a document cited or searched	data-v1.1
+text/batch-2-126.txt	data	d24a5c7f50f976771ccd36b07320bd735d6b6eddcf26b6397b0d3b5655a7e2fd	page text of a document cited or searched	data-v1.1
+text/batch-2-128.txt	data	12889739189d9777cbbbaad55228b27dc218f4857de65fcaafb391e58c5c0dea	page text of a document cited or searched	data-v1.1
+text/batch-2-135.txt	data	e18fbfa5175d4f8099bf7282123b8d7ff868c6e4349c99e8426951103019abcc	page text of a document cited or searched	data-v1.1
+text/batch-2-138.txt	data	7e698d70308f0631d80cdf78fa5f8d66b5ef2f1339ba3a89279fc67f31908aac	page text of a document cited or searched	data-v1.1
+text/batch-2-139.txt	data	9f20e7d340648f2e3cbdab1d88d5c6b8ecc8a480b4be412a12de9c8b9769e3b5	page text of a document cited or searched	data-v1.1
+text/batch-2-140.txt	data	5a7a7155cf028cdee056ad7a2727b63653395e8fe12eebfc930b89157fc0b814	page text of a document cited or searched	data-v1.1
+text/batch-2-142.txt	data	94bcbd51225d427ac43d71ce8495a7037448475e239b8d692f452698c7a5e41e	page text of a document cited or searched	data-v1.1
+text/batch-2-152.txt	data	1e47bbdb779718977a89e8694bd693ebbe042ab0957b80f150fc01ea4eb911f7	page text of a document cited or searched	data-v1.1
+text/batch-2-153.txt	data	791ac065eb3d6e4f866ccf3663aaa6c869ce0cde5638f0ce405b5ba81db432e9	page text of a document cited or searched	data-v1.1
+text/batch-2-161.txt	data	85f1e24a1659c2ca575c874c3486e46054ae1e0b1a0ca80fc49e0925da9aaf65	page text of a document cited or searched	data-v1.1
+text/batch-2-165.txt	data	ef095f72bc3164f01363b060727f063ccd115456b15b8e9e2a759c9a32af9715	page text of a document cited or searched	data-v1.1
+text/batch-2-166.txt	data	ae8b7742cc8b5794d791b3f8bfc9f995a25ec8c044a68214eb4de051b8900f21	page text of a document cited or searched	data-v1.1
+text/batch-2-171.txt	data	cdb0ea16e8cc308c669a5cf8d93c7b0b79b0e41a13c4c46670be207cd0999a7d	page text of a document cited or searched	data-v1.1
+text/batch-2-172.txt	data	dbc5e332ea966a60bd6890e1aaeeff2771a59cd5bebb2cc80f152cabec116e78	page text of a document cited or searched	data-v1.1
+text/batch-2-174.txt	data	0a99ca13167acee3a5e9ea91c76941ce023b2c88bdd6aacda439d7953280e05d	page text of a document cited or searched	data-v1.1
+text/batch-2-177.txt	data	3c32543e623b2f388d744a114d9ef3111f8a6e403c1d09a48b565cb48bff6e78	page text of a document cited or searched	data-v1.1
+text/batch-2-182.txt	data	53bbc8e8fdfeed11f6c0cc7d46526dfe107b2bb773648ce6d671358e0ff4c623	page text of a document cited or searched	data-v1.1
+text/batch-2-190.txt	data	3a00e4d72f28a6adff38bb09ea9e72c1346b8bba086ca15e112cdb2780620af0	page text of a document cited or searched	data-v1.1
+text/batch-2-191.txt	data	d03e9207798c70f6c0252eaac73119223912945c03fa26c33620e5a73d297aee	page text of a document cited or searched	data-v1.1
+text/batch-2-199.txt	data	a04943f2a933d57c58eeab39a4af9a80ba0a9ecb6426e0e4b5fa0c8bc2dce441	page text of a document cited or searched	data-v1.1
+text/batch-2-202.txt	data	f5304fe652c07993c2b30ba7f2e24aead753e0c134a06b859062cbe56f6394d2	page text of a document cited or searched	data-v1.1
+text/batch-2-206.txt	data	34fea3d052ecc3ee1269334a0e1c05bb7a0650bc2a336fa7e62c6f90713ce6aa	page text of a document cited or searched	data-v1.1
+text/batch-2-207.txt	data	b2fd28d9b54ee6c1a1c8cbd19c8c71b9ba50059bb07637d6b07869dbe72fd659	page text of a document cited or searched	data-v1.1
+text/batch-2-208.txt	data	034ccbdb07da9aa20dfd6b3a40043dc0c9505d2f9331508b8c7e24e4751b4ada	page text of a document cited or searched	data-v1.1
+text/batch-2-209.txt	data	65ec73ee4c117e66cea7211edb3e1f9cde87ea89f7bb90344ca13ebe3af69be3	page text of a document cited or searched	data-v1.1
+text/publication-002.txt	data	db6d8ccd8eae506331dfe90e80bd7b67c2b70fba19407e329a1f4fcd800b8630	page text of a document cited or searched	data-v1.1
+text/publication-003.txt	data	d924fe441c0dd1fa1d1f0abffa248fd9d4a5737e620b9dbde562809dcaadcce0	page text of a document cited or searched	data-v1.1
+text/publication-007.txt	data	a486cf19a7276baebbf86ab45ebafd227a4b527bfe06cf6d56ef3def584b21e7	page text of a document cited or searched	data-v1.1
+text/publication-009.txt	data	e78628acb063822edddf32bcb4f64fb68624b510f60b9000c83c009611ddf588	page text of a document cited or searched	data-v1.1
+text/publication-011.txt	data	285370469ef8f26291ead7b0e19fdaf905659826f60ddc63da5739b240137cdf	page text of a document cited or searched	data-v1.1
+text/publication-013.txt	data	42c355a4d5531207245fc804ce39d2a27295f311aa7ae1a86b22576428847efc	page text of a document cited or searched	data-v1.1
+text/publication-018.txt	data	f87a5982d0a89da46e6b562c8a0d4bd8b690d4fb205152d7d5d880bb6453318c	page text of a document cited or searched	data-v1.1
+text/publication-022.txt	data	13cedd8cc0f95371554322e628c52d5e77b74ea53f8b2c5e8a7aca77aec57bdc	page text of a document cited or searched	data-v1.1
+text/publication-023.txt	data	fc39fc9d64fedfe4d2f04dcfefe4393a8c1222e0ffd852ef3ba2b0b473ad305e	page text of a document cited or searched	data-v1.1
+text/publication-024.txt	data	3700adadd0c0a2eaa3447c96e963b2f87e6f37b5423f68383bf94915fe7152a0	page text of a document cited or searched	data-v1.1
+text/publication-038.txt	data	3fc634ee92e821ed2195245eba34ef1502332bafee279465d335e7654924fca4	page text of a document cited or searched	data-v1.1
+text/publication-041.txt	data	acfc395ee29fa2da5336ea93f6b6dd43f513440733f5c0c48e34a302c250a95a	page text of a document cited or searched	data-v1.1
+text/publication-065.txt	data	68c4f21d7b6caeadd7aa08caa8211316df98e478e9b4459871c8ca5403681803	page text of a document cited or searched	data-v1.1
+text/publication-083.txt	data	67b3a52b4c7e2a5d1fc8b4bc9853520eb83210e887d99ac1c0a3f50e57b87081	page text of a document cited or searched	data-v1.1
+text/publication-088.txt	data	dcf174764e3a9237799885f1c505be0aa51ac361d36506563200755fe1d704e4	page text of a document cited or searched	data-v1.1
+text/publication-090.txt	data	c69760f184b8827cef7e451f95106e6db63f7d130599af7a8ddcd17af7f97b18	page text of a document cited or searched	data-v1.1
+text/publication-099.txt	data	25044c61b813faf5ad20d8c383a8b7e443cd5a64847d7ee267d9106161bdfdd4	page text of a document cited or searched	data-v1.1
+text/publication-107.txt	data	75d15b66df196834440385080d33f36cdf41f0d4929ee8891950e785bf064a7b	page text of a document cited or searched	data-v1.1
+text/publication-114.txt	data	a7c020ef2733103a964c926577c5206557fb948685ca6a3a24fe84c7b42fce5f	page text of a document cited or searched	data-v1.1
+text/publication-123.txt	data	0dd9abaf605b202bd84136471e4aed8988075f5a996e7fb25ce4551cadf9e3aa	page text of a document cited or searched	data-v1.1
+text/publication-174.txt	data	a7a3775ba6e2e6a3bd8e767f1241e8f84456494368e0dd775b37c22622e54651	page text of a document cited or searched	data-v1.1
+text/publication-190.txt	data	3bee85ad52162d03159f96362b6afb0862531cf0b93f5de384dc399c2c25ae7b	page text of a document cited or searched	data-v1.1
+text/publication-200.txt	data	2fce6d9f2fa1a43057b36573e4723207af87c1170a863161a8d668a2f5c2cf67	page text of a document cited or searched	data-v1.1
+text/publication-201.txt	data	a2e494f71a1be3b8e946ccf508306cff7605bd77ec08bd202773ee9305a509e9	page text of a document cited or searched	data-v1.1
+text/publication-212.txt	data	4597084552edfbd582ab14bb982f5127b9709c95d101cc74ff92734c5bdcefd8	page text of a document cited or searched	data-v1.1
+text/publication-225.txt	data	a2b91305e7429e78100140680f928c5465550c116c2cfac12c72b3c4f181347a	page text of a document cited or searched	data-v1.1
+text/publication-227.txt	data	756a0e77ea583dfe5000dd620e4f9a909428a0090468ff7ac73a8f3122e34f67	page text of a document cited or searched	data-v1.1
+text/publication-232.txt	data	fda3db1c94be0531a1963c9141efea77fa06d4d1fe3c61aa8e0ef9eaf3941652	page text of a document cited or searched	data-v1.1
+text/publication-233.txt	data	87260ddfe8922b83b80f0e3968a35860da4ee55b90b2ad0c8001d58ad249913e	page text of a document cited or searched	data-v1.1
+text/publication-241.txt	data	0720ea3d16e4e96d0b56d98ce6b17eb725ef6c6be6280abeaf3ce0de7ae817ee	page text of a document cited or searched	data-v1.1
+text/publication-245.txt	data	f4d3f16357f44cbd24813d02fee68e7afa87de1bd5213a4c702c1324eace6e55	page text of a document cited or searched	data-v1.1
+text/publication-247.txt	data	d6bdd7ca23af0de1923d3f1cee3dd4d592cd789d4619c42153bf8e2899b96d35	page text of a document cited or searched	data-v1.1
+posted/places_68/build/inputs/quoted_lines.tsv	analysis (this pack)	83e9cda1167a5003663e4ab94e194add4948a267d68bef94912d1482dbf3c671	the quoted line of each leading place (made by build/build_select.py; equal to its output)	2026-12-07c
+posted/places_68/build/inputs/selection_log.tsv	analysis (this pack)	f96b367a6a33fac5450939db891b6c6a020a9ee095f028127b2d2123c1c37e37	every candidate line and why it was or was not chosen (build_select.py's output)	2026-12-07c
+posted/places_68/build/inputs/record.tsv	analysis (this pack)	490de85249cd47b45304f35d0edfb9bacd7d172d0ec0059c5c8ff95a3e41c5cc	every string drawn with its source (made by build/build_record.py; equal to its output)	2026-12-07c
+posted/places_68/build/inputs/line_end_joins.tsv	analysis (this pack)	782e7bd3a098e125474dd177994917fac0bd8254e53d3cc87bdca98767af912b	which words broken at a line end are words (replaces the machine word list dehyph.py read)	2026-12-07c
+posted/places_68/build/inputs/selection_rule.md	analysis (this pack)	91771f41ae875f923e4fa718d8d1e6bb72bf54d9022cbdcb05eef74732cf11f3	the rule for the quoted lines and its four amendments as the drawing lane wrote them (text)	2026-12-07c
+posted/places_68/build/inputs/build_select.rule_v1.py.txt	analysis (this pack)	ba3d40fe954abf42bd13e656140ecc050427b046679c104c84eb5053214ad1f1	the selection script under the rule's first version (text; its project path removed)	2026-12-07c
+posted/places_68/build/inputs/build_select.rule_v2.py.txt	analysis (this pack)	3c4c0532f1302f4afc2b453ad3264a5be6e0f7a6037d463560fcd100e52d4657	the same, rule version 2	2026-12-07c
+posted/places_68/build/inputs/build_select.rule_v3.py.txt	analysis (this pack)	48e000c30b1c16f2cbdefef390cfbbdb61a0e59a8155b0536463f74d4c9bbebd	the same, rule version 3	2026-12-07c
+posted/places_68/build/inputs/build_select.rule_v4.py.txt	analysis (this pack)	f07eac2050b1a976026db9be028a88832d78e958513ca7ae08338a8b6b79e500	the same, rule version 4	2026-12-07c
+posted/places_68/build/inputs/quoted_lines.rule_v1.tsv	analysis (this pack)	08b4c9a44340dd68617bd62a768a38ce6c2e83241619a9c35c969d1859f603e9	the quoted lines chosen under rule version 1	2026-12-07c
+posted/places_68/build/inputs/quoted_lines.rule_v2.tsv	analysis (this pack)	5369e32551b4a0fcc756123e7f0384df5fe2f4a99b9af659608d504be35f1055	the same, rule version 2	2026-12-07c
+posted/places_68/build/inputs/quoted_lines.rule_v3.tsv	analysis (this pack)	c1f319ea66eddb636db02b64f358977333ba025d55e0114ddebcf322a203e96d	the same, rule version 3	2026-12-07c
+posted/places_68/build/inputs/quoted_lines.rule_v4.tsv	analysis (this pack)	70365bbdd458ea5870303eb69c173dc62bb195e9f9caa7835735a1a7cf33cb22	the same, rule version 4	2026-12-07c
+posted/places_68/build/inputs/selection_log.rule_v1.tsv	analysis (this pack)	b451c4067c851b627a1aecf1261d3edd6b268af5a53cf388e2d752ec065a9516	the selection log under rule version 1	2026-12-07c
+posted/places_68/build/inputs/selection_log.rule_v2.tsv	analysis (this pack)	8dad7617d2b6c197aaa6738e55acfedd2c626f5bbb5cef156f5bebddd815fd1f	the same, rule version 2	2026-12-07c
+posted/places_68/build/inputs/selection_log.rule_v3.tsv	analysis (this pack)	87ecee29d39fee42fe729a68c2de592bceffaed018be8ac698bb013403771e95	the same, rule version 3	2026-12-07c
+posted/places_68/build/inputs/selection_log.rule_v4.tsv	analysis (this pack)	f338d67d0cc1bbc8bcba37fb1c9ffc8761a9aeb16b9e7be66a6bdb94b2ad2247	the same, rule version 4	2026-12-07c
+posted/places_68/build/inputs/owner_hashes.tsv	analysis (this pack)	e11aa80e1bc5e3965b8e179f98fe25bdf09fa1f385c5ee766af314a2ae38ea45	record, not read by the build: the files the drawing lane read with their sha256, and the repository files with the same bytes	2026-12-07c

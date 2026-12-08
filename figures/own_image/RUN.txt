@@ -1,0 +1,113 @@
+RUN.txt: the trial of figures/own_image/: rebuilt and checked from the two repositories only
+
+Started (date -u): 2026-12-08T06:27:20Z
+Copies: <trial>/usaid-files-analysis = release/analysis-v1.2 (git 2fca7ab8cb4fc22bb7a9b9a0206283ceab337816 2026-12-07 (clean)); <trial>/usaid-files-data = release/data-v1.1 (git 84a30e9c9421644987951cd25decfb30335ee373 2026-12-07 (clean)).
+The pack put in its place, figures/own_image/: 15 files added; the published files it also holds (own_image.png, elements.tsv, claims.tsv) are byte for byte the copies already there.
+Shell: env -i PATH=<python env>/bin:/usr/bin:/bin HOME=<empty home> PLAYWRIGHT_BROWSERS_PATH=<browsers> bash --noprofile --norc -c "<command>", from <trial>/usaid-files-analysis. Its whole environment (env | sort):
+    HOME=<trial>/home
+    PATH=<python env>/bin:/usr/bin:/bin
+    PLAYWRIGHT_BROWSERS_PATH=<browsers>
+    PWD=<trial>/usaid-files-analysis
+    SHLVL=1
+    _=/usr/bin/env
+No variable names the project folder or a drawing lane.
+
+1. Build, the command of REPRODUCE.md as written (2026-12-08T06:27:27Z, 0.9 s, exit 0):
+    $ python3 -I figures/own_image/build/build.py --out ../rebuilt/own_image
+    build: labels 21px; proposed cut after 16 and 32 of 43; column heights [1516, 1494, 1447, 1282, 1385]; top band ends 964; roster 1041 to 2556; legend band starts 2589; foot 2835 to 2956
+    browser: 151.0.7922.34
+    fonts: build/fonts/ only: Inter-Bold.otf, Inter-Italic.otf, Inter-Regular.otf, Inter-SemiBold.otf, NotoSans-Regular.ttf, NotoSerif-Bold.ttf, NotoSerif-Regular.ttf
+    size: (2625, 3000); 201 text elements, 93 marks
+    record: <trial>/usaid-files-analysis/figures/own_image/build/inputs/record.tsv sha256 f70bf7758fc7158e1630d26c6e19405076fdb5438a3c8146f1799ccaf3905a83
+    extract: <trial>/usaid-files-analysis/figures/sources/T5_2026-12-07a.tsv sha256 6b70e52ab3c552472e62bf1b1f002b6656f7672f4151453a92b88cbe45499653
+    wrote ../rebuilt/own_image/own_image.png sha256 719f2235ac866f27b1ece316e7fa12bfce6ac70e6d04b47ef2f8329bb460d8b5: EQUAL to the published own_image.png
+    wrote ../rebuilt/own_image/elements.tsv sha256 d793c07b298090958565d920beafd94d4dec6b3eed73e78f106c93e03bde320d: EQUAL to the published elements.tsv
+
+Files written into ../rebuilt/own_image/ (4):
+    elements.tsv  sha256 d793c07b298090958565d920beafd94d4dec6b3eed73e78f106c93e03bde320d
+    figure.html  sha256 4e6deb3814dd85cc7a00c4f78913231467226771b3fc96eb4540e9e6004e4709
+    figure_dom.json  sha256 0b6dde873ce640dd61b2667df3e71a87768b50052146c28d53f97f35e8c17396
+    own_image.png  sha256 719f2235ac866f27b1ece316e7fa12bfce6ac70e6d04b47ef2f8329bb460d8b5
+    own_image.png: rebuilt sha256 719f2235ac866f27b1ece316e7fa12bfce6ac70e6d04b47ef2f8329bb460d8b5, published 719f2235ac866f27b1ece316e7fa12bfce6ac70e6d04b47ef2f8329bb460d8b5: EQUAL byte for byte
+    elements.tsv: rebuilt sha256 d793c07b298090958565d920beafd94d4dec6b3eed73e78f106c93e03bde320d, published d793c07b298090958565d920beafd94d4dec6b3eed73e78f106c93e03bde320d: EQUAL byte for byte
+
+1b. The same build with --system-fonts (the machine's fontconfig, as the drawing lane drew it; fonts-inter 4.1+ds-1 and fonts-noto-core 20201225-2build1 installed) (1.0 s, exit 0):
+    $ python3 -I figures/own_image/build/build.py --out ../rebuilt_system_fonts/own_image --system-fonts
+    own_image.png: EQUAL byte for byte to the published picture
+
+2. check_figure.py, the command of REPRODUCE.md as written (2026-12-08T06:27:29Z, 0.1 s, exit 0):
+    $ python3 -I figures/own_image/check_figure.py --data ../usaid-files-data
+    element kind kicker: 1 elements; 0 checked against a source in the two repositories; 1 the figure's own wording or mark (no source to check); 0 resting on a source outside both repositories; 0 failures
+    element kind title: 1 elements; 1 checked against a source in the two repositories; 0 the figure's own wording or mark (no source to check); 0 resting on a source outside both repositories; 0 failures
+    element kind subtitle: 1 elements; 0 checked against a source in the two repositories; 1 the figure's own wording or mark (no source to check); 0 resting on a source outside both repositories; 0 failures
+    element kind side heading: 2 elements; 0 checked against a source in the two repositories; 2 the figure's own wording or mark (no source to check); 0 resting on a source outside both repositories; 0 failures
+    element kind statement: 2 elements; 2 checked against a source in the two repositories; 0 the figure's own wording or mark (no source to check); 0 resting on a source outside both repositories; 0 failures
+    element kind citation: 2 elements; 2 checked against a source in the two repositories; 0 the figure's own wording or mark (no source to check); 0 resting on a source outside both repositories; 0 failures
+    element kind count (total): 1 elements; 1 checked against a source in the two repositories; 0 the figure's own wording or mark (no source to check); 0 resting on a source outside both repositories; 0 failures
+    element kind count line: 1 elements; 1 checked against a source in the two repositories; 0 the figure's own wording or mark (no source to check); 0 resting on a source outside both repositories; 0 failures
+    element kind count universe: 1 elements; 1 checked against a source in the two repositories; 0 the figure's own wording or mark (no source to check); 0 resting on a source outside both repositories; 0 failures
+    element kind callout heading: 1 elements; 0 checked against a source in the two repositories; 1 the figure's own wording or mark (no source to check); 0 resting on a source outside both repositories; 0 failures
+    element kind callout tag: 2 elements; 0 checked against a source in the two repositories; 2 the figure's own wording or mark (no source to check); 0 resting on a source outside both repositories; 0 failures
+    element kind callout grade word: 2 elements; 2 checked against a source in the two repositories; 0 the figure's own wording or mark (no source to check); 0 resting on a source outside both repositories; 0 failures
+    element kind callout amount: 2 elements; 2 checked against a source in the two repositories; 0 the figure's own wording or mark (no source to check); 0 resting on a source outside both repositories; 0 failures
+    element kind callout quotation: 2 elements; 2 checked against a source in the two repositories; 0 the figure's own wording or mark (no source to check); 0 resting on a source outside both repositories; 0 failures
+    element kind callout source: 2 elements; 2 checked against a source in the two repositories; 0 the figure's own wording or mark (no source to check); 0 resting on a source outside both repositories; 0 failures
+    element kind callout context quotation: 1 elements; 1 checked against a source in the two repositories; 0 the figure's own wording or mark (no source to check); 0 resting on a source outside both repositories; 0 failures
+    element kind roster heading: 1 elements; 1 checked against a source in the two repositories; 0 the figure's own wording or mark (no source to check); 0 resting on a source outside both repositories; 0 failures
+    element kind roster note: not named: 1 elements; 1 checked against a source in the two repositories; 0 the figure's own wording or mark (no source to check); 0 resting on a source outside both repositories; 0 failures
+    element kind group heading: 6 elements; 6 checked against a source in the two repositories; 0 the figure's own wording or mark (no source to check); 0 resting on a source outside both repositories; 0 failures
+    element kind group count: 4 elements; 4 checked against a source in the two repositories; 0 the figure's own wording or mark (no source to check); 0 resting on a source outside both repositories; 0 failures
+    element kind pair number: 35 elements; 35 checked against a source in the two repositories; 0 the figure's own wording or mark (no source to check); 0 resting on a source outside both repositories; 0 failures
+    element kind roster label: 85 elements; 85 checked against a source in the two repositories; 0 the figure's own wording or mark (no source to check); 0 resting on a source outside both repositories; 0 failures
+    element kind program tag: 3 elements; 3 checked against a source in the two repositories; 0 the figure's own wording or mark (no source to check); 0 resting on a source outside both repositories; 0 failures
+    element kind roster dagger: 4 elements; 4 checked against a source in the two repositories; 0 the figure's own wording or mark (no source to check); 0 resting on a source outside both repositories; 0 failures
+    element kind roster tag: 2 elements; 0 checked against a source in the two repositories; 2 the figure's own wording or mark (no source to check); 0 resting on a source outside both repositories; 0 failures
+    element kind legend title: 1 elements; 1 checked against a source in the two repositories; 0 the figure's own wording or mark (no source to check); 0 resting on a source outside both repositories; 0 failures
+    element kind legend grade word: 4 elements; 4 checked against a source in the two repositories; 0 the figure's own wording or mark (no source to check); 0 resting on a source outside both repositories; 0 failures
+    element kind legend definition: 4 elements; 4 checked against a source in the two repositories; 0 the figure's own wording or mark (no source to check); 0 resting on a source outside both repositories; 0 failures
+    element kind legend pairs: 1 elements; 0 checked against a source in the two repositories; 1 the figure's own wording or mark (no source to check); 0 resting on a source outside both repositories; 0 failures
+    element kind legend dagger mark: 1 elements; 1 checked against a source in the two repositories; 0 the figure's own wording or mark (no source to check); 0 resting on a source outside both repositories; 0 failures
+    element kind legend dagger: 1 elements; 1 checked against a source in the two repositories; 0 the figure's own wording or mark (no source to check); 0 resting on a source outside both repositories; 0 failures
+    element kind legend tag: 2 elements; 0 checked against a source in the two repositories; 2 the figure's own wording or mark (no source to check); 0 resting on a source outside both repositories; 0 failures
+    element kind legend tags: 1 elements; 0 checked against a source in the two repositories; 1 the figure's own wording or mark (no source to check); 0 resting on a source outside both repositories; 0 failures
+    element kind key title: 1 elements; 0 checked against a source in the two repositories; 1 the figure's own wording or mark (no source to check); 0 resting on a source outside both repositories; 0 failures
+    element kind abbreviation: 9 elements; 9 checked against a source in the two repositories; 0 the figure's own wording or mark (no source to check); 0 resting on a source outside both repositories; 0 failures
+    element kind foot heading: 1 elements; 0 checked against a source in the two repositories; 1 the figure's own wording or mark (no source to check); 0 resting on a source outside both repositories; 0 failures
+    element kind foot: 9 elements; 5 checked against a source in the two repositories; 4 the figure's own wording or mark (no source to check); 0 resting on a source outside both repositories; 0 failures
+    element kind sources: 1 elements; 1 checked against a source in the two repositories; 0 the figure's own wording or mark (no source to check); 0 resting on a source outside both repositories; 0 failures
+    element kind mark: count strip segment: 4 elements; 4 checked against a source in the two repositories; 0 the figure's own wording or mark (no source to check); 0 resting on a source outside both repositories; 0 failures
+    element kind mark: roster marker: 85 elements; 85 checked against a source in the two repositories; 0 the figure's own wording or mark (no source to check); 0 resting on a source outside both repositories; 0 failures
+    element kind mark: legend swatch: 4 elements; 4 checked against a source in the two repositories; 0 the figure's own wording or mark (no source to check); 0 resting on a source outside both repositories; 0 failures
+    claim lines "count from the tables": 16; 16 checked; 0 outside both repositories (not checked here)
+    claim lines "USAID's own sentence or its citation (baseline table)": 4; 4 checked; 0 outside both repositories (not checked here)
+    claim lines "priced quotation, amount or citation (page text)": 7; 7 checked; 0 outside both repositories (not checked here)
+    claim lines "pair number (kept-apart group)": 14; 14 checked; 0 outside both repositories (not checked here)
+    claim lines "roster label (catalogue label of the activity)": 85; 85 checked; 0 outside both repositories (not checked here)
+    claim lines "program tag (programs_and_parts.tsv)": 3; 3 checked; 0 outside both repositories (not checked here)
+    claim lines "abbreviation as the page spells it out": 9; 9 checked; 0 outside both repositories (not checked here)
+    rule: the roster names the 85 plain fits and only them, each once, under the heading of its first T5 grade: holds
+    rule: the members of a kept-apart group carry one number, numbered by first appearance, together within a grade: holds
+    rule: the dagger marks the plain fits kept apart from a strained or split one, and only them: holds
+    rule: the program tags mark the programs among the plain fits, and only them: holds
+    rule: (i) and (ii) mark the activities of the two priced quotations: holds
+    rule: the count strip adds to the total; PROPOSED is drawn twice: holds
+    elements: 294; 275 checked against a table cell, row quotation or page text in the two repositories; 19 the figure's own wording or marks; 0 resting on a source outside both repositories
+    claim lines: 138; 138 checked; 0 outside both repositories
+    files read: 13 (versions/2026-12-07a, figures/sources/T5_2026-12-07a.tsv, figures/sources/baseline_usaid_own_statements.tsv, text/ of the data repository)
+    CHECK PASS 294 elements
+
+3. check_figure.py --control, the command of REPRODUCE.md as written (2026-12-08T06:27:29Z, 0.2 s, exit 0):
+    $ python3 -I figures/own_image/check_figure.py --data ../usaid-files-data --control
+    control: the element of N109 changed from '109' to '110' in the element and its record row: REPORTED: E010: COUNT: 110 drawn, the tables give 109
+    control: the element of Q1 changed from 'reputation' to 'image' in the element and its record row: REPORTED: E017: QUOTATION NOT ON batch-2-104 p. 2: "Conduct global public opinion polling to understand USAID's "
+    CONTROL PASS 2 of 2 planted changes reported
+
+Ended (date -u): 2026-12-08T06:27:29Z
+
+Result: every picture and elements.tsv rebuilt EQUAL byte for byte to the published files; check: CHECK PASS 294 elements; control: CONTROL PASS 2 of 2 planted changes reported.
+
+Notes added after the trial:
+- REPRODUCE.md as it stood in the trial (sha256 6dbfeeb0331fb34563ddd5b7ddfa94f4a1b9cc2dafec365d68c5aec3a165dfd5) had its section "What the trial saw" still empty; after the trial only that section was written; its commands and the rest are unchanged.
+- Files read: a second copy of the same releases with the same pack, the same commands run under strace (openat), gave the files the build and the check open inside the two repositories; build/INPUTS.tsv lists them with their sha256 (and every font file the build gives the browser).
+- In that strace run the browser opened no fontconfig, FreeType or HarfBuzz library of the system. The system packages whose libraries the build opened (the browser and Python), 63, with their versions on the trial machine:
+    libasound2t64 1.2.15.3-1ubuntu1.2; libatk-bridge2.0-0t64 2.60.4-0ubuntu0.1; libatk1.0-0t64 2.60.4-0ubuntu0.1; libatomic1 16-20260322-1ubuntu1; libatspi2.0-0t64 2.60.4-0ubuntu0.1; libblkid1 2.41.3-3ubuntu2.2; libbsd0 0.12.2-2build2; libbz2-1.0 1.0.8-6ubuntu0.1; libc6 2.43-2ubuntu2.7; libdbus-1-3 1.16.2-2ubuntu4; libdisplay-info3 0.3.0-1; libdrm-amdgpu1 2.4.131-1; libdrm2 2.4.131-1; libedit2 3.1-20251016-1; libelf1t64 0.194-4; libexpat1 2.7.4-1ubuntu0.4; libffi8 3.5.2-4; libgbm1 26.0.8-1ubuntu0.3; libgcc-s1 16-20260322-1ubuntu1; libglib2.0-0t64 2.88.0-1ubuntu0.1; libllvm21 1:21.1.8-6ubuntu1; liblzma5 5.8.3-1ubuntu0.1; libmd0 1.1.0-2build4; libmount1 2.41.3-3ubuntu2.2; libnspr4 2:4.38.2-1ubuntu1; libnss3 2:3.120-1ubuntu2.2; libpci3 1:3.14.0-1build2; libpcre2-8-0 10.46-1ubuntu0.1; libselinux1 3.9-4build1; libssl3t64 3.5.5-1ubuntu3.7; libstdc++6 16-20260322-1ubuntu1; libsystemd0 259.9-0ubuntu0.1; libtinfo6 6.6+20251231-1; libudev1 259.9-0ubuntu0.1; libuuid1 2.41.3-3ubuntu2.2; libva-drm2 2.23.0-1ubuntu1; libva2 2.23.0-1ubuntu1; libwayland-client0 1.24.0-2; libx11-6 2:1.8.13-1ubuntu0.1; libx11-xcb1 2:1.8.13-1ubuntu0.1; libxau6 1:1.0.11-1build2; libxcb-dri3-0 1.17.0-2ubuntu1; libxcb-present0 1.17.0-2ubuntu1; libxcb-randr0 1.17.0-2ubuntu1; libxcb-shm0 1.17.0-2ubuntu1; libxcb-sync1 1.17.0-2ubuntu1; libxcb-xfixes0 1.17.0-2ubuntu1; libxcb1 1.17.0-2ubuntu1; libxcomposite1 1:0.4.6-1build1; libxdamage1 1:1.1.7-1; libxdmcp6 1:1.1.5-2; libxext6 2:1.3.4-1build3; libxfixes3 1:6.0.0-2build2; libxi6 2:1.8.2-2ubuntu0.26.04.1; libxkbcommon0 1.13.1-1; libxml2-16 2.15.2+dfsg-0.1ubuntu0.3; libxrandr2 2:1.5.4-1build1; libxrender1 1:0.9.12-1ubuntu0.26.04.1; libxres1 2:1.2.1-1build2; libxshmfence1 1.3.3-1build1; libzstd1 1.5.7+dfsg-3; mesa-vulkan-drivers 26.0.8-1ubuntu0.3; zlib1g 1:1.3.dfsg+really1.3.1-1ubuntu3.2

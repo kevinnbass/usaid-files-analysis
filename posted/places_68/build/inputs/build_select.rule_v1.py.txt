@@ -1,0 +1,176 @@
+#!/usr/bin/env python3
+"""Choose one quoted line per leading place by the rule written in out/places/STORY.md (before any choice).
+
+Reads only the owner's files of version 2026-12-07c (read only) and writes in this folder:
+  out/places/quoted_lines.tsv   the chosen line per place
+  out/places/selection_log.tsv  every candidate row of the leading places with the filter that dropped it or its rank
+Run: python3 -I build_select.py
+"""
+import csv, hashlib, re, sys, os
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+U = '<project>'  # (path of the drawing machine removed for publication; the files it read are named in REPRODUCE.md)
+V = U + '/out/versions/2026-12-07c'
+PINS = {  # first 16 of sha256, from the owner's message owner-message-20261207T1920Z-version-c.txt and CUTS.md
+    V + '/catalogue_activities.tsv': 'e1d9857b677701cc',
+    V + '/catalogue_rows.tsv': 'e0c249ea1603527b',
+    V + '/cuts/places.tsv': 'faa9cd2bc8078d97',
+    V + '/cuts/CUTS.md': '89c87b5386e39bd5',
+}
+MAPPING = U + '/data/cuts/place_mapping.tsv'
+PAIRS = U + '/data/rows/merge_decisions.version-2026-12-07c.tsv'
+OUT = HERE + '/out/places'
+
+GRADES = ['paid for', 'done', 'proposed', 'discussed']
+RULED_OUT = {'c1_04-a023': 'owner: video transcript', 'c1_06-a042': 'owner: video transcript',
+             'c1_06-a063': 'owner: struck and re-inserted sentence of a tracked-changes draft',
+             'c1_03-a067': 'owner: file proven only by its filename hash'}
+NAME_FORMS = {
+    'Ukraine': ['Ukrainian', 'Ukrainians'], 'Georgia': ['Georgian', 'Georgians'], 'Libya': ['Libyan', 'Libyans'],
+    'Kenya': ['Kenyan', 'Kenyans'], 'Moldova': ['Moldovan', 'Moldovans'], 'Serbia': ['Serbian', 'Serbians'],
+    'Nepal': ['Nepali', 'Nepalese'], 'Kyrgyz Republic': ['Kyrgyz', 'Kyrgyzstan'], 'Belarus': ['Belarusian', 'Belarusians'],
+    'United States': ['U.S.', 'US', 'America', 'American', 'Americans'], 'Guatemala': ['Guatemalan', 'Guatemalans'],
+    'Indonesia': ['Indonesian', 'Indonesians'],
+}
+# Rule 2g: rows skipped because the chosen sentence or the document title names an individual person (filled after reading).
+PERSON_SKIPS = {}
+MAX_SENTENCE = 190
+LEADING_MIN = 10
+
+AMOUNT = re.compile(r'(\$\s?\d|US\$|USD\s?\d|\d\s?USD|EUR\s?\d|€\s?\d|\d[\d,.]*\s?(million|billion)\b)', re.I)
+PROGRAM = re.compile(r"\b[A-Z][\w'’&/-]*(?:\s+(?:[A-Z][\w'’&/-]*|of|for|and|on|in|the))*\s+(Program|Programme|Project|Activity|Initiative|Campaign|Mechanism|Fund|Hub)\b")
+SENT_SPLIT = re.compile(r'(?<=[.!?])["”’)]?\s+(?=[A-Z"“‘(•○])')
+
+
+def sha16(p):
+    return hashlib.sha256(open(p, 'rb').read()).hexdigest()[:16]
+
+
+def tsv(p):
+    return list(csv.DictReader(open(p, newline='', encoding='utf-8'), delimiter='\t'))
+
+
+def straight(s):
+    return (s.replace('“', '"').replace('”', '"').replace('‘', "'").replace('’', "'")
+            .replace('„', '"').replace('‟', '"').replace('′', "'").replace('″', '"'))
+
+
+def sentences(q):
+    """Split a quotation into sentences: contiguous spans, so each is a substring of the quotation."""
+    out, start = [], 0
+    for m in SENT_SPLIT.finditer(q):
+        end = m.start()
+        # keep a closing mark that the split pattern consumed with the sentence
+        span = q[start:m.end()].rstrip()
+        out.append(span)
+        start = m.end()
+    out.append(q[start:].strip())
+    return [s for s in out if s]
+
+
+def main():
+    for p, h in PINS.items():
+        got = sha16(p)
+        if got != h:
+            sys.exit(f'STOP: {p} sha256 {got} differs from the pin {h}')
+    acts = tsv(V + '/catalogue_activities.tsv')
+    rows = tsv(V + '/catalogue_rows.tsv')
+    places = tsv(V + '/cuts/places.tsv')
+    mp = {r['string_as_recorded']: r['place'] for r in tsv(MAPPING)}
+    pairs = [(r['id_1'], r['id_2']) for r in tsv(PAIRS) if r['decision'] == 'keep']
+    partner = {}
+    for a, b in pairs:
+        partner.setdefault(a, set()).add(b); partner.setdefault(b, set()).add(a)
+    aorder = {a['activity_id']: i for i, a in enumerate(acts)}
+    A = {a['activity_id']: a for a in acts}
+
+    def places_of(field):
+        return {mp[s.strip()] for s in field.split(';') if s.strip()}
+
+    per = {}
+    for a in acts:
+        for p in places_of(a['countries']):
+            per.setdefault(p, []).append(a['activity_id'])
+    leading = [l for l in places if l['kind'] in ('country', 'territory') and int(l['activities']) >= LEADING_MIN]
+    for l in leading:  # the place lists must reproduce the table's counts
+        if len(per.get(l['place'], [])) != int(l['activities']):
+            sys.exit(f"STOP: {l['place']}: {len(per.get(l['place'], []))} activities by the mapping, table says {l['activities']}")
+
+    log, chosen, used = [], [], set()
+    for l in leading:
+        p = l['place']
+        forms = [p] + [s for s, q in mp.items() if q == p and s != p] + NAME_FORMS.get(p, [])
+        name_re = re.compile(r'(?<![\w.])(' + '|'.join(re.escape(f) for f in sorted(set(forms), key=len, reverse=True)) + r')(?![\w])')
+        cands = []
+        for ri, r in enumerate(rows):
+            aid = r['activity_id']
+            if aid not in per[p] and aid not in []:
+                continue
+            if aid not in set(per[p]):
+                continue
+            a = A[aid]
+            why = ''
+            plain = any(a[f'T{i}_fit'] == 'plain' for i in range(1, 7))
+            q = straight(r['quote'])
+            sents = [s for s in sentences(q) if name_re.search(s)]
+            if aid in RULED_OUT:
+                why = '2e ' + RULED_OUT[aid]
+            elif not plain:
+                why = '2a not a plain fit under any test'
+            elif r['grade'] != a['strongest_grade']:
+                why = f"2b row grade {r['grade']} differs from the activity's {a['strongest_grade']}"
+            elif p not in places_of(r['country']):
+                why = '2c row country field does not name the place'
+            elif not sents:
+                why = '2d quotation does not name the place'
+            elif aid in used:
+                why = '2f activity already chosen for a higher place'
+            elif partner.get(aid, set()) & used:
+                why = '2f kept-apart partner of a chosen activity: ' + ','.join(sorted(partner[aid] & used))
+            elif r['row'] in PERSON_SKIPS:
+                why = '2g ' + PERSON_SKIPS[r['row']]
+            # the sentence printed: the first sentence naming the place that also holds the amount/program, else the first naming it
+            sent, has_ap = '', False
+            for s in sents:
+                if AMOUNT.search(s) or PROGRAM.search(s):
+                    sent, has_ap = s, True
+                    break
+            if not sent and sents:
+                sent = sents[0]
+            if not why and len(sent) > MAX_SENTENCE:
+                why = f'4 sentence {len(sent)} characters, over {MAX_SENTENCE}'
+            rank = (GRADES.index(a['strongest_grade']), 0 if has_ap else 1, aorder[aid], ri)
+            cands.append((why, rank, r, a, sent, has_ap))
+        ok = sorted([c for c in cands if not c[0]], key=lambda c: c[1])
+        pick = ok[0] if ok else None
+        for c in sorted(cands, key=lambda c: c[1]):
+            why, rank, r, a, sent, has_ap = c
+            log.append([p, r['row'], r['activity_id'], a['strongest_grade'], r['grade'], 'yes' if has_ap else 'no',
+                        'CHOSEN' if c is pick else (why or 'lower rank'), len(sent), sent])
+        if pick:
+            why, rank, r, a, sent, has_ap = pick
+            used.add(r['activity_id'])
+            q = straight(r['quote'])
+            assert sent in q
+            chosen.append([p, l['activities'], r['activity_id'], a['label'], r['row'], r['document'], straight(r['document_title']),
+                           r['page'], r['doc_status'], r['grade'], 'amount or program named' if has_ap else 'neither',
+                           sent, r['address']])
+        else:
+            chosen.append([p, l['activities'], '', '', '', '', '', '', '', '', '', 'NO CANDIDATE', ''])
+    os.makedirs(OUT, exist_ok=True)
+    with open(OUT + '/selection_log.tsv', 'w', newline='', encoding='utf-8') as f:
+        w = csv.writer(f, delimiter='\t', lineterminator='\n')
+        w.writerow(['place', 'row', 'activity_id', 'activity_strongest_grade', 'row_grade', 'amount_or_program', 'outcome', 'sentence_chars', 'sentence'])
+        w.writerows(log)
+    with open(OUT + '/quoted_lines.tsv', 'w', newline='', encoding='utf-8') as f:
+        w = csv.writer(f, delimiter='\t', lineterminator='\n')
+        w.writerow(['place', 'activities', 'activity_id', 'activity_label', 'row', 'document', 'document_title', 'page', 'doc_status',
+                    'grade', 'rule_ii', 'quoted_line', 'address'])
+        w.writerows(chosen)
+    for c in chosen:
+        print(' | '.join(str(x) for x in c[:12]))
+    print(f'leading places {len(leading)}; chosen {sum(1 for c in chosen if c[2])}; candidates logged {len(log)}')
+
+
+if __name__ == '__main__':
+    main()

@@ -1,0 +1,59 @@
+activity_id	T1_grade	T1_fit	companies_named	reason	label
+c1_01-a001	paid for	strained	no company named in the quoted words	fit strained	CENI tracking of accounts spreading manipulated content, Burkina Faso
+c1_01-a049	paid for	plain	Facebook, Instagram, WhatsApp (Meta); Google, YouTube; Twitter	kept apart from drawn c1_01-a048	LOFIM and Tahra reporting hate speech to Facebook, YouTube, Twitter, Libya
+c1_01-a052	paid for	plain	no company named in the quoted words	kept apart from drawn c1_01-a051	KAFA request removing six posts from '6 Million Libyans' page
+c1_03-a029	proposed	plain	Facebook, Instagram, WhatsApp (Meta)	kept apart from drawn c1_03-a028	Proposal to develop country criteria for Meta trusted partner program, including LAC
+c1_03-a047	proposed	plain	Facebook, Instagram, WhatsApp (Meta)	kept apart from drawn c1_03-a046	USAID/Guatemala ask that Meta streamline cancelling coyote and fake visa Facebook pages
+c1_03-a051	done	split	Facebook, Instagram, WhatsApp (Meta)	fit split	OTI Honduras work with Facebook on police reporting of criminal use
+c1_03-a054	done	plain	Facebook, Instagram, WhatsApp (Meta)	kept apart from drawn c1_03-a053	OTI Sri Lanka team sends Facebook ranked list of anti-Muslim hate speech offenders
+c1_03-a064	done	split	Facebook, Instagram, WhatsApp (Meta); Google, YouTube; Twitter	fit split	OTI shares Ethiopia monitoring reports with GEC for platforms
+c1_04-a004	proposed	plain	Facebook, Instagram, WhatsApp (Meta)	kept apart from drawn c1_04-a003	Haiti proposal to strengthen Meta Trusted Partner program
+c1_04-a005	proposed	plain	no company named in the quoted words	kept apart from drawn c1_04-a003	Proposed expansion of Meta trusted partner network, LAC region
+c1_04-a006	proposed	plain	no company named in the quoted words	kept apart from drawn c1_04-a003	Nicaragua coordination with Meta on troll networks and doxing removal
+c1_06-a012	done	plain	Google, YouTube	kept apart from drawn c1_06-a011	List of USAID partners given to Google for research and Trusted Flagger, May 2022
+c1_06-a045	discussed	plain	no company named in the quoted words	graded discussed	Internews interest in YouTube Trusted Flagger program relayed to USAID
+c1_06-a046	done	split	no company named in the quoted words	fit split	Past USAID requests to platforms to remove content
+c1_06-a047	done	strained	Facebook, Instagram, WhatsApp (Meta)	fit strained	Doxing incident resolved by local partner through Meta contact
+c1_06-a048	proposed	plain	Facebook, Instagram, WhatsApp (Meta)	kept apart from drawn c1_06-a013	CPS ask to Meta for Trusted Partner Network and Cross Check referral process
+c1_06-a065	proposed	plain	Google, YouTube	kept apart from drawn c1_06-a064	Decision to identify priority countries for YouTube trusted flagger local partners
+c1_06-a066	paid for	plain	no company named in the quoted words	kept apart from drawn c1_06-a027	Partners mapping social media actors and petitioning platforms to remove accounts
+c1_06-a068	discussed	plain	Google, YouTube	graded discussed	Question to Google on referring partners into Trusted Flagger Program
+c1_06-a081	paid for	split	no company named in the quoted words	fit split	Internews note that USAID-funded staff flag issues through trusted-partner programs
+c1_06-a082	proposed	split	no company named in the quoted words	fit split	Planned LinkedIn backchannel for review of accounts targeting civil society
+c3_01-a020	done	strained	Google, YouTube	fit strained	Question to Google on streamlining feedback from U.S. agencies
+c3_01-a024	done	strained	no company named in the quoted words	fit strained	Question to Google on bots and trolls downvoting partner videos, May 2022
+c3_02-a007	paid for	strained	no company named in the quoted words	fit strained	Program review count of one of 23 programs including content moderation
+c3_03-a002	done	strained	Facebook, Instagram, WhatsApp (Meta)	fit strained	Trusted list of vetted Moldovan organizations passed by USAID to Meta
+c3_03-a004	paid for	strained	no company named in the quoted words	fit strained	FRIEND OR FOE? algorithms project, Kenya, Article 19 consortium, 2018-2019
+c3_03-a007	discussed	strained	Google, YouTube	fit strained	Discussion of connecting a president's office to YouTube via IREX, Internews
+c3_03-a012	done	split	Facebook, Instagram, WhatsApp (Meta); Google, YouTube	fit split	USAID-stated relationships with Alphabet and Meta for action in Moldova, Zambia, Armenia
+c3_03-a013	done	strained	no company named in the quoted words	fit strained	Connecting USAID partners to social media company contacts, Moldova, pre-cleared by GC
+c3_03-a021	proposed	strained	no company named in the quoted words	fit strained	Proposal to share mission and partner information with tech firms
+c3_04-a001	proposed	strained	no company named in the quoted words	fit strained	USAID/Nicaragua question to Meta on Trusted Partners Program rapid response for media partners
+c3_04-a002	proposed	strained	Facebook, Instagram, WhatsApp (Meta)	fit strained	Proposed E&E discussion with Meta on demonetization and stopping recommendation of harmful content, Slovakia
+c3_04-a004	proposed	strained	Facebook, Instagram, WhatsApp (Meta)	fit strained	Proposal to encourage Meta to admit Demagog Slovakia to its Third-Party Fact-Checking Program
+c3_04-a007	proposed	strained	no company named in the quoted words	fit strained	DRG Elections and Political Processes team questions for Meta on verification and flagging
+c3_04-a008	discussed	plain	no company named in the quoted words	graded discussed	Staff meeting note: content raised to platforms framed as referral not directive, 9/7/23
+c3_04-a014	done	strained	Facebook, Instagram, WhatsApp (Meta)	fit strained	LAC bureau focal point for coordinating Meta trainings for missions
+c3_04-s001	proposed	strained	no company named in the quoted words	fit strained	USAID staff raised connecting USAID missions in Latin America and the Caribbean with Meta'
+c3_05-a002	proposed	strained	Facebook, Instagram, WhatsApp (Meta)	fit strained	Proposed Belarus independent media inclusion list for Meta Cross Check Program, Press Council, Internews, 2023
+c3_05-a003	discussed	strained	no company named in the quoted words	fit strained	Statement that USAID alerts platform companies to what partners see, IRC meeting August 2023
+c3_05-a005	proposed	strained	no company named in the quoted words	fit strained	Atrocity Prevention / Tech company engagement framework, pilot phase Burma and Bangladesh
+c3_05-a007	proposed	strained	Facebook, Instagram, WhatsApp (Meta)	fit strained	Proposed USAID/DC elevation to Meta of Belarusian media cases such as BelSat, 2023
+c3_05-a009	proposed	strained	Facebook, Instagram, WhatsApp (Meta)	fit strained	USAID/Guatemala ask to Meta on use of Meta products to form migrant caravans
+c3_05-a010	done	strained	Facebook, Instagram, WhatsApp (Meta)	fit strained	OTI question to Meta on joining Meta Pro escalation channel, Belarus
+c3_05-a012	done	strained	Facebook, Instagram, WhatsApp (Meta)	fit strained	DRG Center request to Facebook on ePramova page warning and reach, Belarus, June 2021
+c3_05-a014	done	split	Facebook, Instagram, WhatsApp (Meta)	fit split	USAID/Guatemala question to Facebook on Facebook groups targeting migrants, March 2021
+c3_05-a015	proposed	strained	Facebook, Instagram, WhatsApp (Meta)	fit strained	USAID/Guatemala ask that Meta invest in personnel and language tools against disinformation, 2024
+c3_05-a016	proposed	strained	no company named in the quoted words	fit strained	Roundtable on Burma and Bangladesh with Meta: ask to share local-language violence classifiers
+c3_05-a017	done	strained	Twitter	fit strained	LAC Bureau agenda for call with Twitter on El Salvador, Guatemala, Honduras
+c3_05-a020	done	strained	Facebook, Instagram, WhatsApp (Meta)	fit strained	Northern Triangle Task Force briefing with Meta, request for training catalogue and contacts
+c3_05-a022	proposed	strained	Facebook, Instagram, WhatsApp (Meta)	fit strained	Proposed capacity support for local monitoring groups to give Facebook actionable data, Myanmar, Philippines
+c3_06-a012	proposed	strained	no company named in the quoted words	fit strained	DDI/DRG proposed partnerships with tech sector on MDM tracking and reporting
+c3_07-a005	paid for	strained	Facebook, Instagram, WhatsApp (Meta)	fit strained	Georgia Information Integrity Program support for local fact-checkers to join IFCN and Meta program
+c3_09-a002	proposed	strained	no company named in the quoted words	fit strained	DDI/DRG memo recommendation: expand partnerships with digital platforms and technology firms on MDM
+c3_09-a015	done	strained	no company named in the quoted words	fit strained	USAID guidance on requesting social media companies retain content
+c3_09-a017	done	strained	no company named in the quoted words	fit strained	USAID connecting partner governments and civil society with technology companies
+c3_10-a003	done	strained	Google, YouTube	fit strained	USAID DRG exchange with YouTube on Trusted Flagger program list of local groups
+c3_10-a004	proposed	strained	Facebook, Instagram, WhatsApp (Meta)	fit strained	DRG Center draft proposing formal USAID-Facebook partnership on content policy, May 2021
+c3_11-a021	proposed	split	Facebook, Instagram, WhatsApp (Meta)	fit split	DRG proposal to Meta: expand Facebook content moderation to under-covered places, January 2022

@@ -8,15 +8,24 @@ Run from the root of the analysis repository (a release folder):
     python3 -I method/scripts/recount_keys.py r1          the third reading (hidden passages found again)
     python3 -I method/scripts/recount_keys.py fieldcheck  the field check (known items of `attribution` by expected value)
     python3 -I method/scripts/recount_keys.py figures     the topic figures (false lines planted in the copies their readers checked)
-    python3 -I method/scripts/recount_keys.py all
-    (--root <folder> for a repository elsewhere)
+    python3 -I method/scripts/recount_keys.py present --data <data repository>
+                                                          the keys of the first audit and the referee against the rows as
+                                                          they stand: how many key lines' true value the present row no longer
+                                                          has, and how many rows now carry the planted value
+    python3 -I method/scripts/recount_keys.py all [--data <data repository>]   (`present` only when the data repository is found)
+    (--root <folder> for a repository elsewhere; --data defaults to ../usaid-files-data beside the root)
 Prints one line per check and exits 1 when the key and its score disagree. Reads method/keys/ and, for r1, also
 method/checks/third_reading_proposed_all.jsonl and the matching rule of method/scripts/check_third.py; writes nothing.
 
-What the scores rest on: the auditors' and the referee's lane folders (their findings and decisions), which are kept by the author
-outside the repositories. `x2` and `x3` therefore recount the plants from the key and the catches from the score, and check that the
+What the scores rest on: the auditors' and the referee's lane folders (their findings and decisions), which are not in the two
+repositories (the author keeps them). `x2` and `x3` therefore recount the plants from the key and the catches from the score, and check that the
 two agree on the plants of every lane; `r1` also re-applies the scoring rule of scripts/score_third.py to the proposed rows, which are
 in this repository. (readmefix3, docs/waves/README_FIX3_BRIEF.md, ruling 3, 2026-12-08.)
+`present` (repofigs, docs/waves/REPO_INTEGRATE_BRIEF.md, Amendment 2, B ruling 7, 2026-12-08): a key gives each item's true value as
+the row stood when the check was made; rows changed later (a grade by the referee, a test at a later check). It reads the data
+repository's rows.jsonl (and rows_excluded.jsonl) for the fields and this repository's row_tests.tsv for the tests (a row not listed
+there has none) and compares every line of x2_plants.jsonl and x3_plants.jsonl (an x3 item id is `A-` or `F-` before the row's uid).
+A row "now carries the planted value" when its field equals the planted value (for `tests`: every planted test is among its tests).
 """
 import argparse, collections, csv, importlib.util, json, os, sys
 
@@ -104,6 +113,48 @@ def fieldcheck(K, root):
     return line, agree
 
 
+def present_counts(K, root, data):
+    """x2 and x3 key lines against the rows as they stand now (the data repository's rows and this repository's row_tests.tsv):
+    {name: dict(lines, true, changed, rows_changed, planted, rows_planted, missing)}."""
+    rows = {}
+    for f in ('rows.jsonl', 'rows_excluded.jsonl'):
+        p = os.path.join(data, f)
+        if os.path.exists(p):
+            for r in jsonl(p):
+                rows.setdefault(r['uid'], r)
+    tests = {r['uid']: sorted(r['tests'].split()) for r in tsv(os.path.join(root, 'row_tests.tsv'))}
+    res = {}
+    for name, f, idk in (('x2', 'x2_plants.jsonl', 'uid'), ('x3', 'x3_plants.jsonl', 'item_id')):
+        key = jsonl(os.path.join(K, f))
+        changed, planted_now, missing = [], [], []
+        for k in key:
+            u = k[idk] if name == 'x2' else k[idk].split('-', 1)[1]
+            if u not in rows:
+                missing.append(u); continue
+            now = tests.get(u, []) if k['field'] == 'tests' else rows[u].get(k['field'])
+            true = sorted(k['true']) if k['field'] == 'tests' else k['true']
+            if now != true:
+                changed.append(u)
+                if (k['field'] == 'tests' and set(k['planted']) <= set(now)) or (k['field'] != 'tests' and now == k['planted']):
+                    planted_now.append(u)
+        res[name] = dict(lines=len(key), true=len(key) - len(changed) - len(missing), changed=len(changed), rows_changed=sorted(set(changed)),
+                         planted=len(planted_now), rows_planted=sorted(set(planted_now)), missing=len(missing))
+    return res
+
+
+def present(K, root, data):
+    """The line of `present`: how many x2 and x3 key lines' true value the present row still has."""
+    out, ok = [], True
+    for name, c in present_counts(K, root, data).items():
+        ok = ok and not c['missing']
+        rc, rp = c['rows_changed'], c['rows_planted']
+        out.append(f'{name}: {c["lines"]} key lines; the present row has the true value in {c["true"]}, '
+                   f'another value in {c["changed"]} ({len(rc)} row{"" if len(rc) == 1 else "s"}: {" ".join(rc) or "none"}), '
+                   f'the planted value in {c["planted"]} of those ({len(rp)} row{"" if len(rp) == 1 else "s"}: {" ".join(rp) or "none"}); '
+                   f'rows not found {c["missing"]}')
+    return 'present: ' + ' | '.join(out), ok
+
+
 FIGURE_OF = {'georgia_timeline': 'Georgia', 'own_image': 'own image', 'ukraine_timeline': 'Ukraine', 'price_list': 'amounts'}
 
 
@@ -119,16 +170,21 @@ def figures(K):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument('check', choices=['x2', 'x3', 'r1', 'fieldcheck', 'figures', 'all'])
+    ap.add_argument('check', choices=['x2', 'x3', 'r1', 'fieldcheck', 'figures', 'present', 'all'])
     ap.add_argument('--root', default='.', help='the root of the analysis repository (default: the current folder)')
+    ap.add_argument('--data', default='', help='the root of the data repository (default: ../usaid-files-data beside the root)')
     a = ap.parse_args()
     K = os.path.join(a.root, 'method/keys')
     if not os.path.isdir(K):
         sys.exit(f'{K}: no such folder (run from the root of the analysis repository, or give --root)')
+    data = a.data or os.path.join(os.path.dirname(os.path.abspath(a.root)), 'usaid-files-data')
+    if a.check == 'present' and not os.path.exists(os.path.join(data, 'rows.jsonl')):
+        sys.exit(f'{data}: no rows.jsonl (give --data, the root of the data repository)')
+    checks = ['x2', 'x3', 'r1', 'fieldcheck', 'figures'] + (['present'] if os.path.exists(os.path.join(data, 'rows.jsonl')) else [])
     ok = True
-    for c in (['x2', 'x3', 'r1', 'fieldcheck', 'figures'] if a.check == 'all' else [a.check]):
+    for c in (checks if a.check == 'all' else [a.check]):
         line, good = {'x2': lambda: x2(K), 'x3': lambda: x3(K), 'r1': lambda: r1(K, a.root), 'fieldcheck': lambda: fieldcheck(K, a.root),
-                      'figures': lambda: figures(K)}[c]()
+                      'figures': lambda: figures(K), 'present': lambda: present(K, a.root, data)}[c]()
         print(line)
         ok = ok and good
     sys.exit(0 if ok else 1)

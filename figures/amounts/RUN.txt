@@ -1,0 +1,118 @@
+RUN.txt: the trial of figures/amounts/: rebuilt and checked from the two repositories only
+
+Started (date -u): 2026-12-08T06:27:20Z
+Copies: <trial>/usaid-files-analysis = release/analysis-v1.2 (git 2fca7ab8cb4fc22bb7a9b9a0206283ceab337816 2026-12-07 (clean)); <trial>/usaid-files-data = release/data-v1.1 (git 84a30e9c9421644987951cd25decfb30335ee373 2026-12-07 (clean)).
+The pack put in its place, figures/amounts/: 21 files added; the published files it also holds (amounts_1_paid_for.png, amounts_2_proposed.png, elements.tsv, claims.tsv) are byte for byte the copies already there.
+Shell: env -i PATH=<python env>/bin:/usr/bin:/bin HOME=<empty home> PLAYWRIGHT_BROWSERS_PATH=<browsers> bash --noprofile --norc -c "<command>", from <trial>/usaid-files-analysis. Its whole environment (env | sort):
+    HOME=<trial>/home
+    PATH=<python env>/bin:/usr/bin:/bin
+    PLAYWRIGHT_BROWSERS_PATH=<browsers>
+    PWD=<trial>/usaid-files-analysis
+    SHLVL=1
+    _=/usr/bin/env
+No variable names the project folder or a drawing lane.
+
+1. Build, the command of REPRODUCE.md as written (2026-12-08T06:27:29Z, 1.3 s, exit 0):
+    $ python3 -I figures/amounts/build/build.py --data ../usaid-files-data --out ../rebuilt/amounts
+    build: image A (amounts_1_paid_for); page 2625 x 4060; 42 lines, 29 activities; 0 layout faults
+    build: image B (amounts_2_proposed); page 2625 x 2418; 17 lines, 15 activities; 0 layout faults
+    browser: 151.0.7922.34
+    fonts: build/fonts/ only: Inter-Bold.otf, Inter-ExtraBold.otf, Inter-Italic.otf, Inter-Medium.otf, Inter-Regular.otf, Inter-SemiBold.otf, NotoSans-Regular.ttf, NotoSerif-Regular.ttf
+    table: versions/2026-12-07c/cuts/amounts.v2.tsv sha256 303fbfdd7f40b564551357125abb41130887f87085cb714753c5eaa995fae7ee
+    table: versions/2026-12-07c/cuts/ERRATA.md sha256 bd5be4ae3b984457d10ab81a2b0c35fe52094c3d1765892699211a69799d9546
+    table: versions/2026-12-07c/cuts/amounts.tsv sha256 b166402a794129f4141ce29328537be884443538ed5e96e5c377caf46489728c
+    table: versions/2026-12-07c/cuts/CUTS.md sha256 89c87b5386e39bd5881ea1225118a597515a71b5a210fcd223977aa5f4f39cb0
+    table: versions/2026-12-07c/catalogue_activities.tsv sha256 e1d9857b677701cc0b4a3f68ecdd290047c1afb06465be05427ae86fe725b9d0
+    table: versions/2026-12-07c/catalogue_rows.tsv sha256 e0c249ea1603527b5acb575c6a69f0e63cd6107dc721e26381b1e199c7b164bc
+    table: versions/2026-12-07c/CATALOGUE.md sha256 31579e6b97bcabbadcb1c208cedca67fcbc813dc57ccef946223efa9a4b3b634
+    table: versions/2026-12-07c/figure_table_plain_fit.tsv sha256 d42116e7d716a2e1b59279deeee9e0c87b8af6fd9d23be1689ee5857655389cd
+    table: activities/pairs_kept_apart_or_merged.tsv sha256 e93e0386d76a5de1a27733b41e820fcf28c264c09da22b3710bffbd7b80b5dbe
+    table: versions/2026-12-07c/figure_elements_plain_fit.tsv sha256 8ed134c2616c5b3c33fa79bcb3f6bfc96622d6657c7b5a05be3e6d0246052eb0
+    record: <trial>/usaid-files-analysis/figures/amounts/build/inputs/record.tsv sha256 15fef9a29d69a983b403bfe2b21cd318d1259809dc335f765db9beac4681d93a
+    image A: 2625 x 4060; 325 text elements, 44 marks
+    image B: 2625 x 2418; 161 text elements, 18 marks
+    wrote ../rebuilt/amounts/amounts_1_paid_for.png sha256 5505575623823d96e5ddee939a9583a65372fa96baf3f418fafe8902d930a059: EQUAL to the published amounts_1_paid_for.png
+    wrote ../rebuilt/amounts/amounts_2_proposed.png sha256 9c02c5cfc34db0bb7417fb231085367a407286d48c074898129b483fae1306be: EQUAL to the published amounts_2_proposed.png
+    wrote ../rebuilt/amounts/elements.tsv sha256 7a9a14979e9aed527aad18416f6e8c0f79dd6647a066c7afc142a4e6c3a7f18a: EQUAL to the published elements.tsv
+
+Files written into ../rebuilt/amounts/ (7):
+    amounts_1_paid_for.html  sha256 b3c7ed6840056ebb9a663a22f89d394d7471fa0f378d6eafcc15582e0d20d837
+    amounts_1_paid_for.png  sha256 5505575623823d96e5ddee939a9583a65372fa96baf3f418fafe8902d930a059
+    amounts_1_paid_for_dom.json  sha256 8456a2dbcd2cbfa88ea12f9c6c307f9aa01c103281c07979051d6427e1d3041c
+    amounts_2_proposed.html  sha256 f72dd1578aaf7dc50b9b13140c02966b1d512088811e230badd67de4476697eb
+    amounts_2_proposed.png  sha256 9c02c5cfc34db0bb7417fb231085367a407286d48c074898129b483fae1306be
+    amounts_2_proposed_dom.json  sha256 28454d282d3d27651e3b4e2e771e794fcf25490171804da8383dd4cf0b77082a
+    elements.tsv  sha256 7a9a14979e9aed527aad18416f6e8c0f79dd6647a066c7afc142a4e6c3a7f18a
+    amounts_1_paid_for.png: rebuilt sha256 5505575623823d96e5ddee939a9583a65372fa96baf3f418fafe8902d930a059, published 5505575623823d96e5ddee939a9583a65372fa96baf3f418fafe8902d930a059: EQUAL byte for byte
+    amounts_2_proposed.png: rebuilt sha256 9c02c5cfc34db0bb7417fb231085367a407286d48c074898129b483fae1306be, published 9c02c5cfc34db0bb7417fb231085367a407286d48c074898129b483fae1306be: EQUAL byte for byte
+    elements.tsv: rebuilt sha256 7a9a14979e9aed527aad18416f6e8c0f79dd6647a066c7afc142a4e6c3a7f18a, published 7a9a14979e9aed527aad18416f6e8c0f79dd6647a066c7afc142a4e6c3a7f18a: EQUAL byte for byte
+
+1b. The same build with --system-fonts (the machine's fontconfig, as the drawing lane drew it; fonts-inter 4.1+ds-1 and fonts-noto-core 20201225-2build1 installed) (1.5 s, exit 0):
+    $ python3 -I figures/amounts/build/build.py --data ../usaid-files-data --out ../rebuilt_system_fonts/amounts --system-fonts
+    amounts_1_paid_for.png: EQUAL byte for byte to the published picture
+    amounts_2_proposed.png: EQUAL byte for byte to the published picture
+
+2. check_figure.py, the command of REPRODUCE.md as written (2026-12-08T06:27:32Z, 0.1 s, exit 0):
+    $ python3 -I figures/amounts/check_figure.py --data ../usaid-files-data
+    element kind kicker: 2 elements; 0 checked against a source in the two repositories; 2 the figure's own wording (no source to check); 0 resting on a source outside both repositories; 0 failures
+    element kind title: 2 elements; 2 checked against a source in the two repositories; 0 the figure's own wording (no source to check); 0 resting on a source outside both repositories; 0 failures
+    element kind subtitle: 2 elements; 2 checked against a source in the two repositories; 0 the figure's own wording (no source to check); 0 resting on a source outside both repositories; 0 failures
+    element kind key title: 2 elements; 0 checked against a source in the two repositories; 2 the figure's own wording (no source to check); 0 resting on a source outside both repositories; 0 failures
+    element kind key badge word: 3 elements; 0 checked against a source in the two repositories; 3 the figure's own wording (no source to check); 0 resting on a source outside both repositories; 0 failures
+    element kind key definition: 3 elements; 1 checked against a source in the two repositories; 2 the figure's own wording (no source to check); 0 resting on a source outside both repositories; 0 failures
+    element kind key note: 12 elements; 0 checked against a source in the two repositories; 12 the figure's own wording (no source to check); 0 resting on a source outside both repositories; 0 failures
+    element kind key scope: 8 elements; 0 checked against a source in the two repositories; 8 the figure's own wording (no source to check); 0 resting on a source outside both repositories; 0 failures
+    element kind group heading: 2 elements; 0 checked against a source in the two repositories; 2 the figure's own wording (no source to check); 0 resting on a source outside both repositories; 0 failures
+    element kind group definition: 2 elements; 1 checked against a source in the two repositories; 1 the figure's own wording (no source to check); 0 resting on a source outside both repositories; 0 failures
+    element kind group note: 2 elements; 0 checked against a source in the two repositories; 2 the figure's own wording (no source to check); 0 resting on a source outside both repositories; 0 failures
+    element kind section heading: 4 elements; 0 checked against a source in the two repositories; 4 the figure's own wording (no source to check); 0 resting on a source outside both repositories; 0 failures
+    element kind pair number: 17 elements; 17 checked against a source in the two repositories; 0 the figure's own wording (no source to check); 0 resting on a source outside both repositories; 0 failures
+    element kind label: 44 elements; 44 checked against a source in the two repositories; 0 the figure's own wording (no source to check); 0 resting on a source outside both repositories; 0 failures
+    element kind tests: 44 elements; 44 checked against a source in the two repositories; 0 the figure's own wording (no source to check); 0 resting on a source outside both repositories; 0 failures
+    element kind badge: 59 elements; 59 checked against a source in the two repositories; 0 the figure's own wording (no source to check); 0 resting on a source outside both repositories; 0 failures
+    element kind amount: 59 elements; 59 checked against a source in the two repositories; 0 the figure's own wording (no source to check); 0 resting on a source outside both repositories; 0 failures
+    element kind scope mark: 59 elements; 59 checked against a source in the two repositories; 0 the figure's own wording (no source to check); 0 resting on a source outside both repositories; 0 failures
+    element kind quotation: 59 elements; 59 checked against a source in the two repositories; 0 the figure's own wording (no source to check); 0 resting on a source outside both repositories; 0 failures
+    element kind source line: 59 elements; 59 checked against a source in the two repositories; 0 the figure's own wording (no source to check); 0 resting on a source outside both repositories; 0 failures
+    element kind not-ordered reason: 12 elements; 12 checked against a source in the two repositories; 0 the figure's own wording (no source to check); 0 resting on a source outside both repositories; 0 failures
+    element kind line note: 1 elements; 0 checked against a source in the two repositories; 1 the figure's own wording (no source to check); 0 resting on a source outside both repositories; 0 failures
+    element kind also printed as: 4 elements; 4 checked against a source in the two repositories; 0 the figure's own wording (no source to check); 0 resting on a source outside both repositories; 0 failures
+    element kind tag: 6 elements; 6 checked against a source in the two repositories; 0 the figure's own wording (no source to check); 0 resting on a source outside both repositories; 0 failures
+    element kind grade note: 1 elements; 1 checked against a source in the two repositories; 0 the figure's own wording (no source to check); 0 resting on a source outside both repositories; 0 failures
+    element kind foot heading: 2 elements; 0 checked against a source in the two repositories; 2 the figure's own wording (no source to check); 0 resting on a source outside both repositories; 0 failures
+    element kind foot: 14 elements; 4 checked against a source in the two repositories; 10 the figure's own wording (no source to check); 0 resting on a source outside both repositories; 0 failures
+    element kind sources: 2 elements; 2 checked against a source in the two repositories; 0 the figure's own wording (no source to check); 0 resting on a source outside both repositories; 0 failures
+    element kind mark: key badge: 3 elements; 3 checked against a source in the two repositories; 0 the figure's own wording (no source to check); 0 resting on a source outside both repositories; 0 failures
+    element kind mark: badge: 59 elements; 59 checked against a source in the two repositories; 0 the figure's own wording (no source to check); 0 resting on a source outside both repositories; 0 failures
+    claim lines "line": 59; 59 checked
+    claim lines "row grade differs from strongest grade": 4; 4 checked
+    claim lines "sentence on the images": 25; 25 checked
+    claim lines "not named: strained or split under every test": 9; 9 checked
+    claim lines "not named: plain fit whose only rows are scope unclear": 1; 1 checked
+    claim lines "rule": 4; 0 checked; 4 rules in words (nothing to check)
+    rule: each image draws the lines the tables give for its grade group, and no other: holds
+    rule: the activities stand in the owner's order (largest ordered line first, then the blocks set apart), parts under their programs, each activity's lines in the rule's order: holds
+    rule: every line set apart carries its reason: holds
+    rule: the members of a kept-apart group carry one number, on either image; different groups, different numbers: holds
+    rule: every dollar figure on the images is printed in a table cell or on a page (no sum, no typed figure): holds
+    rule: every date on the images stands on a page of the documents: holds
+    elements: 548 (image A 369, image B 179); 497 checked against a table cell, row quotation or page text in the two repositories; 51 the figure's own wording; 0 resting on a source outside both repositories
+    claim lines: 102; 98 checked
+    tables read (pins checked): 10; documents read: 37 (text/ of the data repository)
+    CHECK PASS 548 elements
+
+3. check_figure.py --control, the command of REPRODUCE.md as written (2026-12-08T06:27:32Z, 0.1 s, exit 0):
+    $ python3 -I figures/amounts/check_figure.py --data ../usaid-files-data --control
+    control: the element of A_x1_33-059 changed from '$24.7 million' to '$27.4 million' in the element and its record row: REPORTED: A-E055: AMOUNT '$27.4 million' is not the cell '$24.7 million'
+    control: the element of Q_x1_33-059 changed from 'resilience' to 'strength' in the element and its record row: REPORTED: A-E057: QUOTATION "to increase the strength of Ukraine's democracy wi" is not a contiguous run of the cell of x1_33-059
+    CONTROL PASS 2 of 2 planted changes reported
+
+Ended (date -u): 2026-12-08T06:27:32Z
+
+Result: every picture and elements.tsv rebuilt EQUAL byte for byte to the published files; check: CHECK PASS 548 elements; control: CONTROL PASS 2 of 2 planted changes reported.
+
+Notes added after the trial:
+- REPRODUCE.md as it stood in the trial (sha256 f3e9ee06197eda4835c1a893dfe9a1dea6495903ed8d4aff3d4e627c69d49a5a) had its section "What the trial saw" still empty; after the trial only that section was written; its commands and the rest are unchanged.
+- Files read: a second copy of the same releases with the same pack, the same commands run under strace (openat), gave the files the build and the check open inside the two repositories; build/INPUTS.tsv lists them with their sha256 (and every font file the build gives the browser).
+- In that strace run the browser opened no fontconfig, FreeType or HarfBuzz library of the system. The system packages whose libraries the build opened (the browser and Python), 63, with their versions on the trial machine:
+    libasound2t64 1.2.15.3-1ubuntu1.2; libatk-bridge2.0-0t64 2.60.4-0ubuntu0.1; libatk1.0-0t64 2.60.4-0ubuntu0.1; libatomic1 16-20260322-1ubuntu1; libatspi2.0-0t64 2.60.4-0ubuntu0.1; libblkid1 2.41.3-3ubuntu2.2; libbsd0 0.12.2-2build2; libbz2-1.0 1.0.8-6ubuntu0.1; libc6 2.43-2ubuntu2.7; libdbus-1-3 1.16.2-2ubuntu4; libdisplay-info3 0.3.0-1; libdrm-amdgpu1 2.4.131-1; libdrm2 2.4.131-1; libedit2 3.1-20251016-1; libelf1t64 0.194-4; libexpat1 2.7.4-1ubuntu0.4; libffi8 3.5.2-4; libgbm1 26.0.8-1ubuntu0.3; libgcc-s1 16-20260322-1ubuntu1; libglib2.0-0t64 2.88.0-1ubuntu0.1; libllvm21 1:21.1.8-6ubuntu1; liblzma5 5.8.3-1ubuntu0.1; libmd0 1.1.0-2build4; libmount1 2.41.3-3ubuntu2.2; libnspr4 2:4.38.2-1ubuntu1; libnss3 2:3.120-1ubuntu2.2; libpci3 1:3.14.0-1build2; libpcre2-8-0 10.46-1ubuntu0.1; libselinux1 3.9-4build1; libssl3t64 3.5.5-1ubuntu3.7; libstdc++6 16-20260322-1ubuntu1; libsystemd0 259.9-0ubuntu0.1; libtinfo6 6.6+20251231-1; libudev1 259.9-0ubuntu0.1; libuuid1 2.41.3-3ubuntu2.2; libva-drm2 2.23.0-1ubuntu1; libva2 2.23.0-1ubuntu1; libwayland-client0 1.24.0-2; libx11-6 2:1.8.13-1ubuntu0.1; libx11-xcb1 2:1.8.13-1ubuntu0.1; libxau6 1:1.0.11-1build2; libxcb-dri3-0 1.17.0-2ubuntu1; libxcb-present0 1.17.0-2ubuntu1; libxcb-randr0 1.17.0-2ubuntu1; libxcb-shm0 1.17.0-2ubuntu1; libxcb-sync1 1.17.0-2ubuntu1; libxcb-xfixes0 1.17.0-2ubuntu1; libxcb1 1.17.0-2ubuntu1; libxcomposite1 1:0.4.6-1build1; libxdamage1 1:1.1.7-1; libxdmcp6 1:1.1.5-2; libxext6 2:1.3.4-1build3; libxfixes3 1:6.0.0-2build2; libxi6 2:1.8.2-2ubuntu0.26.04.1; libxkbcommon0 1.13.1-1; libxml2-16 2.15.2+dfsg-0.1ubuntu0.3; libxrandr2 2:1.5.4-1build1; libxrender1 1:0.9.12-1ubuntu0.26.04.1; libxres1 2:1.2.1-1build2; libxshmfence1 1.3.3-1build1; libzstd1 1.5.7+dfsg-3; mesa-vulkan-drivers 26.0.8-1ubuntu0.3; zlib1g 1:1.3.dfsg+really1.3.1-1ubuntu3.2

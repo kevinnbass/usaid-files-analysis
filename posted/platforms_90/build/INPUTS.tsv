@@ -1,0 +1,45 @@
+path	repository	sha256	what	catalogue_version
+activities/pairs_kept_apart_or_merged.tsv	analysis	e93e0386d76a5de1a27733b41e820fcf28c264c09da22b3710bffbd7b80b5dbe	the kept-apart and merged pairs of version 2026-12-07c (no two cards a kept-apart pair)	2026-12-07c (the frozen outputs of analysis-v1.2)
+figures/ukraine_timeline/claims.tsv	analysis	d7855f482dd92909ccd4fd0a94567b6207ba729256f70a13ac90be49b7d65332	check: the Ukraine figure's claims the cards cite	2026-12-07c (the frozen outputs of analysis-v1.2)
+figures/ukraine_timeline/elements.tsv	analysis	310d1176dcdf2600e1b94c0299aaa526f2f9b01e46a1f9ec74aa50c643a39ef7	the Ukraine figure's texts the cards quote	2026-12-07c (the frozen outputs of analysis-v1.2)
+row_tests.tsv	analysis	32d10e2ea2f9ff4a61c1eb7885936fe36fafc946813b2cbccd31af04c749ce25	which tests each catalogue row was graded under (the attribution of quoted rows)	2026-12-07c (the frozen outputs of analysis-v1.2)
+versions/2026-12-07c/CATALOGUE.md	analysis	31579e6b97bcabbadcb1c208cedca67fcbc813dc57ccef946223efa9a4b3b634	check: the catalogue's own description of the version (pinned)	2026-12-07c
+versions/2026-12-07c/catalogue_activities.tsv	analysis	e1d9857b677701cc0b4a3f68ecdd290047c1afb06465be05427ae86fe725b9d0	the activities, their grades and fits	2026-12-07c
+versions/2026-12-07c/catalogue_rows.tsv	analysis	e0c249ea1603527b5acb575c6a69f0e63cd6107dc721e26381b1e199c7b164bc	the rows: quotation, document, page	2026-12-07c
+versions/2026-12-07c/cuts/CUTS.md	analysis	89c87b5386e39bd5881ea1225118a597515a71b5a210fcd223977aa5f4f39cb0	the cut rules (the platform names and the counts' wording)	2026-12-07c
+versions/2026-12-07c/cuts/audience.tsv	analysis	88fb26e44b3b45a23a9ae33ad1968ddef553a4d3c91328f8a4267a844dcf68df	the audience cut (a count on the figure)	2026-12-07c
+versions/2026-12-07c/cuts/overlaps.tsv	analysis	f1a6e925060ac57a2ba391082f292787c217e56b02aa75cce9cfe9dfe74460f4	the overlaps cut (activities under two tests)	2026-12-07c
+versions/2026-12-07c/cuts/platforms.tsv	analysis	6394ff2b4898bda5da3482ca03443c975d2ab4e6be97ccd4c595f47389ea494c	the platforms cut (the 41 activities naming a company)	2026-12-07c
+versions/2026-12-07c/figure_table.tsv	analysis	0c29504dfe94ccdf6d47a7b380a0f1e0ec533b5a41b60f07cc6d322b38210425	check: the platforms line of the catalogue figure table	2026-12-07c
+versions/2026-12-07c/figure_table_plain_fit.tsv	analysis	d42116e7d716a2e1b59279deeee9e0c87b8af6fd9d23be1689ee5857655389cd	check: the same, plain fit	2026-12-07c
+text/batch-2-020.txt	data	eb5ab770efbe33c417fcf5c6ccc1554c872d791186e397081100fc87ebb4d174	page text of a document cited or searched	data-v1.1
+text/batch-2-030.txt	data	a2536adaad40f4d7acf905565b97f919e4678b090708e4d6b0eb709bcd6e357d	page text of a document cited or searched	data-v1.1
+text/batch-2-066.txt	data	f453cff469050cbf42934a52c16e37caccc1ec66667e2619e91b1ea218efd76b	page text of a document cited or searched	data-v1.1
+text/batch-2-080.txt	data	c16233dc370911479ceb0fdaecff9c9fdfd0667f255d378a21189bbafda6df51	page text of a document cited or searched	data-v1.1
+text/batch-2-097.txt	data	6b9d87858f7b1d5849bad56a83a1f5389990ad98f00cc3872c99cdc9ef606e32	page text of a document cited or searched	data-v1.1
+text/publication-003.txt	data	d924fe441c0dd1fa1d1f0abffa248fd9d4a5737e620b9dbde562809dcaadcce0	page text of a document cited or searched	data-v1.1
+text/publication-010.txt	data	d5e27db78029755d60c178bbf76850d1bfe58f9e81e514de8c97f091bdd9b403	page text of a document cited or searched	data-v1.1
+text/publication-018.txt	data	f87a5982d0a89da46e6b562c8a0d4bd8b690d4fb205152d7d5d880bb6453318c	page text of a document cited or searched	data-v1.1
+text/publication-065.txt	data	68c4f21d7b6caeadd7aa08caa8211316df98e478e9b4459871c8ca5403681803	page text of a document cited or searched	data-v1.1
+text/publication-083.txt	data	67b3a52b4c7e2a5d1fc8b4bc9853520eb83210e887d99ac1c0a3f50e57b87081	page text of a document cited or searched	data-v1.1
+text/publication-088.txt	data	dcf174764e3a9237799885f1c505be0aa51ac361d36506563200755fe1d704e4	page text of a document cited or searched	data-v1.1
+text/publication-095.txt	data	0e3a33020caf19d0e5be77eed0ee0c0f4eb8f542ed8c6d262c0183965bcf532f	page text of a document cited or searched	data-v1.1
+text/publication-099.txt	data	25044c61b813faf5ad20d8c383a8b7e443cd5a64847d7ee267d9106161bdfdd4	page text of a document cited or searched	data-v1.1
+text/publication-102.txt	data	ab78ad876969ff76be80da669074eca26b77d95aef15999381e76eb23b31c9d1	page text of a document cited or searched	data-v1.1
+text/publication-114.txt	data	a7c020ef2733103a964c926577c5206557fb948685ca6a3a24fe84c7b42fce5f	page text of a document cited or searched	data-v1.1
+text/publication-158.txt	data	fa9037b3dc06972f64d72a3a9172117b0a3b19c329267dd1f668fd04dede975a	page text of a document cited or searched	data-v1.1
+text/publication-181.txt	data	0ecddba5856dfc4c5b83dfc27e5a8ecb447bf95256699467264205e0cbbdcc7c	page text of a document cited or searched	data-v1.1
+text/publication-211.txt	data	27b98088c3ac66fff5b48e21bc5cfd59f76dff7ef66d4226ef2c4336d1fd7aed	page text of a document cited or searched	data-v1.1
+text/publication-225.txt	data	a2b91305e7429e78100140680f928c5465550c116c2cfac12c72b3c4f181347a	page text of a document cited or searched	data-v1.1
+text/publication-227.txt	data	756a0e77ea583dfe5000dd620e4f9a909428a0090468ff7ac73a8f3122e34f67	page text of a document cited or searched	data-v1.1
+text/publication-230.txt	data	980836e3dfe012c11bbce327d3b17eb75ac5df08e1f40fd800adad9c827937db	page text of a document cited or searched	data-v1.1
+text/publication-237.txt	data	ec4fbd2ac21c6eed344c7b2b042a6011031aa0b3a58e91b3c4e7b26248fea9a5	page text of a document cited or searched	data-v1.1
+text/publication-241.txt	data	0720ea3d16e4e96d0b56d98ce6b17eb725ef6c6be6280abeaf3ce0de7ae817ee	page text of a document cited or searched	data-v1.1
+text/publication-246.txt	data	e69a8b7d0a3181ea8a051664e193b320659aefb425dd3006995e3482e808b51a	page text of a document cited or searched	data-v1.1
+text/publication-247.txt	data	d6bdd7ca23af0de1923d3f1cee3dd4d592cd789d4619c42153bf8e2899b96d35	page text of a document cited or searched	data-v1.1
+text/publication-256.txt	data	06c3f7e3bd54eec72839e77babe88b18d0ec42fc94c0017c256e6f65ff7a2e19	page text of a document cited or searched	data-v1.1
+posted/platforms_90/build/inputs/record.tsv	analysis (this pack)	a36ef7ce5e5cd4cca36730d29e27218f2087603f13ef51aab9e43ee5b6ced472	every string drawn on the two images with its source (made by build/build_record.py; equal to its output)	2026-12-07c
+posted/platforms_90/build/inputs/cards_selected.tsv	analysis (this pack)	8643f7e651152c4b0b08cbf3a821deaed92db2aa7c83c80f5a26e36e39be07bc	the cards chosen (made by build/select_cards.py; equal to its output)	2026-12-07c
+posted/platforms_90/build/inputs/not_drawn.tsv	analysis (this pack)	44e81584996f8e451864f73922fbdb3af172320fb056c4f26ea88a7edbaa0937	every activity under the platforms test not drawn, with the reason (select_cards.py's output)	2026-12-07c
+posted/platforms_90/build/inputs/card_rule.md	analysis (this pack)	9b8456f5822a09e14d3fe6ca356fb4f8c491284cb13e82eb93165822eb591bc2	the card rule as the drawing lane wrote it before choosing (text)	2026-12-07c
+posted/platforms_90/build/inputs/sources_sha256.tsv	analysis (this pack)	41ca84cd98f37aedf9b4c9b909271a579eba259854dbc177f5978d7f51a73651	record, not read by the build: the files the drawing lane read with their sha256, and the repository files with the same bytes	2026-12-07c

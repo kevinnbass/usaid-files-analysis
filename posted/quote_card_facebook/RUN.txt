@@ -1,0 +1,55 @@
+RUN.txt: the trial of posted/quote_card_facebook/ (written by scripts/trial_figure_pack.py --place posted; paths: <trial> this pack's trial folder, <trials> the folder of the three trials, which holds the data copy, the Python environment and the home folder)
+started 2026-12-08T07:12:40Z; the command ended 2026-12-08T07:12:41Z; the checks ended 2026-12-08T07:12:42Z (clock: date -u)
+<trial>/analysis: a copy of the draft of release analysis-v1.4 (465 files of its MANIFEST.sha256 checked, 0 differ), in which this pack stands at posted/quote_card_facebook/ (14 files: the pack as built into the draft, without this RUN.txt, which the release adds after the trial); the copy made read-only before the command
+<trials>/data: a copy of release data-v1.2 (3273 files of its MANIFEST.sha256 checked, 0 differ), read-only
+Python: <trials>/venv, a new virtual environment of the system Python with only these packages copied in: Python 3.14.4; playwright 1.62.0, greenlet 3.5.5, pyee 13.0.1, typing_extensions 4.16.0, pillow 12.3.0
+browser: Google Chrome 158.0.8127.88 (Playwright channel "chrome")
+environment of the shell (all of it): PATH=<trials>/venv/bin:/usr/bin:/bin HOME=<trials>/home ANALYSIS=<trial>/analysis DATA=<trials>/data OUT=<trial>/out
+
+the command, as written in REPRODUCE.md ("## The command"), run with bash -e from <trial>:
+  cd "$ANALYSIS"
+  python3 -I -B posted/quote_card_facebook/build/build.py --browser chrome --out "$OUT/figure"
+  sha256sum "$OUT"/figure/*
+exit status 0
+its output:
+  render ok: quote_card_facebook.png 3000 x 3000; no overflow; Inter; browser 158.0.8127.88; sha256 ce9424318c06cff07567eddf92fb13b382d82488f17d3141e3c6fa96b36985fa; written to <trial>/out/figure
+  d2a54a9d8bc7d8ee56e8f34fe931bced48e930fa982b898aee62623fbfe7705b  <trial>/out/figure/quote_card_facebook.html
+  ce9424318c06cff07567eddf92fb13b382d82488f17d3141e3c6fa96b36985fa  <trial>/out/figure/quote_card_facebook.png
+files written under $OUT (path, bytes, sha256):
+  figure/quote_card_facebook.html	6498	d2a54a9d8bc7d8ee56e8f34fe931bced48e930fa982b898aee62623fbfe7705b
+  figure/quote_card_facebook.png	889297	ce9424318c06cff07567eddf92fb13b382d82488f17d3141e3c6fa96b36985fa
+files written or changed in the copies of the two repositories: none
+the pictures:
+  figure/quote_card_facebook.png: sha256 ce9424318c06cff07567eddf92fb13b382d82488f17d3141e3c6fa96b36985fa EQUALS the placed picture quote_card_facebook.png
+the element texts: the build writes no elements.tsv: the card's strings are those of build/inputs/card_spec.json, which check_figure.py compares with elements.tsv
+
+the checks, as written in REPRODUCE.md ("## How to check every element"), run the same way:
+  cd "$ANALYSIS"
+  python3 -I -B posted/quote_card_facebook/check_figure.py --data "$DATA"
+  python3 -I -B posted/quote_card_facebook/check_figure.py --data "$DATA" --control
+exit status 0
+their output:
+  column head: 3 elements, 0 failures
+  foot: 1 elements, 0 failures
+  red mark: 4 elements, 0 failures
+  row citation: 4 elements, 0 failures
+  row description: 4 elements, 0 failures
+  row grade: 4 elements, 0 failures
+  row place: 4 elements, 0 failures
+  row quotation: 4 elements, 0 failures
+  title: 1 elements, 0 failures
+  (structure of the whole card): 0 failures
+  CHECK PASS 29 elements
+  column head: 3 elements, 0 failures
+  foot: 1 elements, 0 failures
+  red mark: 4 elements, 0 failures
+  row citation: 4 elements, 0 failures
+  row description: 4 elements, 0 failures
+  row grade: 4 elements, 0 failures
+  row place: 4 elements, 0 failures
+  row quotation: 4 elements, 0 failures
+  title: 1 elements, 0 failures
+  (structure of the whole card): 0 failures
+  control: one number changed (row 3: "23 posts" -> "24 posts"): REPORTED: R3.words: the words are not on text/publication-018.txt p. 108: 'KAFA worked with Facebook to remove 24 posts and s'
+  control: one word changed (row 1: "Facebook credited" -> "Facebook praised"): REPORTED: R1.words: the words are not on text/publication-003.txt p. 24: 'Facebook praised the USAID-supported International'
+  CONTROL PASS: 2 of 2 changes reported

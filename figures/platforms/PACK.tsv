@@ -1,0 +1,10 @@
+path	sha256	from	published
+REPRODUCE.md	99fd85a765911ef89ef56baaba41c0235456e5b29493ed33685eee8bb99dc1ce	written by figpack_c	no
+RUN.txt	ca73cb19f5e8bb308f33200958dd07ab7ee8241bf93f5143bf2d074831d0aabe	written by figpack_c	no
+build/INPUTS.tsv	b7d4242b7b80bef46078ecc57e517948af7bdc3b631fe27785c8c4f96a2fbe2b	written by figpack_c	no
+build/build_cut3_platforms.py	af7d5812488aeffee29343eaf7ea62998e83a36a3f4a3a642efbef71b988cdfd	written by figpack_c from the drawing house's scripts/build_cut3_platforms.py (sha256 a1fb8691316cb3386bff1849c45e91d9cb5a3824a065aa7696cadf911c021be3): repackaged to read the analysis repository; the text written for a post (not on the picture) removed; drawing code unchanged	no
+build/house.py	e8b005e8d02f99f882ec0ea4bc626bd87d4d55c31157f13eb39f6c94ca40da59	written by figpack_c from the drawing house's scripts/house.py (sha256 4d0c017698ea77fd2f82d94242bb28d62a03ab2761cb575a6aaafa2ad5a5b725): repackaged: finds the analysis repository, reads the pins of build/INPUTS.tsv, writes to --out	no
+check_figure.py	6a638754d049452798b6709f89c7498b718a356677895e5ce9ec54dd4d836b49	written by figpack_c, with the rules of the drawing house's check.py (sha256 eadb2c2891606a45189466901aed1c95019d5dcead06857e4622e54ec1345fa2; planted faults left out)	no
+claims.tsv	927f529b1f60099e47dea34ebaa1c9fd4bb0816ed6ef34b9a96dc0887f5f89e0	copied from the analysis repository, figures/platforms/claims.tsv (release analysis-v1.2)	yes
+elements.tsv	27dabaf3bb3e68c0076b29b0dd4f808e4cd837a6f6fbe1ad10fc6408640f3908	copied from the analysis repository, figures/platforms/elements.tsv (release analysis-v1.2)	yes
+platforms.png	9b205d78e0230b225e3b07a0249ce22c00c679a11676f39edb7edfe5ededfbad	copied from the analysis repository, figures/platforms/platforms.png (release analysis-v1.2)	yes

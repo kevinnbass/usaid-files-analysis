@@ -1,0 +1,8 @@
+path	sha256	from	published
+REPRODUCE.md	aaa7adce9b452b6bf4720c0759802fa45d10131951da8fe2f26fb5169fb93431	written by figpack_c	no
+RUN.txt	49fe8b7d0303f620d2c73dbeab2a7f11817bfeb0c2441364ae64b5f4c007f93e	written by figpack_c	no
+build/INPUTS.tsv	1c635267c2495e80ce5391aa37a27ce1d1a96449931b0ba8a7e2e429cb7d8221	written by figpack_c	no
+build/inputs/pins_2026-12-07a.tsv	3a4d5708fa0ff46e9e7de8a52960fdcb0dd02e0c37ad4e690769bd71f24b3a13	copied by scripts/figpack_c_inputs.py from the compiler's data/cuts/pins_2026-12-07a.tsv	no
+build/inputs/pins_2026-12-07c.tsv	36fe266d27ff1621ffd78deac5bd4512037b6dcbfb2dbaf4ef66e425a3ad2adb	copied by scripts/figpack_c_inputs.py from the compiler's data/cuts/pins_2026-12-07c.tsv	no
+build/inputs/rows_2026-12-07a.tsv	53d2ed53057c412cc97622fb36d00136a4afd4f1399b8a23792bfe72bfc7b3e8	derived by scripts/figpack_c_inputs.py: uid, doc_id, activity, grade, tests of the compiler's data/rows/rows_v2.before-additions-20261207.jsonl (sha256 9938b0a77b257825b15aacd30534603580e777c4170c0356b0f0c6c4b4fbba65)	no
+build/rebuild_cuts.py	1db78555833833ba60fdf7203735aaa2a12e91861654d677f247691fdc9d22f4	written by figpack_c: the compiler's scripts/build_cuts.py (and its copies build_cuts.v1..v3-20261207.py.txt) with scripts/build_amounts_v2.py, repackaged to read the two repositories; counting code unchanged	no

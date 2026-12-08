@@ -3,7 +3,10 @@
 ## Tables, text, catalogue and figures
 Creative Commons Attribution 4.0 International (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/ . Credit: Kevin Bass (@kevinnbass).
 
-## Scripts (`method/scripts/`)
+## Fonts and map shapes in the figure packs
+The font files in `figures/*/build/fonts/` keep their own licences, given beside them (`LICENSE-Inter.txt`, `LICENSE-Noto.txt`: the SIL Open Font License 1.1, and for Inter also the Apache License 2.0). The shapes in `figures/map/build/inputs/naturalearth_lowres/` are Natural Earth's, in the public domain.
+
+## Scripts (`method/scripts/`, and the `build/` folders and `check_figure.py` of `figure/`, `cuts/`, `figures/*/` and `posted/*/`)
 MIT License
 
 Copyright (c) 2026 Kevin Bass

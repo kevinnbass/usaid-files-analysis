@@ -1,0 +1,229 @@
+RUN.txt: the trial of this pack (main), 2026-12-08T06:26:12Z (UTC, from date -u)
+
+Where: a copy of the analysis repository (release analysis-v1.2, without .git) and a copy of the data repository (release
+data-v1.1: README.md, documents.tsv, rows.tsv, MANIFEST.sha256, text/) side by side in a scratch folder, written <trial> below,
+as usaid-files-analysis and usaid-files-data; this pack put in place at figure/ (every pack file that was already published
+there had the published bytes). Each command of REPRODUCE.md was run, exactly as written there, from the root of
+usaid-files-analysis in a shell started with an empty environment (env -i) and only HOME, PATH and LANG set (listed in the log
+below); no path of the compiler's project was in the environment.
+python3 = the system Python 3.14.4 of Ubuntu 26.04.1 LTS with its python3-matplotlib 3.10.7+dfsg1 (PATH=/usr/bin:/bin).
+
+Result: the four PNG pictures and all twelve tables (figure_table, figure_rows, figure_elements, each with _plain_fit, of both
+versions) have the published bytes. The four SVGs differ from the published ones, and only in the build time written into
+<dc:date> and in the random suffixes of two clip-path names; with those set aside (build/compare_svg.py) each equals the published
+SVG. Not a pixel comparison: the SVGs are text; the element texts are identical (figure_elements*.tsv: same bytes).
+check_figure.py: CHECK PASS 328 elements; --control: CONTROL PASS 2 of 2 changes reported.
+
+The same commands, run the same way on copies of analysis-v1.3 and data-v1.2 (released while this pack was built) at
+2026-12-08T06:26:24Z: every comparison, check and control printed the same result.
+
+Files written by the commands (20), sha256:
+31dc0de0a7a5eb133ab66c64d702b70dba3881d7c5c043ec9fe7395835bf248b  ../rebuilt_figure/figure_elements.tsv  (5793 bytes)
+8ed134c2616c5b3c33fa79bcb3f6bfc96622d6657c7b5a05be3e6d0246052eb0  ../rebuilt_figure/figure_elements_plain_fit.tsv  (5756 bytes)
+0d0b02720df2a3bb5bf9f7323308bd1098d8f23ff7191d3afc9db2978e3145b8  ../rebuilt_figure/figure_rows.tsv  (23205 bytes)
+2b649e9648d1085138ed9e98f6f8abbbc1d9ce533a37e631e693302acd3be3f7  ../rebuilt_figure/figure_rows_plain_fit.tsv  (15899 bytes)
+0c29504dfe94ccdf6d47a7b380a0f1e0ec533b5a41b60f07cc6d322b38210425  ../rebuilt_figure/figure_table.tsv  (1392 bytes)
+d42116e7d716a2e1b59279deeee9e0c87b8af6fd9d23be1689ee5857655389cd  ../rebuilt_figure/figure_table_plain_fit.tsv  (1387 bytes)
+bcdbef4e747708ecae6753fc8742c90920ba27b0ec5f7b40b5a38508e6a8efba  ../rebuilt_figure/usaid_files_figure.png  (749963 bytes)
+0b13ec8c35f27e12f9a36778742091030711c39a97c8388b0bfb0ef0bed99f6d  ../rebuilt_figure/usaid_files_figure.svg  (34723 bytes)
+b77a253e647a05b28abb63a12d74a6b8e5fe0a077c9b26502f327eca0241c3fe  ../rebuilt_figure/usaid_files_figure_plain_fit.png  (756145 bytes)
+22511b2fa549487124ddfc0b091a4750c040a6942f867a844dd912fc4ec58b21  ../rebuilt_figure/usaid_files_figure_plain_fit.svg  (35411 bytes)
+60b869f62cd5518d1a142cc05e0ef10706744cf59a6d7d546e6469ea88f3ca51  ../rebuilt_figure_2026-12-07a/figure_elements.tsv  (5521 bytes)
+cb5be55593a966455cd18f4bea240cb6da2b3c4c43c0ff7e807571dc4e71cdbc  ../rebuilt_figure_2026-12-07a/figure_elements_plain_fit.tsv  (5476 bytes)
+31b9cf9a03e7765ae6b4ae42c3fcad2da348faf37e0215bebac8e92db330b53a  ../rebuilt_figure_2026-12-07a/figure_rows.tsv  (16905 bytes)
+809c0a10553662b1002c93f7490e57712a4e9dc9c0fbe901437a42ab96cbaaec  ../rebuilt_figure_2026-12-07a/figure_rows_plain_fit.tsv  (14316 bytes)
+0e0080580237535c4b2af8dca19d8925d2d856c0932fd167d16a60e0fef49c54  ../rebuilt_figure_2026-12-07a/figure_table.tsv  (1389 bytes)
+a816a595a79ba89b2dea3c4c3aab767456b8870df82ad8b8e0e18150b1688b2d  ../rebuilt_figure_2026-12-07a/figure_table_plain_fit.tsv  (1387 bytes)
+7006b71dd120acc15a1223cf2adc935e751cd401d11d41980ac27ff6260256bf  ../rebuilt_figure_2026-12-07a/usaid_files_figure.png  (726464 bytes)
+fc2a28f2c8284ba5779be1a9456b52d18692fda3d8ae3e1b5b1f1436f93c4360  ../rebuilt_figure_2026-12-07a/usaid_files_figure.svg  (34901 bytes)
+7a6b3dcc6136f2da64cacfa43eadee8361c1b17cf32ca56d9c538f3d21a5cbc0  ../rebuilt_figure_2026-12-07a/usaid_files_figure_plain_fit.png  (723625 bytes)
+813e591c0d50869bfb39f45fd71eb3ae3c56a6d50763096691c404e695f111dc  ../rebuilt_figure_2026-12-07a/usaid_files_figure_plain_fit.svg  (34673 bytes)
+
+---- the log, verbatim (with <trial> for the scratch folder) ----
+# releases: analysis-v1.2, data-v1.1
+# trial of pack main, 2026-12-08T06:26:12Z
+# shell: env -i HOME=<trial>/home PATH=/usr/bin:/bin LANG=C.UTF-8 bash --noprofile --norc, in <trial>/usaid-files-analysis
+# environment:
+#   HOME=<trial>/home
+#   LANG=C.UTF-8
+#   PATH=/usr/bin:/bin
+#   PWD=<trial>
+#   SHLVL=1
+#   _=/usr/bin/env
+# python3: /usr/bin/python3 3.14.4 matplotlib 3.10.7+dfsg1
+$ python3 -I figure/build/build_figure.py --version 2026-12-07c --fit all --out ../rebuilt_figure
+version 2026-12-07c; figure built (all activities); activities with a test 610 (574 with a test other than T4); T2 235 · T3 214 · T5 141 · T1 90 · T4 49 · T6 30
+wrote <trial>/rebuilt_figure/usaid_files_figure.png and .svg, figure_table.tsv, figure_elements.tsv, figure_rows.tsv
+matplotlib 3.10.7+dfsg1; font family Inter; font files: /usr/share/fonts/opentype/inter/Inter-Medium.otf /usr/share/fonts/opentype/inter/Inter-Regular.otf /usr/share/fonts/opentype/inter/Inter-SemiBold.otf
+# exit 0
+$ python3 -I figure/build/build_figure.py --version 2026-12-07c --fit plain --out ../rebuilt_figure
+version 2026-12-07c; figure built (plain fits only); activities with a test 363 (345 with a test other than T4); T3 133 · T2 131 · T5 94 · T1 47 · T4 20 · T6 12
+wrote <trial>/rebuilt_figure/usaid_files_figure_plain_fit.png and .svg, figure_table_plain_fit.tsv, figure_elements_plain_fit.tsv, figure_rows_plain_fit.tsv
+matplotlib 3.10.7+dfsg1; font family Inter; font files: /usr/share/fonts/opentype/inter/Inter-Medium.otf /usr/share/fonts/opentype/inter/Inter-Regular.otf /usr/share/fonts/opentype/inter/Inter-SemiBold.otf
+# exit 0
+$ python3 -I figure/build/build_figure.py --version 2026-12-07a --fit all --out ../rebuilt_figure_2026-12-07a
+version 2026-12-07a; figure built (all activities); activities with a test 410 (389 with a test other than T4); T3 152 · T2 141 · T5 109 · T1 51 · T4 28 · T6 23
+wrote <trial>/rebuilt_figure_2026-12-07a/usaid_files_figure.png and .svg, figure_table.tsv, figure_elements.tsv, figure_rows.tsv
+matplotlib 3.10.7+dfsg1; font family Inter; font files: /usr/share/fonts/opentype/inter/Inter-Medium.otf /usr/share/fonts/opentype/inter/Inter-Regular.otf /usr/share/fonts/opentype/inter/Inter-SemiBold.otf
+# exit 0
+$ python3 -I figure/build/build_figure.py --version 2026-12-07a --fit plain --out ../rebuilt_figure_2026-12-07a
+version 2026-12-07a; figure built (plain fits only); activities with a test 323 (305 with a test other than T4); T3 119 · T2 110 · T5 85 · T1 45 · T4 20 · T6 12
+wrote <trial>/rebuilt_figure_2026-12-07a/usaid_files_figure_plain_fit.png and .svg, figure_table_plain_fit.tsv, figure_elements_plain_fit.tsv, figure_rows_plain_fit.tsv
+matplotlib 3.10.7+dfsg1; font family Inter; font files: /usr/share/fonts/opentype/inter/Inter-Medium.otf /usr/share/fonts/opentype/inter/Inter-Regular.otf /usr/share/fonts/opentype/inter/Inter-SemiBold.otf
+# exit 0
+$ sha256sum ../rebuilt_figure/*.png ../rebuilt_figure_2026-12-07a/*.png
+bcdbef4e747708ecae6753fc8742c90920ba27b0ec5f7b40b5a38508e6a8efba  ../rebuilt_figure/usaid_files_figure.png
+b77a253e647a05b28abb63a12d74a6b8e5fe0a077c9b26502f327eca0241c3fe  ../rebuilt_figure/usaid_files_figure_plain_fit.png
+7006b71dd120acc15a1223cf2adc935e751cd401d11d41980ac27ff6260256bf  ../rebuilt_figure_2026-12-07a/usaid_files_figure.png
+7a6b3dcc6136f2da64cacfa43eadee8361c1b17cf32ca56d9c538f3d21a5cbc0  ../rebuilt_figure_2026-12-07a/usaid_files_figure_plain_fit.png
+# exit 0
+$ for f in ../rebuilt_figure/*; do cmp -s "$f" "figure/${f##*/}" && echo "same bytes: $f" || echo "DIFFERENT: $f"; done
+same bytes: ../rebuilt_figure/figure_elements.tsv
+same bytes: ../rebuilt_figure/figure_elements_plain_fit.tsv
+same bytes: ../rebuilt_figure/figure_rows.tsv
+same bytes: ../rebuilt_figure/figure_rows_plain_fit.tsv
+same bytes: ../rebuilt_figure/figure_table.tsv
+same bytes: ../rebuilt_figure/figure_table_plain_fit.tsv
+same bytes: ../rebuilt_figure/usaid_files_figure.png
+DIFFERENT: ../rebuilt_figure/usaid_files_figure.svg
+same bytes: ../rebuilt_figure/usaid_files_figure_plain_fit.png
+DIFFERENT: ../rebuilt_figure/usaid_files_figure_plain_fit.svg
+# exit 0
+$ for f in ../rebuilt_figure_2026-12-07a/*; do cmp -s "$f" "versions/2026-12-07a/${f##*/}" && echo "same bytes: $f" || echo "DIFFERENT: $f"; done
+same bytes: ../rebuilt_figure_2026-12-07a/figure_elements.tsv
+same bytes: ../rebuilt_figure_2026-12-07a/figure_elements_plain_fit.tsv
+same bytes: ../rebuilt_figure_2026-12-07a/figure_rows.tsv
+same bytes: ../rebuilt_figure_2026-12-07a/figure_rows_plain_fit.tsv
+same bytes: ../rebuilt_figure_2026-12-07a/figure_table.tsv
+same bytes: ../rebuilt_figure_2026-12-07a/figure_table_plain_fit.tsv
+same bytes: ../rebuilt_figure_2026-12-07a/usaid_files_figure.png
+DIFFERENT: ../rebuilt_figure_2026-12-07a/usaid_files_figure.svg
+same bytes: ../rebuilt_figure_2026-12-07a/usaid_files_figure_plain_fit.png
+DIFFERENT: ../rebuilt_figure_2026-12-07a/usaid_files_figure_plain_fit.svg
+# exit 0
+$ python3 -I figure/build/compare_svg.py ../rebuilt_figure/usaid_files_figure.svg figure/usaid_files_figure.svg
+../rebuilt_figure/usaid_files_figure.svg: 724 lines; dates ['2026-12-08T00:26:13.061848']; clip-path ids ['pf6095ae169', 'pdd660eefc7']
+figure/usaid_files_figure.svg: 724 lines; dates ['2026-12-07T13:00:22.373345']; clip-path ids ['p3f8f8ebc26', 'p749147b0aa']
+equal after the date and the clip-path ids are set aside
+# exit 0
+$ python3 -I figure/build/compare_svg.py ../rebuilt_figure/usaid_files_figure_plain_fit.svg figure/usaid_files_figure_plain_fit.svg
+../rebuilt_figure/usaid_files_figure_plain_fit.svg: 738 lines; dates ['2026-12-08T00:26:13.929688']; clip-path ids ['pd5bb74dd57', 'pa5ea63671e']
+figure/usaid_files_figure_plain_fit.svg: 738 lines; dates ['2026-12-07T13:00:25.439826']; clip-path ids ['p4a796d1c2e', 'p59b969b44d']
+equal after the date and the clip-path ids are set aside
+# exit 0
+$ python3 -I figure/build/compare_svg.py ../rebuilt_figure_2026-12-07a/usaid_files_figure.svg versions/2026-12-07a/usaid_files_figure.svg
+../rebuilt_figure_2026-12-07a/usaid_files_figure.svg: 734 lines; dates ['2026-12-08T00:26:14.827022']; clip-path ids ['p6554e67ded', 'p5602fa51b0']
+versions/2026-12-07a/usaid_files_figure.svg: 734 lines; dates ['2026-12-07T01:04:41.415980']; clip-path ids ['pd72921cdf9', 'p94ce8b566b']
+equal after the date and the clip-path ids are set aside
+# exit 0
+$ python3 -I figure/build/compare_svg.py ../rebuilt_figure_2026-12-07a/usaid_files_figure_plain_fit.svg versions/2026-12-07a/usaid_files_figure_plain_fit.svg
+../rebuilt_figure_2026-12-07a/usaid_files_figure_plain_fit.svg: 726 lines; dates ['2026-12-08T00:26:15.684403']; clip-path ids ['p668dc2ef80', 'pad2afa160d']
+versions/2026-12-07a/usaid_files_figure_plain_fit.svg: 726 lines; dates ['2026-12-07T01:04:44.192327']; clip-path ids ['p0f0316b7d4', 'pa91b310df1']
+equal after the date and the clip-path ids are set aside
+# exit 0
+$ python3 -I figure/check_figure.py
+== versions/2026-12-07a/usaid_files_figure.png (version 2026-12-07a): 81 elements
+title: 1 elements, 1 numbers checked, ok
+subtitle: 1 elements, 3 numbers checked, ok
+bar label: 6 elements, 0 numbers checked, ok
+bar total: 6 elements, 6 numbers checked, ok
+example: 6 elements, 9 numbers checked, ok
+legend: 4 elements, 0 numbers checked, ok
+legend title: 1 elements, 0 numbers checked, ok
+cell: 24 elements, 24 numbers checked, ok
+grade note: 1 elements, 0 numbers checked, ok
+poll purpose: 13 elements, 0 numbers checked, ok
+poll value: 13 elements, 13 numbers checked, ok
+poll title: 1 elements, 0 numbers checked, ok
+poll question: 1 elements, 3 numbers checked, ok
+poll note: 1 elements, 2 numbers checked, ok
+footer: 1 elements, 8 numbers checked, ok
+sources: 1 elements, 2 numbers checked, ok
+figure_table: 19 lines, each recounted, ok
+figure_rows: 47 lines, each recounted, ok
+== versions/2026-12-07a/usaid_files_figure_plain_fit.png (version 2026-12-07a): 81 elements
+title: 1 elements, 1 numbers checked, ok
+subtitle: 1 elements, 3 numbers checked, ok
+bar label: 6 elements, 0 numbers checked, ok
+bar total: 6 elements, 6 numbers checked, ok
+example: 6 elements, 9 numbers checked, ok
+legend: 4 elements, 0 numbers checked, ok
+legend title: 1 elements, 0 numbers checked, ok
+cell: 24 elements, 24 numbers checked, ok
+grade note: 1 elements, 0 numbers checked, ok
+poll purpose: 13 elements, 0 numbers checked, ok
+poll value: 13 elements, 13 numbers checked, ok
+poll title: 1 elements, 0 numbers checked, ok
+poll question: 1 elements, 3 numbers checked, ok
+poll note: 1 elements, 2 numbers checked, ok
+footer: 1 elements, 6 numbers checked, ok
+sources: 1 elements, 2 numbers checked, ok
+figure_table: 19 lines, each recounted, ok
+figure_rows: 47 lines, each recounted, ok
+== figure/usaid_files_figure.png (version 2026-12-07c): 83 elements
+title: 1 elements, 1 numbers checked, ok
+subtitle: 1 elements, 3 numbers checked, ok
+bar label: 6 elements, 0 numbers checked, ok
+bar total: 6 elements, 6 numbers checked, ok
+example: 6 elements, 9 numbers checked, ok
+legend: 4 elements, 0 numbers checked, ok
+legend title: 1 elements, 0 numbers checked, ok
+cell: 24 elements, 24 numbers checked, ok
+grade note: 1 elements, 0 numbers checked, ok
+poll purpose: 13 elements, 0 numbers checked, ok
+poll value: 13 elements, 13 numbers checked, ok
+poll title: 1 elements, 0 numbers checked, ok
+poll question: 1 elements, 3 numbers checked, ok
+poll note: 1 elements, 2 numbers checked, ok
+footer: 1 elements, 11 numbers checked, ok
+footer number: 2 elements, 2 numbers checked, ok
+sources: 1 elements, 2 numbers checked, ok
+figure_table: 19 lines, each recounted, ok
+figure_rows: 47 lines, each recounted, ok
+== figure/usaid_files_figure_plain_fit.png (version 2026-12-07c): 83 elements
+title: 1 elements, 1 numbers checked, ok
+subtitle: 1 elements, 3 numbers checked, ok
+bar label: 6 elements, 0 numbers checked, ok
+bar total: 6 elements, 6 numbers checked, ok
+example: 6 elements, 9 numbers checked, ok
+legend: 4 elements, 0 numbers checked, ok
+legend title: 1 elements, 0 numbers checked, ok
+cell: 24 elements, 24 numbers checked, ok
+grade note: 1 elements, 0 numbers checked, ok
+poll purpose: 13 elements, 0 numbers checked, ok
+poll value: 13 elements, 13 numbers checked, ok
+poll title: 1 elements, 0 numbers checked, ok
+poll question: 1 elements, 3 numbers checked, ok
+poll note: 1 elements, 2 numbers checked, ok
+footer: 1 elements, 9 numbers checked, ok
+footer number: 2 elements, 2 numbers checked, ok
+sources: 1 elements, 2 numbers checked, ok
+figure_table: 19 lines, each recounted, ok
+figure_rows: 47 lines, each recounted, ok
+CHECK PASS 328 elements
+# exit 0
+$ python3 -I figure/check_figure.py --control
+control: E026 cell T2 Paid for raised by 1 to 93: reported
+control: in E005 example T2 "images" changed to "videos": reported
+  reported: 2026-12-07c E005 example T2: "scrapes approximately 8500 videos per day from indonesian social media" stands in no row of c1_03-a030
+  reported: 2026-12-07c E026 cell T2 Paid for: numbers [93] but the tables give [92]
+CONTROL PASS 2 of 2 changes reported
+# exit 0
+
+---- experiment: the same commands under the other Python stack ----
+The same four build commands under matplotlib 3.11.1 (the virtual environment the cut pictures use):
+the layout check refuses every picture and nothing is written.
+# 2026-12-08T06:17:58Z main figures under matplotlib 3.11.1 (trial venv), same command otherwise
+$ python3 -I figure/build/build_figure.py --version 2026-12-07c --fit all --out ../experiment_main_mpl3111_2026-12-07c
+figure not saved: 4 layout faults: the label block of T3 comes within 0.03 in of the block above it; the label block of T5 comes within 0.03 in of the block above it; the label block of T6 comes within 0.03 in of the block above it; "What this does not show. The administr" overlaps "Sources: USAID F
+# exit 1
+$ python3 -I figure/build/build_figure.py --version 2026-12-07c --fit plain --out ../experiment_main_mpl3111_2026-12-07c
+figure not saved: 4 layout faults: the label block of T2 comes within 0.03 in of the block above it; the label block of T6 comes within 0.03 in of the block above it; "Distinct activities described in the 4" overlaps "How firmly the documents show it"; "What this does not show. The administr" overla
+# exit 1
+$ python3 -I figure/build/build_figure.py --version 2026-12-07a --fit all --out ../experiment_main_mpl3111_2026-12-07a
+figure not saved: 3 layout faults: the label block of T2 comes within 0.03 in of the block above it; the label block of T6 comes within 0.03 in of the block above it; "What this does not show. The administr" overlaps "Sources: USAID Files, batches 1 and 2,"
+# exit 1
+$ python3 -I figure/build/build_figure.py --version 2026-12-07a --fit plain --out ../experiment_main_mpl3111_2026-12-07a
+figure not saved: 3 layout faults: the label block of T2 comes within 0.03 in of the block above it; the label block of T6 comes within 0.03 in of the block above it; "Distinct activities described in the 4" overlaps "How firmly the documents show it"
+# exit 1
+ls: cannot access '<trial>/experiment_main_mpl3111_*': No such file or directory

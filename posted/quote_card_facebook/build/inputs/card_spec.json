@@ -1,0 +1,81 @@
+{
+ "left_head": "WHERE, WHAT, GRADE",
+ "mid_head": "THE DOCUMENT'S WORDS",
+ "right_head": "IN ITS WORDS",
+ "foot": "From the files posted on usaid.gov as the USAID Files; the administration chose which files to post, so nothing here is a share of USAID's work or budget. Each row cites the document's title and page on usaid.gov.",
+ "rows": [
+  {
+   "aid": "c1_01-a021",
+   "row": "x1_27-056",
+   "doc": "publication-003",
+   "page": 24,
+   "place": "GEORGIA",
+   "desc": "ISFED credited by Facebook for removals",
+   "grade": "Paid for",
+   "words": "Facebook credited the USAID-supported International Society for Fair Elections and Democracy for its removal of more than 500 pages",
+   "cite": "Information Memo: USAID's Response to Disinformation Across Bureaus, p. 24",
+   "big": "MORE THAN<br>500<br>PAGES",
+   "mark_words": [
+    "more than 500 pages"
+   ],
+   "bigpx": 56
+  },
+  {
+   "aid": "c1_03-a006",
+   "row": "x1_27-111",
+   "doc": "publication-003",
+   "page": 44,
+   "place": "KYRGYZ REPUBLIC",
+   "desc": "Media-K training of journalist cyber activists to report suspicious accounts",
+   "grade": "Paid for",
+   "words": "compile lists of suspicious accounts, and report them to social networks. Hundreds of troll accounts have been deactivated",
+   "cite": "Information Memo: USAID's Response to Disinformation Across Bureaus, p. 44",
+   "big": "HUNDREDS<br>OF TROLL<br>ACCOUNTS",
+   "mark_words": [
+    "hundreds of troll accounts"
+   ],
+   "bigpx": 50
+  },
+  {
+   "aid": "c1_01-a051",
+   "row": "x1_20-166",
+   "doc": "publication-018",
+   "page": 108,
+   "place": "LIBYA",
+   "desc": "KAFA removal of posts and accounts, Oct. 2022-March 2023",
+   "grade": "Paid for",
+   "words": "KAFA worked with Facebook to remove 23 posts and shut down five accounts (and replica accounts) linked to Libyan and proxy threat actors (including the Wagner Group)",
+   "cite": "DRG-KER II Program Review of Information Integrity and Resilience Activities, p. 108",
+   "big": "23<br>POSTS",
+   "mark_words": [
+    "23 posts"
+   ]
+  },
+  {
+   "aid": "c1_06-a012",
+   "row": "x1_39-002",
+   "doc": "publication-213",
+   "page": 1,
+   "place": "NO COUNTRY NAMED",
+   "desc": "List of USAID partners given to Google for research and Trusted Flagger, May 2022",
+   "grade": "Done",
+   "words": "a list of potential partners for you to consider for dis/misinformation research projects, Trusted Flagger Program, and any reports of problematic content / behavior -- each of these is a USAID partner.",
+   "cite": "Re: USAID - Google Meeting Follow-up, p. 1",
+   "big": "TRUSTED<br>FLAGGER",
+   "mark_words": [
+    "trusted flagger"
+   ],
+   "bigpx": 52
+  }
+ ],
+ "hsize": 46,
+ "qsize": 27,
+ "bsize": 27,
+ "csize": 19,
+ "bigpx": 72,
+ "cols": "390px 64px minmax(0,1fr) 340px",
+ "redw": 340,
+ "headline": "USAID memo, 2022: \"In Georgia, Facebook credited the USAID-supported International Society for Fair Elections and Democracy for its removal of more than 500 pages, 100 Facebook accounts and 120 groups, and 56 Instagram accounts that were spreading disinformation.\"",
+ "headline_html": "<span class=\"h1a\">USAID memo, 2022: \"In Georgia, Facebook credited the <span class=\"nw\">USAID-supported</span> International Society for Fair Elections and Democracy for its removal of more than 500 pages, 100 Facebook accounts and 120 groups, and 56 Instagram accounts that were spreading disinformation.\"</span>",
+ "item": "W1"
+}

@@ -1,0 +1,12 @@
+path	repository	sha256	what	catalogue_version
+activities/pairs_kept_apart_or_merged.tsv	analysis	e93e0386d76a5de1a27733b41e820fcf28c264c09da22b3710bffbd7b80b5dbe	check: the kept-apart pairs (version 2026-12-07c; none of the card's four activities is in a kept-apart pair in any version)	2026-12-07c (the frozen outputs of analysis-v1.2)
+versions/2026-12-07a/CATALOGUE.md	analysis	42f7f3d6ea8eb7b4793803cf08b5ad7d0f2a8f148517022251612fe880a629e9	check: the catalogue's own description of the version (pinned)	2026-12-07a
+versions/2026-12-07a/catalogue_activities.tsv	analysis	b9125ab17c652fc9b0ecf2611cb8f648695f22fa66163b227ea7ed0cd3b5e385	check: the activities, their countries, labels, grades and fits under the platforms test	2026-12-07a
+versions/2026-12-07a/catalogue_rows.tsv	analysis	9f64a4b07f9ba7ed6b82fe1f1ec8d787fa22ff1c0e1ec10709d2ee517557c501	check: the rows: quotation, document, page, document title	2026-12-07a
+versions/2026-12-07a/figure_table.tsv	analysis	0e0080580237535c4b2af8dca19d8925d2d856c0932fd167d16a60e0fef49c54	check: the catalogue figure table (pinned)	2026-12-07a
+versions/2026-12-07a/figure_table_plain_fit.tsv	analysis	a816a595a79ba89b2dea3c4c3aab767456b8870df82ad8b8e0e18150b1688b2d	check: the same, plain fit (pinned)	2026-12-07a
+text/publication-003.txt	data	d924fe441c0dd1fa1d1f0abffa248fd9d4a5737e620b9dbde562809dcaadcce0	page text of a document cited or searched	data-v1.1
+text/publication-018.txt	data	f87a5982d0a89da46e6b562c8a0d4bd8b690d4fb205152d7d5d880bb6453318c	page text of a document cited or searched	data-v1.1
+text/publication-213.txt	data	31a4647651d75f3de846ef7807c4d57ac81e0b0dd9dc1420f3599da3028ad150	page text of a document cited or searched	data-v1.1
+posted/quote_card_facebook/build/inputs/card_spec.json	analysis (this pack)	b640c652173824574fd096be46a13c3858661e18246204246897727afadd5bd0	every string of the card, with its activity, row, document and page (the drawing lane's specification, item W1)	2026-12-07a
+posted/quote_card_facebook/build/inputs/catalogue_hashes.tsv	analysis (this pack)	b5ea47e0823bf681da09c1ca3738c99ecd0420d2b9ff28469e9911d353b0b298	record, not read by the build: the catalogue files the drawing lane pinned with their sha256 (version 2026-12-07a), and the repository files with the same bytes	2026-12-07a

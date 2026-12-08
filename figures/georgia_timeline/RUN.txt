@@ -1,0 +1,88 @@
+RUN.txt: the trial of figures/georgia_timeline/: rebuilt and checked from the two repositories only
+
+Started (date -u): 2026-12-08T06:27:20Z
+Copies: <trial>/usaid-files-analysis = release/analysis-v1.2 (git 2fca7ab8cb4fc22bb7a9b9a0206283ceab337816 2026-12-07 (clean)); <trial>/usaid-files-data = release/data-v1.1 (git 84a30e9c9421644987951cd25decfb30335ee373 2026-12-07 (clean)).
+The pack put in its place, figures/georgia_timeline/: 12 files added; the published files it also holds (georgia_timeline.png, elements.tsv, claims.tsv) are byte for byte the copies already there.
+Shell: env -i PATH=<python env>/bin:/usr/bin:/bin HOME=<empty home> PLAYWRIGHT_BROWSERS_PATH=<browsers> bash --noprofile --norc -c "<command>", from <trial>/usaid-files-analysis. Its whole environment (env | sort):
+    HOME=<trial>/home
+    PATH=<python env>/bin:/usr/bin:/bin
+    PLAYWRIGHT_BROWSERS_PATH=<browsers>
+    PWD=<trial>/usaid-files-analysis
+    SHLVL=1
+    _=/usr/bin/env
+No variable names the project folder or a drawing lane.
+
+1. Build, the command of REPRODUCE.md as written (2026-12-08T06:27:21Z, 1.2 s, exit 0):
+    $ python3 -I figures/georgia_timeline/build/build.py --out ../rebuilt/georgia_timeline
+    browser: 151.0.7922.34
+    fonts: build/fonts/ only: Inter-Bold.otf, Inter-Regular.otf, Inter-SemiBold.otf, NotoSans-Regular.ttf
+    layout: none | column bottoms: 1357,1273 footer-top 1374 | font: inter
+    size: (3000, 3000)
+    record: <trial>/usaid-files-analysis/figures/georgia_timeline/build/inputs/record.tsv sha256 691e72cf4c1a86f225c14f64f3fe4c5a647fcefccf86371c33384bce9793da21
+    wrote ../rebuilt/georgia_timeline/georgia_timeline.png sha256 345e0f9aee72b23836284aaa7178b1b75c6b6430457bbc96ff5ce4ec91b4a6ba: EQUAL to the published georgia_timeline.png
+    wrote ../rebuilt/georgia_timeline/elements.tsv sha256 a2c1cc0e07eb82b106cec32073036665b3c37b7ee9e5952fb9c95b2040bc1024: EQUAL to the published elements.tsv
+
+Files written into ../rebuilt/georgia_timeline/ (3):
+    elements.tsv  sha256 a2c1cc0e07eb82b106cec32073036665b3c37b7ee9e5952fb9c95b2040bc1024
+    figure.html  sha256 ce16dd71c2d045c553fbac70970cb0d0e270b6cc3caa0adcdbe511449ff3bd48
+    georgia_timeline.png  sha256 345e0f9aee72b23836284aaa7178b1b75c6b6430457bbc96ff5ce4ec91b4a6ba
+    georgia_timeline.png: rebuilt sha256 345e0f9aee72b23836284aaa7178b1b75c6b6430457bbc96ff5ce4ec91b4a6ba, published 345e0f9aee72b23836284aaa7178b1b75c6b6430457bbc96ff5ce4ec91b4a6ba: EQUAL byte for byte
+    elements.tsv: rebuilt sha256 a2c1cc0e07eb82b106cec32073036665b3c37b7ee9e5952fb9c95b2040bc1024, published a2c1cc0e07eb82b106cec32073036665b3c37b7ee9e5952fb9c95b2040bc1024: EQUAL byte for byte
+
+1b. The same build with --system-fonts (the machine's fontconfig, as the drawing lane drew it; fonts-inter 4.1+ds-1 and fonts-noto-core 20201225-2build1 installed) (1.1 s, exit 0):
+    $ python3 -I figures/georgia_timeline/build/build.py --out ../rebuilt_system_fonts/georgia_timeline --system-fonts
+    georgia_timeline.png: EQUAL byte for byte to the published picture
+
+2. check_figure.py, the command of REPRODUCE.md as written (2026-12-08T06:27:23Z, 0.2 s, exit 0):
+    $ python3 -I figures/georgia_timeline/check_figure.py --data ../usaid-files-data
+    element kind own: 29 elements; 19 checked against a source in the two repositories; 9 the figure's own wording (a ruling on wording, no source to check); 1 resting on a source outside both repositories; 0 failures
+    element kind count: 3 elements; 3 checked against a source in the two repositories; 0 the figure's own wording (a ruling on wording, no source to check); 0 resting on a source outside both repositories; 0 failures
+    element kind grade_def: 2 elements; 2 checked against a source in the two repositories; 0 the figure's own wording (a ruling on wording, no source to check); 0 resting on a source outside both repositories; 0 failures
+    element kind date: 17 elements; 16 checked against a source in the two repositories; 0 the figure's own wording (a ruling on wording, no source to check); 1 resting on a source outside both repositories; 0 failures
+    element kind outside: 6 elements; 0 checked against a source in the two repositories; 0 the figure's own wording (a ruling on wording, no source to check); 6 resting on a source outside both repositories; 0 failures
+    element kind year mark: 5 elements; 5 checked against a source in the two repositories; 0 the figure's own wording (a ruling on wording, no source to check); 0 resting on a source outside both repositories; 0 failures
+    element kind num: 15 elements; 15 checked against a source in the two repositories; 0 the figure's own wording (a ruling on wording, no source to check); 0 resting on a source outside both repositories; 0 failures
+    element kind badge: 16 elements; 16 checked against a source in the two repositories; 0 the figure's own wording (a ruling on wording, no source to check); 0 resting on a source outside both repositories; 0 failures
+    element kind label: 16 elements; 16 checked against a source in the two repositories; 0 the figure's own wording (a ruling on wording, no source to check); 0 resting on a source outside both repositories; 0 failures
+    element kind quote: 20 elements; 20 checked against a source in the two repositories; 0 the figure's own wording (a ruling on wording, no source to check); 0 resting on a source outside both repositories; 0 failures
+    element kind umbrella: 2 elements; 2 checked against a source in the two repositories; 0 the figure's own wording (a ruling on wording, no source to check); 0 resting on a source outside both repositories; 0 failures
+    element kind doc: 16 elements; 16 checked against a source in the two repositories; 0 the figure's own wording (a ruling on wording, no source to check); 0 resting on a source outside both repositories; 0 failures
+    element kind landed: 2 elements; 2 checked against a source in the two repositories; 0 the figure's own wording (a ruling on wording, no source to check); 0 resting on a source outside both repositories; 0 failures
+    element kind fixed: 1 elements; 0 checked against a source in the two repositories; 1 the figure's own wording (a ruling on wording, no source to check); 0 resting on a source outside both repositories; 0 failures
+    claim lines "count from the owner's table": 10; 10 checked; 0 outside both repositories (not checked here)
+    claim lines "organisation named outside quotation marks": 21; 16 checked; 5 outside both repositories (not checked here)
+    claim lines "outside source: Facebook's own report, not in the USAID Files": 8; 0 checked; 8 outside both repositories (not checked here)
+    claim lines "date as printed": 20; 20 checked; 0 outside both repositories (not checked here)
+    claim lines "grade word (the activity's grade under the test shown)": 16; 16 checked; 0 outside both repositories (not checked here)
+    claim lines "catalogue row quotation": 24; 24 checked; 0 outside both repositories (not checked here)
+    claim lines "umbrella: part listed in umbrella_of of c1_01-a002": 13; 13 checked; 0 outside both repositories (not checked here)
+    claim lines "context quotation outside the catalogue (rule 7), on the page of a row of this activity": 3; 3 checked; 0 outside both repositories (not checked here)
+    claim lines "document title as the catalogue gives it": 1; 1 checked; 0 outside both repositories (not checked here)
+    claim lines "umbrella: part listed in umbrella_of of c1_01-a008": 1; 1 checked; 0 outside both repositories (not checked here)
+    claim lines "context quotation outside the catalogue (rule 7), same document, another page": 4; 4 checked; 0 outside both repositories (not checked here)
+    rule: moves numbered 1 to N in the order of their sort keys: holds
+    rule: every date printed in a date line stands in its sources: holds
+    rule: an organisation named outside quotation marks stands in the move's sources: holds
+    rule: no two drawn activities are a kept-apart pair (extract column kept_apart_from): holds
+    rule: a program's note lists the moves of its drawn parts (programs_and_parts.tsv): holds
+    rule: the negatives the figure states hold on the pages: holds
+    elements: 150; 132 checked against a table cell, row quotation or page text in the two repositories; 10 the figure's own wording; 8 resting on Facebook's saved reports, which are not in the repositories (not checked here)
+    claim lines: 121; 108 checked; 13 outside both repositories
+    files read: 16 (versions/2026-12-07a, figures/sources/georgia_2026-12-07a.tsv, text/ of the data repository)
+    CHECK PASS 150 elements
+
+3. check_figure.py --control, the command of REPRODUCE.md as written (2026-12-08T06:27:23Z, 0.4 s, exit 0):
+    $ python3 -I figures/georgia_timeline/check_figure.py --data ../usaid-files-data --control
+    control: h.sub1 changed from '22 paid for' to '23 paid for' in the element and its record row: REPORTED: h.sub1: COUNT 22 not in the text
+    control: m03.landed1 changed from 'several MPs' to 'many MPs' in the element and its record row: REPORTED: m03.landed1: QUOTATION NOT FOUND in doc:publication-018:35: resulted in many MPs from the ruling party walking back previous allegations about NATO
+    CONTROL PASS 2 of 2 planted changes reported
+
+Ended (date -u): 2026-12-08T06:27:24Z
+
+Result: every picture and elements.tsv rebuilt EQUAL byte for byte to the published files; check: CHECK PASS 150 elements; control: CONTROL PASS 2 of 2 planted changes reported.
+
+Notes added after the trial:
+- REPRODUCE.md as it stood in the trial (sha256 0368208bd99b95ecb7f8a2f4b2b64e5be894d3c52a7c87358e8142b8eddeaf12) had its section "What the trial saw" still empty; after the trial only that section was written; its commands and the rest are unchanged.
+- Files read: a second copy of the same releases with the same pack, the same commands run under strace (openat), gave the files the build and the check open inside the two repositories; build/INPUTS.tsv lists them with their sha256 (and every font file the build gives the browser).
+- In that strace run the browser opened no fontconfig, FreeType or HarfBuzz library of the system. The system packages whose libraries the build opened (the browser and Python), 62, with their versions on the trial machine:
+    libasound2t64 1.2.15.3-1ubuntu1.2; libatk-bridge2.0-0t64 2.60.4-0ubuntu0.1; libatk1.0-0t64 2.60.4-0ubuntu0.1; libatomic1 16-20260322-1ubuntu1; libatspi2.0-0t64 2.60.4-0ubuntu0.1; libblkid1 2.41.3-3ubuntu2.2; libbsd0 0.12.2-2build2; libbz2-1.0 1.0.8-6ubuntu0.1; libc6 2.43-2ubuntu2.7; libdbus-1-3 1.16.2-2ubuntu4; libdrm-amdgpu1 2.4.131-1; libdrm2 2.4.131-1; libedit2 3.1-20251016-1; libelf1t64 0.194-4; libexpat1 2.7.4-1ubuntu0.4; libffi8 3.5.2-4; libgbm1 26.0.8-1ubuntu0.3; libgcc-s1 16-20260322-1ubuntu1; libglib2.0-0t64 2.88.0-1ubuntu0.1; libllvm21 1:21.1.8-6ubuntu1; liblzma5 5.8.3-1ubuntu0.1; libmd0 1.1.0-2build4; libmount1 2.41.3-3ubuntu2.2; libnspr4 2:4.38.2-1ubuntu1; libnss3 2:3.120-1ubuntu2.2; libpci3 1:3.14.0-1build2; libpcre2-8-0 10.46-1ubuntu0.1; libselinux1 3.9-4build1; libssl3t64 3.5.5-1ubuntu3.7; libstdc++6 16-20260322-1ubuntu1; libsystemd0 259.9-0ubuntu0.1; libtinfo6 6.6+20251231-1; libudev1 259.9-0ubuntu0.1; libuuid1 2.41.3-3ubuntu2.2; libva-drm2 2.23.0-1ubuntu1; libva2 2.23.0-1ubuntu1; libwayland-client0 1.24.0-2; libx11-6 2:1.8.13-1ubuntu0.1; libx11-xcb1 2:1.8.13-1ubuntu0.1; libxau6 1:1.0.11-1build2; libxcb-dri3-0 1.17.0-2ubuntu1; libxcb-present0 1.17.0-2ubuntu1; libxcb-randr0 1.17.0-2ubuntu1; libxcb-shm0 1.17.0-2ubuntu1; libxcb-sync1 1.17.0-2ubuntu1; libxcb-xfixes0 1.17.0-2ubuntu1; libxcb1 1.17.0-2ubuntu1; libxcomposite1 1:0.4.6-1build1; libxdamage1 1:1.1.7-1; libxdmcp6 1:1.1.5-2; libxext6 2:1.3.4-1build3; libxfixes3 1:6.0.0-2build2; libxi6 2:1.8.2-2ubuntu0.26.04.1; libxkbcommon0 1.13.1-1; libxml2-16 2.15.2+dfsg-0.1ubuntu0.3; libxrandr2 2:1.5.4-1build1; libxrender1 1:0.9.12-1ubuntu0.26.04.1; libxres1 2:1.2.1-1build2; libxshmfence1 1.3.3-1build1; libzstd1 1.5.7+dfsg-3; mesa-vulkan-drivers 26.0.8-1ubuntu0.3; zlib1g 1:1.3.dfsg+really1.3.1-1ubuntu3.2

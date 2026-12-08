@@ -25,6 +25,15 @@ hidden passages a README, CHANGES, figures/README or CUTS text states; scripts/b
 method/keys/README.md) and the findings and dispositions tables of the README checks (README_CHECK_TABLES). A table set aside under a
 dated name (`.before-`, `.rescored-`, `.superseded-`, `.partial-`) is never listed: two `.rescored-` copies of 2026-12-08T04:45:59Z had
 been listed and released in the draft.
+2026-12-08 (release v1.4, docs/waves/REPO_INTEGRATE_BRIEF.md, Amendment 2; old copy make_release_parts.before-repofigs-20261208T064112Z.py.txt):
+the figure packs enter the analysis part through lines of their own (PACK_PLACES: the `build/` folder, REPRODUCE.md, RUN*.txt,
+PACK.tsv and check_figure.py of each pack's place), never as analysis scripts; the scripts that made, staged and tried the packs
+and the one that wrote doc_status_recheck.tsv name the builders' or the next version's folders and are part `none`; AGENTS.md is
+`both` (the data part's query layer writes its own, the analysis build the route from the rows to the pictures);
+method/checks/doc_status_recheck.tsv and the fourth README check's tables go to the analysis part.
+2026-12-08 (builder repofigs2, docs/waves/REPO_INTEGRATE2_BRIEF.md; old copy make_release_parts.before-repofigs2-20261208T075157Z.py.txt):
+scripts/owner_message_names.py, which writes the names of the compiler's messages in the packs and the staged tables, names another
+project and is part `none`.
 """
 import argparse, csv, json, os, re, sys, time
 
@@ -50,7 +59,10 @@ KEYS = ['x2_plants.jsonl', 'x2_seed.txt', 'x2_score.tsv', 'x3_plants.jsonl', 'x3
         'storycheck_20261207_story_ukraine_timeline.tsv', 'storycheck_20261207_story_price_list.tsv']
 # The README checks' findings (statements found not to hold, planted figures left out) and their dispositions (readmefix3, ruling 4)
 README_CHECK_TABLES = ['readme_check_findings.tsv', 'readme_check_dispositions.tsv', 'readme_check2_findings.tsv', 'readme_check2_dispositions.tsv',
-                       'readme_check3_findings.tsv', 'readme_check3_dispositions.tsv']
+                       'readme_check3_findings.tsv', 'readme_check3_dispositions.tsv', 'readme_check4_findings.tsv', 'readme_check4_dispositions.tsv']
+# The places of the figure packs in the analysis part (release v1.4; scripts/stage_figure_packs_v14.py stages them)
+PACK_PLACES = ['figure', 'cuts'] + [f'figures/{n}' for n in ('map', 'overlaps', 'platforms', 'georgia_timeline', 'own_image', 'ukraine_timeline', 'amounts')] \
+    + [f'posted/{n}' for n in ('platforms_90', 'places_68', 'quote_card_facebook')]
 SET_ASIDE = ('.before-', '.rescored-', '.superseded-', '.partial-')
 LATER_TABLES = ['actcheck_results.tsv', 'actcheck_dispositions.tsv', 'labelcheck_results.tsv', 'labelcheck_dispositions.tsv', 'label_corrections.tsv',
                 'figcheck_findings.tsv', 'figcheck_dispositions.tsv', 'activity_fit_supervisor.tsv', 'addition_pairs_for_supervisor.tsv']
@@ -72,7 +84,14 @@ NOT_RELEASED = {'check_post_claims.py', 'make_postcheck_given.py', 'make_storych
                 # the checks of the release texts themselves (README checks rc2, rc3) and the builders' installer: not steps of the analysis;
                 # the lane makers hold the planted figures, so they must never stand in a part a check lane is given (readmefix2, 2026-12-08)
                 'check_readmecheck.py', 'check_readmecheck2_nokey.py', 'make_readmecheck2_lane.py', 'score_readmecheck.py', 'install_builder_tree.py',
-                'make_readme_check1_findings.py', 'list_changed_statements.py'}      # readmefix3: README-check tools as well
+                'make_readme_check1_findings.py', 'list_changed_statements.py',      # readmefix3: README-check tools as well
+                # release v1.4: the tools that made, staged and tried the figure packs (they name the builders' folders; the packs' own
+                # scripts enter under PACK_PLACES), and the script of doc_status_recheck.tsv (it reads the next version's working tables)
+                'make_figure_packs.py', 'trial_figure_pack.py', 'stage_figure_packs_b.py', 'figpack_c_inputs.py', 'stage_figure_packs_v14.py',
+                'make_doc_status_recheck.py', 'run_agents_commands.py',
+                # repofigs2: the names of the compiler's messages in the packs and staged tables (it names another project)
+                'owner_message_names.py'}
+PACK_TOOLS = {'make_figure_packs.py', 'trial_figure_pack.py', 'stage_figure_packs_b.py', 'figpack_c_inputs.py', 'stage_figure_packs_v14.py', 'run_agents_commands.py'}
 # Scripts and contracts written for the NEXT version's readings (docs/waves/nextver.md; waves k1, k1b, n1a, n1b ...): not steps of a
 # release built from version 2026-12-07c, so part `none` until the version they belong to is released (README-corrections builder,
 # 2026-12-08, for the supervisor's correction: without this the erratum releases analysis v1.3 / data v1.2 would carry them).
@@ -147,9 +166,16 @@ def main():
         ('method/models.tsv', 'both', 'which model did each stage'),
         ('TESTS.md', 'analysis', 'the six tests'), ('DATA_PIN.txt', 'analysis', 'the data part this analysis rests on'),
         ('row_tests.tsv', 'analysis', 'the test fields of the rows'), ('CATALOGUE.md', 'analysis', 'the catalogue'),
+    ]
+    for pl in PACK_PLACES:      # before the patterns of the figure folders, so that these lines name what the files are
+        lines += [(f'{pl}/build/*', 'analysis', 'a figure pack: the scripts and inputs that rebuild the pictures or tables of this folder'),
+                  (f'{pl}/REPRODUCE.md', 'analysis', 'a figure pack: how to rebuild and check this folder, and what the last rebuild gave'),
+                  (f'{pl}/RUN*.txt', 'analysis', 'a figure pack: the record of its trials'), (f'{pl}/PACK.tsv', 'analysis', 'a figure pack: every file of the pack'),
+                  (f'{pl}/check_figure.py', 'analysis', 'a figure pack: the check of every element of the picture (not an analysis script)')]
+    lines += [
         ('activities/*', 'analysis', 'activities under the tests'), ('figure/*', 'analysis', 'the figures'),
         ('figures/*', 'analysis', 'topic figures drawn from the frozen tables, each with its claim table (staged by scripts/stage_story_figures.py)'), ('cuts/*', 'analysis', 'cuts of the catalogue'),
-        ('posted/*', 'analysis', 'the pictures the author posted that are not among the topic figures, each with its element and claim tables (staged by scripts/stage_posted.py)'),
+        ('posted/*', 'analysis', 'the pictures the author posted that are not among the topic figures, each with its element and claim tables, the pictures as X served them (served/) and their match with every PNG of the repository (match.tsv) (staged by scripts/stage_posted.py)'),
         ('POSTED.md', 'analysis', 'which post shows which file of the repository'),
         ('baseline/*', 'analysis', 'polls'), ('versions/*', 'analysis', 'the frozen outputs of each version'),
         ('method/planted.txt', 'both', 'the private-string control (--plant-private)'),
@@ -164,7 +190,9 @@ def main():
         ('INDEX.md', 'data', QL + 'every document with links (a page a browsing chatbot can fetch)'),
         ('INDEX-*.md', 'data', QL + 'parts of INDEX.md when it is too long for one page'),
         ('index/*', 'data', QL + 'one card per document, rows by place and by kind of activity'),
-        ('llms.txt', 'data', QL + 'where a browsing chatbot starts'), ('AGENTS.md', 'data', QL + 'how a coding agent answers from a clone'),
+        ('llms.txt', 'data', QL + 'where a browsing chatbot starts'),
+        ('AGENTS.md', 'both', 'each part writes its own: the data part\'s query layer (how a coding agent answers from a clone), the analysis '
+                              'part the route from the rows to every table and picture (release v1.4)'),
         ('QUERY.md', 'data', QL + 'worked questions with their SQL and real results'),
     ]
     for f in sorted(os.listdir(P + '/lanes')):
@@ -191,6 +219,7 @@ def main():
             continue
         lines.append((f'method/checks/{f}', 'analysis', 'a check after the rows: ' + (test_fields(f'{R}/{f}') or 'part of the analysis')))
     lines.append(('method/checks/place_mapping.tsv', 'analysis', 'the cuts\' joining of place spellings'))
+    lines.append(('method/checks/doc_status_recheck.tsv', 'analysis', 'the second reading of the status of the four documents the known errors of the posted figures name (release v1.4)'))
     for f in README_CHECK_TABLES:
         if not os.path.exists(f'{R}/{f}'):
             sys.exit(f'{R}/{f} is missing: nothing written')
@@ -204,7 +233,11 @@ def main():
         if not f.endswith(('.py', '.sh')):
             continue
         if f in NOT_RELEASED:      # part `none`: build_release.py emits it in neither part and does not count it as unassigned
-            lines.append((f'method/scripts/{f}', 'none', 'a tool for checking texts drafted elsewhere from the catalogue; not a step of the analysis; not released'))
+            why = ('a tool that made, staged or tried the figure packs (the packs stand in their folders); not a step of the analysis; not released'
+                   if f in PACK_TOOLS else 'made method/checks/doc_status_recheck.tsv from the working tables of the next catalogue version; not released'
+                   if f == 'make_doc_status_recheck.py' else 'wrote the names of the compiler\'s messages in the figure packs and the staged tables; not a step of the analysis; not released'
+                   if f == 'owner_message_names.py' else 'a tool for checking texts drafted elsewhere from the catalogue; not a step of the analysis; not released')
+            lines.append((f'method/scripts/{f}', 'none', why))
             continue
         if f in NEXT_VERSION:
             lines.append((f'method/scripts/{f}', 'none', 'a script of the next version\'s readings; released with that version'))

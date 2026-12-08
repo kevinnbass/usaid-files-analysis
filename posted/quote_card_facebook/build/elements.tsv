@@ -1,0 +1,30 @@
+element	kind	text	source
+E001	title	"USAID memo, 2022: ""In Georgia, Facebook credited the USAID-supported International Society for Fair Elections and Democracy for its removal of more than 500 pages, 100 Facebook accounts and 120 groups, and 56 Instagram accounts that were spreading disinformation."""	"versions/2026-12-07a/catalogue_rows.tsv:x1_27-056; text/publication-003.txt:24 (the quotation); text/publication-003.txt:1 (""2022"": the memo's date)"
+E002	column head	WHERE, WHAT, GRADE	layout words
+E003	column head	THE DOCUMENT'S WORDS	layout words
+E004	column head	IN ITS WORDS	layout words
+R1.place	row place	GEORGIA	versions/2026-12-07a/catalogue_activities.tsv:c1_01-a021:countries
+R1.desc	row description	ISFED credited by Facebook for removals	versions/2026-12-07a/catalogue_activities.tsv:c1_01-a021:label
+R1.grade	row grade	Paid for	versions/2026-12-07a/catalogue_activities.tsv:c1_01-a021:T1_grade
+R1.words	row quotation	"""Facebook credited the USAID-supported International Society for Fair Elections and Democracy for its removal of more than 500 pages"""	versions/2026-12-07a/catalogue_rows.tsv:x1_27-056; text/publication-003.txt:24
+R1.cite	row citation	Information Memo: USAID's Response to Disinformation Across Bureaus, p. 24	versions/2026-12-07a/catalogue_rows.tsv:x1_27-056:document_title,page
+R1.mark	red mark	MORE THAN 500 PAGES	R1.words (inside the row's quotation)
+R2.place	row place	KYRGYZ REPUBLIC	versions/2026-12-07a/catalogue_activities.tsv:c1_03-a006:countries
+R2.desc	row description	Media-K training of journalist cyber activists to report suspicious accounts	versions/2026-12-07a/catalogue_activities.tsv:c1_03-a006:label
+R2.grade	row grade	Paid for	versions/2026-12-07a/catalogue_activities.tsv:c1_03-a006:T1_grade
+R2.words	row quotation	"""compile lists of suspicious accounts, and report them to social networks. Hundreds of troll accounts have been deactivated"""	versions/2026-12-07a/catalogue_rows.tsv:x1_27-111; text/publication-003.txt:44
+R2.cite	row citation	Information Memo: USAID's Response to Disinformation Across Bureaus, p. 44	versions/2026-12-07a/catalogue_rows.tsv:x1_27-111:document_title,page
+R2.mark	red mark	HUNDREDS OF TROLL ACCOUNTS	R2.words (inside the row's quotation)
+R3.place	row place	LIBYA	versions/2026-12-07a/catalogue_activities.tsv:c1_01-a051:countries
+R3.desc	row description	KAFA removal of posts and accounts, Oct. 2022-March 2023	versions/2026-12-07a/catalogue_activities.tsv:c1_01-a051:label
+R3.grade	row grade	Paid for	versions/2026-12-07a/catalogue_activities.tsv:c1_01-a051:T1_grade
+R3.words	row quotation	"""KAFA worked with Facebook to remove 23 posts and shut down five accounts (and replica accounts) linked to Libyan and proxy threat actors (including the Wagner Group)"""	versions/2026-12-07a/catalogue_rows.tsv:x1_20-166; text/publication-018.txt:108
+R3.cite	row citation	DRG-KER II Program Review of Information Integrity and Resilience Activities, p. 108	versions/2026-12-07a/catalogue_rows.tsv:x1_20-166:document_title,page
+R3.mark	red mark	23 POSTS	R3.words (inside the row's quotation)
+R4.place	row place	NO COUNTRY NAMED	versions/2026-12-07a/catalogue_activities.tsv:c1_06-a012:countries
+R4.desc	row description	List of USAID partners given to Google for research and Trusted Flagger, May 2022	versions/2026-12-07a/catalogue_activities.tsv:c1_06-a012:label
+R4.grade	row grade	Done	versions/2026-12-07a/catalogue_activities.tsv:c1_06-a012:T1_grade
+R4.words	row quotation	"""a list of potential partners for you to consider for dis/misinformation research projects, Trusted Flagger Program, and any reports of problematic content / behavior -- each of these is a USAID partner."""	versions/2026-12-07a/catalogue_rows.tsv:x1_39-002; text/publication-213.txt:1
+R4.cite	row citation	Re: USAID - Google Meeting Follow-up, p. 1	versions/2026-12-07a/catalogue_rows.tsv:x1_39-002:document_title,page
+R4.mark	red mark	TRUSTED FLAGGER	R4.words (inside the row's quotation)
+E005	foot	From the files posted on usaid.gov as the USAID Files; the administration chose which files to post, so nothing here is a share of USAID's work or budget. Each row cites the document's title and page on usaid.gov.	layout words; the selection sentence

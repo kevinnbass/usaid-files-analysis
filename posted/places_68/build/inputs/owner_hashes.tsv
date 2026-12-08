@@ -1,0 +1,37 @@
+# sha256 of every owner file this lane read (computed 2026-12-08T01:28:38Z); the version's pins (owner message 20261207T1920Z) all match
+# The drawing lane's own list of the files it read and their sha256 (owner_hashes.txt), with its paths made relative to the project it read; same_bytes_in_repository: every file of the analysis or data repository whose MANIFEST.sha256 gives the same sha256 (written by scripts/make_figure_packs.py).
+sha256	path_as_the_lane_read_it	same_bytes_in_repository
+31579e6b97bcabbadcb1c208cedca67fcbc813dc57ccef946223efa9a4b3b634	out/versions/2026-12-07c/CATALOGUE.md	analysis:CATALOGUE.md ; analysis:versions/2026-12-07c/CATALOGUE.md
+e1d9857b677701cc0b4a3f68ecdd290047c1afb06465be05427ae86fe725b9d0	out/versions/2026-12-07c/catalogue_activities.tsv	analysis:activities/activities.tsv ; analysis:versions/2026-12-07c/catalogue_activities.tsv
+e0c249ea1603527b5acb575c6a69f0e63cd6107dc721e26381b1e199c7b164bc	out/versions/2026-12-07c/catalogue_rows.tsv	analysis:activities/activity_rows.tsv ; analysis:versions/2026-12-07c/catalogue_rows.tsv
+0c29504dfe94ccdf6d47a7b380a0f1e0ec533b5a41b60f07cc6d322b38210425	out/versions/2026-12-07c/figure_table.tsv	analysis:figure/figure_table.tsv ; analysis:versions/2026-12-07c/figure_table.tsv
+d42116e7d716a2e1b59279deeee9e0c87b8af6fd9d23be1689ee5857655389cd	out/versions/2026-12-07c/figure_table_plain_fit.tsv	analysis:figure/figure_table_plain_fit.tsv ; analysis:versions/2026-12-07c/figure_table_plain_fit.tsv
+31dc0de0a7a5eb133ab66c64d702b70dba3881d7c5c043ec9fe7395835bf248b	out/versions/2026-12-07c/figure_elements.tsv	analysis:figure/figure_elements.tsv ; analysis:versions/2026-12-07c/figure_elements.tsv
+8ed134c2616c5b3c33fa79bcb3f6bfc96622d6657c7b5a05be3e6d0246052eb0	out/versions/2026-12-07c/figure_elements_plain_fit.tsv	analysis:figure/figure_elements_plain_fit.tsv ; analysis:versions/2026-12-07c/figure_elements_plain_fit.tsv
+b77a253e647a05b28abb63a12d74a6b8e5fe0a077c9b26502f327eca0241c3fe	out/versions/2026-12-07c/usaid_files_figure_plain_fit.png	analysis:figure/usaid_files_figure_plain_fit.png ; analysis:versions/2026-12-07c/usaid_files_figure_plain_fit.png
+590de870139f3830ffbea0419daca9f4dcc6c894ba066260fb892c8c7969fe3f	out/versions/2026-12-07c/usaid_files_figure_plain_fit.svg	analysis:figure/usaid_files_figure_plain_fit.svg ; analysis:versions/2026-12-07c/usaid_files_figure_plain_fit.svg
+89c87b5386e39bd5881ea1225118a597515a71b5a210fcd223977aa5f4f39cb0	out/versions/2026-12-07c/cuts/CUTS.md	analysis:cuts/CUTS.md ; analysis:versions/2026-12-07c/cuts/CUTS.md
+bd5be4ae3b984457d10ab81a2b0c35fe52094c3d1765892699211a69799d9546	out/versions/2026-12-07c/cuts/ERRATA.md	analysis:cuts/ERRATA.md ; analysis:versions/2026-12-07c/cuts/ERRATA.md
+faa9cd2bc8078d978b72885ad5200d54370490621c2b8c6d11d73ef37d00453c	out/versions/2026-12-07c/cuts/places.tsv	analysis:cuts/places.tsv ; analysis:versions/2026-12-07c/cuts/places.tsv
+887a232f5625246b5f7170c98ea8c83be1e3fe19769dd163ac046feac3ebe151	data/cuts/place_mapping.tsv	analysis:method/checks/place_mapping.tsv
+e93e0386d76a5de1a27733b41e820fcf28c264c09da22b3710bffbd7b80b5dbe	data/rows/merge_decisions.version-2026-12-07c.tsv	analysis:activities/pairs_kept_apart_or_merged.tsv
+421192b96286e9a3ce82dd513a205b68cc4a778165e370b2cbab4ad9b3496881	release/analysis-v0.15-draft/README.md	in neither repository with these bytes
+3f91cc6dcc5c02a54a1ebcca5add813fa8c129c58b3b409ddffc4a676b0c5771	scripts/build_cuts.py	in neither repository with these bytes
+204ce0ee9ce5aba926f94d0f776302f3f5045ad254555fd9c61db9bdb1dee204	data/given_text/batch-2-116.txt	data:text/batch-2-116.txt
+791ac065eb3d6e4f866ccf3663aaa6c869ce0cde5638f0ce405b5ba81db432e9	data/given_text/batch-2-153.txt	data:text/batch-2-153.txt
+d24a5c7f50f976771ccd36b07320bd735d6b6eddcf26b6397b0d3b5655a7e2fd	data/given_text/batch-2-126.txt	data:text/batch-2-126.txt
+13cedd8cc0f95371554322e628c52d5e77b74ea53f8b2c5e8a7aca77aec57bdc	data/given_text/publication-022.txt	data:text/publication-022.txt
+3e17bbfe8bfaad7af547f2ec72eb0f9288cd90a19a8f14cc1cfa490a03197737	data/given_text/batch-2-095.txt	data:text/batch-2-095.txt
+678c123296b2561d69a181b7d7006dc289f080803ffb576d965a812ff75559d6	data/given_text/batch-2-011.txt	data:text/batch-2-011.txt
+f453cff469050cbf42934a52c16e37caccc1ec66667e2619e91b1ea218efd76b	data/given_text/batch-2-066.txt	data:text/batch-2-066.txt
+3c32543e623b2f388d744a114d9ef3111f8a6e403c1d09a48b565cb48bff6e78	data/given_text/batch-2-177.txt	data:text/batch-2-177.txt
+c5c9a5efef19c291a52efced5c647a6d4f0282969c8c17ca0227232f16372daa	owner-message-20261207T1920Z-version-c.txt	in neither repository with these bytes (the author keeps it)
+601afa1f238e360a85927ba097b7f605f5464c36a705f26692e059c1330debf5	owner-message-20261208T0024Z-georgia-long-post-check.txt	in neither repository with these bytes (the author keeps it)
+988d2ce934725df5dee010fe97aed8f5453e61fdaee383ca438424bf9a9fda04	owner-message-20261208T0027Z-own-image-long-post-check.txt	in neither repository with these bytes (the author keeps it)
+5344f4c9aae8446078ebac5f8d127b45ae15db47d131c86aab5e0561835e0b53	owner-message-20261208T0028Z-ukraine-long-post-check.txt	in neither repository with these bytes (the author keeps it)
+97b64bff94cd247accf0f18b588fd3402917f33b31807bb964188747ea3507ad	owner-message-20261208T0030Z-amounts-long-post-check.txt	in neither repository with these bytes (the author keeps it)
+7ee5c571eb69e592b2098e02e6a13bdca002a6adad4e2421c5ed35b29556f6b0	owner-message-20261208T0040Z-capstone-check.txt	in neither repository with these bytes (the author keeps it)
+4ab2a1f2d30f82a9531c3742735bd7ad2a00913d73345a23269c3140c75c0d68	owner-message-20261208T0042Z-capstone-last-look.txt	in neither repository with these bytes (the author keeps it)
+68a9e439165430f7bad123ba79560b56b355193ac1fb742f08e4ece747347165	owner-message-20261208T0057Z-georgia-long-post-last-look.txt	in neither repository with these bytes (the author keeps it)
+3c54d0ba8d5285c52885742cf5a822644f99ab2542c0ffef0c2cf3f3a0710214	owner-message-20261207-map-check.txt	in neither repository with these bytes (the author keeps it)
+f7c8a6dba7b45d16ecc03da877e1e56009a4e9b10e973bd8aa26fc8a513d761a	(a file outside the project, read by the drawing lane; path withheld, not published)	in neither repository with these bytes

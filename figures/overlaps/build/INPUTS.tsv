@@ -1,0 +1,7 @@
+path	repository	sha256	what	catalogue_version
+versions/2026-12-07a/cuts/overlaps.tsv	analysis	c8dc8f237accfb80f3d939bff8f3249147af27bd33b31972c2432667f4825449	the table drawn: activities by the tests they meet, and every pair of tests	2026-12-07a
+versions/2026-12-07a/cuts/CUTS.md	analysis	014ffb70db2aae9fef65f2d7fd1ef92054dd2c88b3a86650a7ece49fdb448690	"the counting rules beside the table; its first line names the version; ""This version holds 410 activities"""	2026-12-07a
+versions/2026-12-07a/programs_and_parts.tsv	analysis	4aa7b61b02ff69954494ed16a0f615cf9aa7d643ea86aadd5f6f42997ee05cfe	the 45 program and part pairs: the foot's programs sentence (11 programs, 45 parts)	2026-12-07a
+versions/2026-12-07a/catalogue_activities.tsv	analysis	b9125ab17c652fc9b0ecf2611cb8f648695f22fa66163b227ea7ed0cd3b5e385	the 410 activities of the version: the programs sentence checks that its count equals CUTS.md's	2026-12-07a
+versions/2026-12-07a/catalogue_rows.tsv	analysis	9f64a4b07f9ba7ed6b82fe1f1ec8d787fa22ff1c0e1ec10709d2ee517557c501	read by check_figure.py only: document titles, for the list of persons' names	2026-12-07a
+text	data	folder: each file in the MANIFEST.sha256 of its repository	read by check_figure.py only: the e-mail lines of the documents' text, for the list of persons' names	not a catalogue file

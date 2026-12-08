@@ -1,0 +1,13 @@
+path	repository	sha256	what	catalogue_version
+versions/2026-12-07a/cuts/places.tsv	analysis	4654560ab1792578910f9b64052af0749e47bbc9e21d60bdcd11da966695b9b6	the table drawn: activities by the place their rows name	2026-12-07a
+versions/2026-12-07a/cuts/CUTS.md	analysis	014ffb70db2aae9fef65f2d7fd1ef92054dd2c88b3a86650a7ece49fdb448690	"the counting rules beside the table; the sentence ""248 of the 410 activities name at least one country or territory"" and ""This version holds 410 activities"""	2026-12-07a
+versions/2026-12-07a/programs_and_parts.tsv	analysis	4aa7b61b02ff69954494ed16a0f615cf9aa7d643ea86aadd5f6f42997ee05cfe	the 45 program and part pairs: the foot's programs sentence (11 programs, 45 parts)	2026-12-07a
+versions/2026-12-07a/catalogue_activities.tsv	analysis	b9125ab17c652fc9b0ecf2611cb8f648695f22fa66163b227ea7ed0cd3b5e385	the 410 activities of the version: the programs sentence checks that its count equals CUTS.md's	2026-12-07a
+figures/map/build/inputs/shape_names.tsv	analysis	87f1c9bd883c6d8b830a171bd82666c435f8f6e160264468a2917a01d92346aa	the drawing house's table joining 7 place names of places.tsv to the names in the shapes file	not a catalogue file
+figures/map/build/inputs/naturalearth_lowres/naturalearth_lowres.shp	analysis	08e341606e8391e458c3f08deb312de664b56bfae376064c5aa0aee6681a5f55	Natural Earth 1:110m admin-0 countries (public domain), as shipped with the pyogrio package's tests: shapes	not a catalogue file
+figures/map/build/inputs/naturalearth_lowres/naturalearth_lowres.dbf	analysis	d2ae1c99adcf8e4586a5b12c639672035fa2f3f469e7255947de00401c3ed7e1	the same layer: names	not a catalogue file
+figures/map/build/inputs/naturalearth_lowres/naturalearth_lowres.shx	analysis	8b0be2ad97dd484aee5c2ebc98697d5372e832b8ae58a35a661aeef6b985668d	the same layer: index (not read by the reader; kept with the layer)	not a catalogue file
+figures/map/build/inputs/naturalearth_lowres/naturalearth_lowres.prj	analysis	98aaf3d1c0ecadf1a424a4536de261c3daf4e373697cb86c40c43b989daf52eb	the same layer: projection text (not read)	not a catalogue file
+figures/map/build/inputs/naturalearth_lowres/naturalearth_lowres.cpg	analysis	09fc313075748ce8ead962229ed89c919d5a9ff71974ee725a0b48bb87d975a2	the same layer: code page (not read)	not a catalogue file
+versions/2026-12-07a/catalogue_rows.tsv	analysis	9f64a4b07f9ba7ed6b82fe1f1ec8d787fa22ff1c0e1ec10709d2ee517557c501	read by check_figure.py only: document titles, for the list of persons' names	2026-12-07a
+text	data	folder: each file in the MANIFEST.sha256 of its repository	read by check_figure.py only: the e-mail lines of the documents' text, for the list of persons' names	not a catalogue file

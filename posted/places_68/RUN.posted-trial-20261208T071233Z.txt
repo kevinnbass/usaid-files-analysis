@@ -1,0 +1,105 @@
+RUN.txt: the trial of posted/places_68/ (written by scripts/trial_figure_pack.py --place posted; paths: <trial> this pack's trial folder, <trials> the folder of the three trials, which holds the data copy, the Python environment and the home folder)
+started 2026-12-08T07:12:37Z; the command ended 2026-12-08T07:12:39Z; the checks ended 2026-12-08T07:12:40Z (clock: date -u)
+<trial>/analysis: a copy of the draft of release analysis-v1.4 (465 files of its MANIFEST.sha256 checked, 0 differ), in which this pack stands at posted/places_68/ (32 files: the pack as built into the draft, without this RUN.txt, which the release adds after the trial); the copy made read-only before the command
+<trials>/data: a copy of release data-v1.2 (3273 files of its MANIFEST.sha256 checked, 0 differ), read-only
+Python: <trials>/venv, a new virtual environment of the system Python with only these packages copied in: Python 3.14.4; playwright 1.62.0, greenlet 3.5.5, pyee 13.0.1, typing_extensions 4.16.0, pillow 12.3.0
+browser: Google Chrome 158.0.8127.88 (Playwright channel "chrome")
+environment of the shell (all of it): PATH=<trials>/venv/bin:/usr/bin:/bin HOME=<trials>/home ANALYSIS=<trial>/analysis DATA=<trials>/data OUT=<trial>/out
+
+the command, as written in REPRODUCE.md ("## The command"), run with bash -e from <trial>:
+  cd "$ANALYSIS"
+  python3 -I -B posted/places_68/build/build_select.py --data "$DATA" --out "$OUT/selection"
+  python3 -I -B posted/places_68/build/build_record.py --data "$DATA" --quoted-lines "$OUT/selection/quoted_lines.tsv" --out "$OUT/record"
+  python3 -I -B posted/places_68/build/build.py --record "$OUT/record/record.tsv" --browser chrome --out "$OUT/figure"
+  sha256sum "$OUT"/selection/* "$OUT"/record/* "$OUT"/figure/*
+exit status 0
+its output:
+  Ukraine | 36 | c1_02-a005 | Media Program in Ukraine (MPU), Internews, including its media monitoring and supported blogger | x1_07-022 | batch-2-116 | MDM Report Readout | 11 | final | paid for | amount or program named | The Media Program in Ukraine (Implementing Partner- Internews Network) aims to strengthen the civically relevant role of media in democratic processes in Ukraine and to expand citizens' access to quality information to counter malign influence and support European integration.
+  Georgia | 31 | c1_01-a002 | Georgia Information Integrity Program (GIIP), Zinc Network, $7.5 million, 2020-2025 | x1_08-128 | batch-2-153 | Primer: Regional Best Practices | 3 | draft | paid for | amount or program named | The Georgia Information Integrity Program (GIIP) brings together civil society, the private sector, academia, and individual influencers to increase access to fact-based information and counter and debunk mis/disinformation in Georgia.
+  Libya | 22 | c1_01-a044 | Libya Elections and Legislative Strengthening Activity (LELSA), CEPPS | x1_08-148 | batch-2-153 | Primer: Regional Best Practices | 7 | draft | paid for | amount or program named | The Libya Elections and Legislative Strengthening Activity (LELSA) is supported by the CEPPS consortium (NDI, IRI, and IFES) as well as subawards to domestic and international organizations to 1) bolster civic processes, 2) build democratic institutions, and 3) counter corrosive influences.
+  Kenya | 20 | c1_01-a034 | USAID/KEA continued post boosting and $60,000 FY25 social media ad budget | x1_07-164 | batch-2-126 | Information Memo: IRC Communications Campaigns, with DAPP Queries | 4 | final | paid for | amount or program named | Given the success of the food security pilot, USAID/Kenya has allocated $60,000 for FY25 to conduct ad buy focused campaigns because they are highly effective and inexpensive to reach local audiences and communicate USAID's story.
+  Moldova | 19 | c1_03-a020 | OTI Moldova Resilience Initiative (Dexis): independent media, Russian-language content, government strategic communications | x1_33-035 | publication-022 | Disinformation Activity Data Sheet | 54 | draft | paid for | neither | (SBU) OTI's Moldova program provides alternative, fact-based information by supporting Moldovan independent media outlets, strategic communications, and by implementing activities that aim to unite Moldovans around shared civic and cultural values.
+  Serbia | 19 | c1_02-a043 | USAID/Serbia "Connected" campaign with Propulsion for youth, October 2023 to May 2024 | x1_07-174 | batch-2-126 | Information Memo: IRC Communications Campaigns, with DAPP Queries | 8 | final | paid for | amount or program named | With $80,000 from USAID/Washington, the "Connected" campaign contributed to keeping Serbian youth interested in EU - Serbian integration.
+  Nepal | 18 | c1_02-a031 | USAID/Nepal Partnership for Progress strategic communications campaign, Facebook, radio, roadshow, 2023-2024 | x1_05-126 | batch-2-095 | Information Resilience Council: Strategic Communications Campaigns Summary Report (Draft) | 5 | draft | paid for | amount or program named | With $83,000 from Washington and $124,000 from the Mission, these strategic communications efforts focused on the United States' and Nepal's long-standing partnership and circulated messages about the impacts and progress we have made together.
+  Kyrgyz Republic | 15 | c1_03-a008 | Cultivating Media Independence (Media-K) program, Kyrgyz Republic | x1_19-028 | publication-018 | DRG-KER II Program Review of Information Integrity and Resilience Activities | 35 | final | paid for | neither | Category IV: Strategic Communications (2 of 23 activities). Only two activities—the GIIP and Cultivating Media Independent in the Kyrgyz Republic—contained significant strategic communications components.
+  Belarus | 14 | c1_03-a040 | CEPPS/NDI/IRI support for Belarusian pro-democratic forces, 2019-2024 | x1_33-007 | publication-022 | Disinformation Activity Data Sheet | 13 | draft | paid for | neither | USAID's strategic approach is to support the Belarusian pro-democracy movement who offer Belarusians an alternative to the current regime.
+  United States | 13 | c1_02-a004 | UkraineNow communications campaign requested by the Office of the President, Ukraine, 2020 | x1_03-189 | batch-2-066 | Deputies Committee Briefer: USG Efforts to Counter Information Manipulation | 18 | unknown | done | owner exception F1 | UkraineNow, a campaign USAID "was asked to support", which "reached over 2,500,000 people in the U.S. and across five European countries"
+  Guatemala | 11 | c1_03-a045 | 10-day strategic communication campaign after Guatemalan president's claims, May 2022 | x1_09-190 | batch-2-177 | Information Integrity and Resilience Field Guidance Outline | 2 | draft | done | neither | In response, USAID successfully mounted a coordinated 10-day strategic communication campaign highlighting USAID's contributions to improving lives and rallied broad Guatemalan public support for USAID's continued presence.
+  Indonesia | 10 | c1_03-a030 | Notre Dame Advancing Media Literacy project and Misinformation Early Warning System (MEWS), Indonesia | x1_03-152 | batch-2-066 | Deputies Committee Briefer: USG Efforts to Counter Information Manipulation | 14 | unknown | paid for | neither | Example: In Indonesia, computer scientists from the University of Notre Dame work with local groups to develop a "Misinformation Early Warning System" that scrapes approximately 8500 images per day from Indonesian social media on Twitter, Instagram, Facebook based on misinformation keywords identified by local partners.
+  leading places 12; chosen 12; candidates logged 507; written to <trial>/out/selection
+  record rows 641; places 89 lines recounted equal; 327=327 283=283 236=236 only region 20 only group 6 only global 21; 418=418; 391=391; written to <trial>/out/record/record.tsv
+  {"size": [2600, 4144], "max_height": 4160, "font": "Inter, sans-serif", "elements": 161, "layout_faults": [], "browser": "158.0.8127.88", "places_68.png sha256": "4832df3368dd49c4ae9dacfacab16fa7fc3c8bfc9e9c96109d05603b38b97d07", "written to": "<trial>/out/figure"}
+  83e9cda1167a5003663e4ab94e194add4948a267d68bef94912d1482dbf3c671  <trial>/out/selection/quoted_lines.tsv
+  f96b367a6a33fac5450939db891b6c6a020a9ee095f028127b2d2123c1c37e37  <trial>/out/selection/selection_log.tsv
+  b373e78a669924f1995c2d69e72e39e833f2910a02624c8da357cf0eb0c41e60  <trial>/out/record/record.tsv
+  498c918f4e7daff5c7c871964dc1172109a11c87c416059c5c2f93de22e1e52e  <trial>/out/figure/elements.tsv
+  3907b3ef634c735240ea8bf24af6f090d8c92c6079e4b74b27fb2799817bcad3  <trial>/out/figure/places_68.html
+  4832df3368dd49c4ae9dacfacab16fa7fc3c8bfc9e9c96109d05603b38b97d07  <trial>/out/figure/places_68.png
+files written under $OUT (path, bytes, sha256):
+  figure/elements.tsv	16143	498c918f4e7daff5c7c871964dc1172109a11c87c416059c5c2f93de22e1e52e
+  figure/places_68.html	32500	3907b3ef634c735240ea8bf24af6f090d8c92c6079e4b74b27fb2799817bcad3
+  figure/places_68.png	1399321	4832df3368dd49c4ae9dacfacab16fa7fc3c8bfc9e9c96109d05603b38b97d07
+  record/record.tsv	123941	b373e78a669924f1995c2d69e72e39e833f2910a02624c8da357cf0eb0c41e60
+  selection/quoted_lines.tsv	9508	83e9cda1167a5003663e4ab94e194add4948a267d68bef94912d1482dbf3c671
+  selection/selection_log.tsv	105722	f96b367a6a33fac5450939db891b6c6a020a9ee095f028127b2d2123c1c37e37
+files written or changed in the copies of the two repositories: none
+the pictures:
+  figure/places_68.png: sha256 4832df3368dd49c4ae9dacfacab16fa7fc3c8bfc9e9c96109d05603b38b97d07 EQUALS the placed picture places_68.png
+the element texts: figure/elements.tsv: identical to the pack's elements.tsv (the same bytes)
+
+the checks, as written in REPRODUCE.md ("## How to check every element"), run the same way:
+  cd "$ANALYSIS"
+  python3 -I -B posted/places_68/check_figure.py --data "$DATA"
+  python3 -I -B posted/places_68/check_figure.py --data "$DATA" --control
+exit status 0
+their output:
+  count: 41 elements, 0 failures
+  document and page: 12 elements, 0 failures
+  foot: 3 elements, 0 failures
+  grade of the passage: 12 elements, 0 failures
+  grade split: 12 elements, 0 failures
+  group list: 1 elements, 0 failures
+  kicker: 1 elements, 0 failures
+  legend: 4 elements, 0 failures
+  legend note: 1 elements, 0 failures
+  legend title: 1 elements, 0 failures
+  list label: 6 elements, 0 failures
+  place: 39 elements, 0 failures
+  place list: 2 elements, 0 failures
+  quotation: 12 elements, 0 failures
+  region list: 1 elements, 0 failures
+  section head: 4 elements, 0 failures
+  sources: 1 elements, 0 failures
+  strip key: 3 elements, 0 failures
+  strip number: 3 elements, 0 failures
+  subtitle: 1 elements, 0 failures
+  title: 1 elements, 0 failures
+  (structure of the whole figure): 0 failures
+  (wording of the whole figure): 0 failures
+  CHECK PASS 161 elements
+  count: 41 elements, 0 failures
+  document and page: 12 elements, 0 failures
+  foot: 3 elements, 0 failures
+  grade of the passage: 12 elements, 0 failures
+  grade split: 12 elements, 0 failures
+  group list: 1 elements, 0 failures
+  kicker: 1 elements, 0 failures
+  legend: 4 elements, 0 failures
+  legend note: 1 elements, 0 failures
+  legend title: 1 elements, 0 failures
+  list label: 6 elements, 0 failures
+  place: 39 elements, 0 failures
+  place list: 2 elements, 0 failures
+  quotation: 12 elements, 0 failures
+  region list: 1 elements, 0 failures
+  section head: 4 elements, 0 failures
+  sources: 1 elements, 0 failures
+  strip key: 3 elements, 0 failures
+  strip number: 3 elements, 0 failures
+  subtitle: 1 elements, 0 failures
+  title: 1 elements, 0 failures
+  (structure of the whole figure): 0 failures
+  (wording of the whole figure): 0 failures
+  control: one number changed (A01c: "36" -> "37"): REPORTED: A01c: drawn count of Ukraine is not its recount (36)
+  control: one word of a quoted line changed (A06q: "Serbian youth" -> "Serbian voters"): REPORTED: A06q: the quotation is not inside the quotation of row x1_07-174, character for character
+  CONTROL PASS: 2 of 2 changes reported

@@ -1,0 +1,92 @@
+RUN.txt: the trial of figures/ukraine_timeline/: rebuilt and checked from the two repositories only
+
+Started (date -u): 2026-12-08T06:27:20Z
+Copies: <trial>/usaid-files-analysis = release/analysis-v1.2 (git 2fca7ab8cb4fc22bb7a9b9a0206283ceab337816 2026-12-07 (clean)); <trial>/usaid-files-data = release/data-v1.1 (git 84a30e9c9421644987951cd25decfb30335ee373 2026-12-07 (clean)).
+The pack put in its place, figures/ukraine_timeline/: 12 files added; the published files it also holds (ukraine_timeline.png, elements.tsv, claims.tsv) are byte for byte the copies already there.
+Shell: env -i PATH=<python env>/bin:/usr/bin:/bin HOME=<empty home> PLAYWRIGHT_BROWSERS_PATH=<browsers> bash --noprofile --norc -c "<command>", from <trial>/usaid-files-analysis. Its whole environment (env | sort):
+    HOME=<trial>/home
+    PATH=<python env>/bin:/usr/bin:/bin
+    PLAYWRIGHT_BROWSERS_PATH=<browsers>
+    PWD=<trial>/usaid-files-analysis
+    SHLVL=1
+    _=/usr/bin/env
+No variable names the project folder or a drawing lane.
+
+1. Build, the command of REPRODUCE.md as written (2026-12-08T06:27:24Z, 1.1 s, exit 0):
+    $ python3 -I figures/ukraine_timeline/build/build.py --out ../rebuilt/ukraine_timeline
+    browser: 151.0.7922.34
+    fonts: build/fonts/ only: Inter-Bold.otf, Inter-Regular.otf, Inter-SemiBold.otf, NotoSans-Regular.ttf
+    layout: none | column bottoms: 1340,1369 footer-top 1389 | font: inter
+    size: (3000, 3000)
+    record: <trial>/usaid-files-analysis/figures/ukraine_timeline/build/inputs/record.tsv sha256 1f9b1cb13d7411051d1e62c674b5a3dcfe97011141694fa306d82fbf3cb704df
+    wrote ../rebuilt/ukraine_timeline/ukraine_timeline.png sha256 558790a971a0494e20a2f2f62f4c05d9666c173f691378d28e3130c8afdd17f5: EQUAL to the published ukraine_timeline.png
+    wrote ../rebuilt/ukraine_timeline/elements.tsv sha256 310d1176dcdf2600e1b94c0299aaa526f2f9b01e46a1f9ec74aa50c643a39ef7: EQUAL to the published elements.tsv
+
+Files written into ../rebuilt/ukraine_timeline/ (3):
+    elements.tsv  sha256 310d1176dcdf2600e1b94c0299aaa526f2f9b01e46a1f9ec74aa50c643a39ef7
+    figure.html  sha256 03769ebfb2595d6e932a7383299483e00a5290d9c74d40322715120e1c1f0c15
+    ukraine_timeline.png  sha256 558790a971a0494e20a2f2f62f4c05d9666c173f691378d28e3130c8afdd17f5
+    ukraine_timeline.png: rebuilt sha256 558790a971a0494e20a2f2f62f4c05d9666c173f691378d28e3130c8afdd17f5, published 558790a971a0494e20a2f2f62f4c05d9666c173f691378d28e3130c8afdd17f5: EQUAL byte for byte
+    elements.tsv: rebuilt sha256 310d1176dcdf2600e1b94c0299aaa526f2f9b01e46a1f9ec74aa50c643a39ef7, published 310d1176dcdf2600e1b94c0299aaa526f2f9b01e46a1f9ec74aa50c643a39ef7: EQUAL byte for byte
+
+1b. The same build with --system-fonts (the machine's fontconfig, as the drawing lane drew it; fonts-inter 4.1+ds-1 and fonts-noto-core 20201225-2build1 installed) (1.2 s, exit 0):
+    $ python3 -I figures/ukraine_timeline/build/build.py --out ../rebuilt_system_fonts/ukraine_timeline --system-fonts
+    ukraine_timeline.png: EQUAL byte for byte to the published picture
+
+2. check_figure.py, the command of REPRODUCE.md as written (2026-12-08T06:27:26Z, 0.2 s, exit 0):
+    $ python3 -I figures/ukraine_timeline/check_figure.py --data ../usaid-files-data
+    element kind own: 28 elements; 19 checked against a source in the two repositories; 8 the figure's own wording (a ruling on wording, no source to check); 1 resting on a source outside both repositories; 0 failures
+    element kind count: 3 elements; 3 checked against a source in the two repositories; 0 the figure's own wording (a ruling on wording, no source to check); 0 resting on a source outside both repositories; 0 failures
+    element kind context: 2 elements; 2 checked against a source in the two repositories; 0 the figure's own wording (a ruling on wording, no source to check); 0 resting on a source outside both repositories; 0 failures
+    element kind grade_def: 3 elements; 2 checked against a source in the two repositories; 0 the figure's own wording (a ruling on wording, no source to check); 1 resting on a source outside both repositories; 0 failures
+    element kind year mark: 7 elements; 7 checked against a source in the two repositories; 0 the figure's own wording (a ruling on wording, no source to check); 0 resting on a source outside both repositories; 0 failures
+    element kind num: 15 elements; 15 checked against a source in the two repositories; 0 the figure's own wording (a ruling on wording, no source to check); 0 resting on a source outside both repositories; 0 failures
+    element kind date: 17 elements; 17 checked against a source in the two repositories; 0 the figure's own wording (a ruling on wording, no source to check); 0 resting on a source outside both repositories; 0 failures
+    element kind badge: 16 elements; 16 checked against a source in the two repositories; 0 the figure's own wording (a ruling on wording, no source to check); 0 resting on a source outside both repositories; 0 failures
+    element kind label: 16 elements; 16 checked against a source in the two repositories; 0 the figure's own wording (a ruling on wording, no source to check); 0 resting on a source outside both repositories; 0 failures
+    element kind quote: 27 elements; 27 checked against a source in the two repositories; 0 the figure's own wording (a ruling on wording, no source to check); 0 resting on a source outside both repositories; 0 failures
+    element kind doc: 16 elements; 16 checked against a source in the two repositories; 0 the figure's own wording (a ruling on wording, no source to check); 0 resting on a source outside both repositories; 0 failures
+    element kind amount: 2 elements; 2 checked against a source in the two repositories; 0 the figure's own wording (a ruling on wording, no source to check); 0 resting on a source outside both repositories; 0 failures
+    element kind fixed: 1 elements; 0 checked against a source in the two repositories; 1 the figure's own wording (a ruling on wording, no source to check); 0 resting on a source outside both repositories; 0 failures
+    claim lines "move": 15; 15 checked; 0 outside both repositories (not checked here)
+    claim lines "figure text (every sentence on the figure)": 146; 146 checked; 0 outside both repositories (not checked here)
+    claim lines "count from the owner's table or extract": 10; 10 checked; 0 outside both repositories (not checked here)
+    claim lines "context quotation outside the catalogue rows (rule 889c89), another page": 3; 3 checked; 0 outside both repositories (not checked here)
+    claim lines "date as printed": 22; 22 checked; 0 outside both repositories (not checked here)
+    claim lines "organisation or program named outside quotation marks": 43; 43 checked; 0 outside both repositories (not checked here)
+    claim lines "grade word (the activity's grade under the test shown)": 16; 16 checked; 0 outside both repositories (not checked here)
+    claim lines "catalogue row quotation": 33; 33 checked; 0 outside both repositories (not checked here)
+    claim lines "context quotation outside the catalogue rows (rule 889c89), another page of this activity's document": 6; 6 checked; 0 outside both repositories (not checked here)
+    claim lines "amount as printed (amounts.tsv)": 2; 2 checked; 0 outside both repositories (not checked here)
+    claim lines "context quotation outside the catalogue rows (rule 889c89), on the page of a row of this activity": 8; 8 checked; 0 outside both repositories (not checked here)
+    claim lines "date as printed (context marker, not a move)": 1; 1 checked; 0 outside both repositories (not checked here)
+    claim lines "undated item: no date of its own on its pages (verify.py negative, with control)": 1; 1 checked; 0 outside both repositories (not checked here)
+    claim lines "the figure's own date wording, quoted in the foot": 3; 3 checked; 0 outside both repositories (not checked here)
+    rule: moves numbered 1 to N in the order of their sort keys; moves sharing a date in the order of their pages: holds
+    rule: every date printed in a date line stands in its sources: holds
+    rule: a report date is worded as one, a date of the act is not; a year-only date is worded as one and comes after the dated moves of its year; no move on the attached memo takes the cover memo's date: holds
+    rule: the marker's note names the moves below it that are placed by a report date: holds
+    rule: an organisation named outside quotation marks stands in the move's sources: holds
+    rule: no two drawn activities are a kept-apart pair; no drawn activity is a program or a part: holds
+    rule: every plain-fit Ukraine activity not drawn has a reason the foot states, and the reason holds: holds
+    rule: the negatives the figure states hold on the pages: holds
+    elements: 153; 142 checked against a table cell, row quotation or page text in the two repositories; 9 the figure's own wording (a ruling on wording); 2 resting on a source outside both repositories (not checked here)
+    claim lines: 309; 309 checked; 0 outside both repositories
+    files read: 15 (versions/2026-12-07c, figures/sources/ukraine_2026-12-07c.tsv, text/ of the data repository)
+    CHECK PASS 153 elements
+
+3. check_figure.py --control, the command of REPRODUCE.md as written (2026-12-08T06:27:27Z, 0.4 s, exit 0):
+    $ python3 -I figures/ukraine_timeline/check_figure.py --data ../usaid-files-data --control
+    control: h.sub1 changed from '23 paid for' to '24 paid for' in the element and its record row: REPORTED: h.sub1: COUNT 23 not in the text
+    control: m01.q1 changed from 'broadcasters' to 'journalists' in the element and its record row: REPORTED: m01.q1: QUOTATION NOT FOUND in doc:publication-003:26;doc:batch-2-066:18: works with government, civil society, and journalists to create Russian-language content t
+    CONTROL PASS 2 of 2 planted changes reported
+
+Ended (date -u): 2026-12-08T06:27:27Z
+
+Result: every picture and elements.tsv rebuilt EQUAL byte for byte to the published files; check: CHECK PASS 153 elements; control: CONTROL PASS 2 of 2 planted changes reported.
+
+Notes added after the trial:
+- REPRODUCE.md as it stood in the trial (sha256 58bd653687e9bef63b44e8db8ff7c99809bef3166ced50989e04def69364b8a5) had its section "What the trial saw" still empty; after the trial only that section was written; its commands and the rest are unchanged.
+- Files read: a second copy of the same releases with the same pack, the same commands run under strace (openat), gave the files the build and the check open inside the two repositories; build/INPUTS.tsv lists them with their sha256 (and every font file the build gives the browser).
+- In that strace run the browser opened no fontconfig, FreeType or HarfBuzz library of the system. The system packages whose libraries the build opened (the browser and Python), 61, with their versions on the trial machine:
+    libasound2t64 1.2.15.3-1ubuntu1.2; libatk-bridge2.0-0t64 2.60.4-0ubuntu0.1; libatk1.0-0t64 2.60.4-0ubuntu0.1; libatomic1 16-20260322-1ubuntu1; libatspi2.0-0t64 2.60.4-0ubuntu0.1; libblkid1 2.41.3-3ubuntu2.2; libbsd0 0.12.2-2build2; libbz2-1.0 1.0.8-6ubuntu0.1; libc6 2.43-2ubuntu2.7; libdbus-1-3 1.16.2-2ubuntu4; libdisplay-info3 0.3.0-1; libdrm-amdgpu1 2.4.131-1; libdrm2 2.4.131-1; libelf1t64 0.194-4; libexpat1 2.7.4-1ubuntu0.4; libffi8 3.5.2-4; libgbm1 26.0.8-1ubuntu0.3; libgcc-s1 16-20260322-1ubuntu1; libglib2.0-0t64 2.88.0-1ubuntu0.1; libllvm21 1:21.1.8-6ubuntu1; liblzma5 5.8.3-1ubuntu0.1; libmd0 1.1.0-2build4; libmount1 2.41.3-3ubuntu2.2; libnspr4 2:4.38.2-1ubuntu1; libnss3 2:3.120-1ubuntu2.2; libpci3 1:3.14.0-1build2; libpcre2-8-0 10.46-1ubuntu0.1; libselinux1 3.9-4build1; libssl3t64 3.5.5-1ubuntu3.7; libstdc++6 16-20260322-1ubuntu1; libsystemd0 259.9-0ubuntu0.1; libudev1 259.9-0ubuntu0.1; libuuid1 2.41.3-3ubuntu2.2; libva-drm2 2.23.0-1ubuntu1; libva2 2.23.0-1ubuntu1; libwayland-client0 1.24.0-2; libx11-6 2:1.8.13-1ubuntu0.1; libx11-xcb1 2:1.8.13-1ubuntu0.1; libxau6 1:1.0.11-1build2; libxcb-dri3-0 1.17.0-2ubuntu1; libxcb-present0 1.17.0-2ubuntu1; libxcb-randr0 1.17.0-2ubuntu1; libxcb-shm0 1.17.0-2ubuntu1; libxcb-sync1 1.17.0-2ubuntu1; libxcb-xfixes0 1.17.0-2ubuntu1; libxcb1 1.17.0-2ubuntu1; libxcomposite1 1:0.4.6-1build1; libxdamage1 1:1.1.7-1; libxdmcp6 1:1.1.5-2; libxext6 2:1.3.4-1build3; libxfixes3 1:6.0.0-2build2; libxi6 2:1.8.2-2ubuntu0.26.04.1; libxkbcommon0 1.13.1-1; libxml2-16 2.15.2+dfsg-0.1ubuntu0.3; libxrandr2 2:1.5.4-1build1; libxrender1 1:0.9.12-1ubuntu0.26.04.1; libxres1 2:1.2.1-1build2; libxshmfence1 1.3.3-1build1; libzstd1 1.5.7+dfsg-3; mesa-vulkan-drivers 26.0.8-1ubuntu0.3; zlib1g 1:1.3.dfsg+really1.3.1-1ubuntu3.2

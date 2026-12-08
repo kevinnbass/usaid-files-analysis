@@ -1,0 +1,93 @@
+RUN.txt: the trial of this pack (cuts), 2026-12-08T06:26:16Z (UTC, from date -u)
+
+Where: a copy of the analysis repository (release analysis-v1.2, without .git) and a copy of the data repository (release
+data-v1.1: README.md, documents.tsv, rows.tsv, MANIFEST.sha256, text/) side by side in a scratch folder, written <trial> below,
+as usaid-files-analysis and usaid-files-data; this pack put in place at cuts/ (every pack file that was already published
+there had the published bytes). Each command of REPRODUCE.md was run, exactly as written there, from the root of
+usaid-files-analysis in a shell started with an empty environment (env -i) and only HOME, PATH and LANG set (listed in the log
+below); no path of the compiler's project was in the environment.
+python3 = the system Python 3.14.4 of Ubuntu 26.04.1 LTS (standard library only is used).
+
+Result: every table of both versions has the published bytes (version 2026-12-07c: all nine files, the same bytes as both
+cuts/ and versions/2026-12-07c/cuts/; version 2026-12-07a: kinds, overlaps, places, platforms, platforms.v2). Version a's CUTS.md
+differs only by its last section, "## Check of these tables" (6 lines: a blank line, the heading and 4 lines of text), which the
+compiler wrote by hand after an independent recount; the diff's exit status 1 is that difference. No picture, so no pixel
+comparison and no check_figure.py: the byte comparison is the check.
+
+The same commands, run the same way on copies of analysis-v1.3 and data-v1.2 (released while this pack was built) at
+2026-12-08T06:26:29Z: every comparison, check and control printed the same result.
+
+Files written by the commands (15), sha256:
+40563592c2619ceff83f082ab019d8fe00263959195878395809254d600fe94a  ../rebuilt_cuts/2026-12-07a/CUTS.md  (2961 bytes)
+e4208f2a0bbadbd8f00beaaaf9a827137bd9f32766d68aaa61f7e6e0286edc34  ../rebuilt_cuts/2026-12-07a/kinds.tsv  (1729 bytes)
+c8dc8f237accfb80f3d939bff8f3249147af27bd33b31972c2432667f4825449  ../rebuilt_cuts/2026-12-07a/overlaps.tsv  (2098 bytes)
+4654560ab1792578910f9b64052af0749e47bbc9e21d60bdcd11da966695b9b6  ../rebuilt_cuts/2026-12-07a/places.tsv  (3481 bytes)
+351cb1f58c8969dd0589264a68b0d53c8bdb919811a7e47611e8bf93eb732add  ../rebuilt_cuts/2026-12-07a/platforms.tsv  (224 bytes)
+e71704377b2026165b33b6e023885d04cb93d1b410bf4a989db570ac1e163ebb  ../rebuilt_cuts/2026-12-07a/platforms.v2.tsv  (225 bytes)
+89c87b5386e39bd5881ea1225118a597515a71b5a210fcd223977aa5f4f39cb0  ../rebuilt_cuts/2026-12-07c/CUTS.md  (5226 bytes)
+bd5be4ae3b984457d10ab81a2b0c35fe52094c3d1765892699211a69799d9546  ../rebuilt_cuts/2026-12-07c/ERRATA.md  (2566 bytes)
+b166402a794129f4141ce29328537be884443538ed5e96e5c377caf46489728c  ../rebuilt_cuts/2026-12-07c/amounts.tsv  (39347 bytes)
+303fbfdd7f40b564551357125abb41130887f87085cb714753c5eaa995fae7ee  ../rebuilt_cuts/2026-12-07c/amounts.v2.tsv  (72397 bytes)
+88fb26e44b3b45a23a9ae33ad1968ddef553a4d3c91328f8a4267a844dcf68df  ../rebuilt_cuts/2026-12-07c/audience.tsv  (174 bytes)
+31f323cc3d50ae6b3b861816aa651ecd81fa5edfb9128df9a0bec05a045f0eff  ../rebuilt_cuts/2026-12-07c/kinds.tsv  (1746 bytes)
+f1a6e925060ac57a2ba391082f292787c217e56b02aa75cce9cfe9dfe74460f4  ../rebuilt_cuts/2026-12-07c/overlaps.tsv  (2103 bytes)
+faa9cd2bc8078d978b72885ad5200d54370490621c2b8c6d11d73ef37d00453c  ../rebuilt_cuts/2026-12-07c/places.tsv  (3947 bytes)
+6394ff2b4898bda5da3482ca03443c975d2ab4e6be97ccd4c595f47389ea494c  ../rebuilt_cuts/2026-12-07c/platforms.tsv  (229 bytes)
+
+---- the log, verbatim (with <trial> for the scratch folder) ----
+# releases: analysis-v1.2, data-v1.1
+# trial of pack cuts, 2026-12-08T06:26:16Z
+# shell: env -i HOME=<trial>/home PATH=/usr/bin:/bin LANG=C.UTF-8 bash --noprofile --norc, in <trial>/usaid-files-analysis
+# environment:
+#   HOME=<trial>/home
+#   LANG=C.UTF-8
+#   PATH=/usr/bin:/bin
+#   PWD=<trial>
+#   SHLVL=1
+#   _=/usr/bin/env
+# python3: /usr/bin/python3 3.14.4 matplotlib 3.10.7+dfsg1
+$ python3 -I cuts/build/rebuild_cuts.py --out ../rebuilt_cuts
+2026-12-07a: cuts rebuilt in <trial>/rebuilt_cuts/2026-12-07a (company names as_printed): activities 410; place lines 78 (58 countries and territories; 248 activities name one; no place named 132)
+  top places: Georgia 28 · Ukraine 28 · Libya 19 · Kenya 17 · Kyrgyz Republic 14 · Nepal 14 · Serbia 14 · United States 13 · Moldova 12 · Solomon Islands 8
+  overlaps: two or more tests 86; by number of tests {1: 324, 2: 79, 3: 6, 4: 1}
+  platforms: Facebook, Instagram, WhatsApp (Meta) 23 · Google, YouTube 8 · Twitter 4 · no company named in the quoted words 21
+  kinds: rows 4458, with a test 756; top internal_coordination 942 · other 483 · research_analysis 451 · media_development 416 · platform_policy_engagement 407
+2026-12-07a platforms.v2.tsv (names any_case): Facebook, Instagram, WhatsApp (Meta) 24 · Google, YouTube 8 · Twitter 4 · no company named in the quoted words 20
+2026-12-07c: cuts rebuilt in <trial>/rebuilt_cuts/2026-12-07c (company names any_case): activities 610; place lines 89 (68 countries and territories; 327 activities name one; no place named 236)
+  top places: Ukraine 36 · Georgia 31 · Libya 22 · Kenya 20 · Moldova 19 · Serbia 19 · Nepal 18 · Kyrgyz Republic 15 · Belarus 14 · United States 13
+  overlaps: two or more tests 135; by number of tests {1: 475, 2: 122, 3: 12, 4: 1}
+  platforms: Facebook, Instagram, WhatsApp (Meta) 41 · Google, YouTube 12 · Twitter 5 · no company named in the quoted words 38
+  kinds: rows 4491, with a test 1039; top internal_coordination 946 · other 483 · research_analysis 451 · media_development 417 · platform_policy_engagement 407
+  audience (T3 activities): told 23 · said to be hidden 0 · not stated 191 · all activities under the messaging test 214
+  amounts: rows 110 (left out, not standing as printed: 2); scope this activity 88 · larger program or award 11 · part 9 · unclear 2
+2026-12-07c: amounts.v2.tsv 110 lines (decided by both readers 105, by the supervisor 5); notes corrected 5; scope for the catalogue activity: own total 72 · own, one of several figures 8 · part 14 · larger 6 · rate 9 · unclear 1
+rebuilt: 2026-12-07a: CUTS.md kinds.tsv overlaps.tsv places.tsv platforms.tsv platforms.v2.tsv, 2026-12-07c: CUTS.md ERRATA.md amounts.tsv amounts.v2.tsv audience.tsv kinds.tsv overlaps.tsv places.tsv platforms.tsv
+# exit 0
+$ for f in ../rebuilt_cuts/2026-12-07c/*; do cmp -s "$f" "cuts/${f##*/}" && cmp -s "$f" "versions/2026-12-07c/cuts/${f##*/}" && echo "same bytes: $f" || echo "DIFFERENT: $f"; done
+same bytes: ../rebuilt_cuts/2026-12-07c/CUTS.md
+same bytes: ../rebuilt_cuts/2026-12-07c/ERRATA.md
+same bytes: ../rebuilt_cuts/2026-12-07c/amounts.tsv
+same bytes: ../rebuilt_cuts/2026-12-07c/amounts.v2.tsv
+same bytes: ../rebuilt_cuts/2026-12-07c/audience.tsv
+same bytes: ../rebuilt_cuts/2026-12-07c/kinds.tsv
+same bytes: ../rebuilt_cuts/2026-12-07c/overlaps.tsv
+same bytes: ../rebuilt_cuts/2026-12-07c/places.tsv
+same bytes: ../rebuilt_cuts/2026-12-07c/platforms.tsv
+# exit 0
+$ for f in ../rebuilt_cuts/2026-12-07a/*; do cmp -s "$f" "versions/2026-12-07a/cuts/${f##*/}" && echo "same bytes: $f" || echo "DIFFERENT: $f"; done
+DIFFERENT: ../rebuilt_cuts/2026-12-07a/CUTS.md
+same bytes: ../rebuilt_cuts/2026-12-07a/kinds.tsv
+same bytes: ../rebuilt_cuts/2026-12-07a/overlaps.tsv
+same bytes: ../rebuilt_cuts/2026-12-07a/places.tsv
+same bytes: ../rebuilt_cuts/2026-12-07a/platforms.tsv
+same bytes: ../rebuilt_cuts/2026-12-07a/platforms.v2.tsv
+# exit 0
+$ diff ../rebuilt_cuts/2026-12-07a/CUTS.md versions/2026-12-07a/cuts/CUTS.md
+34a35,40
+> 
+> ## Check of these tables
+> An independent recount (data/postchecks/cuts_2026-12-07a/checker/) recomputed every cell from the pinned files with its own script, from
+> the rules above: 1,205 cells compared, no difference from these tables. It was given a copy with four cells and one mapping line
+> changed on purpose and reported exactly those five. It judged the other 87 lines of the place mapping right. This file's wording of
+> two rules was made more exact after its report (the earlier text is kept as CUTS.v1.md); no number changed.
+# exit 1

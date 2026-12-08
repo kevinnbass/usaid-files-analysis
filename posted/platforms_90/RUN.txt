@@ -1,0 +1,88 @@
+RUN.txt: the trial of posted/platforms_90/ (written by scripts/trial_figure_pack.py --place posted; paths: <trial> this pack's trial folder, <trials> the folder of the three trials, which holds the data copy, the Python environment and the home folder)
+started 2026-12-08T07:57:43Z; the command ended 2026-12-08T07:57:46Z; the checks ended 2026-12-08T07:57:46Z (clock: date -u)
+<trial>/analysis: a copy of the draft of release analysis-v1.4 (465 files of its MANIFEST.sha256 checked, 0 differ), in which this pack stands at posted/platforms_90/ (21 files: the pack as built into the draft, without this RUN.txt, which the release adds after the trial); the copy made read-only before the command
+<trials>/data: a copy of release data-v1.2 (3273 files of its MANIFEST.sha256 checked, 0 differ), read-only
+Python: <trials>/venv, a new virtual environment of the system Python with only these packages copied in: Python 3.14.4; playwright 1.62.0, greenlet 3.5.5, pyee 13.0.1, typing_extensions 4.16.0, pillow 12.3.0
+browser: Google Chrome 158.0.8127.88 (Playwright channel "chrome")
+environment of the shell (all of it): PATH=<trials>/venv/bin:/usr/bin:/bin HOME=<trials>/home ANALYSIS=<trial>/analysis DATA=<trials>/data OUT=<trial>/out
+
+the command, as written in REPRODUCE.md ("## The command"), run with bash -e from <trial>:
+  cd "$ANALYSIS"
+  python3 -I -B posted/platforms_90/build/build_record.py --data "$DATA" --out "$OUT/record"
+  python3 -I -B posted/platforms_90/build/build.py --record "$OUT/record/record.tsv" --browser chrome --out "$OUT/figure"
+  sha256sum "$OUT"/record/* "$OUT"/figure/*
+exit status 0
+its output:
+  record.tsv: 311 rows; cards 32 (paid for or done: 20, proposed: 12); counts 610=610 90=90 {'paid for': 15, 'done': 33, 'proposed': 37, 'discussed': 5} 47=47 {'paid for': 10, 'done': 15, 'proposed': 19, 'discussed': 3} 363=363 programs (11, 45, 11, 37) 90-programs 1/7; not drawn: not plain 43, discussed 3, kept 12; T1&T6 0; T1&T3 2 {'c3_03-a004': 'not stated', 'c1_06-a021': 'not stated'}
+  not compared here (4): sentences the compiler required in messages that are in neither repository:
+    c01.x1: 'The catalogue has no passage showing such a list handed over in Georgia.' (message owner-message-20261208T0042Z-capstone-last-look.txt, in neither repository)
+    c17.x2: 'new line on c17: The June 29 notes on the Ukraine card name the same YouTube contact; the two cards may show one meeting.' (message owner-message-20261208T0206Z-platforms-figure-and-post-check.txt, in neither repository)
+    c23.x1: 'new line on c23: The July 5 e-mail on the "No place named" card names the same YouTube contact; the two cards may show one meeting.' (message owner-message-20261208T0206Z-platforms-figure-and-post-check.txt, in neither repository)
+    c25.x2: 'new c25.x2: The page sets out what staff may do; it does not record a request.' (message owner-message-20261208T0206Z-platforms-figure-and-post-check.txt, in neither repository)
+  written: <trial>/out/record/record.tsv, <trial>/out/record/cards_selected.tsv, <trial>/out/record/not_drawn.tsv
+  image 1: layout none | css height 1901 | font inter | size (2600, 3802) | ratio 1.462 | browser 158.0.8127.88 | platforms_90_1.png sha256 e87e36e6b5283b687894f8c6714decfcffd971570f036a88a5316194ec1e152d
+  image 2: layout none | css height 2076 | font inter | size (2600, 4152) | ratio 1.597 | browser 158.0.8127.88 | platforms_90_2.png sha256 f275395500535977a267887f5bf5b0b51bb72761cea972bbb98f4913beff5628
+  elements: 279 | written to <trial>/out/figure
+  8643f7e651152c4b0b08cbf3a821deaed92db2aa7c83c80f5a26e36e39be07bc  <trial>/out/record/cards_selected.tsv
+  44e81584996f8e451864f73922fbdb3af172320fb056c4f26ea88a7edbaa0937  <trial>/out/record/not_drawn.tsv
+  a36ef7ce5e5cd4cca36730d29e27218f2087603f13ef51aab9e43ee5b6ced472  <trial>/out/record/record.tsv
+  7e367eb3a5ba1d1acafa66d31def22535da0498a8dbde35f0e9dfd6798178180  <trial>/out/figure/elements.tsv
+  ea646577871259c4751494c4aebcb1ddf111d8e6cfaa8ab5e2b2534e6545a601  <trial>/out/figure/platforms_90_1.html
+  e87e36e6b5283b687894f8c6714decfcffd971570f036a88a5316194ec1e152d  <trial>/out/figure/platforms_90_1.png
+  0cfd43b931297960d886d4f84bb3c0e67409a4e3395c3a258177fe5a71bfb546  <trial>/out/figure/platforms_90_2.html
+  f275395500535977a267887f5bf5b0b51bb72761cea972bbb98f4913beff5628  <trial>/out/figure/platforms_90_2.png
+files written under $OUT (path, bytes, sha256):
+  figure/elements.tsv	36630	7e367eb3a5ba1d1acafa66d31def22535da0498a8dbde35f0e9dfd6798178180
+  figure/platforms_90_1.html	23488	ea646577871259c4751494c4aebcb1ddf111d8e6cfaa8ab5e2b2534e6545a601
+  figure/platforms_90_1.png	1880195	e87e36e6b5283b687894f8c6714decfcffd971570f036a88a5316194ec1e152d
+  figure/platforms_90_2.html	22616	0cfd43b931297960d886d4f84bb3c0e67409a4e3395c3a258177fe5a71bfb546
+  figure/platforms_90_2.png	1870965	f275395500535977a267887f5bf5b0b51bb72761cea972bbb98f4913beff5628
+  record/cards_selected.tsv	7325	8643f7e651152c4b0b08cbf3a821deaed92db2aa7c83c80f5a26e36e39be07bc
+  record/not_drawn.tsv	9326	44e81584996f8e451864f73922fbdb3af172320fb056c4f26ea88a7edbaa0937
+  record/record.tsv	77412	a36ef7ce5e5cd4cca36730d29e27218f2087603f13ef51aab9e43ee5b6ced472
+files written or changed in the copies of the two repositories: none
+the pictures:
+  figure/platforms_90_1.png: sha256 e87e36e6b5283b687894f8c6714decfcffd971570f036a88a5316194ec1e152d EQUALS the placed picture platforms_90_1.png
+  figure/platforms_90_2.png: sha256 f275395500535977a267887f5bf5b0b51bb72761cea972bbb98f4913beff5628 EQUALS the placed picture platforms_90_2.png
+the element texts: figure/elements.tsv: identical to the pack's build/elements.tsv (the same bytes)
+
+the checks, as written in REPRODUCE.md ("## How to check every element"), run the same way:
+  cd "$ANALYSIS"
+  python3 -I -B posted/platforms_90/check_figure.py --data "$DATA"
+  python3 -I -B posted/platforms_90/check_figure.py --data "$DATA" --control
+exit status 0
+their output:
+  badge: 32 elements, 0 failures
+  count: 28 elements, 0 failures
+  ctx: 7 elements, 0 failures
+  date: 32 elements, 0 failures
+  doc: 32 elements, 0 failures
+  grade_def: 6 elements, 0 failures
+  label: 46 elements, 0 failures
+  own: 18 elements, 0 failures
+  owner: 2 elements, 0 failures
+  place: 32 elements, 0 failures
+  quote: 34 elements, 0 failures
+  red: 4 elements, 0 failures
+  required: 6 elements, 0 failures
+  (structure of the whole figure): 0 failures
+  (wording of the whole figure): 0 failures
+  CHECK PASS 279 elements
+  badge: 32 elements, 0 failures
+  count: 28 elements, 0 failures
+  ctx: 7 elements, 0 failures
+  date: 32 elements, 0 failures
+  doc: 32 elements, 0 failures
+  grade_def: 6 elements, 0 failures
+  label: 46 elements, 0 failures
+  own: 18 elements, 0 failures
+  owner: 2 elements, 0 failures
+  place: 32 elements, 0 failures
+  quote: 34 elements, 0 failures
+  red: 4 elements, 0 failures
+  required: 6 elements, 0 failures
+  (structure of the whole figure): 0 failures
+  (wording of the whole figure): 0 failures
+  control: one number changed (s1.meta.n: "41" -> "42"): REPORTED: s1.meta.n (platforms_90_1.png): strip count differs from cuts/platforms.tsv (41)
+  control: one word of a quotation changed (c05.q: "inauthentic accounts" -> "suspicious accounts"): REPORTED: c05.q (platforms_90_1.png): quotation not in row x1_27-054: "in Ukraine and Moldova, USAID's support has enable"
+  CONTROL PASS: 2 of 2 changes reported
