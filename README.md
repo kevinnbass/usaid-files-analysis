@@ -7,7 +7,7 @@ structured rows of the data repository (https://github.com/kevinnbass/usaid-file
 its quoted words show any of six stated tests (`TESTS.md`), groups the rows that do into distinct activities, and checks every step.
 Frozen outputs: version 2026-12-07c (built 2026-12-07T19:00:19Z, with the additions of two further readings, the struck-text check, and programs and their parts marked); the earlier version 2026-12-07a is kept as it was in `versions/2026-12-07a/` (with a note on its figures beside it, `versions/2026-12-07a/ERRATA.md`).
 
-Version v1.9. Compiled by Kevin Bass (@kevinnbass). Corrections are welcome as issues: name the row (`uid`) or activity and the page.
+Version v1.10. Compiled by Kevin Bass (@kevinnbass). Corrections are welcome as issues: name the row (`uid`) or activity and the page.
 
 **For agents.** `AGENTS.md` gives the route from the data repository's rows to every table and picture here: for each step the files it reads and writes, the command that rebuilds or checks it and the line that command ends with, the software each needs, what not to conclude, and how to cite a row.
 

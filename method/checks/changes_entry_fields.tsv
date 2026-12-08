@@ -1,0 +1,26 @@
+version	field	value	table	rule
+v1.10	template.1	texts_check rc8	-	the template and what it is about
+v1.10	texts_check.rc8.check	eighth	method/checks/readme_check_statements.tsv	the column `check` of its line for the wave rc8
+v1.10	texts_check.rc8.statements	33	method/checks/readme_check_statements.tsv	the column `statements_read` of its line for the wave rc8
+v1.10	texts_check.rc8.holds	20	method/checks/readme_check_statements.tsv	the column `holds` of its line for the wave rc8
+v1.10	texts_check.rc8.not_hold	8	method/checks/readme_check_statements.tsv	the column `does_not_hold` of its line for the wave rc8
+v1.10	texts_check.rc8.more	1	method/checks/readme_check_statements.tsv	the column `says_more_than_the_records` of its line for the wave rc8
+v1.10	texts_check.rc8.cannot	2	method/checks/readme_check_statements.tsv	the column `cannot_be_checked_from_the_records` of its line for the wave rc8
+v1.10	texts_check.rc8.listed	2	method/checks/readme_check_statements.tsv	the column `rests_on_the_authors_record_listed` of its line for the wave rc8
+v1.10	texts_check.rc8.planted	8	method/checks/readme_check_statements.tsv	the column `planted_figures` of its line for the wave rc8
+v1.10	texts_check.rc8.caught	8	method/checks/readme_check_statements.tsv	the column `planted_caught` of its line for the wave rc8
+v1.10	texts_check.rc8.findings_table	method/checks/readme_check8_findings.tsv	method/checks/readme_check_statements.tsv	the column `findings_table` of its line for the wave rc8
+v1.10	texts_check.rc8.dispositions_table	method/checks/readme_check8_dispositions.tsv	method/checks/readme_check_statements.tsv	the column `dispositions_table` of its line for the wave rc8
+v1.10	texts_check.rc8.findings	3	method/checks/readme_check8_findings.tsv	its lines
+v1.10	texts_check.rc8.verdicts	cannot be checked from the records 2, says more than the records 1	method/checks/readme_check8_findings.tsv	its lines by the column `verdict`, most first
+v1.10	texts_check.rc8.dispositions	"""corrected"" 1, ""holds; the author's record, listed in method/checks/authors_record_statements.tsv"" 1, ""reworded"" 1"	method/checks/readme_check8_dispositions.tsv	its lines by the column `disposition`, most first
+v1.10	texts_check.rc8.changed_texts	`AGENTS.md` and `CHANGES.md`	method/checks/readme_check8_dispositions.tsv	the texts (column `file`, without the repository) of its lines disposed `corrected` or `reworded`
+v1.10	texts_check.rc8.model	claude-opus-5-5	method/models.tsv	the column `model` of its line `lane wave rc8`
+v1.10	texts_check.rc8.unchecked_table	method/checks/readme_changed_since_rc8.tsv	method/checks/readme_changed_since_rc8.tsv	the table of statements changed since the wave rc8
+v1.10	texts_check.rc8.unchecked_n	18	method/checks/readme_changed_since_rc8.tsv	its lines
+v1.10	texts_check.rc8.unchecked_outside	13	method/checks/readme_changed_since_rc8.tsv	its lines whose `file` is not analysis/CHANGES.md
+v1.10	corrections_n	1	CHANGES.md	the statements of the entries that differ from release v1.9's, found statement by statement
+v1.10	correction.1	"v1.9: ""not every change followed a recount or a run, and no disposition names the releases:"" -> ""not every change followed a recount or a run, and no disposition names release v1.7 (2 name data-v1.2, as the copies of a pack's trial):"""	CHANGES.md	a statement of entry v1.9 as release v1.9 printed it and as this release prints it
+v1.10	previous	v1.9	CHANGES.md	the newest entry below this one whose release the history holds (or --previous)
+v1.10	protected_changed	0	MANIFEST.sha256	the files PROTECTED names in release v1.9's MANIFEST.sha256 whose sha256 differs here or that are missing
+v1.10	hand_n	3	CHANGES.md	the items of the entry after its templated items
