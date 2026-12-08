@@ -83,16 +83,15 @@ Without `--record`, the drawing step reads `build/inputs/record.tsv`.
 
 ## Software
 
-As tested (Ubuntu, x86_64, GNU libc 2.43):
+As tested (Ubuntu, x86_64, GNU libc 2.43: the author's record of the machine; `RUN.txt` records the Python packages and the browser):
 - Python 3.14.4, with playwright 1.62.0 (and its greenlet 3.5.5, pyee 13.0.1, typing_extensions 4.16.0) and Pillow 12.3.0, in a new
   virtual environment holding only those packages.
 - Google Chrome 158.0.8127.88, which Playwright starts with `--browser chrome` (the default). `--browser chromium` starts
   Playwright's own Chromium; it was not used in the trials.
-- Fontconfig 2.17.1; the system zlib 1.3.1 (Ubuntu zlib1g 1:1.3.dfsg+really1.3.1-1ubuntu3.2).
+- Fontconfig 2.17.1; the system zlib 1.3.1 (Ubuntu zlib1g 1:1.3.dfsg+really1.3.1-1ubuntu3.2); both the author's record of the machine, not in `RUN.txt`.
 
-Fonts: the page asks for `Inter, sans-serif`, at weights 400 to 820 and one italic. Inter was installed from Debian's package
-fonts-inter 4.1+ds-1, and fontconfig matches the name "Inter" to `Inter-Regular.otf`. Which faces Chrome chose for each weight was
-not recorded. The package's faces for those weights:
+Fonts: the page asks for `Inter, sans-serif`, at weights 400 to 820 and one italic. By the author's record of the machine (not in `RUN.txt`), Inter was installed from Debian's package fonts-inter 4.1+ds-1, and fontconfig matches the name "Inter" to `Inter-Regular.otf`. Which faces Chrome chose for each weight was
+not recorded. The package's faces for those weights, with their sha256 as the author recorded them on that machine (the first six, with the same sha256, stand in `figures/amounts/build/fonts/`; `Inter-Black.otf` is in neither repository):
 
 | file | sha256 |
 |---|---|
@@ -113,7 +112,7 @@ No other browser version, font files or zlib were tried. If the bytes differ, th
 
 ## What I saw when I ran it
 
-`RUN.txt` is the record of the first of three trials. Each trial copied release analysis-v1.3 (every file checked against its
+`RUN.pack-trial.txt` is the record of the first of three trials; `RUN.txt` is the trial of this pack at its place in this repository, on copies of releases analysis-v1.5 and data-v1.2 (its third line). Each trial copied release analysis-v1.3 (every file checked against its
 `MANIFEST.sha256`) and the `text/` folder of release data-v1.2 (checked the same way), put this pack in place, made both copies
 read-only, and ran the command above as written from a shell whose environment held only PATH, HOME, ANALYSIS, DATA and OUT.
 - `build_record.py` printed `record rows 547`, then each count (610; 235 = 92 + 52 + 79 + 12; 131, 70, 34; 67; 28 countries,

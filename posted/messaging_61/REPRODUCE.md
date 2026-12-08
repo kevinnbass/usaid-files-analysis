@@ -75,14 +75,13 @@ Without `--record`, the drawing step reads `build/inputs/record.tsv`.
 
 ## Software
 
-As tested (Ubuntu, x86_64):
+As tested (Ubuntu, x86_64: the author's record of the machine; `RUN.txt` records the Python packages and the browser):
 - Python 3.14.4, with playwright 1.62.0 (and its greenlet 3.5.5, pyee 13.0.1, typing_extensions 4.16.0) and Pillow 12.3.0.
 - Google Chrome 158.0.8127.88, which Playwright starts with `--browser chrome`. The default of Playwright's own Chromium
   (`--browser chromium`) was not tested.
-- Fontconfig 2.17.1.
+- Fontconfig 2.17.1 (the author's record of the machine; not in `RUN.txt`).
 
-Fonts: the page asks for `Inter, sans-serif`, in weights 650 to 820 and in italic for the notes. The machine had Debian's package
-fonts-inter 4.1+ds-1; its faces nearest those weights, with their sha256:
+Fonts: the page asks for `Inter, sans-serif`, at weights 400 to 820 (the text that sets no weight is drawn at 400; headings and labels at 650 to 820: the CSS of `build/build.py`) and in italic for the notes. By the author's record of the machine (not in `RUN.txt`), it had Debian's package fonts-inter 4.1+ds-1; its faces nearest those weights, with their sha256 (the same files, with the same sha256, stand in `figures/amounts/build/fonts/`):
 
 | file | sha256 |
 |---|---|
@@ -93,9 +92,7 @@ fonts-inter 4.1+ds-1; its faces nearest those weights, with their sha256:
 | `Inter-ExtraBold.otf` | `db2643a54b9c2492e99cd70f73702906d1677aedde969f63bffd4cbc3789ad6d` |
 | `Inter-Italic.otf` | `3bdf49f72ad2f2959a2619ceef700784504f6d17f502e2e2bc6edce5d43ca631` |
 
-Which of the package's faces the browser chose for each element was not recorded. Their licence is the SIL Open Font License 1.1,
-under which the fonts may be copied into a repository with their licence; they are not copied into this pack: install Inter so
-that fontconfig finds it under the name "Inter".
+Which of the package's faces the browser chose for each element was not recorded. Their licence, as the package's copyright file (`/usr/share/doc/fonts-inter/copyright`) states it: "License: OFL-1.1 and Apache-2.0" (`figures/amounts/build/fonts/LICENSE-Inter.txt` gives that file's words); under the SIL Open Font License 1.1 the fonts may be copied into a repository with their licence. They are not copied into this pack: install Inter so that fontconfig finds it under the name "Inter".
 
 ## What was seen when it ran
 
@@ -103,7 +100,7 @@ Three trials, each from new copies of release analysis-v1.3 (whole) and of the `
 placed at `posted/messaging_61/`, the copies read-only, the commands above run exactly as written with `bash -e` from a shell whose
 environment held only PATH, HOME, ANALYSIS, DATA and OUT, and a virtual environment holding only the packages named above. In each,
 the record and both pictures came out byte for byte as listed above, the element texts were identical, nothing in the copies of the
-two repositories was written or changed, and the check below passed with its control. The log of the first trial is `RUN.txt`.
+two repositories was written or changed, and the check below passed with its control. The log of the first trial is `RUN.pack-trial.txt`; `RUN.txt` is the trial of this pack at its place in this repository, on copies of releases analysis-v1.5 and data-v1.2 (its third line).
 
 ## How to check every element
 

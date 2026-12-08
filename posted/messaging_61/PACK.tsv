@@ -1,5 +1,5 @@
 path	sha256	copied_from_or_written	published_already
-REPRODUCE.md	12c713c7d4dfc504b5328e4adee24206838fc9ec24315f3906a782310842c3ce	written for this pack	no
+REPRODUCE.md	77e594f7b65f9e965fcbf6c091a150ad9f0d32cb745b1a8ceaad3d311e497578	written for this pack; corrected for release v1.8 by scripts/fix_pack_texts_rc6.py (sixth README check, wave rc6)	no
 RUN.txt	f136ddf8e4ab19511dfb285bf1c8752f94bb6ac34d93376906347f4fc44204f1	written by the trial at this place, posted/messaging_61/, on copies of release analysis-v1.5 and release data-v1.2 under env -i (the project's scripts/trial_posted_pack.py)	no
 RUN.pack-trial.txt	c9df314ebdfd2e62576b5bf073a5da5da7f1f3a4c4d40054498b6a8214948080	the trial record the pack was handed over with (its RUN.txt), kept beside the trial at this place: the first passing trial's log, written by the trial script	no
 build/INPUTS.tsv	0a7a9fba4929d40265216eb3bf4bbd6bd9b57a9c04ce38c70a7a34e857a7783b	written for this pack	no

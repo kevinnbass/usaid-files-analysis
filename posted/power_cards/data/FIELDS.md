@@ -17,7 +17,8 @@ released e-mails print them; the cards themselves name other staff by role.
 | `passages_report.tsv` | 15 | how rows of different files or pages form one passage |
 | `story.tsv` | 10 | the cards' specification, one line per card, as the posted build power-v10 read it (`../corrected/story.tsv`: the same columns, card 10's second line of `read_lines` corrected) |
 | `person.json` | | the person file: her name, office, the names the cards may print, the limits, the fixed words |
-| `OFFICE_DATES.md` | | the saved record of her dates of office |
+| `OFFICE_DATES.md` | | the saved record of her dates of office (byte for byte the project's record) |
+| `saved/` | | the five saved files `OFFICE_DATES.md` names: the two captures of her page and the three lists of the Internet Archive's index, byte for byte as the project keeps them (sha256 in `../PACK.tsv`); the saved copy of congress.gov's tables it cites is the author's record, not in the repositories |
 
 (Lines are records, without the header.)
 
@@ -26,7 +27,7 @@ A search of the text of all 459 posted files for her name and her office listed 
 (`../build/inputs/INVENTORY_pages.tsv`: 281 pages in 122 files; `class` `named` on the 74 pages that carry her name). Two readings,
 working apart, read the pages about her and wrote down rows (reader ids `p1_…` and `p1b_…`); 310 of the 365 rows below stand on
 pages of that list, and 97 of their 98 files are files of that list. Every row a reader wrote down was judged by two auditors
-working apart (`p2_…` and `p2b_…`). The readers and auditors were AI models. The two readings' rows were put into one list of 401
+working apart (`p2_…` and `p2b_…`). The readers and auditors were AI models (which model ran each is the author's record; `method/models.tsv` lists the models of the catalogue's waves, not these). The two readings' rows were put into one list of 401
 joined rows (`../build/inputs/person_rows_joined.frozen.jsonl`: 294 hold a row of each reading, 55 of the first only, 52 of the
 second only; the auditors' answers are in `../build/inputs/RESULTS_rows.tsv`). `../build/make_person_rows_checked.py` keeps a
 joined row only when both auditors found its quotation on the page and both judged it to be about her, every opinion (readers and
@@ -36,7 +37,7 @@ call it shown. The other 36 joined rows go to `rows_not_used.tsv`.
 ## `rows_checked.jsonl` and `rows.tsv`
 | field | content |
 |---|---|
-| `row_id` | `P-0001` … `P-0365` |
+| `row_id` | `P-` and the number of the joined row it was kept from (`j-<n>` of `../build/inputs/person_rows_joined.frozen.jsonl`): 365 ids from `P-0001` to `P-0401`, with gaps where a joined row was not kept |
 | `doc_id` | the file's id in the data repository (`documents.tsv`, `text/<doc_id>.txt`) |
 | `page` | the page, as `text/<doc_id>.txt` marks it (`===== page N [...] =====`); a whole number |
 | `quote` | the quotation, word for word from that page |

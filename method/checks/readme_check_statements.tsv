@@ -3,3 +3,4 @@ second	rc2	607	540	27	13	27	method/checks/readme_check2_findings.tsv	55	method/c
 third	rc3	71	46	7	8	10	method/checks/readme_check3_findings.tsv	19	method/checks/readme_check3_dispositions.tsv
 fourth	rc4	138	99	8	7	24	method/checks/readme_check4_findings.tsv	31	method/checks/readme_check4_dispositions.tsv
 fifth	rc5	959	725	100	26	108	method/checks/readme_check5_findings.tsv	154	method/checks/readme_check5_dispositions.tsv
+sixth	rc6	592	469	61	0	62	method/checks/readme_check6_findings.tsv	73	method/checks/readme_check6_dispositions.tsv

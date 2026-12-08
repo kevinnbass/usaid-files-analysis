@@ -1,5 +1,5 @@
 path	sha256	copied_from_or_written	published_already
-REPRODUCE.md	f32095b0f0649d51bda1ef62138d8de5f26d4b0dc9ccc6dd9766a786db0ad84b	written by figpack_p; edited by scripts/make_power_cards_pack.py (repofigs3): the posted pictures, corrected/, the third cell of record.tsv; corrected for release v1.7 by scripts/fix_pack_texts_rc5.py (fifth README check, wave rc5)	no
+REPRODUCE.md	42fb3d740a4bc300e69bdd4b6e69a3e2b0c8d80701546e5ee9164c80c2d3bace	written by figpack_p; edited by scripts/make_power_cards_pack.py (repofigs3): the posted pictures, corrected/, the third cell of record.tsv; corrected for release v1.7 by scripts/fix_pack_texts_rc5.py (fifth README check, wave rc5); corrected for release v1.8 by scripts/fix_pack_texts_rc6.py (sixth README check, wave rc6)	no
 RUN.txt	a877c7ac5109f3793f3c07943b0dce0132a6ce032e66fca16f780f8b66231355	written by scripts/trial_power_cards_pack.py (the trial)	no
 check_figure.py	0479994438b2892b8d68eba777adb8d2889361799ffedd619ef885d855ce001c	written by figpack_p	no
 claims.tsv	23e9067301fb0f6abf2456237afe348eafed53c91e40c3ced2fa084f0907b0e1	written by scripts/make_power_cards_pack.py from out/power/power-v10/elements.tsv and record.tsv, the rows, story and person file	no
@@ -20,7 +20,7 @@ build/INPUTS.tsv	a542b79d6b9749c79cf7d844ce10ad7659393c82452330206ae74bad2aab337
 build/build_person_cards.py	d5a0e0f70fce05855a78e048b94ba4ffe876e493e742489684e909e0d1d6b4e7	repackaged by figpack_p from scripts/build_person_cards.py (sha256 0feb2415...)	no
 build/capture_person_cards.py	1f5515dcc8b0e8c488dbb275dc9a845c146194cdc067419e70b30bb575dca203	repackaged by figpack_p from scripts/capture_person_cards.py (sha256 b82b1eda...)	no
 build/make_person_rows_checked.py	b668b83149bd7eaf0715fe6712976d20e1adf21e5314683a26f6bf62f24d4519	repackaged by figpack_p from scripts/make_person_rows_checked.py (sha256 9a095d06...)	no
-checks/README.md	8478e6a12583d793451b703b954dfa3d7bcf387fd227791ba20c47e97aae1ec5	written by figpack_p; edited by scripts/make_power_cards_pack.py (repofigs3): the finding after the third audit	no
+checks/README.md	2e88a4662a65355a717d966ebbd6483e7ea4b60c475f066aee2efbb7080a0f5f	written by figpack_p; edited by scripts/make_power_cards_pack.py (repofigs3): the finding after the third audit; corrected for release v1.8 by scripts/fix_pack_texts_rc6.py (sixth README check, wave rc6)	no
 checks/cardcheck_dispositions.tsv	2ce33f02a5de59d71df6b79e779515be9c0165abcbb5995fd7616de8d40208b9	copied byte for byte from data/rows/power/cardcheck_dispositions.tsv of the project	no
 checks/cardcheck_findings.pack.tsv	f4e5ff05e64d5670c39ccb9e200ce7970a02fbc654e5cb90c41f807c43a326d8	written by scripts/make_power_cards_pack.py (repofigs3) from the pack builder's report, its numbers recounted from the pack	no
 checks/cardcheck_findings.power-v10.tsv	d9c1796b3f35e19780a3f348e4f23d9b1a132ed13df2061fc49c89cc8835f50a	copied byte for byte from data/rows/power/cardcheck_findings.power-v10.tsv of the project	no
@@ -37,7 +37,7 @@ corrected/README.md	5ed930eaee21cc861a76a5d28db5c47801dbdd256de06d8a9919e562218b
 corrected/power_card_10.png	aca6475444b31bc3990d460b3e11eeba799afc3f105ae344c24d9b42d8d7e660	copied byte for byte from out/power/power-v12/card-10.png of the project (card 10 corrected)	no: not posted
 corrected/power_cards_all_in_one.png	17a88f75ee62e209556c6b9c83f7ebdd1fca2aa43e3fe6ed900b7d907e955a1e	copied byte for byte from out/power/power-v12/set-long.png of the project (card 10 corrected)	no: not posted
 corrected/story.tsv	0027803454de866b1c87d39b7de391fbc745ec1d3a935742e70262065e120606	copied byte for byte from data/rows/power/story.tsv of the project (the table power-v12 was made from)	no
-data/FIELDS.md	fe1af1ef8db556be354c1707e691f84e2c580885856349e5a091ff50e5089eaf	written by figpack_p; edited by scripts/make_power_cards_pack.py (repofigs3): corrected/story.tsv, the reworded source notes	no
+data/FIELDS.md	a4c1b2487c5a419d7418004f39197c1e6b407040d0e9714af52d65f3014bf8e1	written by figpack_p; edited by scripts/make_power_cards_pack.py (repofigs3): corrected/story.tsv, the reworded source notes; corrected for release v1.8 by scripts/fix_pack_texts_rc6.py (sixth README check, wave rc6)	no
 data/OFFICE_DATES.md	8e2616bad1d877e8e1c9bb0040aa558f2677fff718118d2d473d896e497b2ae3	copied byte for byte from data/record/power/OFFICE_DATES.md of the project	no
 data/date_settlements.tsv	ae6038dd8d4b8d10ad6644e00e7a7f5658cb8e051fd2db41ff57347853bf5c32	copied byte for byte from data/rows/power/date_settlements.tsv of the project	no
 data/episodes.tsv	55d3d906d9c87b223be2d616d971062174d9583023cb875d4be68efe39ba46c1	copied byte for byte from data/rows/power/episodes.tsv of the project	no
@@ -53,3 +53,8 @@ build/inputs/RESULTS_rows.tsv	1f82f0441ccbb71566b00d77997435e4b6388e7cba29458b72
 build/inputs/person_rows_joined.frozen.jsonl	a8b3d720d1efc8636f8d829f8c63a91545d196e23f83a14a401d62c3d281b4d5	copied byte for byte from data/rows/power/person_rows_joined.frozen.jsonl of the project	no
 build/font_report.txt	64aa00359622ea2439fd8eb618755949b26a982042d15d13498d9ca1e8f2af06	copied for release v1.7 from the scratch of the pack builder (figpack_p), byte for byte: the DevTools font report of the ten cards, as REPRODUCE.md says	no
 build/font_report.py	465b45a6fa9fe4712806e54019a1983a5065ce6f272fcc6cada791ba9c2d1062	copied for release v1.7 from the scratch of the pack builder (figpack_p), byte for byte: the script that wrote build/font_report.txt (given as the record of how)	no
+data/saved/bio_samantha_power_20241202225322.html	c5fc6717662a77b75de9ad8b936ccf87379ed000a4fe722b5f3d055ab84bbe41	copied byte for byte from data/record/power/ of the project (named in data/OFFICE_DATES.md); added for release v1.8 by scripts/fix_pack_texts_rc6.py	no
+data/saved/bio_samantha_power_20260427132306.html	3f40ccca0fc4d501552042e0296e00822616f6c22bfea1b36e9685dcffd873f5	copied byte for byte from data/record/power/ of the project (named in data/OFFICE_DATES.md); added for release v1.8 by scripts/fix_pack_texts_rc6.py	no
+data/saved/cdx_bio_samantha_power.json	ba8299ff8c1cde1ce35316b2ccee5f56a972e5dbef8bec19fa7f9c4b440c7781	copied byte for byte from data/record/power/ of the project (named in data/OFFICE_DATES.md); added for release v1.8 by scripts/fix_pack_texts_rc6.py	no
+data/saved/cdx_press_sworn.json	2742debfa9395a0eb6798ce2f8ce175a27d17a57dc5a5b64c6fceafdcc1d53ab	copied byte for byte from data/record/power/ of the project (named in data/OFFICE_DATES.md); added for release v1.8 by scripts/fix_pack_texts_rc6.py	no
+data/saved/cdx_press_power_sworn.json	37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570	copied byte for byte from data/record/power/ of the project (named in data/OFFICE_DATES.md); added for release v1.8 by scripts/fix_pack_texts_rc6.py	no

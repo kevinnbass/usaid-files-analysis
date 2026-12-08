@@ -12,15 +12,14 @@ The pack's builder found one more inexact sentence after the third audit and aft
 `power-v10-pack-1`). The posted card stays in this pack as posted, and the corrected card 10 stands in `../corrected/` (build power-v12).
 
 ## What a lane was given and asked
-A lane was told that the cards had been built from a table of rows, each row one thing one posted document shows about her, with an
+By the author's record (the lanes' brief and what they handed in stay in their folders, outside the repositories), a lane was told that the cards had been built from a table of rows, each row one thing one posted document shows about her, with an
 exact quotation and page, and that it was the check by someone who did not build them. It was told that the supervisor might have
 altered elements on purpose (a number, a label, a date, a word of a headline), not whether, which or how many, and that the cards'
 own tables are claims, not sources. Its main task: a card must never let a reader take words drafted for her, a plan or a request
 made of her for something she said or did, and may say "took place", "held" or "met" only where rows of role `held` and their pages
 show it. It was given the cards (PNG, and tall cards cut into pieces), every string on them with the rows it is said to rest on,
 every number with the filter the builder says produced it, the rows (`rows_checked.jsonl`), rule A (what a passage is) as a script,
-the posted titles and the full text of each file behind the rows, the list of pages of all 459 files that carry her name or her
-office, the saved record of her dates of office, and the six tests as the readers' contract defines them.
+the posted titles and the full text of each file behind the rows, the list of pages of all 459 files that carry her name or her office and the saved record of her dates of office (these two only in the third audit, of power-v10: the packs of power-v8 and power-v9 held neither, and of the files only the 98 with a row; `cardcheck_dispositions.tsv`, power-v8-F001 and -F019, power-v9-F001 and -F002), and the six tests as the readers' contract defines them.
 It handed in: a recount of every number, made by a script of its own; one verdict per element (`ok`; `wrong`, a file it was given
 contradicts it; `unsupported`, nothing it was given supports it; `overstates`, it says more than its rows and pages, such as a plan,
 a draft or a request read as an act; `cannot_check`), with `act_reading` (`yes` when a reader who sees only the card would take a
@@ -30,7 +29,7 @@ a person other than her named, a motive asserted, a share of the agency's work i
 ## What a planted fault is
 The control lane was given the same brief and the same files, except that its copy of the cards was built with six elements false
 on purpose; the clean lanes' copies carry the true text. A planted fault says nothing about the documents: it exists only in the
-control lane's copy. When this pack was made, the nine lane folders were read: in each audit the control lane's list of elements
+control lane's copy. When this pack was made, its builder read the nine lane folders (the author's record: they are not in the repositories): in each audit the control lane's list of elements
 carries the planted text of all six and the clean lanes' lists the true text, and no file there carries the key
 (`personcard_plants_<build>.jsonl`), by its name or its fields. In each audit the six were: a
 changed number (card 1, the lead number: 6 for 3), a quotation's label and note changed so that words prepared for her read as her
@@ -48,7 +47,7 @@ control lane gives its element a verdict other than `ok`, or `act_reading` `yes`
 | `personcard_score_power-v8.tsv`, `-v9.tsv`, `-v10.tsv` | 3 each | the scorer's line per lane: `elements`, `planted`, `caught`, `missed`, `recount_differs` (numbers on which the lane's recount and the build's record differ) |
 | `recount_checks.py` | | recounts the above from these files alone |
 
-The line counts are without the header. These files, unchanged, are the project's `data/rows/power/cardcheck_findings.<build>.tsv`,
+The line counts are without the header. By the author's record, these files, unchanged, are the project's `data/rows/power/cardcheck_findings.<build>.tsv`,
 `data/rows/power/cardcheck_dispositions.tsv` and the six score and key files of `data/keys/`; `cardcheck_findings.pack.tsv` was written
 by the project's `scripts/make_power_cards_pack.py` from the pack builder's report, its numbers recounted by script.
 

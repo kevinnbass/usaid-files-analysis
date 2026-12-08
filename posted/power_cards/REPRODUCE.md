@@ -9,7 +9,7 @@ the data repository).
 What they do not show, in card 10's words: "The administration chose which files to post, so nothing here is a share of her work or
 the agency’s." "A document prepared for her does not show she used it." "A meeting request does not show a meeting." "A plan does
 not show that it happened."
-The readers who wrote the rows, the auditors who checked them and the lanes that audited the cards were AI models.
+The readers who wrote the rows, the auditors who checked them and the lanes that audited the cards were AI models; which model ran each is the author's record (`method/models.tsv` lists the models of the catalogue's waves, not these).
 The author posted the ten cards on X on Dec 8, 2026 (1:26 AM US Central time; `POSTED.md` of this repository gives the post and the match of each picture X served); this pack publishes them as posted. Card 10 carries one
 inexact sentence; the corrected card stands in `corrected/` (`corrected/README.md`).
 
@@ -64,15 +64,13 @@ Every input, with its sha256, is a line of `build/INPUTS.tsv`. The row maker rea
 ## Software
 - Python 3 (tested: 3.14.4) with playwright 1.62.0 (with greenlet 3.5.5, pyee 13.0.1, typing_extensions 4.16.0), Pillow 12.3.0 and
   python-dateutil 2.9.0.post0 (with six 1.17.0). The row maker needs only Python and python-dateutil.
-- A Chromium-family browser. Build power-v10 was captured with Playwright's own Chromium (its `BUILD.md`: "captured 10 cards with
-  playwright-chromium"; for Playwright 1.62.0 that is Chromium 151.0.7922.34). The command below uses Google Chrome 158.0.8127.88
+- A Chromium-family browser. By the author's record, build power-v10 was captured with Playwright's own Chromium (its `BUILD.md`, which is not in the repositories: "captured 10 cards with playwright-chromium"; for Playwright 1.62.0 that is Chromium 151.0.7922.34, the version `figures/amounts/RUN.txt` records for its trial under stack 3 of `AGENTS.md`, playwright 1.62.0). The command below uses Google Chrome 158.0.8127.88
   through Playwright's channel "chrome" (`--browser chrome`), which gave every picture byte for byte (`RUN.txt`).
 - The cards are HTML; the capture loads each card, waits for its fonts, measures its height, and takes a screenshot of 430 CSS
   pixels at scale 3; `set-long.png` joins the ten with Pillow (36 pixels between cards).
 
 ## Fonts
-The cards' HTML names six font files by their paths in the Debian and Ubuntu packages `fonts-inter` (tested: 4.1+ds-1) and
-`fonts-noto-core` (tested: 20201225-2build1); install those packages so that the files stand at these paths. A DevTools font report
+The cards' HTML names six font files by their paths in the Debian and Ubuntu packages `fonts-inter` and `fonts-noto-core` (tested, by the author's record of the machine: 4.1+ds-1 and 20201225-2build1; `RUN.txt` names the packages, not their versions); install those packages so that the files stand at these paths. A DevTools font report
 of the ten cards in Google Chrome 158.0.8127.88 (`build/font_report.txt`, written by `build/font_report.py` with `CSS.getPlatformFontsForNode`
 on every element; the report does not record which build's cards it read) found every glyph drawn in the six faces the cards' HTML loads
 from these six files (Inter Regular, Medium, SemiBold and Bold; Noto Serif Regular and Bold) and none in another font.
