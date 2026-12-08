@@ -1,13 +1,15 @@
 # Reproducing the quotation card "Facebook credited the USAID-supported ..."
 
 For an agent that has only the two repositories: this analysis repository (here called ANALYSIS; this folder stands in it as
-`posted/quote_card_facebook/`) and the data repository (DATA, release data-v1.1, whose `text/` folder holds the page texts).
+`posted/quote_card_facebook/`) and the data repository (DATA, whose `text/` folder holds the page texts): release data-v1.2, the release this analysis release pins (`DATA_PIN.txt`) and on which
+`RUN.txt`, the trial at this place, ran. The pack was first tried with release data-v1.1 (`RUN.figures-trial.txt`); the 3 page texts it reads have
+the same sha256 in both (`build/INPUTS.tsv`).
 
 ## Where this pack stands
 
-This pack was built and first tried as `figures/quote_card_facebook/` of release analysis-v1.2, with data-v1.1; that trial is kept as `RUN.figures-trial.txt`. Since release v1.3 the picture stands at `posted/quote_card_facebook/`, so the pack stands there too: every path `figures/quote_card_facebook/` in its texts, tables and scripts was changed to `posted/quote_card_facebook/` (nothing else in them), and `RUN.txt` is the trial at this place, in analysis release v1.4 with data release v1.2, run as written below.
+This pack was built and first tried as `figures/quote_card_facebook/` of release analysis-v1.2, with data-v1.1; that trial is kept as `RUN.figures-trial.txt`. Since release v1.3 the picture stands at `posted/quote_card_facebook/`, so the pack stands there too: every path `figures/quote_card_facebook/` in its texts, tables and scripts was changed to `posted/quote_card_facebook/` (`PACK.tsv` names each file so changed), and `RUN.txt` is the trial at this place, in analysis release v1.4 with data release v1.2, run as written below.
 
-The picture's `claims.tsv` and `elements.tsv` beside it are the tables published with release v1.3 (made by the compiler's staging script from the card's own markup and the catalogue of version 2026-12-07c when the picture was first added) and stay as they were. This pack's own `build/claims.tsv` and `build/elements.tsv`, which `check_figure.py` reads, were made separately, by the builder of this pack, in the columns its check reads. How they differ:
+The picture's `claims.tsv` and `elements.tsv` beside it are the tables published with release v1.3 (commit b9febda of this repository; made by the compiler's staging script, which is not in the repositories, from the card's own markup and the catalogue of version 2026-12-07c when the picture was first added) and stay as they were. This pack's own `build/claims.tsv` and `build/elements.tsv`, which `check_figure.py` reads, were made separately, by the builder of this pack, in the columns its check reads. How they differ:
 - `build/claims.tsv` against `claims.tsv`: here 26 lines in the columns claim, value_or_quotation, activity_id, row, document, page, grade, test, fit, where; published 6 lines in the columns id, claim, value_or_quotation, activity_id, row, document, page, grade, test, fit, where, element, source.
 - `build/elements.tsv` against `elements.tsv`: here 29 lines in the columns element, kind, text, source; published 29 lines in the columns element, kind, text, record_id; the `text` of 29 of the 29 lines is the same, line by line.
 
@@ -34,7 +36,8 @@ the document's words with their title and page, and in red a few of those words:
 | Libya | c1_01-a051 | Paid for | publication-018, p. 108 | 23 posts |
 | No country named | c1_06-a012 | Done | publication-213, p. 1 | Trusted Flagger |
 
-Every string is a line of `build/elements.tsv`; `build/claims.tsv` gives each value with its activity, row, document, page, grade and source.
+Every string is a line of `build/elements.tsv`, with its source; `build/claims.tsv` gives each value with its activity, row, document, page, grade,
+test and fit (its columns: `claim`, `value_or_quotation`, `activity_id`, `row`, `document`, `page`, `grade`, `test`, `fit`, `where`).
 
 ## Inputs
 
@@ -84,8 +87,9 @@ As tested (Ubuntu 26.04.1, x86_64):
   The default `--browser chromium` (Playwright's own Chromium build) was not tested: that build was not installed on the machine.
 - Fontconfig 2.17.1.
 
-The page asks for `Inter, sans-serif`. Chrome drew every glyph in Inter (Regular, SemiBold, Bold, ExtraBold), as its DevTools font
-report gave for every element; no other font was used. The faces come from Debian's package fonts-inter 4.1+ds-1:
+The page asks for `Inter, sans-serif`. A DevTools font report of the page as the pack's builder drew it (`build/font_report.json`, written by `build/font_report.py`:
+Chrome's `CSS.getPlatformFontsForNode` on every element; the page it read has the sha256 given above for `$OUT/figure/quote_card_facebook.html`) found every glyph drawn in Inter (Regular, SemiBold, Bold, ExtraBold)
+and none in another font; the report does not name the browser's version. The faces come from Debian's package fonts-inter 4.1+ds-1:
 
 | file | sha256 |
 |---|---|
@@ -94,7 +98,8 @@ report gave for every element; no other font was used. The faces come from Debia
 | `Inter-Bold.otf` | `9fc6261e817d0b1b2bf1953d8799bb1c837d11aeebbf83ae352e7b4d6de6425d` |
 | `Inter-ExtraBold.otf` | `db2643a54b9c2492e99cd70f73702906d1677aedde969f63bffd4cbc3789ad6d` |
 
-Their licence is the SIL Open Font License 1.1, under which the fonts may be copied into a repository with their licence. They are
+Their licence, as that package's copyright file (`/usr/share/doc/fonts-inter/copyright`) states it: "License: OFL-1.1 and Apache-2.0"
+(the texts of both, as that file gives them, stand in `figures/amounts/build/fonts/LICENSE-Inter.txt` of this repository). They are
 not copied into this pack: install Inter so that fontconfig finds it under the name "Inter".
 
 I did not test another browser version or other font files. If the bytes differ, compare the strings of `build/elements.tsv` with the

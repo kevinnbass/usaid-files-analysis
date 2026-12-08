@@ -1,0 +1,118 @@
+{
+ "platforms_90_1": [
+  [
+   "Inter",
+   "Inter-Bold",
+   false,
+   3626
+  ],
+  [
+   "Inter",
+   "Inter-Regular",
+   false,
+   15766
+  ],
+  [
+   "Inter ExtraBold",
+   "Inter-ExtraBold",
+   false,
+   14
+  ],
+  [
+   "Inter Medium",
+   "Inter-Medium",
+   false,
+   36
+  ],
+  [
+   "Inter SemiBold",
+   "Inter-SemiBold",
+   false,
+   1852
+  ]
+ ],
+ "platforms_90_2": [
+  [
+   "Inter",
+   "Inter-Bold",
+   false,
+   3946
+  ],
+  [
+   "Inter",
+   "Inter-Regular",
+   false,
+   15852
+  ],
+  [
+   "Inter Medium",
+   "Inter-Medium",
+   false,
+   258
+  ],
+  [
+   "Inter SemiBold",
+   "Inter-SemiBold",
+   false,
+   2110
+  ]
+ ],
+ "places_68": [
+  [
+   "Inter",
+   "Inter-Bold",
+   false,
+   896
+  ],
+  [
+   "Inter",
+   "Inter-Regular",
+   false,
+   14128
+  ],
+  [
+   "Inter ExtraBold",
+   "Inter-ExtraBold",
+   false,
+   308
+  ],
+  [
+   "Inter Medium",
+   "Inter-Medium",
+   false,
+   266
+  ],
+  [
+   "Inter SemiBold",
+   "Inter-SemiBold",
+   false,
+   658
+  ]
+ ],
+ "quote_card_facebook": [
+  [
+   "Inter",
+   "Inter-Bold",
+   false,
+   1716
+  ],
+  [
+   "Inter",
+   "Inter-Regular",
+   false,
+   424
+  ],
+  [
+   "Inter ExtraBold",
+   "Inter-ExtraBold",
+   false,
+   884
+  ],
+  [
+   "Inter SemiBold",
+   "Inter-SemiBold",
+   false,
+   542
+  ]
+ ]
+}

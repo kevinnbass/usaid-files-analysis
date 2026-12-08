@@ -86,7 +86,8 @@ against the two repositories with the rules of the drawing house's checker (list
 left out), and also each grade definition on the picture against `CATALOGUE.md`: one line per element kind, and a last line `CHECK
 PASS 47 elements`. `python3 -I -B figures/platforms/check_figure.py --control` checks a copy with the title's first number raised by
 1 and one word of a required wording changed; expected last line `CONTROL PASS 2 of 2 changes reported`. The check needs Python's
-standard library and numpy (it imports the build's step rule); it passed under both Python stacks of the trial.
+standard library only: run under the system Python with `-S`, so that neither numpy nor Pillow could be imported, it ended `CHECK PASS 47 elements`
+and its control `CONTROL PASS 2 of 2 changes reported`; it passed under both Python stacks of the trial.
 
 ## What the picture does not show
 

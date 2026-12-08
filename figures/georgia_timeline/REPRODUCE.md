@@ -76,7 +76,7 @@ Expected last line: `CONTROL PASS 2 of 2 planted changes reported`.
 ## What the picture does not show
 
 - Its own foot says it: the administration chose which files to post, so nothing on it is a share of USAID's work or budget; most dates are the dates of the documents that report the acts, not of the acts, moves that share a date stand in the order their document gives, and no move is drawn as the cause of another.
-- 12 of the 28 Georgia activities rest on one document, a program review written for USAID by its contractor; its judgments are not USAID's statements.
+- 12 of the 28 Georgia activities take a passage from one document, a program review written for USAID by its contractor (publication-018; 7 of them rest on it alone: `figures/sources/georgia_2026-12-07a.tsv`), as the figure's foot says; its judgments are not USAID's statements.
 - Not drawn: activities that are not a plain fit under their test, the second of each pair the catalogue keeps apart, items that name Georgia only in a list of countries, and one more campaign line from the review (p. 81).
 - 8 elements (Facebook's reports and the sources line naming them) rest on saved copies of Facebook's web pages that are not in either repository: check_figure.py counts them and does not check them. 10 elements are the figure's own wording (headings, notes) with no source to check.
 - The record (build/inputs/record.tsv) was written by the drawing lane from the catalogue, the page text and those saved pages; the script that wrote it is not in this pack (it reads files outside both repositories). The build draws the record; check_figure.py holds the record and the figure to the tables and pages.

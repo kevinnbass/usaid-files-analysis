@@ -1,13 +1,15 @@
 # Reproducing the platforms figure (two images)
 
 For an agent that has only the two repositories: this analysis repository (here called ANALYSIS; this folder stands in it as
-`posted/platforms_90/`) and the data repository (DATA, release data-v1.1, whose `text/` folder holds the page texts).
+`posted/platforms_90/`) and the data repository (DATA, whose `text/` folder holds the page texts): release data-v1.2, the release this analysis release pins (`DATA_PIN.txt`) and on which
+`RUN.txt`, the trial at this place, ran. The pack was first tried with release data-v1.1 (`RUN.figures-trial.txt`); the 26 page texts it reads have
+the same sha256 in both (`build/INPUTS.tsv`).
 
 ## Where this pack stands
 
-This pack was built and first tried as `figures/platforms_90/` of release analysis-v1.2, with data-v1.1; that trial is kept as `RUN.figures-trial.txt`. Since release v1.3 the picture stands at `posted/platforms_90/`, so the pack stands there too: every path `figures/platforms_90/` in its texts, tables and scripts was changed to `posted/platforms_90/` (nothing else in them), and `RUN.txt` is the trial at this place, in analysis release v1.4 with data release v1.2, run as written below. An earlier trial at this place, started 2026-12-08T07:12:34Z on an earlier build of release v1.4, before the compiler's messages were named `owner-message-<time>-<subject>.txt` in this pack, is kept as `RUN.posted-trial-20261208T071233Z.txt`.
+This pack was built and first tried as `figures/platforms_90/` of release analysis-v1.2, with data-v1.1; that trial is kept as `RUN.figures-trial.txt`. Since release v1.3 the picture stands at `posted/platforms_90/`, so the pack stands there too: every path `figures/platforms_90/` in its texts, tables and scripts was changed to `posted/platforms_90/` (`PACK.tsv` names each file so changed), as were the names of the compiler's messages (below), and `RUN.txt` is the trial at this place, in analysis release v1.4 with data release v1.2, run as written below. An earlier trial at this place, started 2026-12-08T07:12:34Z on an earlier build of release v1.4, before the compiler's messages were named `owner-message-<time>-<subject>.txt` in this pack, is kept as `RUN.posted-trial-20261208T071233Z.txt`, with the names in it written as in the rest of the pack. The `record.tsv` that trial wrote (sha256 `2072202703a65da2...`, as that record prints it) differs from this pack's `build/inputs/record.tsv` only in the names of the 16 messages it cites: with the names written as here, it has the same bytes (compared for release v1.7 on that trial's output, which is not in the repositories).
 
-The picture's `claims.tsv` and `elements.tsv` beside it are the tables published with release v1.3 (made by the compiler's staging script from the drawing's own tables when the picture was first added) and stay as they were (`claims.tsv` but for the names of the compiler's messages, which this release writes `owner-message-<time>-<subject>.txt`). This pack's own `build/claims.tsv` and `build/elements.tsv`, which `check_figure.py` reads, were made separately, by the builder of this pack, in the columns its check reads. How they differ:
+The picture's `claims.tsv` and `elements.tsv` beside it are the tables published with release v1.3 (commit b9febda of this repository; made by the compiler's staging script, which is not in the repositories, from the drawing's own tables when the picture was first added) and stay as they were (`claims.tsv` but for the names of the compiler's messages, which this release writes `owner-message-<time>-<subject>.txt`). This pack's own `build/claims.tsv` and `build/elements.tsv`, which `check_figure.py` reads, were made separately, by the builder of this pack, in the columns its check reads. How they differ:
 - `build/claims.tsv` against `claims.tsv`: here 279 lines in the columns claim, value_or_quotation, activity_id, row, document, page, grade, test, fit, where, element, source, source_words, note; published 279 lines in the columns claim, value_or_quotation, activity_id, row, document, page, grade, test, fit, where, element, source, source_words.
 - `build/elements.tsv` against `elements.tsv`: the same columns and lines; they differ in `image` in 279 of 279 lines (for example `platforms_90_1.png` here, `figure.png` published).
 
@@ -16,10 +18,11 @@ The picture's `claims.tsv` and `elements.tsv` beside it are the tables published
 Two images, 2600 pixels wide. Image 1 (`platforms_90_1.png`, 2600 x 3802) counts the 90 activities that meet the test "Asking
 platforms to remove, restrict or flag content", counting every fit, in version **2026-12-07c** of the catalogue
 (`versions/2026-12-07c/`), and splits them by the company their quoted words name (Facebook, Instagram or WhatsApp 41; Google or
-YouTube 12; Twitter 5; no company named 38). It then draws a card for each of the 15 plain-fit activities whose quoted words name
-Facebook, Instagram or WhatsApp: place, date, grade, the quoted words with document and page. Image 2 (`platforms_90_2.png`,
+YouTube 12; Twitter 5; no company named 38). It then draws a card for 15 of the 21 plain-fit activities whose quoted words name
+Facebook, Instagram or WhatsApp (the other 6 are each kept apart from a drawn one: `build/inputs/not_drawn.tsv`): place, date, grade, the quoted words with document and page. Image 2 (`platforms_90_2.png`,
 2600 x 4152) draws the 17 cards under the other three heads. 32 cards in all; the rule that chose them is
-`build/inputs/card_rule.md` (written before choosing). Every string on both images is a line of `build/elements.tsv`; `build/claims.tsv` gives
+`build/inputs/card_rule.md` (by its first line, the rule "as its drawing lane wrote it before choosing", copied from the lane's notes, which are
+not in the repositories). Every string on both images is a line of `build/elements.tsv`; `build/claims.tsv` gives
 each with its activity, row, document, page, grade and source.
 
 ## Inputs
@@ -87,8 +90,9 @@ As tested (Ubuntu 26.04.1, x86_64):
 - Python 3.14.4, with playwright 1.62.0 (and its greenlet 3.5.5, pyee 13.0.1, typing_extensions 4.16.0) and Pillow 12.3.0.
 - Google Chrome 158.0.8127.88, which Playwright starts with `--browser chrome` (its channel "chrome").
   The default `--browser chromium` (Playwright's own Chromium build) was not tested: that build was not installed on the machine.
-- Fontconfig 2.17.1. The page asks for `Inter, sans-serif`. Chrome drew every glyph of both images in Inter, as its DevTools font
-  report gave for every element; no other font was used. The five faces, from Debian's package fonts-inter 4.1+ds-1:
+- Fontconfig 2.17.1. The page asks for `Inter, sans-serif`. A DevTools font report of the pages as the pack's builder drew them (`build/font_report.json`, written by `build/font_report.py`:
+  Chrome's `CSS.getPlatformFontsForNode` on every element; the pages it read have the sha256 given above for `$OUT/figure/platforms_90_1.html` and `$OUT/figure/platforms_90_2.html`) found every glyph drawn in Inter (image 1: Regular, Medium, SemiBold, Bold, ExtraBold; image 2: Regular, Medium, SemiBold, Bold)
+  and none in another font; the report does not name the browser's version. The five faces, from Debian's package fonts-inter 4.1+ds-1:
 
   | file | sha256 |
   |---|---|
@@ -98,7 +102,8 @@ As tested (Ubuntu 26.04.1, x86_64):
   | `Inter-Bold.otf` | `9fc6261e817d0b1b2bf1953d8799bb1c837d11aeebbf83ae352e7b4d6de6425d` |
   | `Inter-ExtraBold.otf` | `db2643a54b9c2492e99cd70f73702906d1677aedde969f63bffd4cbc3789ad6d` |
 
-  Their licence is the SIL Open Font License 1.1, under which the fonts may be copied into a repository with their licence. They are
+  Their licence, as that package's copyright file (`/usr/share/doc/fonts-inter/copyright`) states it: "License: OFL-1.1 and Apache-2.0"
+  (the texts of both, as that file gives them, stand in `figures/amounts/build/fonts/LICENSE-Inter.txt` of this repository). They are
   not copied into this pack: install Inter so that fontconfig finds it under the name "Inter".
   I did not test another browser version or other font files. If the bytes differ, the strings can still be compared
   (`build/elements.tsv` against `$OUT/figure/elements.tsv`).

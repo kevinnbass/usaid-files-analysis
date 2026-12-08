@@ -2,7 +2,7 @@ path	sha256	bytes	copied_from_or_written	published_already
 figures/georgia_timeline/claims.tsv	ee03094866dbcedd09b04edb0621de5257aed0bcb1bbd899fe75f6414a01cf6d	49127	copied byte for byte from the published release analysis-v1.2, figures/georgia_timeline/claims.tsv	yes
 figures/georgia_timeline/elements.tsv	a2c1cc0e07eb82b106cec32073036665b3c37b7ee9e5952fb9c95b2040bc1024	13271	copied byte for byte from the published release analysis-v1.2, figures/georgia_timeline/elements.tsv	yes
 figures/georgia_timeline/georgia_timeline.png	345e0f9aee72b23836284aaa7178b1b75c6b6430457bbc96ff5ce4ec91b4a6ba	1756811	copied byte for byte from the published release analysis-v1.2, figures/georgia_timeline/georgia_timeline.png	yes
-figures/georgia_timeline/REPRODUCE.md	db49fec39ea849624b222da3cc2d6c1158e162654eb6d070c241fdad2549c794	10193	written by figpack_b	no
+figures/georgia_timeline/REPRODUCE.md	aff23c2fe2a52359e469a36e3d9d021d39bde20f7c19601fce012de34b03aee8	10321	written by figpack_b; corrected for release v1.7 by scripts/fix_pack_texts_rc5.py (fifth README check, wave rc5)	no
 figures/georgia_timeline/RUN.txt	27b3541bdcfeeb117e5aa27ff93bae99c8f75b718d93947b65ae66519cf1a5ad	12096	written by figpack_b: the record of the trial	no
 figures/georgia_timeline/check_figure.py	0c9aae274eb88db76dd0129a0c5d61ce94f870295fb07103433b7b51f27b594a	29800	written by figpack_b: the checks of the drawing lane's check.py and verify.py against the two repositories only	no
 figures/georgia_timeline/build/INPUTS.tsv	337b76d1d09552c076ddd4a632532a34e5e879252c3e68f85fee6d2c98ebed8b	6391	written by figpack_b from the files the trial's build and check opened (strace)	no

@@ -1,5 +1,5 @@
 path	sha256	from	published
-REPRODUCE.md	6a8b82c2b57144ea3b36e1f880a2f7add5edc611559c832bbbefdb1a5dc7e870	written by figpack_c	no
+REPRODUCE.md	ce0a09ab34fb07e5a08f77a1cfe087009fc9713133f0bde15fe30e5bf993b2d5	written by figpack_c; corrected for release v1.7 by scripts/fix_pack_texts_rc5.py (fifth README check, wave rc5)	no
 RUN.txt	c94ff9581ff4c1334300f3b0f718a1229c93994397b12d3a7cdf9b46d374840f	written by figpack_c	no
 build/INPUTS.tsv	029e826d957e00a1a93db7c92ee23cd4b62ad5999dfbcad350910f3adb353fb6	written by figpack_c	no
 build/build_cut8_overlaps.py	52b7c62b38aebc5b1b7213e25c6f8419544bf5da5f49d6b25145cb1432676cc2	written by figpack_c from the drawing house's scripts/build_cut8_overlaps.py (sha256 f576aa411668c3c28bdab41037e40d1f1c4efca2d4c9285d864de42db20a9b44): repackaged to read the analysis repository; the text written for a post (not on the picture) removed; drawing code unchanged	no

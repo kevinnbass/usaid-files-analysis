@@ -1,5 +1,5 @@
 path	sha256	copied_from_or_written	published_already
-REPRODUCE.md	105f18c76f6fc7d6e87d1190121c94e992ef119e66c24c0cac1e7c6527ff6289	written by figpack_p; edited by scripts/make_power_cards_pack.py (repofigs3): the posted pictures, corrected/, the third cell of record.tsv	no
+REPRODUCE.md	f32095b0f0649d51bda1ef62138d8de5f26d4b0dc9ccc6dd9766a786db0ad84b	written by figpack_p; edited by scripts/make_power_cards_pack.py (repofigs3): the posted pictures, corrected/, the third cell of record.tsv; corrected for release v1.7 by scripts/fix_pack_texts_rc5.py (fifth README check, wave rc5)	no
 RUN.txt	a877c7ac5109f3793f3c07943b0dce0132a6ce032e66fca16f780f8b66231355	written by scripts/trial_power_cards_pack.py (the trial)	no
 check_figure.py	0479994438b2892b8d68eba777adb8d2889361799ffedd619ef885d855ce001c	written by figpack_p	no
 claims.tsv	23e9067301fb0f6abf2456237afe348eafed53c91e40c3ced2fa084f0907b0e1	written by scripts/make_power_cards_pack.py from out/power/power-v10/elements.tsv and record.tsv, the rows, story and person file	no
@@ -51,3 +51,5 @@ data/story.tsv	2dac653ea20c241981fa829528329afb0b8cdc8fc346894ec2b5053fa27955ce	
 build/inputs/INVENTORY_pages.tsv	02dc7700e437f92d985203b4358109e0a15a5caee0dda79a471c7133bdf2886f	copied byte for byte from data/rows/power/INVENTORY_pages.tsv of the project	no
 build/inputs/RESULTS_rows.tsv	1f82f0441ccbb71566b00d77997435e4b6388e7cba29458b72f4ca6b9b1b1dd9	copied byte for byte from data/rows/power/RESULTS_rows.tsv of the project	no
 build/inputs/person_rows_joined.frozen.jsonl	a8b3d720d1efc8636f8d829f8c63a91545d196e23f83a14a401d62c3d281b4d5	copied byte for byte from data/rows/power/person_rows_joined.frozen.jsonl of the project	no
+build/font_report.txt	64aa00359622ea2439fd8eb618755949b26a982042d15d13498d9ca1e8f2af06	copied for release v1.7 from the scratch of the pack builder (figpack_p), byte for byte: the DevTools font report of the ten cards, as REPRODUCE.md says	no
+build/font_report.py	465b45a6fa9fe4712806e54019a1983a5065ce6f272fcc6cada791ba9c2d1062	copied for release v1.7 from the scratch of the pack builder (figpack_p), byte for byte: the script that wrote build/font_report.txt (given as the record of how)	no

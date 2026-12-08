@@ -1,0 +1,12 @@
+browser 158.0.8127.88
+card-1 [(('Inter', 'Inter-Bold', True), 92), (('Inter', 'Inter-Regular', True), 1480), (('Inter Medium', 'Inter-Medium', True), 192), (('Inter SemiBold', 'Inter-SemiBold', True), 196), (('Noto Serif', 'NotoSerif-Bold', True), 30)]
+card-2 [(('Inter', 'Inter-Bold', True), 194), (('Inter', 'Inter-Regular', True), 1294), (('Inter SemiBold', 'Inter-SemiBold', True), 72), (('Noto Serif', 'NotoSerif-Bold', True), 378), (('Noto Serif', 'NotoSerif-Regular', True), 946)]
+card-3 [(('Inter', 'Inter-Bold', True), 350), (('Inter', 'Inter-Regular', True), 1116), (('Inter SemiBold', 'Inter-SemiBold', True), 294), (('Noto Serif', 'NotoSerif-Bold', True), 322), (('Noto Serif', 'NotoSerif-Regular', True), 604)]
+card-4 [(('Inter', 'Inter-Bold', True), 210), (('Inter', 'Inter-Regular', True), 1344), (('Inter SemiBold', 'Inter-SemiBold', True), 72), (('Noto Serif', 'NotoSerif-Bold', True), 218), (('Noto Serif', 'NotoSerif-Regular', True), 1304)]
+card-5 [(('Inter', 'Inter-Bold', True), 214), (('Inter', 'Inter-Regular', True), 1452), (('Inter SemiBold', 'Inter-SemiBold', True), 72), (('Noto Serif', 'NotoSerif-Bold', True), 218), (('Noto Serif', 'NotoSerif-Regular', True), 892)]
+card-6 [(('Inter', 'Inter-Bold', True), 158), (('Inter', 'Inter-Regular', True), 790), (('Inter SemiBold', 'Inter-SemiBold', True), 24), (('Noto Serif', 'NotoSerif-Bold', True), 222), (('Noto Serif', 'NotoSerif-Regular', True), 362)]
+card-7 [(('Inter', 'Inter-Bold', True), 172), (('Inter', 'Inter-Regular', True), 922), (('Inter SemiBold', 'Inter-SemiBold', True), 48), (('Noto Serif', 'NotoSerif-Bold', True), 258), (('Noto Serif', 'NotoSerif-Regular', True), 1076)]
+card-8 [(('Inter', 'Inter-Bold', True), 350), (('Inter', 'Inter-Regular', True), 1216), (('Inter SemiBold', 'Inter-SemiBold', True), 294), (('Noto Serif', 'NotoSerif-Bold', True), 220), (('Noto Serif', 'NotoSerif-Regular', True), 628)]
+card-9 [(('Inter', 'Inter-Bold', True), 272), (('Inter', 'Inter-Regular', True), 1784), (('Inter SemiBold', 'Inter-SemiBold', True), 1136), (('Noto Serif', 'NotoSerif-Bold', True), 146)]
+card-10 [(('Inter', 'Inter-Bold', True), 320), (('Inter', 'Inter-Regular', True), 2758), (('Noto Serif', 'NotoSerif-Bold', True), 82)]
+ALL [(('Inter', 'Inter-Bold', True), 2332), (('Inter', 'Inter-Regular', True), 14156), (('Inter Medium', 'Inter-Medium', True), 192), (('Inter SemiBold', 'Inter-SemiBold', True), 2208), (('Noto Serif', 'NotoSerif-Bold', True), 2094), (('Noto Serif', 'NotoSerif-Regular', True), 5812)]

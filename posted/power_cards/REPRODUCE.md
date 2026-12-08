@@ -73,8 +73,9 @@ Every input, with its sha256, is a line of `build/INPUTS.tsv`. The row maker rea
 ## Fonts
 The cards' HTML names six font files by their paths in the Debian and Ubuntu packages `fonts-inter` (tested: 4.1+ds-1) and
 `fonts-noto-core` (tested: 20201225-2build1); install those packages so that the files stand at these paths. A DevTools font report
-of the ten cards in Google Chrome 158.0.8127.88 (`CSS.getPlatformFontsForNode` on every element) found every glyph drawn from these
-six files and none from another font.
+of the ten cards in Google Chrome 158.0.8127.88 (`build/font_report.txt`, written by `build/font_report.py` with `CSS.getPlatformFontsForNode`
+on every element; the report does not record which build's cards it read) found every glyph drawn in the six faces the cards' HTML loads
+from these six files (Inter Regular, Medium, SemiBold and Bold; Noto Serif Regular and Bold) and none in another font.
 
 | font | file | sha256 | licence | may the file go into a repository |
 |---|---|---|---|---|

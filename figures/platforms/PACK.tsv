@@ -1,5 +1,5 @@
 path	sha256	from	published
-REPRODUCE.md	99fd85a765911ef89ef56baaba41c0235456e5b29493ed33685eee8bb99dc1ce	written by figpack_c	no
+REPRODUCE.md	7efb64f8c1ac10f0941360c3091f97033ff29aca8df3292b187e33c2bc0dc42d	written by figpack_c; corrected for release v1.7 by scripts/fix_pack_texts_rc5.py (fifth README check, wave rc5)	no
 RUN.txt	ca73cb19f5e8bb308f33200958dd07ab7ee8241bf93f5143bf2d074831d0aabe	written by figpack_c	no
 build/INPUTS.tsv	b7d4242b7b80bef46078ecc57e517948af7bdc3b631fe27785c8c4f96a2fbe2b	written by figpack_c	no
 build/build_cut3_platforms.py	af7d5812488aeffee29343eaf7ea62998e83a36a3f4a3a642efbef71b988cdfd	written by figpack_c from the drawing house's scripts/build_cut3_platforms.py (sha256 a1fb8691316cb3386bff1849c45e91d9cb5a3824a065aa7696cadf911c021be3): repackaged to read the analysis repository; the text written for a post (not on the picture) removed; drawing code unchanged	no

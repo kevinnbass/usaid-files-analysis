@@ -43,6 +43,9 @@ the places of the posted packs are read from data/release/posted_packs.tsv (colu
 new pack), so that a new pack needs no edit here; the tools that add and try a posted pack (add_posted_pack.py, trial_posted_pack.py,
 test_add_posted_pack.py) are part `none`. USAID_RELEASE_STAGE, when set, is read instead of data/release (the list) and the table is
 written there (a ladder's copy).
+Builder readmefix5, 2026-12-08 (old copy make_release_parts.before-readmefix5-20261208T103615Z.py.txt): the fifth README check's findings and
+dispositions join README_CHECK_TABLES; fix_pack_texts_rc5.py (it corrected the staged pack texts) is a pack tool, part `none`;
+method/checks/readme_check_statements.tsv (statements read by each check) is released; its script count_readme_check_statements.py is not.
 """
 import argparse, csv, json, os, re, sys, time
 
@@ -69,7 +72,8 @@ KEYS = ['x2_plants.jsonl', 'x2_seed.txt', 'x2_score.tsv', 'x3_plants.jsonl', 'x3
         'storycheck_20261207_story_ukraine_timeline.tsv', 'storycheck_20261207_story_price_list.tsv']
 # The README checks' findings (statements found not to hold, planted figures left out) and their dispositions (readmefix3, ruling 4)
 README_CHECK_TABLES = ['readme_check_findings.tsv', 'readme_check_dispositions.tsv', 'readme_check2_findings.tsv', 'readme_check2_dispositions.tsv',
-                       'readme_check3_findings.tsv', 'readme_check3_dispositions.tsv', 'readme_check4_findings.tsv', 'readme_check4_dispositions.tsv']
+                       'readme_check3_findings.tsv', 'readme_check3_dispositions.tsv', 'readme_check4_findings.tsv', 'readme_check4_dispositions.tsv',
+                       'readme_check5_findings.tsv', 'readme_check5_dispositions.tsv']      # readmefix5: the fifth check (wave rc5)
 # The places of the figure packs in the analysis part (release v1.4; scripts/stage_figure_packs_v14.py stages them)
 PACK_PLACES = ['figure', 'cuts'] + [f'figures/{n}' for n in ('map', 'overlaps', 'platforms', 'georgia_timeline', 'own_image', 'ukraine_timeline', 'amounts')] \
     + [f'posted/{n}' for n in ('platforms_90', 'places_68', 'quote_card_facebook', 'power_cards')]      # power_cards: repofigs3
@@ -115,9 +119,13 @@ NOT_RELEASED = {'check_post_claims.py', 'make_postcheck_given.py', 'make_storych
                 # repofigs2: the names of the compiler's messages in the packs and staged tables (it names another project)
                 'owner_message_names.py',
                 # repofigs4: the tools that add a posted pack, try it and test the adder (they name the project's folders)
-                'add_posted_pack.py', 'trial_posted_pack.py', 'test_add_posted_pack.py'}
+                'add_posted_pack.py', 'trial_posted_pack.py', 'test_add_posted_pack.py',
+                # readmefix5: the corrections of the fifth README check to the staged pack texts (it names the builders' folders)
+                'fix_pack_texts_rc5.py',
+                'count_readme_check_statements.py'}      # readmefix5: a README-check tool (it reads the lane folders)
 PACK_TOOLS = {'make_figure_packs.py', 'trial_figure_pack.py', 'stage_figure_packs_b.py', 'figpack_c_inputs.py', 'stage_figure_packs_v14.py', 'run_agents_commands.py',
-              'make_power_cards_pack.py', 'trial_power_cards_pack.py', 'add_posted_pack.py', 'trial_posted_pack.py', 'test_add_posted_pack.py'}
+              'make_power_cards_pack.py', 'trial_power_cards_pack.py', 'add_posted_pack.py', 'trial_posted_pack.py', 'test_add_posted_pack.py',
+              'fix_pack_texts_rc5.py'}
 # Scripts and contracts written for the NEXT version's readings (docs/waves/nextver.md; waves k1, k1b, n1a, n1b ...): not steps of a
 # release built from version 2026-12-07c, so part `none` until the version they belong to is released (README-corrections builder,
 # 2026-12-08, for the supervisor's correction: without this the erratum releases analysis v1.3 / data v1.2 would carry them).
@@ -250,6 +258,10 @@ def main():
         if not os.path.exists(f'{R}/{f}'):
             sys.exit(f'{R}/{f} is missing: nothing written')
         lines.append((f'method/checks/{f}', 'analysis', 'a check of the release texts: the statements found not to hold (planted figures left out) and their dispositions'))
+    # readmefix5 (ruling 4): how many statements each README check read, counted from each lane's verdicts.tsv
+    if not os.path.exists(f'{R}/readme_check_statements.tsv'):
+        sys.exit(f'{R}/readme_check_statements.tsv is missing: nothing written')
+    lines.append(('method/checks/readme_check_statements.tsv', 'analysis', 'the README checks: statements each read and its verdicts (scripts/count_readme_check_statements.py, from the lanes\' own tables)'))
     for f in KEYS:
         if not os.path.exists(f'{P}/data/keys/{f}'):
             sys.exit(f'{P}/data/keys/{f} is missing: nothing written')

@@ -1,13 +1,15 @@
 # Reproducing the places figure (68 countries and territories)
 
 For an agent that has only the two repositories: this analysis repository (here called ANALYSIS; this folder stands in it as
-`posted/places_68/`) and the data repository (DATA, release data-v1.1, whose `text/` folder holds the page texts).
+`posted/places_68/`) and the data repository (DATA, whose `text/` folder holds the page texts): release data-v1.2, the release this analysis release pins (`DATA_PIN.txt`) and on which
+`RUN.txt`, the trial at this place, ran. The pack was first tried with release data-v1.1 (`RUN.figures-trial.txt`); the 91 page texts it reads have
+the same sha256 in both (`build/INPUTS.tsv`).
 
 ## Where this pack stands
 
-This pack was built and first tried as `figures/places_68/` of release analysis-v1.2, with data-v1.1; that trial is kept as `RUN.figures-trial.txt`. Since release v1.3 the picture stands at `posted/places_68/`, so the pack stands there too: every path `figures/places_68/` in its texts, tables and scripts was changed to `posted/places_68/` (nothing else in them), and `RUN.txt` is the trial at this place, in analysis release v1.4 with data release v1.2, run as written below. An earlier trial at this place, started 2026-12-08T07:12:37Z on an earlier build of release v1.4, before the compiler's messages were named `owner-message-<time>-<subject>.txt` in this pack, is kept as `RUN.posted-trial-20261208T071233Z.txt`.
+This pack was built and first tried as `figures/places_68/` of release analysis-v1.2, with data-v1.1; that trial is kept as `RUN.figures-trial.txt`. Since release v1.3 the picture stands at `posted/places_68/`, so the pack stands there too: every path `figures/places_68/` in its texts, tables and scripts was changed to `posted/places_68/` (`PACK.tsv` names each file so changed), as were the names of the compiler's messages (below), and `RUN.txt` is the trial at this place, in analysis release v1.4 with data release v1.2, run as written below. An earlier trial at this place, started 2026-12-08T07:12:37Z on an earlier build of release v1.4, before the compiler's messages were named `owner-message-<time>-<subject>.txt` in this pack, is kept as `RUN.posted-trial-20261208T071233Z.txt`, with the names in it written as in the rest of the pack. The `record.tsv` that trial wrote (sha256 `b373e78a669924f1...`, as that record prints it) differs from this pack's `build/inputs/record.tsv` only in the name of the 1 message it cites: with the names written as here, it has the same bytes (compared for release v1.7 on that trial's output, which is not in the repositories).
 
-The picture's `claims.tsv` beside it is the table published with release v1.3 (made by the compiler's staging script from the drawing's own tables when the picture was first added) and stays as it was, but for the names of the compiler's messages, which this release writes `owner-message-<time>-<subject>.txt`. This pack's own `build/claims.tsv`, which `check_figure.py` reads, was made separately, by the builder of this pack, in the columns its check reads. How it differs:
+The picture's `claims.tsv` beside it is the table published with release v1.3 (commit b9febda of this repository; made by the compiler's staging script, which is not in the repositories, from the drawing's own tables when the picture was first added) and stays as it was, but for the names of the compiler's messages, which this release writes `owner-message-<time>-<subject>.txt`. This pack's own `build/claims.tsv`, which `check_figure.py` reads, was made separately, by the builder of this pack, in the columns its check reads. How it differs:
 - `build/claims.tsv` against `claims.tsv`: the same columns and lines; they differ in `where` in 230 of 230 lines (for example `places_68.png` here, `figure` published); `source` in 223 of 230 lines (for example `N:68: versions/2026-12-07c/cuts/places.tsv, kind country or ` here, `N:68: cuts/places.tsv, kind country or territory; cuts/CUTS.` published).
 
 ## What the figure shows
@@ -108,8 +110,9 @@ As tested (Ubuntu 26.04.1, x86_64):
   Chromium build) was not tested: that build was not installed on the machine.
 - Fontconfig 2.17.1.
 
-Fonts: the page asks for `Inter, sans-serif`. Chrome drew every glyph in Inter, as its DevTools font report gave for every element;
-no other font was used. The five faces, from Debian's package fonts-inter 4.1+ds-1:
+Fonts: the page asks for `Inter, sans-serif`. A DevTools font report of the page as the pack's builder drew it (`build/font_report.json`, written by `build/font_report.py`:
+Chrome's `CSS.getPlatformFontsForNode` on every element; the page it read has the sha256 given above for `$OUT/figure/places_68.html`) found every glyph drawn in Inter (Regular, Medium, SemiBold, Bold, ExtraBold)
+and none in another font; the report does not name the browser's version. The five faces, from Debian's package fonts-inter 4.1+ds-1:
 
 | file | sha256 |
 |---|---|
@@ -119,7 +122,8 @@ no other font was used. The five faces, from Debian's package fonts-inter 4.1+ds
 | `Inter-Bold.otf` | `9fc6261e817d0b1b2bf1953d8799bb1c837d11aeebbf83ae352e7b4d6de6425d` |
 | `Inter-ExtraBold.otf` | `db2643a54b9c2492e99cd70f73702906d1677aedde969f63bffd4cbc3789ad6d` |
 
-Their licence is the SIL Open Font License 1.1, under which the fonts may be copied into a repository with their licence. They are
+Their licence, as that package's copyright file (`/usr/share/doc/fonts-inter/copyright`) states it: "License: OFL-1.1 and Apache-2.0"
+(the texts of both, as that file gives them, stand in `figures/amounts/build/fonts/LICENSE-Inter.txt` of this repository). They are
 not copied into this pack: install Inter so that fontconfig finds it under the name "Inter".
 
 I did not test another browser version, other font files, or another zlib. If the bytes differ, the strings can still be compared
