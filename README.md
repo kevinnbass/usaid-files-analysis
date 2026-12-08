@@ -5,9 +5,19 @@ The six tests are the author's choice of what to look for in these files; they w
 An analysis of the 459 files that usaid.gov posted as the "USAID Files" (batch 1, 248 files; batch 2, 211 files), built on the
 structured rows of the data repository (https://github.com/kevinnbass/usaid-files-data; the exact data release is pinned in `DATA_PIN.txt`). It asks of every row whether
 its quoted words show any of six stated tests (`TESTS.md`), groups the rows that do into distinct activities, and checks every step.
-Frozen outputs: version 2026-12-07c (built 2026-12-07T19:00:19Z, with the additions of two further readings, the struck-text check, and programs and their parts marked); the earlier version 2026-12-07a is kept as it was in `versions/2026-12-07a/`.
+Frozen outputs: version 2026-12-07c (built 2026-12-07T19:00:19Z, with the additions of two further readings, the struck-text check, and programs and their parts marked); the earlier version 2026-12-07a is kept as it was in `versions/2026-12-07a/` (with a note on its figures beside it, `versions/2026-12-07a/ERRATA.md`).
 
-Version v1.1. Compiled by Kevin Bass (@kevinnbass). Corrections are welcome as issues: name the row (`uid`) or activity and the page.
+Version v1.2. Compiled by Kevin Bass (@kevinnbass). Corrections are welcome as issues: name the row (`uid`) or activity and the page.
+
+## The figures
+
+![The USAID Files plainly document 363 activities, most of kinds that polls on foreign aid do not name](figure/usaid_files_figure_plain_fit.png)
+
+The lead figure counts only the 363 activities that the readers judged a plain fit under at least one test. The second counts all 610, including the 247 that are only a strained or split fit (see Limits, "Fit"):
+
+![The USAID Files document 610 activities, most of kinds that polls on foreign aid do not name](figure/usaid_files_figure.png)
+
+Every element of both is listed in `figure/`. 7 closer views on single questions (places, overlapping tests, platforms, Georgia and Ukraine in order, USAID's own image, the amounts the documents print) are in [`figures/`](figures/README.md), each with a table of every element and claim on it.
 
 ## What is here
 | path | what | size |
@@ -17,9 +27,10 @@ Version v1.1. Compiled by Kevin Bass (@kevinnbass). Corrections are welcome as i
 | `activities/` | rows with a test grouped into distinct activities, each with its tests, grades and fit | 610 activities |
 | `CATALOGUE.md` | the activities by test, each with its quotation, document and page | |
 | `figure/` | both figures, their tables and every element of each | |
+| `figures/` | closer views on single questions, each with its claim table (`figures/README.md`) | 7 figures, 8 pictures |
 | `cuts/` | big-picture tables of this version (`cuts/CUTS.md` gives each counting rule) | |
 | `baseline/polls.tsv` | what polls ask Americans about foreign aid | 178 lines |
-| `versions/` | the frozen outputs of each version, byte for byte | 49 files |
+| `versions/` | the frozen outputs of each version, byte for byte | 51 files |
 | `method/` | the contracts, check tables, dispositions and scripts of every step after the rows | |
 
 ## The six tests

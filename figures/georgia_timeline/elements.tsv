@@ -1,0 +1,151 @@
+element	kind	text	record_id
+h.kicker	own	THE USAID FILES · ONE COUNTRY, IN ORDER	h.kicker
+h.title	own	Georgia, move by move: what the USAID Files show USAID and the work it supported doing there	h.title
+h.sub1	count	28 of the 410 activities of the first figure are recorded for Georgia: 22 paid for, 3 done, 3 proposed.	h.sub1
+h.sub2	own	Moves are numbered in the order of the dates the documents print.	h.sub2
+lg.paid	grade_def	PAID FOR: USAID funding shown, or the work presented as USAID's own program.	lg.paid
+lg.done	grade_def	DONE: staff shown doing it, no funding shown.	lg.done
+lg.disc	own	Disc: one activity. The numbers are an order, not a chain of causes.	lg.disc
+lg.red	own	Red: a page says something happened to others' pages or statements.	lg.red
+lg.fb	own	Green, off the line: Facebook's own report.	lg.fb
+lg.und	own	Grey, off the line: undated.	lg.und
+fb.head	own	Facebook's own report, not in the USAID Files	fb.head
+fb.date	date	Report for April 2020, published May 5, 2020	fb.date
+fb.t1	outside	"Its four figures are close to the memo's (move 2): ""511 Pages, 101 Facebook accounts, and 122 Groups, and 56 Instagram accounts""."	fb.t1
+fb.t2	outside	"It does not name the group (""a local fact-checking organization in Georgia""), and the memo gives no date."	fb.t2
+fb.t2b	outside	This report is dated before the start the data sheet gives for the program of move 1 (9/2020).	fb.t2b
+fb.t3	outside	"Whose network, in Facebook's words: ""This domestic-focused activity originated in Georgia. Our investigation linked this network to Espersona, a media firm in Georgia."""	fb.t3
+fb.t4	outside	"It posted ""criticism of the opposition, journalists and local activists"" and had ""some links to the network we took down in December 2019""."	fb.t4
+fb.t5	outside	"Of that network Facebook wrote on December 20, 2019: ""our investigation linked this activity to Panda, an advertising agency in Georgia, and the Georgian Dream-led government."""	fb.t5
+yr.2020.m01	year mark	2020	m01.num (sort key 2020-09)
+m01.num	num	1	m01.num
+m01.date	date	9/2020-9/2025: the program's dates in a draft USAID data sheet	m01.date
+m01.badge	badge	PAID FOR	m01.badge
+m01.bold	own	The program.	m01.bold
+m01.what	label	The Georgia Information Integrity Program, implemented by Zinc Network:	m01.what
+m01.q1	quote	"""map the sources and measure the impacts of disinformation and develop and disseminate fact-based messages"""	m01.q1
+m01.chip1	quote	"Review, p. 77: ""Budget: $7,500,000"" and ""Period: 2021 to present (ongoing)"""	m01.chip1
+m01.umb2	umbrella	A program; its parts are also listed: moves 4, 5, 7 to 12 and 14, and the undated item.	m01.umb2
+m01.doc	doc	Disinformation Activity Data Sheet (a draft), p. 34; program review, Aug. 2023, p. 77	m01.doc
+yr.2022.m02	year mark	2022	m02.num (sort key 2022-02-22)
+m02.num	num	2	m02.num
+m02.date	date	Reported in a memo to the USAID Administrator, February 2022; it gives no date for the removal	m02.date
+m02.badge	badge	PAID FOR	m02.badge
+m02.bold	own	The takedown credit.	m02.bold
+m02.what	label	A USAID memo reports Facebook's credit:	m02.what
+m02.q1	quote	"""In Georgia, Facebook credited the USAID-supported International Society for Fair Elections and Democracy for its removal of more than 500 pages, 100 Facebook accounts and 120 groups, and 56 Instagram accounts that were spreading disinformation."""	m02.q1
+m02.caveat1	own	The memo does not say which USAID program supported the group.	m02.caveat1
+m02.doc	doc	Information Memo: USAID's Response to Disinformation Across Bureaus (Feb. 22, 2022), p. 24, in Tab 2 of an attached memo of Feb. 14, 2022	m02.doc
+m03.num	num	3	m03.num
+m03.date	date	After Russia's full-scale invasion of Ukraine in February 2022, as the review dates it	m03.date
+m03.badge	badge	PAID FOR	m03.badge
+m03.bold	own	The rebuttal campaign.	m03.bold
+m03.what	label	"The program's coalition ran ""Russia wants War, not the West"":"	m03.what
+m03.q1	quote	"""responded to claims from Moscow and Georgian politicians that NATO hoped to involve Georgia in the Russia-Ukraine war as a 'second front.'"""	m03.q1
+m03.landed1	landed	"Where it landed, in the review's words: it ""resulted in several MPs from the ruling party walking back previous allegations about NATO"" (p. 35)."	m03.landed1
+m03.caveat2	quote	"The same page: ""reach says little about how those campaigns impact the audience."""	m03.caveat2
+m03.doc	doc	Program review written for USAID by its contractor, Aug. 2023, pp. 79 and 35	m03.doc
+m04.num	num	4	m04.num
+m04.date	date	"Listed on usaid.gov as ""Responding to Social Media Targeting 2022 03 30""; its pages print no date"	m04.date
+m04.badge	badge	PAID FOR	m04.badge
+m04.bold	own	The account lists.	m04.bold
+m04.what	label	A paper gives the Georgia program's steps with Facebook/Meta:	m04.what
+m04.q1	quote	"""The partner will share a list of accounts with Facebook/Meta who in turn will dig deeper and ultimately take them down or de-promote content."""	m04.q1
+m04.doc	doc	Responding to Social Media Targeting 2022 03 30, p. 2	m04.doc
+m05.num	num	5	m05.num
+m05.date	date	Reported in a USAID briefing of December 6, 2022	m05.date
+m05.badge	badge	PAID FOR	m05.badge
+m05.bold	own	The map.	m05.bold
+m05.what	label	A program slide in the briefing lists its investigations:	m05.what
+m05.q1	quote	"""Ongoing mapping of actors spreading disinformation to identify their partners, funders and supporters"""	m05.q1
+m05.chip1	quote	"Review, p. 78: ""a disinformation ecosystem map"", made with the Digital Forensic Research Lab"	m05.chip1
+m05.doc	doc	IR Council Briefing (Dec. 6, 2022), p. 19, a slide marked Zinc Network; review, p. 78	m05.doc
+yr.2023.m06	year mark	2023	m06.num (sort key 2023-07-18)
+m06.num	num	6	m06.num
+m06.date	date	July 18 to August 14, 2023: the period a USAID/Georgia e-mail of August 15, 2023 gives	m06.date
+m06.badge	badge	DONE	m06.badge
+m06.bold	own	The mission's campaign about USAID.	m06.bold
+m06.what	label	USAID/Georgia reports reach on USAID's Facebook:	m06.what
+m06.q1	quote	"""USAID/Georgia's raising awareness campaign on USAID"""	m06.q1
+m06.q2	quote	"""Total reach: 247,628"""	m06.q2
+m06.doc	doc	Please Join IRC Meeting on Monday, July 14th at 9 Am! (e-mail of Aug. 15, 2023), p. 1	m06.doc
+m07.num	num	7	m07.num
+m07.date	date	Reported in the program review of August 2023	m07.date
+m07.badge	badge	PAID FOR	m07.badge
+m07.bold	own	The monitoring.	m07.bold
+m07.what	label	The implementing partner's staff track disinformation narratives:	m07.what
+m07.q1	quote	"""IP staff produce monitoring reports every two weeks covering key narratives, sources, channels, and audiences for MDM."""	m07.q1
+m07.doc	doc	Program review, Aug. 2023, p. 78	m07.doc
+yr.2023.m08	year mark	2023	m08.num (sort key 2023-08-b)
+m08.num	num	8	m08.num
+m08.date	date	Reported in the program review of August 2023	m08.date
+m08.badge	badge	PAID FOR	m08.badge
+m08.bold	own	The coalition.	m08.bold
+m08.what	label	"The program's Information Integrity Coalition ""brings together 13 organizations (up from eight initially)"":"	m08.what
+m08.q1	quote	"""the Coalition's activities primarily involve strategic communications campaigns providing alternative narratives to audiences vulnerable to MDM"""	m08.q1
+m08.umb1	umbrella	A coalition; its campaign is also listed: move 3.	m08.umb1
+m08.doc	doc	Program review, Aug. 2023, p. 79	m08.doc
+m09.num	num	9	m09.num
+m09.date	date	Reported in the program review of August 2023	m09.date
+m09.badge	badge	PAID FOR	m09.badge
+m09.bold	own	Disinformation Dishonors Our Heroes.	m09.bold
+m09.what	label	"A campaign that ""attempted to use Georgian patriotism to discourage sharing of untrustworthy media content""."	m09.what
+m09.landed2	landed	"What the review reports, citing the program's own documents: ""When asked about the campaign, some politicians from the ruling party tried to distance themselves from earlier statements supporting anti-Western narratives about the war in Ukraine."" (p. 81)"	m09.landed2
+m09.chip1	quote	"Review, p. 81: ""reached 1.8 million social media impressions"""	m09.chip1
+m09.doc	doc	Program review, Aug. 2023, pp. 80-81	m09.doc
+m10.num	num	10	m10.num
+m10.date	date	Reported in the program review of August 2023	m10.date
+m10.badge	badge	PAID FOR	m10.badge
+m10.bold	own	Fruits of Heroism.	m10.bold
+m10.what	label	"It ""encouraged consumers in Georgia's capital city, Tbilisi, to buy produce from farmers living near occupied territories"":"	m10.what
+m10.q1	quote	"""designed to promote cohesion within Georgia and weaken disinformation narratives targeting anxieties about Georgia's relationship with Europe and NATO"""	m10.q1
+m10.doc	doc	Program review, Aug. 2023, pp. 25 and 80	m10.doc
+m11.num	num	11	m11.num
+m11.date	date	Reported in the program review of August 2023	m11.date
+m11.badge	badge	PAID FOR	m11.badge
+m11.bold	own	Gori.	m11.bold
+m11.what	label	"In the town of Gori, a campaign ""combatting Soviet nostalgia"" (p. 80):"	m11.what
+m11.q1	quote	"""The GIIP and its partners created a social media campaign designed to elevate other sources of civic pride in Gori."""	m11.q1
+m11.doc	doc	Program review, Aug. 2023, pp. 55 and 80	m11.doc
+m12.num	num	12	m12.num
+m12.date	date	Reported in talking points of September 28, 2023	m12.date
+m12.badge	badge	PAID FOR	m12.badge
+m12.bold	own	EU NOW.	m12.bold
+m12.what	label	"A campaign on EU membership that ""demands meaningful government reforms to qualify for EU candidacy status"" (a draft primer, p. 4):"	m12.what
+m12.q1	quote	"""Online - over 1.2M people reached, 7 million impressions just on FB."""	m12.q1
+m12.doc	doc	Talking Points: Agency Information Integrity and Resilience OKRs (Sept. 28, 2023), p. 4; Primer: Regional Best Practices (a draft), p. 4	m12.doc
+m13.num	num	13	m13.num
+m13.date	date	October 26, 2023, the date the page gives	m13.date
+m13.badge	badge	DONE	m13.badge
+m13.bold	own	The charge, answered.	m13.bold
+m13.what	label	USAID's assistant administrator for Europe and Eurasia, to Civil Georgia,	m13.what
+m13.q1	quote	"""refuted allegations by the ruling Georgian Dream party that USAID is 'funding extremists' in Georgia through Georgian NGO projects."""	m13.q1
+m13.doc	doc	FMI engagement content A/AID (a paper due Nov. 22, 2024), p. 5	m13.doc
+m14.num	num	14	m14.num
+m14.date	date	Reported in a presentation of November 28, 2023	m14.date
+m14.badge	badge	PAID FOR	m14.badge
+m14.bold	own	The audience research.	m14.bold
+m14.what	label	"A presentation on ""USAID-funded"" programs cites the program:"	m14.what
+m14.q1	quote	"""Used audience research and focus groups to inform and design collaborative communications campaigns"""	m14.q1
+m14.doc	doc	NORC Tuesday Group Presentation: Stocktaking of IIR Programs (Nov. 28, 2023), p. 20	m14.doc
+yr.2024.m15	year mark	2024	m15.num (sort key 2024-11-21)
+m15.num	num	15	m15.num
+m15.date	date	Reported in a USAID Office of Security analysis last updated November 21, 2024	m15.date
+m15.badge	badge	DONE	m15.badge
+m15.bold	own	The backlash, watched.	m15.bold
+m15.what	label	USAID's Office of Security records what was said:	m15.what
+m15.q1	quote	"""anti-USAID rhetoric emerged amidst the controversial Transparency of Foreign Influence law. Narratives accused USAID of funding protests through IREX"""	m15.q1
+m15.doc	doc	FMI engagement content A/AID, p. 22 (Office of Security analysis, last updated Nov. 21, 2024)	m15.doc
+u.head	own	Undated: off the line	u.head
+u1.date	date	A draft primer that prints no date of its own	u1.date
+u1.badge	badge	PAID FOR	u1.badge
+u1.bold	own	The tools.	u1.bold
+u1.what	label	"The program's accelerator, ""partnering with local organizations to pilot, scale, and sustain projects"", including:"	u1.what
+u1.q1	quote	"""speech-to-text transcription tools for Georgian-language video and audio, which helps researchers and analysts more quickly scan for and identify manipulated information"""	u1.q1
+u1.doc	doc	Primer: Regional Best Practices (a draft), pp. 3-4	u1.doc
+f.sel	fixed	What this does not show. The administration chose which files to post, so nothing here is a share of USAID's work or budget.	f.sel
+f.dates	own	Most dates are the date of the document that reports the act; moves that share a date are in the order the document gives them, not the order of the acts. No move is drawn as the cause of another.	f.dates
+f.review	count	12 of the 28 Georgia activities take a passage from one document, the Program Review of USAID Information Integrity and Resilience Activities (August 2023), written for USAID by its contractor, NORC at the University of Chicago; each move names its document, so the review's judgments are not USAID's statements.	f.review
+f.umb	count	11 of the 410 activities of the first figure are programs described as a whole whose 45 named parts are also counted.	f.umb
+f.left	own	Not drawn: activities that are not a plain fit under their test, the second of each pair the catalogue keeps apart, items that name Georgia only in a list of countries, and one more campaign line from the review (p. 81).	f.left
+f.src	own	"Sources: the USAID Files as posted on usaid.gov (each move names its document and page); Facebook, ""April 2020 Coordinated Inauthentic Behavior Report"" (May 5, 2020) and its detailed report, and ""Removing Coordinated Inauthentic Behavior From Georgia, Vietnam and the US"" (December 20, 2019); author's table of quoted passages."	f.src

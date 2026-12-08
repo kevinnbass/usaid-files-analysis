@@ -1,0 +1,295 @@
+element	kind	text	record_id	source
+E001	kicker	THE USAID FILES · USAID'S OWN IMAGE	W_KICKER	this lane's wording under BRIEF.md and STORY_FIGURE_COMMON.md
+E002	title	"The USAID Files: 109 activities under the test ""promoting USAID's own image""; 85 are a plain fit"	W_TITLE	OWNER_CHECK_own_image_figure.txt change 1 (exact)
+E003	subtitle	"What USAID's own website said the agency was for, beside what the files posted on usaid.gov as the ""USAID Files"" document under the test ""promoting USAID's own image"": the count, two priced proposals in the documents' words, and every activity that is a plain fit, by name."	W_SUB	this lane's wording under BRIEF.md and STORY_FIGURE_COMMON.md
+E004	side heading	What USAID said it was for	W_LEFT_HEAD	BRIEF.md (exact)
+E005	statement	"""USAID leads international development and humanitarian efforts to save lives, reduce poverty, strengthen democratic governance and help people progress beyond assistance."""	S_MISSION	figures/sources/baseline_usaid_own_statements.tsv rows P170, P171, P172, P178 column quote_exact; found in each saved page
+E006	citation	"Mission sentence on usaid.gov (""Who We Are"" and ""About Us"" pages), as captured by the Internet Archive on June 15, 2021, December 20, 2022, June 15, 2023 and December 20, 2024."	S_MISSION_CITE	figures/sources/baseline_usaid_own_statements.tsv rows P170, P171, P172, P178 columns source and capture
+E007	statement	"""USAID demonstrates America's good will around the world; increases global stability by addressing the root causes of violence; opens new markets and generates opportunity for trade; creates innovative solutions for once unsolvable development challenges; saves lives; and advances democracy, governance, and peace."""	S_WWD	figures/sources/baseline_usaid_own_statements.tsv row P169 column quote_exact; found in the saved page
+E008	citation	"usaid.gov (""What We Do"" page), as captured by the Internet Archive on December 20, 2022."	S_WWD_CITE	figures/sources/baseline_usaid_own_statements.tsv row P169 columns source and capture
+E009	side heading	"What the posted files document under the test ""promoting USAID's own image"""	W_RIGHT_HEAD	BRIEF.md (exact; straight double quotes for the test's name)
+E010	count (total)	109	N109	"versions/2026-12-07a/figure_table.tsv row ""Promoting USAID's own image"" column total"
+E011	count line	= 20 paid for, 32 done, 51 proposed, 6 discussed	W_COUNT_EQ	this lane's wording under BRIEF.md and STORY_FIGURE_COMMON.md
+E012	count universe	activities under this test, of the 410 activities of the first figure	W_COUNT_UNIV	"OWNER_RULINGS_793457 and _758c11: universe ""the 410 activities of the first figure"""
+E013	callout heading	Two priced proposals, in the documents' words	W_CALL_HEAD	this lane's wording under BRIEF.md and STORY_FIGURE_COMMON.md
+E014	callout tag	(i)	TAG_1	BRIEF.md: the two priced proposals (i) and (ii); marks Q1 and its activity c1_05-a001 in the roster
+E015	callout grade word	PROPOSED	W_PROPOSED	"grade of c1_05-a001 and c1_05-a003 under T5 in the extract (proposed, plain); owner ruling 3: ""Proposed"" as large as the amount"
+E016	callout amount	$3 million	Q1_AMT	"inside Q1 (""($3 million)""), batch-2-104 p. 2 and batch-2-204 p. 2"
+E017	callout quotation	"""Conduct global public opinion polling to understand USAID's reputation vis-a-vis malign actors ($3 million)."""	Q1	batch-2-104 p. 2 and batch-2-204 p. 2 (text layer, pdftotext); activity c1_05-a001, rows x1_06-064 and x1_11-002 (the owner cited p. 1, where the same item is a budget-table row)
+E018	callout source	"Two drafts of a funding request, ""Information Resilience Council Preliminary Discussion Document to Address MDM,"" p. 2 of each."	Q1_SRC	Q1_TITLE; DS_104, DS_204; the page Q1 stands on
+E019	callout tag	(ii)	TAG_2	BRIEF.md: (ii); marks Q2 and its activity c1_05-a003 in the roster
+E020	callout grade word	PROPOSED	W_PROPOSED	"grade of c1_05-a001 and c1_05-a003 under T5 in the extract (proposed, plain); owner ruling 3: ""Proposed"" as large as the amount"
+E021	callout amount	$20 million total	Q2_AMT	"inside Q2 (""($20 million total)""), batch-2-165 p. 7"
+E022	callout quotation	"""IF ASKED ON FUNDING FOR CRISIS COMMS MECH: We'd need a minimum of $4 million per year for 5 years ($20 million total)"""	Q2	batch-2-165 p. 7 (text layer); activity c1_05-a003, row x1_09-045 (p. 6) (the owner cited p. 6)
+E023	callout context quotation	"The mechanism, on p. 6: ""we propose creating an LPA funding mechanism that will provide surge support and expertise in crisis communications. Without it, we are likely to face severe risks to our reputation that threaten our presence, programs, and hard-earned progress in the countries where we work."""	Q2_CTX	batch-2-165 p. 6, row x1_09-045 of c1_05-a003
+E024	callout source	"Talking points, ""Agency Information and Resilience OKRs,"" dated Thursday, September 28, 2023, p. 7."	Q2_SRC	batch-2-165 p. 1 (title, date) and p. 7 (Q2)
+E025	roster heading	Named below: the 85 that are a plain fit under this test, grouped by how firmly the documents show each.	W_NAMED	this lane's wording under BRIEF.md and STORY_FIGURE_COMMON.md
+E026	roster note: not named	24 more are a strained or split fit under this test	W_24	OWNER_RULINGS_758c11 (exact)
+E027	group heading	Paid for	G_PAID	versions/2026-12-07a/figure_elements.tsv E050 (grade note) and the legend of the posted figure
+E028	group count	19	NP_PAID	figures/sources/T5_2026-12-07a.tsv: plain fits whose first T5 grade is paid for
+E029	pair number	1	PAIR_1	figures/sources/T5_2026-12-07a.tsv column kept_apart_from: connected members c1_01-a028 c1_01-a032 c1_01-a029
+E030	roster label	Kenya food security digital ad pilot 'We stand with Kenya', November 2022-March 2023	L_c1_01-a028	figures/sources/T5_2026-12-07a.tsv activity c1_01-a028 column label; grade paid for (plain) under T5
+E031	pair number	1	PAIR_1	figures/sources/T5_2026-12-07a.tsv column kept_apart_from: connected members c1_01-a028 c1_01-a032 c1_01-a029
+E032	roster label	USAID/KEA $50,000 public opinion research and message testing, Kenya	L_c1_01-a032	figures/sources/T5_2026-12-07a.tsv activity c1_01-a032 column label; grade paid for (plain) under T5
+E033	pair number	1	PAIR_1	figures/sources/T5_2026-12-07a.tsv column kept_apart_from: connected members c1_01-a028 c1_01-a032 c1_01-a029
+E034	roster label	Facebook ads in Kenya on food security, summer 2022	L_c1_01-a029	figures/sources/T5_2026-12-07a.tsv activity c1_01-a029 column label; grade paid for (plain) under T5
+E035	pair number	2	PAIR_2	figures/sources/T5_2026-12-07a.tsv column kept_apart_from: connected members c1_02-a053 c1_02-a057 c1_02-a054 c1_02-a055 c1_02-a056
+E036	roster label	USAID/Solomon Islands strategic communications campaign, tok-stori, Facebook, radio, December 2023 onward	L_c1_02-a053	figures/sources/T5_2026-12-07a.tsv activity c1_02-a053 column label; grade paid for (plain) under T5
+E037	pair number	2	PAIR_2	figures/sources/T5_2026-12-07a.tsv column kept_apart_from: connected members c1_02-a053 c1_02-a057 c1_02-a054 c1_02-a055 c1_02-a056
+E038	roster label	Ad buy campaign in Solomon Islands following Kenya digital ad pilot, 2023	L_c1_02-a057	figures/sources/T5_2026-12-07a.tsv activity c1_02-a057 column label; grade paid for (plain) under T5
+E039	pair number	3	PAIR_3	figures/sources/T5_2026-12-07a.tsv column kept_apart_from: connected members c1_02-a031 c1_02-a032
+E040	roster label	USAID/Nepal Partnership for Progress strategic communications campaign, Facebook, radio, roadshow, 2023-2024	L_c1_02-a031	figures/sources/T5_2026-12-07a.tsv activity c1_02-a031 column label; grade paid for (plain) under T5
+E041	pair number	4	PAIR_4	figures/sources/T5_2026-12-07a.tsv column kept_apart_from: connected members c1_01-a027 c1_02-a029
+E042	program tag	a program; its campaigns are also listed	PROG_c1_01-a027	versions/2026-12-07a/programs_and_parts.tsv activity c1_01-a027 field umbrella_of (all parts: c1_01-a028 c1_01-a035 c1_01-a036 c1_01-a037 c1_01-a038 c1_01-a039 c1_01-a040 c1_01-a041 c1_02-a031 c1_02-a043 c1_02-a053); parts among the 85: c1_01-a028 c1_01-a040 c1_01-a041 c1_02-a031 c1_02-a043 c1_02-a053
+E043	roster label	IRC strategic communications campaigns in Kenya, Nepal, Serbia, Solomon Islands, $299,000, 2022-2024	L_c1_01-a027	figures/sources/T5_2026-12-07a.tsv activity c1_01-a027 column label; grade paid for (plain) under T5
+E044	pair number	4	PAIR_4	figures/sources/T5_2026-12-07a.tsv column kept_apart_from: connected members c1_01-a027 c1_02-a029
+E045	program tag	a program; its campaigns are also listed	PROG_c1_02-a029	versions/2026-12-07a/programs_and_parts.tsv activity c1_02-a029 field umbrella_of (all parts: c1_02-a046 c1_02-a057); parts among the 85: c1_02-a046 c1_02-a057
+E046	roster label	Ad buy campaigns following Kenya pilot in Serbia, Kyrgyz Republic, Solomon Islands, 2023	L_c1_02-a029	figures/sources/T5_2026-12-07a.tsv activity c1_02-a029 column label; grade paid for (plain) under T5
+E047	roster label	USAID/KEA continued post boosting and $60,000 FY25 social media ad budget	L_c1_01-a034	figures/sources/T5_2026-12-07a.tsv activity c1_01-a034 column label; grade paid for (plain) under T5
+E048	pair number	5	PAIR_5	figures/sources/T5_2026-12-07a.tsv column kept_apart_from: connected members c1_02-a043 c1_02-a046 c1_02-a045
+E049	roster label	Ad buy campaign in Serbia following Kenya digital ad pilot, 2023	L_c1_02-a046	figures/sources/T5_2026-12-07a.tsv activity c1_02-a046 column label; grade paid for (plain) under T5
+E050	roster label	Digital ad buy campaign in the Kyrgyz Republic modelled on the Kenya pilot	L_c1_03-a001	figures/sources/T5_2026-12-07a.tsv activity c1_03-a001 column label; grade paid for (plain) under T5
+E051	roster label	DOCs using social media, digital ads and influencers for USAID messages (IRC campaigns report)	L_c1_05-a011	figures/sources/T5_2026-12-07a.tsv activity c1_05-a011 column label; grade paid for (plain) under T5
+E052	roster label	USAID network of Development Outreach and Communications Specialists, since 2004	L_c1_05-a012	figures/sources/T5_2026-12-07a.tsv activity c1_05-a012 column label; grade paid for (plain) under T5
+E053	roster label	USAID/Kenya International Youth Day campaign with YALI alumni, August 2024	L_c1_01-a040	figures/sources/T5_2026-12-07a.tsv activity c1_01-a040 column label; grade paid for (plain) under T5
+E054	roster label	USAID/Kenya 'Kenyan Prosperity' private sector partnership campaign, August-September 2024	L_c1_01-a041	figures/sources/T5_2026-12-07a.tsv activity c1_01-a041 column label; grade paid for (plain) under T5
+E055	roster label	USAID/Iraq feeding into Embassy reputational campaign for US government	L_c1_03-a035	figures/sources/T5_2026-12-07a.tsv activity c1_03-a035 column label; grade paid for (plain) under T5
+E056	roster label	"USAID/Jordan ""With drive, nothing is impossible"" economic growth ad campaign, May"	L_c1_03-a095	figures/sources/T5_2026-12-07a.tsv activity c1_03-a095 column label; grade paid for (plain) under T5
+E057	roster label	USAID ad buys on social media to publicize programs in partner countries	L_c1_04-a022	figures/sources/T5_2026-12-07a.tsv activity c1_04-a022 column label; grade paid for (plain) under T5
+E058	pair number	6	PAIR_6	figures/sources/T5_2026-12-07a.tsv column kept_apart_from: connected members c1_05-a039 c1_05-a052
+E059	roster label	IIR guidance: investing in proactive strategic communication and crisis response capability	L_c1_05-a039	figures/sources/T5_2026-12-07a.tsv activity c1_05-a039 column label; grade paid for (plain) under T5
+E060	group heading	Done	G_DONE	versions/2026-12-07a/figure_elements.tsv E050 (grade note) and the legend of the posted figure
+E061	group count	19	NP_DONE	figures/sources/T5_2026-12-07a.tsv: plain fits whose first T5 grade is done
+E062	pair number	5	PAIR_5	figures/sources/T5_2026-12-07a.tsv column kept_apart_from: connected members c1_02-a043 c1_02-a046 c1_02-a045
+E063	roster label	"USAID/Serbia ""Connected"" campaign with Propulsion for youth, October 2023 to May 2024"	L_c1_02-a043	figures/sources/T5_2026-12-07a.tsv activity c1_02-a043 column label; grade done (plain) under T5
+E064	roster label	USAID/Mali telling the story of its work: roundtable, branding, press release, VOA, social media	L_c1_03-a014	figures/sources/T5_2026-12-07a.tsv activity c1_03-a014 column label; grade done (plain) under T5
+E065	roster label	"USAID/Serbia ""Creating Together"" 20-year anniversary partnership campaign, 2021-2022"	L_c1_02-a044	figures/sources/T5_2026-12-07a.tsv activity c1_02-a044 column label; grade done (plain) under T5
+E066	roster label	Campaign celebrating 30 years of friendship in Moldova	L_c1_03-a019	figures/sources/T5_2026-12-07a.tsv activity c1_03-a019 column label; grade done (plain) under T5
+E067	pair number	7	PAIR_7	figures/sources/T5_2026-12-07a.tsv column kept_apart_from: connected members c1_05-a007 c1_05-a005 c1_05-a006
+E068	roster label	Training of over 75 percent of global DOC network on reputation campaigns	L_c1_05-a007	figures/sources/T5_2026-12-07a.tsv activity c1_05-a007 column label; grade done (plain) under T5
+E069	roster label	Multi-country campaigns on local impacts of USAID, Middle East	L_c1_01-a064	figures/sources/T5_2026-12-07a.tsv activity c1_01-a064 column label; grade done (plain) under T5
+E070	roster label	10-day strategic communication campaign after Guatemalan president's claims, May 2022	L_c1_03-a045	figures/sources/T5_2026-12-07a.tsv activity c1_03-a045 column label; grade done (plain) under T5
+E071	roster dagger	†	DAGGER	figures/sources/T5_2026-12-07a.tsv: plain activities kept apart from a strained or split one: c1_03-a089 c1_05-a004 c1_05-a024 c1_05-a028
+E072	roster label	Talking point: fourth stream, USAID investing in strategic communications out front	L_c1_05-a024	figures/sources/T5_2026-12-07a.tsv activity c1_05-a024 column label; grade done (plain) under T5
+E073	pair number	8	PAIR_8	figures/sources/T5_2026-12-07a.tsv column kept_apart_from: connected members c1_01-a023 c1_01-a022
+E074	roster label	USAID/Georgia awareness campaign on USAID Facebook, July-August	L_c1_01-a023	figures/sources/T5_2026-12-07a.tsv activity c1_01-a023 column label; grade done (plain) under T5
+E075	roster label	Europe and Eurasia Assistant Administrator interview with Civil Georgia, October 2023	L_c1_01-a025	figures/sources/T5_2026-12-07a.tsv activity c1_01-a025 column label; grade done (plain) under T5
+E076	roster label	Two-month regional Facebook awareness campaign, Egypt, Jordan, Lebanon, Morocco, West Bank and Gaza	L_c1_02-a027	figures/sources/T5_2026-12-07a.tsv activity c1_02-a027 column label; grade done (plain) under T5
+E077	roster label	USAID/Syria communications and outreach strategy amplifying success stories	L_c1_03-a111	figures/sources/T5_2026-12-07a.tsv activity c1_03-a111 column label; grade done (plain) under T5
+E078	roster label	USAID/Zimbabwe communication strategy on positive contributions	L_c1_03-a114	figures/sources/T5_2026-12-07a.tsv activity c1_03-a114 column label; grade done (plain) under T5
+E079	roster dagger	†	DAGGER	figures/sources/T5_2026-12-07a.tsv: plain activities kept apart from a strained or split one: c1_03-a089 c1_05-a004 c1_05-a024 c1_05-a028
+E080	roster label	YouTube to pair popular creators with USAID principal trips, January 2024	L_c1_05-a028	figures/sources/T5_2026-12-07a.tsv activity c1_05-a028 column label; grade done (plain) under T5
+E081	roster label	USAID expanding strategic communications to publicise its work against disinformation	L_c1_05-a036	figures/sources/T5_2026-12-07a.tsv activity c1_05-a036 column label; grade done (plain) under T5
+E082	roster label	IRC prioritized and recommended improvements to USAID communications capabilities	L_c1_05-a047	figures/sources/T5_2026-12-07a.tsv activity c1_05-a047 column label; grade done (plain) under T5
+E083	roster label	Counselor trip May 2023: 17 tweets reposted by Missions	L_c1_05-a053	figures/sources/T5_2026-12-07a.tsv activity c1_05-a053 column label; grade done (plain) under T5
+E084	roster label	USAID Missions and Embassies communicating positive messages about USAID work, including food security	L_c1_05-a065	figures/sources/T5_2026-12-07a.tsv activity c1_05-a065 column label; grade done (plain) under T5
+E085	pair number	9	PAIR_9	figures/sources/T5_2026-12-07a.tsv column kept_apart_from: connected members c1_05-a069 c1_05-a022
+E086	roster label	IRC communications working group assigned to get out front communicating USAID work, 2022	L_c1_05-a069	figures/sources/T5_2026-12-07a.tsv activity c1_05-a069 column label; grade done (plain) under T5
+E087	group heading	Proposed	G_PROP	versions/2026-12-07a/figure_elements.tsv E050 (grade note) and the legend of the posted figure
+E088	group count	43	NP_PROP	figures/sources/T5_2026-12-07a.tsv: plain fits whose first T5 grade is proposed
+E089	roster dagger	†	DAGGER	figures/sources/T5_2026-12-07a.tsv: plain activities kept apart from a strained or split one: c1_03-a089 c1_05-a004 c1_05-a024 c1_05-a028
+E090	roster label	Regional Mission hubs for MDM monitoring and reputation management, proposed with pilot hub	L_c1_05-a004	figures/sources/T5_2026-12-07a.tsv activity c1_05-a004 column label; grade proposed (plain) under T5
+E091	pair number	10	PAIR_10	figures/sources/T5_2026-12-07a.tsv column kept_apart_from: connected members c1_05-a001 c1_05-a042
+E092	roster tag	(i)	TAG_1	BRIEF.md: the two priced proposals (i) and (ii); marks Q1 and its activity c1_05-a001 in the roster
+E093	roster label	IRC-proposed LPA-led annual global public opinion polling on USAID reputation, 2023 ($3 million)	L_c1_05-a001	figures/sources/T5_2026-12-07a.tsv activity c1_05-a001 column label; grade proposed (plain) under T5
+E094	pair number	10	PAIR_10	figures/sources/T5_2026-12-07a.tsv column kept_apart_from: connected members c1_05-a001 c1_05-a042
+E095	roster label	IIR objective 2.1.1: public opinion polling in priority countries on USAID brand	L_c1_05-a042	figures/sources/T5_2026-12-07a.tsv activity c1_05-a042 column label; grade proposed (plain) under T5
+E096	pair number	11	PAIR_11	figures/sources/T5_2026-12-07a.tsv column kept_apart_from: connected members c1_05-a003 c1_05-a002 c1_05-a010
+E097	roster tag	(ii)	TAG_2	BRIEF.md: (ii); marks Q2 and its activity c1_05-a003 in the roster
+E098	roster label	Proposed LPA funding mechanism for surge communications support and reputation management campaigns at Missions	L_c1_05-a003	figures/sources/T5_2026-12-07a.tsv activity c1_05-a003 column label; grade proposed (plain) under T5
+E099	pair number	11	PAIR_11	figures/sources/T5_2026-12-07a.tsv column kept_apart_from: connected members c1_05-a003 c1_05-a002 c1_05-a010
+E100	roster label	IRC request: $4 million LPA contract mechanism for MDM reputation management and crisis communications	L_c1_05-a002	figures/sources/T5_2026-12-07a.tsv activity c1_05-a002 column label; grade proposed (plain) under T5
+E101	pair number	11	PAIR_11	figures/sources/T5_2026-12-07a.tsv column kept_apart_from: connected members c1_05-a003 c1_05-a002 c1_05-a010
+E102	roster label	IRC future ask: proactive reputation management and crisis communications campaigns	L_c1_05-a010	figures/sources/T5_2026-12-07a.tsv activity c1_05-a010 column label; grade proposed (plain) under T5
+E103	pair number	7	PAIR_7	figures/sources/T5_2026-12-07a.tsv column kept_apart_from: connected members c1_05-a007 c1_05-a005 c1_05-a006
+E104	roster label	IRC proposal: training for DOCs on managing MDM and reputation management campaigns	L_c1_05-a005	figures/sources/T5_2026-12-07a.tsv activity c1_05-a005 column label; grade proposed (plain) under T5
+E105	pair number	7	PAIR_7	figures/sources/T5_2026-12-07a.tsv column kept_apart_from: connected members c1_05-a007 c1_05-a005 c1_05-a006
+E106	roster label	IRC request: $1.5 million LPA-led communications training for all USAID staff	L_c1_05-a006	figures/sources/T5_2026-12-07a.tsv activity c1_05-a006 column label; grade proposed (plain) under T5
+E107	roster label	IRC report recommendation: Missions engage social media and community influencers in reputation campaigns	L_c1_05-a014	figures/sources/T5_2026-12-07a.tsv activity c1_05-a014 column label; grade proposed (plain) under T5
+E108	pair number	5	PAIR_5	figures/sources/T5_2026-12-07a.tsv column kept_apart_from: connected members c1_02-a043 c1_02-a046 c1_02-a045
+E109	roster label	IRC Communications Working Group recommended Serbia pilot reputational campaign, 2023	L_c1_02-a045	figures/sources/T5_2026-12-07a.tsv activity c1_02-a045 column label; grade proposed (plain) under T5
+E110	pair number	2	PAIR_2	figures/sources/T5_2026-12-07a.tsv column kept_apart_from: connected members c1_02-a053 c1_02-a057 c1_02-a054 c1_02-a055 c1_02-a056
+E111	roster label	IRC Communications Working Group recommended Solomon Islands pilot campaign with Asia Bureau TDY, 2023	L_c1_02-a054	figures/sources/T5_2026-12-07a.tsv activity c1_02-a054 column label; grade proposed (plain) under T5
+E112	pair number	2	PAIR_2	figures/sources/T5_2026-12-07a.tsv column kept_apart_from: connected members c1_02-a053 c1_02-a057 c1_02-a054 c1_02-a055 c1_02-a056
+E113	roster label	Disinformation Pilot Campaigns Concept Note listing Solomon Islands as campaign candidate	L_c1_02-a055	figures/sources/T5_2026-12-07a.tsv activity c1_02-a055 column label; grade proposed (plain) under T5
+E114	pair number	2	PAIR_2	figures/sources/T5_2026-12-07a.tsv column kept_apart_from: connected members c1_02-a053 c1_02-a057 c1_02-a054 c1_02-a055 c1_02-a056
+E115	roster label	Planned expansion of reputational communications campaign in Solomon Islands, summer and fall 2023	L_c1_02-a056	figures/sources/T5_2026-12-07a.tsv activity c1_02-a056 column label; grade proposed (plain) under T5
+E116	roster label	IRC report call for Missions to keep investing in reputation-building campaigns	L_c1_05-a013	figures/sources/T5_2026-12-07a.tsv activity c1_05-a013 column label; grade proposed (plain) under T5
+E117	pair number	12	PAIR_12	figures/sources/T5_2026-12-07a.tsv column kept_apart_from: connected members c1_05-a018 c1_05-a020
+E118	roster label	Kenya ad pilot recommendation: Missions fund communications at 1-3 percent of budget	L_c1_05-a018	figures/sources/T5_2026-12-07a.tsv activity c1_05-a018 column label; grade proposed (plain) under T5
+E119	pair number	12	PAIR_12	figures/sources/T5_2026-12-07a.tsv column kept_apart_from: connected members c1_05-a018 c1_05-a020
+E120	roster label	2022 policy paper: Missions set aside 1-3 percent of program budget for communications	L_c1_05-a020	figures/sources/T5_2026-12-07a.tsv activity c1_05-a020 column label; grade proposed (plain) under T5
+E121	group heading	Proposed, continued	G_PROP2	G_PROP, its group carried on into the next column
+E122	pair number	9	PAIR_9	figures/sources/T5_2026-12-07a.tsv column kept_apart_from: connected members c1_05-a069 c1_05-a022
+E123	roster label	IRC communications line of effort: proactive and reactive messaging campaigns	L_c1_05-a022	figures/sources/T5_2026-12-07a.tsv activity c1_05-a022 column label; grade proposed (plain) under T5
+E124	roster label	Deputy Administrator talking points: experiment with ad buys and infotainment (IRC meeting)	L_c1_05-a058	figures/sources/T5_2026-12-07a.tsv activity c1_05-a058 column label; grade proposed (plain) under T5
+E125	pair number	8	PAIR_8	figures/sources/T5_2026-12-07a.tsv column kept_apart_from: connected members c1_01-a023 c1_01-a022
+E126	roster label	USAID/Georgia Recognition Campaign: videos, events, stories, outdoor, TV and radio	L_c1_01-a022	figures/sources/T5_2026-12-07a.tsv activity c1_01-a022 column label; grade proposed (plain) under T5
+E127	pair number	3	PAIR_3	figures/sources/T5_2026-12-07a.tsv column kept_apart_from: connected members c1_02-a031 c1_02-a032
+E128	roster label	IRC Communications Working Group recommended Nepal reputational campaign with roadshow, summer 2023	L_c1_02-a032	figures/sources/T5_2026-12-07a.tsv activity c1_02-a032 column label; grade proposed (plain) under T5
+E129	roster label	Nepal campaign lessons: consistent outreach and post-campaign perception polling recommended	L_c1_02-a033	figures/sources/T5_2026-12-07a.tsv activity c1_02-a033 column label; grade proposed (plain) under T5
+E130	pair number	13	PAIR_13	figures/sources/T5_2026-12-07a.tsv column kept_apart_from: connected members c1_03-a003 c1_03-a011
+E131	roster label	IRC Communications Working Group recommends Kyrgyz Republic as reputational campaign pilot country	L_c1_03-a003	figures/sources/T5_2026-12-07a.tsv activity c1_03-a003 column label; grade proposed (plain) under T5
+E132	pair number	13	PAIR_13	figures/sources/T5_2026-12-07a.tsv column kept_apart_from: connected members c1_03-a003 c1_03-a011
+E133	roster label	Proposed reputational campaigns in rural Kazakhstan and Kyrgyz Republic (pilot concept note)	L_c1_03-a011	figures/sources/T5_2026-12-07a.tsv activity c1_03-a011 column label; grade proposed (plain) under T5
+E134	program tag	a program; its campaigns are also listed	PROG_c1_03-a012	versions/2026-12-07a/programs_and_parts.tsv activity c1_03-a012 field umbrella_of (all parts: c1_03-a002 c1_03-a011 c1_03-a050 c1_03-a003); parts among the 85: c1_03-a011 c1_03-a050 c1_03-a003
+E135	roster label	IRC Communications Working Group proposal for reputational campaigns in three pilot countries	L_c1_03-a012	figures/sources/T5_2026-12-07a.tsv activity c1_03-a012 column label; grade proposed (plain) under T5
+E136	roster label	Proposed reputational campaign on USAID success stories in Honduras (pilot concept note)	L_c1_03-a050	figures/sources/T5_2026-12-07a.tsv activity c1_03-a050 column label; grade proposed (plain) under T5
+E137	roster dagger	†	DAGGER	figures/sources/T5_2026-12-07a.tsv: plain activities kept apart from a strained or split one: c1_03-a089 c1_05-a004 c1_05-a024 c1_05-a028
+E138	roster label	USAID/Burma messaging to in-country groups on Mission efforts	L_c1_03-a089	figures/sources/T5_2026-12-07a.tsv activity c1_03-a089 column label; grade proposed (plain) under T5
+E139	roster label	USAID Syria plan to hire full-time communications officer	L_c1_03-a110	figures/sources/T5_2026-12-07a.tsv activity c1_03-a110 column label; grade proposed (plain) under T5
+E140	roster label	Candidate pilot campaign raising USAID visibility, Malawi	L_c1_04-a011	figures/sources/T5_2026-12-07a.tsv activity c1_04-a011 column label; grade proposed (plain) under T5
+E141	roster label	Candidate pilot campaign promoting Power Africa and JETP, South Africa	L_c1_04-a012	figures/sources/T5_2026-12-07a.tsv activity c1_04-a012 column label; grade proposed (plain) under T5
+E142	roster label	Proposed USAID cooperation with NATO on information integrity, May 2023	L_c1_04-a013	figures/sources/T5_2026-12-07a.tsv activity c1_04-a013 column label; grade proposed (plain) under T5
+E143	roster label	Proposed communications campaign in Paraguay	L_c1_04-a015	figures/sources/T5_2026-12-07a.tsv activity c1_04-a015 column label; grade proposed (plain) under T5
+E144	roster label	USAID-YouTube independent media partnership announcement, possibly at US-Africa Leaders Summit	L_c1_05-a029	figures/sources/T5_2026-12-07a.tsv activity c1_05-a029 column label; grade proposed (plain) under T5
+E145	group heading	Proposed, continued	G_PROP2	G_PROP, its group carried on into the next column
+E146	roster label	IR Council charter task: strategic communication guidelines including USAID reputation risks	L_c1_05-a037	figures/sources/T5_2026-12-07a.tsv activity c1_05-a037 column label; grade proposed (plain) under T5
+E147	roster label	IR Council charter task: survey operational changes for reputational and security risk	L_c1_05-a038	figures/sources/T5_2026-12-07a.tsv activity c1_05-a038 column label; grade proposed (plain) under T5
+E148	roster label	NSC white paper workstream: response capability for MDM campaigns against USAID programs	L_c1_05-a048	figures/sources/T5_2026-12-07a.tsv activity c1_05-a048 column label; grade proposed (plain) under T5
+E149	roster label	Proposed agency risk treatment: strategic communications sharing USAID purpose in communities	L_c1_05-a050	figures/sources/T5_2026-12-07a.tsv activity c1_05-a050 column label; grade proposed (plain) under T5
+E150	pair number	6	PAIR_6	figures/sources/T5_2026-12-07a.tsv column kept_apart_from: connected members c1_05-a039 c1_05-a052
+E151	roster label	IIR Objective 2: expand Agency strategic communications with funds and staff	L_c1_05-a052	figures/sources/T5_2026-12-07a.tsv activity c1_05-a052 column label; grade proposed (plain) under T5
+E152	roster label	Counselor trip report recommendation: prioritize information manipulation and bolster communications	L_c1_05-a054	figures/sources/T5_2026-12-07a.tsv activity c1_05-a054 column label; grade proposed (plain) under T5
+E153	roster label	Counselor trip, Brussels: urged investment in communication capabilities and reputational campaigns	L_c1_05-a055	figures/sources/T5_2026-12-07a.tsv activity c1_05-a055 column label; grade proposed (plain) under T5
+E154	roster label	DRG proposal: USAID role in Summit for Democracy and showing Americans aid benefits	L_c1_05-a068	figures/sources/T5_2026-12-07a.tsv activity c1_05-a068 column label; grade proposed (plain) under T5
+E155	roster label	Guidance: paid boosting and social media company partnerships to promote USAID activities	L_c1_05-a078	figures/sources/T5_2026-12-07a.tsv activity c1_05-a078 column label; grade proposed (plain) under T5
+E156	pair number	14	PAIR_14	figures/sources/T5_2026-12-07a.tsv column kept_apart_from: connected members c1_05-a079 c1_05-a080
+E157	roster label	Content for Administrator speech or op-ed on foreign information manipulation, November 2024	L_c1_05-a079	figures/sources/T5_2026-12-07a.tsv activity c1_05-a079 column label; grade proposed (plain) under T5
+E158	pair number	14	PAIR_14	figures/sources/T5_2026-12-07a.tsv column kept_apart_from: connected members c1_05-a079 c1_05-a080
+E159	roster label	FMI engagement content: proposal to increase investment in affirmative strategic communications	L_c1_05-a080	figures/sources/T5_2026-12-07a.tsv activity c1_05-a080 column label; grade proposed (plain) under T5
+E160	group heading	Discussed	G_DISC	versions/2026-12-07a/figure_elements.tsv E050 (grade note) and the legend of the posted figure
+E161	group count	4	NP_DISC	figures/sources/T5_2026-12-07a.tsv: plain fits whose first T5 grade is discussed
+E162	roster label	MDM report readout: Missions ask how to run social media campaigns for USAID image	L_c1_05-a023	figures/sources/T5_2026-12-07a.tsv activity c1_05-a023 column label; grade discussed (plain) under T5
+E163	roster label	Staff meeting on response to video critical of USAID in Colombia	L_c1_03-a091	figures/sources/T5_2026-12-07a.tsv activity c1_03-a091 column label; grade discussed (plain) under T5
+E164	roster label	IIR sub-IPC: USAID examining protection of own reputation, staff and partners from MDM	L_c1_05-a034	figures/sources/T5_2026-12-07a.tsv activity c1_05-a034 column label; grade discussed (plain) under T5
+E165	roster label	Disinformation spotlight meeting question: making USAID work more visible	L_c1_05-a035	figures/sources/T5_2026-12-07a.tsv activity c1_05-a035 column label; grade discussed (plain) under T5
+E166	legend title	How firmly the documents show it	W_LEG_TITLE	versions/2026-12-07a/figure_elements.tsv E025
+E167	legend grade word	Paid for	G_PAID	versions/2026-12-07a/figure_elements.tsv E050 (grade note) and the legend of the posted figure
+E168	legend definition	the document shows USAID funding (an award, an amount, a purchase, a named grantee) or presents the work as USAID's own program.	GD_PAID	versions/2026-12-07a/figure_elements.tsv E050 (grade note)
+E169	legend grade word	Done	G_DONE	versions/2026-12-07a/figure_elements.tsv E050 (grade note) and the legend of the posted figure
+E170	legend definition	staff shown doing it, or reported as done or under way, no funding shown.	GD_DONE	versions/2026-12-07a/figure_elements.tsv E050 (grade note)
+E171	legend grade word	Proposed	G_PROP	versions/2026-12-07a/figure_elements.tsv E050 (grade note) and the legend of the posted figure
+E172	legend definition	a plan, draft, recommendation or funding request.	GD_PROP	versions/2026-12-07a/figure_elements.tsv E050 (grade note)
+E173	legend grade word	Discussed	G_DISC	versions/2026-12-07a/figure_elements.tsv E050 (grade note) and the legend of the posted figure
+E174	legend definition	raised or briefed, no USAID action shown.	GD_DISC	versions/2026-12-07a/figure_elements.tsv E050 (grade note)
+E175	legend pairs	Labels with the same number are joined by kept-apart pairs, directly or through another label: they may be the same activity; the documents do not prove it. Within one grade a bracket joins them.	W_LEG_PAIR	OWNER_CHECK_own_image_figure.txt change 3 and the supervisor's message (exact); owner's words kept
+E176	legend dagger mark	†	DAGGER	figures/sources/T5_2026-12-07a.tsv: plain activities kept apart from a strained or split one: c1_03-a089 c1_05-a004 c1_05-a024 c1_05-a028
+E177	legend dagger	Kept apart from one of the 24 not named: may be the same activity; the documents do not prove it.	W_LEG_DAGGER	BRIEF.md rule 2 (legend wording exact); DAGGER
+E178	legend tag	(i)	TAG_1	BRIEF.md: the two priced proposals (i) and (ii); marks Q1 and its activity c1_05-a001 in the roster
+E179	legend tag	(ii)	TAG_2	BRIEF.md: (ii); marks Q2 and its activity c1_05-a003 in the roster
+E180	legend tags	The activity in the list to which each priced proposal above belongs.	W_LEG_TAG	this lane's wording under BRIEF.md and STORY_FIGURE_COMMON.md
+E181	key title	Abbreviations in the names, as the documents spell them out	W_KEY_TITLE	this lane's wording under BRIEF.md and STORY_FIGURE_COMMON.md
+E182	abbreviation	IRC: Information Resilience Council	K_IRC	batch-2-092 p. 1 (text layer)
+E183	abbreviation	LPA: Bureau for Legislative and Public Affairs	K_LPA	batch-2-033 p. 9 (text layer)
+E184	abbreviation	DOCs: Development and Outreach Communications Specialists	K_DOCs	batch-2-126 p. 5 (text layer)
+E185	abbreviation	MDM: misinformation, disinformation, and malinformation	K_MDM	batch-2-104 p. 1 (text layer)
+E186	abbreviation	IIR: information integrity and resilience	K_IIR	batch-2-030 p. 3 (text layer)
+E187	abbreviation	KEA: USAID/Kenya and East Africa	K_KEA	batch-2-126 p. 7 (text layer)
+E188	abbreviation	DRG: Democracy, Human Rights, and Governance	K_DRG	batch-2-092 p. 1 (text layer)
+E189	abbreviation	NSC: National Security Council	K_NSC	batch-2-014 p. 3 (text layer)
+E190	abbreviation	FMI: Foreign Malign Influence	K_FMI	batch-2-014 p. 3 (text layer)
+E191	foot heading	What this does not show.	W_FOOT_H	this lane's wording under BRIEF.md and STORY_FIGURE_COMMON.md
+E192	foot	The administration chose which files to post, so nothing here is a share of USAID's work or budget.	W_SEL	OWNER_RULINGS_758c11 / BRIEF.md rule 3 (exact)
+E193	foot	109 activities under this test; 83 if every such pair were one.	W_83	OWNER_RULINGS_758c11 (exact)
+E194	foot	The 85 named would be 64 if every numbered group were one.	W_FOOT_64	OWNER_CHECK_own_image_figure.txt change 3 (exact)
+E195	foot	3 of the lines are programs whose 11 campaigns are also listed.	W_FOOT_PROGS	OWNER_CHECK_own_image_figure.txt change 2 (its form, with this script's numbers)
+E196	foot	11 of the 410 activities of the first figure are programs described as a whole whose 45 named parts are also counted.	W_FOOT_410	OWNER_CHECK_own_image_figure.txt, the point for every picture that prints 410 (exact)
+E197	foot	The length of the list is not a count of separate campaigns.	W_FOOT_LEN	this lane's wording under BRIEF.md and STORY_FIGURE_COMMON.md
+E198	foot	Amounts appear only where a document prints them, as it prints them; none is added to another.	W_FOOT_AMT	this lane's wording under BRIEF.md and STORY_FIGURE_COMMON.md
+E199	foot	Each name is the catalogue's description of the activity, checked against its passages by a reader who did not write it; the organisations and amounts in it are the documents'.	W_FOOT_LAB	"OWNER_RULINGS_758c11 (b): ""each was checked against its rows by a reader that did not write it, and the organisations and amounts in them are the documents'"""
+E200	foot	A strained fit is routine work, or within the wording only loosely.	W_FOOT_FIT	"versions/2026-12-07a/figure_elements.tsv E080: ""strained fit (routine work, or within the wording only loosely)"""
+E201	sources	Sources: USAID Files, batches 1 and 2, usaid.gov; usaid.gov as captured by the Internet Archive; author's table of quoted passages, version of Dec. 7, 2026, the one in the first figure (every activity resolves to document, page and quotation).	W_SOURCES	versions/2026-12-07a/figure_elements.tsv E081 and the catalogue version 2026-12-07a
+M001	mark: count strip segment	20	N_PAID	"versions/2026-12-07a/figure_table.tsv row ""Promoting USAID's own image"" column Paid for"
+M002	mark: count strip segment	32	N_DONE	"versions/2026-12-07a/figure_table.tsv row ""Promoting USAID's own image"" column Done"
+M003	mark: count strip segment	51	N_PROP	"versions/2026-12-07a/figure_table.tsv row ""Promoting USAID's own image"" column Proposed"
+M004	mark: count strip segment	6	N_DISC	"versions/2026-12-07a/figure_table.tsv row ""Promoting USAID's own image"" column Discussed"
+M005	mark: roster marker	paid for	L_c1_01-a028	figures/sources/T5_2026-12-07a.tsv activity c1_01-a028 column label; grade paid for (plain) under T5
+M006	mark: roster marker	paid for	L_c1_01-a032	figures/sources/T5_2026-12-07a.tsv activity c1_01-a032 column label; grade paid for (plain) under T5
+M007	mark: roster marker	paid for	L_c1_01-a029	figures/sources/T5_2026-12-07a.tsv activity c1_01-a029 column label; grade paid for (plain) under T5
+M008	mark: roster marker	paid for	L_c1_02-a053	figures/sources/T5_2026-12-07a.tsv activity c1_02-a053 column label; grade paid for (plain) under T5
+M009	mark: roster marker	paid for	L_c1_02-a057	figures/sources/T5_2026-12-07a.tsv activity c1_02-a057 column label; grade paid for (plain) under T5
+M010	mark: roster marker	paid for	L_c1_02-a031	figures/sources/T5_2026-12-07a.tsv activity c1_02-a031 column label; grade paid for (plain) under T5
+M011	mark: roster marker	paid for	L_c1_01-a027	figures/sources/T5_2026-12-07a.tsv activity c1_01-a027 column label; grade paid for (plain) under T5
+M012	mark: roster marker	paid for	L_c1_02-a029	figures/sources/T5_2026-12-07a.tsv activity c1_02-a029 column label; grade paid for (plain) under T5
+M013	mark: roster marker	paid for	L_c1_01-a034	figures/sources/T5_2026-12-07a.tsv activity c1_01-a034 column label; grade paid for (plain) under T5
+M014	mark: roster marker	paid for	L_c1_02-a046	figures/sources/T5_2026-12-07a.tsv activity c1_02-a046 column label; grade paid for (plain) under T5
+M015	mark: roster marker	paid for	L_c1_03-a001	figures/sources/T5_2026-12-07a.tsv activity c1_03-a001 column label; grade paid for (plain) under T5
+M016	mark: roster marker	paid for	L_c1_05-a011	figures/sources/T5_2026-12-07a.tsv activity c1_05-a011 column label; grade paid for (plain) under T5
+M017	mark: roster marker	paid for	L_c1_05-a012	figures/sources/T5_2026-12-07a.tsv activity c1_05-a012 column label; grade paid for (plain) under T5
+M018	mark: roster marker	paid for	L_c1_01-a040	figures/sources/T5_2026-12-07a.tsv activity c1_01-a040 column label; grade paid for (plain) under T5
+M019	mark: roster marker	paid for	L_c1_01-a041	figures/sources/T5_2026-12-07a.tsv activity c1_01-a041 column label; grade paid for (plain) under T5
+M020	mark: roster marker	paid for	L_c1_03-a035	figures/sources/T5_2026-12-07a.tsv activity c1_03-a035 column label; grade paid for (plain) under T5
+M021	mark: roster marker	paid for	L_c1_03-a095	figures/sources/T5_2026-12-07a.tsv activity c1_03-a095 column label; grade paid for (plain) under T5
+M022	mark: roster marker	paid for	L_c1_04-a022	figures/sources/T5_2026-12-07a.tsv activity c1_04-a022 column label; grade paid for (plain) under T5
+M023	mark: roster marker	paid for	L_c1_05-a039	figures/sources/T5_2026-12-07a.tsv activity c1_05-a039 column label; grade paid for (plain) under T5
+M024	mark: roster marker	done	L_c1_02-a043	figures/sources/T5_2026-12-07a.tsv activity c1_02-a043 column label; grade done (plain) under T5
+M025	mark: roster marker	done	L_c1_03-a014	figures/sources/T5_2026-12-07a.tsv activity c1_03-a014 column label; grade done (plain) under T5
+M026	mark: roster marker	done	L_c1_02-a044	figures/sources/T5_2026-12-07a.tsv activity c1_02-a044 column label; grade done (plain) under T5
+M027	mark: roster marker	done	L_c1_03-a019	figures/sources/T5_2026-12-07a.tsv activity c1_03-a019 column label; grade done (plain) under T5
+M028	mark: roster marker	done	L_c1_05-a007	figures/sources/T5_2026-12-07a.tsv activity c1_05-a007 column label; grade done (plain) under T5
+M029	mark: roster marker	done	L_c1_01-a064	figures/sources/T5_2026-12-07a.tsv activity c1_01-a064 column label; grade done (plain) under T5
+M030	mark: roster marker	done	L_c1_03-a045	figures/sources/T5_2026-12-07a.tsv activity c1_03-a045 column label; grade done (plain) under T5
+M031	mark: roster marker	done	L_c1_05-a024	figures/sources/T5_2026-12-07a.tsv activity c1_05-a024 column label; grade done (plain) under T5
+M032	mark: roster marker	done	L_c1_01-a023	figures/sources/T5_2026-12-07a.tsv activity c1_01-a023 column label; grade done (plain) under T5
+M033	mark: roster marker	done	L_c1_01-a025	figures/sources/T5_2026-12-07a.tsv activity c1_01-a025 column label; grade done (plain) under T5
+M034	mark: roster marker	done	L_c1_02-a027	figures/sources/T5_2026-12-07a.tsv activity c1_02-a027 column label; grade done (plain) under T5
+M035	mark: roster marker	done	L_c1_03-a111	figures/sources/T5_2026-12-07a.tsv activity c1_03-a111 column label; grade done (plain) under T5
+M036	mark: roster marker	done	L_c1_03-a114	figures/sources/T5_2026-12-07a.tsv activity c1_03-a114 column label; grade done (plain) under T5
+M037	mark: roster marker	done	L_c1_05-a028	figures/sources/T5_2026-12-07a.tsv activity c1_05-a028 column label; grade done (plain) under T5
+M038	mark: roster marker	done	L_c1_05-a036	figures/sources/T5_2026-12-07a.tsv activity c1_05-a036 column label; grade done (plain) under T5
+M039	mark: roster marker	done	L_c1_05-a047	figures/sources/T5_2026-12-07a.tsv activity c1_05-a047 column label; grade done (plain) under T5
+M040	mark: roster marker	done	L_c1_05-a053	figures/sources/T5_2026-12-07a.tsv activity c1_05-a053 column label; grade done (plain) under T5
+M041	mark: roster marker	done	L_c1_05-a065	figures/sources/T5_2026-12-07a.tsv activity c1_05-a065 column label; grade done (plain) under T5
+M042	mark: roster marker	done	L_c1_05-a069	figures/sources/T5_2026-12-07a.tsv activity c1_05-a069 column label; grade done (plain) under T5
+M043	mark: roster marker	proposed	L_c1_05-a004	figures/sources/T5_2026-12-07a.tsv activity c1_05-a004 column label; grade proposed (plain) under T5
+M044	mark: roster marker	proposed	L_c1_05-a001	figures/sources/T5_2026-12-07a.tsv activity c1_05-a001 column label; grade proposed (plain) under T5
+M045	mark: roster marker	proposed	L_c1_05-a042	figures/sources/T5_2026-12-07a.tsv activity c1_05-a042 column label; grade proposed (plain) under T5
+M046	mark: roster marker	proposed	L_c1_05-a003	figures/sources/T5_2026-12-07a.tsv activity c1_05-a003 column label; grade proposed (plain) under T5
+M047	mark: roster marker	proposed	L_c1_05-a002	figures/sources/T5_2026-12-07a.tsv activity c1_05-a002 column label; grade proposed (plain) under T5
+M048	mark: roster marker	proposed	L_c1_05-a010	figures/sources/T5_2026-12-07a.tsv activity c1_05-a010 column label; grade proposed (plain) under T5
+M049	mark: roster marker	proposed	L_c1_05-a005	figures/sources/T5_2026-12-07a.tsv activity c1_05-a005 column label; grade proposed (plain) under T5
+M050	mark: roster marker	proposed	L_c1_05-a006	figures/sources/T5_2026-12-07a.tsv activity c1_05-a006 column label; grade proposed (plain) under T5
+M051	mark: roster marker	proposed	L_c1_05-a014	figures/sources/T5_2026-12-07a.tsv activity c1_05-a014 column label; grade proposed (plain) under T5
+M052	mark: roster marker	proposed	L_c1_02-a045	figures/sources/T5_2026-12-07a.tsv activity c1_02-a045 column label; grade proposed (plain) under T5
+M053	mark: roster marker	proposed	L_c1_02-a054	figures/sources/T5_2026-12-07a.tsv activity c1_02-a054 column label; grade proposed (plain) under T5
+M054	mark: roster marker	proposed	L_c1_02-a055	figures/sources/T5_2026-12-07a.tsv activity c1_02-a055 column label; grade proposed (plain) under T5
+M055	mark: roster marker	proposed	L_c1_02-a056	figures/sources/T5_2026-12-07a.tsv activity c1_02-a056 column label; grade proposed (plain) under T5
+M056	mark: roster marker	proposed	L_c1_05-a013	figures/sources/T5_2026-12-07a.tsv activity c1_05-a013 column label; grade proposed (plain) under T5
+M057	mark: roster marker	proposed	L_c1_05-a018	figures/sources/T5_2026-12-07a.tsv activity c1_05-a018 column label; grade proposed (plain) under T5
+M058	mark: roster marker	proposed	L_c1_05-a020	figures/sources/T5_2026-12-07a.tsv activity c1_05-a020 column label; grade proposed (plain) under T5
+M059	mark: roster marker	proposed	L_c1_05-a022	figures/sources/T5_2026-12-07a.tsv activity c1_05-a022 column label; grade proposed (plain) under T5
+M060	mark: roster marker	proposed	L_c1_05-a058	figures/sources/T5_2026-12-07a.tsv activity c1_05-a058 column label; grade proposed (plain) under T5
+M061	mark: roster marker	proposed	L_c1_01-a022	figures/sources/T5_2026-12-07a.tsv activity c1_01-a022 column label; grade proposed (plain) under T5
+M062	mark: roster marker	proposed	L_c1_02-a032	figures/sources/T5_2026-12-07a.tsv activity c1_02-a032 column label; grade proposed (plain) under T5
+M063	mark: roster marker	proposed	L_c1_02-a033	figures/sources/T5_2026-12-07a.tsv activity c1_02-a033 column label; grade proposed (plain) under T5
+M064	mark: roster marker	proposed	L_c1_03-a003	figures/sources/T5_2026-12-07a.tsv activity c1_03-a003 column label; grade proposed (plain) under T5
+M065	mark: roster marker	proposed	L_c1_03-a011	figures/sources/T5_2026-12-07a.tsv activity c1_03-a011 column label; grade proposed (plain) under T5
+M066	mark: roster marker	proposed	L_c1_03-a012	figures/sources/T5_2026-12-07a.tsv activity c1_03-a012 column label; grade proposed (plain) under T5
+M067	mark: roster marker	proposed	L_c1_03-a050	figures/sources/T5_2026-12-07a.tsv activity c1_03-a050 column label; grade proposed (plain) under T5
+M068	mark: roster marker	proposed	L_c1_03-a089	figures/sources/T5_2026-12-07a.tsv activity c1_03-a089 column label; grade proposed (plain) under T5
+M069	mark: roster marker	proposed	L_c1_03-a110	figures/sources/T5_2026-12-07a.tsv activity c1_03-a110 column label; grade proposed (plain) under T5
+M070	mark: roster marker	proposed	L_c1_04-a011	figures/sources/T5_2026-12-07a.tsv activity c1_04-a011 column label; grade proposed (plain) under T5
+M071	mark: roster marker	proposed	L_c1_04-a012	figures/sources/T5_2026-12-07a.tsv activity c1_04-a012 column label; grade proposed (plain) under T5
+M072	mark: roster marker	proposed	L_c1_04-a013	figures/sources/T5_2026-12-07a.tsv activity c1_04-a013 column label; grade proposed (plain) under T5
+M073	mark: roster marker	proposed	L_c1_04-a015	figures/sources/T5_2026-12-07a.tsv activity c1_04-a015 column label; grade proposed (plain) under T5
+M074	mark: roster marker	proposed	L_c1_05-a029	figures/sources/T5_2026-12-07a.tsv activity c1_05-a029 column label; grade proposed (plain) under T5
+M075	mark: roster marker	proposed	L_c1_05-a037	figures/sources/T5_2026-12-07a.tsv activity c1_05-a037 column label; grade proposed (plain) under T5
+M076	mark: roster marker	proposed	L_c1_05-a038	figures/sources/T5_2026-12-07a.tsv activity c1_05-a038 column label; grade proposed (plain) under T5
+M077	mark: roster marker	proposed	L_c1_05-a048	figures/sources/T5_2026-12-07a.tsv activity c1_05-a048 column label; grade proposed (plain) under T5
+M078	mark: roster marker	proposed	L_c1_05-a050	figures/sources/T5_2026-12-07a.tsv activity c1_05-a050 column label; grade proposed (plain) under T5
+M079	mark: roster marker	proposed	L_c1_05-a052	figures/sources/T5_2026-12-07a.tsv activity c1_05-a052 column label; grade proposed (plain) under T5
+M080	mark: roster marker	proposed	L_c1_05-a054	figures/sources/T5_2026-12-07a.tsv activity c1_05-a054 column label; grade proposed (plain) under T5
+M081	mark: roster marker	proposed	L_c1_05-a055	figures/sources/T5_2026-12-07a.tsv activity c1_05-a055 column label; grade proposed (plain) under T5
+M082	mark: roster marker	proposed	L_c1_05-a068	figures/sources/T5_2026-12-07a.tsv activity c1_05-a068 column label; grade proposed (plain) under T5
+M083	mark: roster marker	proposed	L_c1_05-a078	figures/sources/T5_2026-12-07a.tsv activity c1_05-a078 column label; grade proposed (plain) under T5
+M084	mark: roster marker	proposed	L_c1_05-a079	figures/sources/T5_2026-12-07a.tsv activity c1_05-a079 column label; grade proposed (plain) under T5
+M085	mark: roster marker	proposed	L_c1_05-a080	figures/sources/T5_2026-12-07a.tsv activity c1_05-a080 column label; grade proposed (plain) under T5
+M086	mark: roster marker	discussed	L_c1_05-a023	figures/sources/T5_2026-12-07a.tsv activity c1_05-a023 column label; grade discussed (plain) under T5
+M087	mark: roster marker	discussed	L_c1_03-a091	figures/sources/T5_2026-12-07a.tsv activity c1_03-a091 column label; grade discussed (plain) under T5
+M088	mark: roster marker	discussed	L_c1_05-a034	figures/sources/T5_2026-12-07a.tsv activity c1_05-a034 column label; grade discussed (plain) under T5
+M089	mark: roster marker	discussed	L_c1_05-a035	figures/sources/T5_2026-12-07a.tsv activity c1_05-a035 column label; grade discussed (plain) under T5
+M090	mark: legend swatch	paid for	G_PAID	versions/2026-12-07a/figure_elements.tsv E050 (grade note) and the legend of the posted figure
+M091	mark: legend swatch	done	G_DONE	versions/2026-12-07a/figure_elements.tsv E050 (grade note) and the legend of the posted figure
+M092	mark: legend swatch	proposed	G_PROP	versions/2026-12-07a/figure_elements.tsv E050 (grade note) and the legend of the posted figure
+M093	mark: legend swatch	discussed	G_DISC	versions/2026-12-07a/figure_elements.tsv E050 (grade note) and the legend of the posted figure

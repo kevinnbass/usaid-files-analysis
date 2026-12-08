@@ -37,12 +37,15 @@ ROW_SCRIPTS = ['verify_originals.py', 'fetch_mirror_bytes.sh', 'archive_record.s
                'make_extract_lanes.py', 'make_audit_lanes.py', 'check_audit.py', 'score_audit.py', 'make_adjudicate_lanes.py', 'check_adjudicate.py',
                'apply_decisions.py', 'make_third_lanes.py', 'check_third.py', 'score_third.py', 'make_thirdaudit_lanes.py', 'check_thirdaudit.py',
                'score_thirdaudit.py', 'third_reading_dispose.py', 'make_image_lane.py', 'check_image.py', 'score_image.py', 'build_release.py',
-               'make_release_parts.py', 'check_release_parts.py', 'check_struck_text.py']
+               'make_release_parts.py', 'check_release_parts.py', 'check_struck_text.py', 'query_layer.py', 'check_query_layer.py']
 
 
 # The supervisor's tools for checking texts and pictures that another project drafts from the catalogue: not a step of this analysis
 # and not released (supervisor, 2026-12-07).
-NOT_RELEASED = {'check_post_claims.py', 'make_postcheck_given.py', 'make_storycheck_pack.py', 'check_cut_picture.py', 'build_extract.py'}
+# check_amounts_figure.py (added 2026-12-07 22:11Z, checks another project's amounts picture) put here by the query-layer builder as its
+# reading of this rule, for the supervisor's correction; without a line every build refused, and as `analysis` it changed that part's files.
+NOT_RELEASED = {'check_post_claims.py', 'make_postcheck_given.py', 'make_storycheck_pack.py', 'check_cut_picture.py', 'build_extract.py',
+                'check_amounts_figure.py', 'stage_story_figures.py'}
 
 
 def test_fields(path):
@@ -98,9 +101,23 @@ def main():
         ('method/models.tsv', 'both', 'which model did each stage'),
         ('TESTS.md', 'analysis', 'the six tests'), ('DATA_PIN.txt', 'analysis', 'the data part this analysis rests on'),
         ('row_tests.tsv', 'analysis', 'the test fields of the rows'), ('CATALOGUE.md', 'analysis', 'the catalogue'),
-        ('activities/*', 'analysis', 'activities under the tests'), ('figure/*', 'analysis', 'the figures'), ('cuts/*', 'analysis', 'cuts of the catalogue'),
+        ('activities/*', 'analysis', 'activities under the tests'), ('figure/*', 'analysis', 'the figures'),
+        ('figures/*', 'analysis', 'topic figures drawn from the frozen tables, each with its claim table (staged by scripts/stage_story_figures.py)'), ('cuts/*', 'analysis', 'cuts of the catalogue'),
         ('baseline/*', 'analysis', 'polls'), ('versions/*', 'analysis', 'the frozen outputs of each version'),
         ('method/planted.txt', 'both', 'the private-string control (--plant-private)'),
+    ]
+    # the query layer of the data part (scripts/query_layer.py; docs/waves/QUERY_LAYER_BRIEF.md): generated from the files of the data part only
+    QL = 'query layer, generated from the files of this part only: '
+    lines += [
+        ('usaid_files.sqlite', 'data', QL + 'documents, rows, places, page text, awards and full-text search in one SQLite file'),
+        ('usaid_files_rows_only.sqlite', 'data', QL + 'the SQLite file without the page text (written only when the full file is over 28 MB)'),
+        ('rows.csv', 'data', QL + 'rows.tsv as CSV'), ('documents.csv', 'data', QL + 'documents.tsv as CSV'),
+        ('schema.sql', 'data', QL + 'the CREATE statements of the SQLite file'),
+        ('INDEX.md', 'data', QL + 'every document with links (a page a browsing chatbot can fetch)'),
+        ('INDEX-*.md', 'data', QL + 'parts of INDEX.md when it is too long for one page'),
+        ('index/*', 'data', QL + 'one card per document, rows by place and by kind of activity'),
+        ('llms.txt', 'data', QL + 'where a browsing chatbot starts'), ('AGENTS.md', 'data', QL + 'how a coding agent answers from a clone'),
+        ('QUERY.md', 'data', QL + 'worked questions with their SQL and real results'),
     ]
     for f in sorted(os.listdir(P + '/lanes')):
         if f.endswith('.md'):

@@ -1,0 +1,154 @@
+element	kind	text	record_id
+h.kicker	own	THE USAID FILES · ONE COUNTRY, IN ORDER	h.kicker
+h.title	own	Ukraine, move by move: what the USAID Files show USAID and the work it supported doing there	h.title
+h.sub1	count	36 of the 610 activities in the catalogue are recorded for Ukraine: 23 paid for, 10 done, 3 proposed.	h.sub1
+h.sub2	own	Moves are numbered in the order of the dates the documents print.	h.sub2
+h.ctx	context	"How the memo of February 14, 2022 describes USAID's programs (p. 17): ""Programs generally aim to increase resilience in the media and information space, rather than engage in information/psychological operations or strategic communications to amplify U.S. foreign policy narratives, which are in the purview of the Department of Defense and Department of State, respectively."""	h.ctx
+lg.paid	grade_def	PAID FOR: USAID funding shown, or the work presented as USAID's own program.	lg.paid
+lg.done	grade_def	DONE: staff shown doing it, no funding shown.	lg.done
+lg.prop	grade_def	PROPOSED, hollow: a plan, offer or request. A proposal is not an act.	lg.prop
+lg.disc	own	Disc: one activity. The numbers are an order, not a chain of causes.	lg.disc
+lg.red	own	Red: the page says something happened to others' accounts, pages or statements.	lg.red
+lg.und	own	Grey, off the line: undated.	lg.und
+yr.2014.m01	year mark	2014	m01.num (sort key 2014-07)
+m01.num	num	1	m01.num
+m01.date	date	7/2014: the start date OTI's Ukraine fact sheet prints for OTI's whole program there; it gives no date for this work.	m01.date
+m01.badge	badge	PAID FOR	m01.badge
+m01.bold	own	Russian-language content.	m01.bold
+m01.what	label	USAID's OTI, with its partner Chemonics International:	m01.what
+m01.q1	quote	"""works with government, civil society, and broadcasters to create Russian-language content to challenge the Pro-Kremlin and anti-democratic narratives that portray Ukraine in a historically inaccurate light and as a failed state."""	m01.q1
+m01.doc	doc	Disinformation Across Bureaus, p. 26 (OTI fact sheet in the memo of Feb. 14, 2022); Deputies Committee briefer, p. 18	m01.doc
+yr.2018.m02	year mark	2018	m02.num (sort key 2018)
+m02.num	num	2	m02.num
+m02.date	date	2018-2023, extended to September 2025: the period the program review prints (p. 70)	m02.date
+m02.badge	badge	PAID FOR	m02.badge
+m02.bold	own	The Media Program in Ukraine.	m02.bold
+m02.what	label	"Run by Internews, ""the largest media development activity in Ukraine's history"":"	m02.what
+m02.q1	quote	"""Media monitoring to assess the quality and impartiality of media coverage as well as covert attempts to manipulate public opinion."""	m02.q1
+m02.chip1	amount	"Review, p. 70: ""Budget: Initially $35 million; extended by $40 million"" (the program's own budget)"	m02.chip1
+m02.chip2	quote	"P. 23: it ""has supported 53 local media support organizations and more than 500 independent media outlets"""	m02.chip2
+m02.doc	doc	Disinformation Across Bureaus, pp. 23, 33-34 (memo of Feb. 14, 2022; Internews flyer); program review, Aug. 2023, p. 70	m02.doc
+yr.2020.m03	year mark	2020	m03.num (sort key 2020-07)
+m03.num	num	3	m03.num
+m03.date	date	July 2020 to June 2025: the duration the activity's brief prints (p. 32)	m03.date
+m03.badge	badge	PAID FOR	m03.badge
+m03.bold	own	Transformation Communications Activity.	m03.bold
+m03.what	label	"USAID/Ukraine's activity, implementing partner Chemonics International, for ""social impact entertainment"":"	m03.what
+m03.q1	quote	"""TCA has developed 142 strategic communications interventions"""	m03.q1
+m03.chip1	amount	"Data sheet, p. 95: ""Funding Amount: $24.7 million"" (the activity's own)"	m03.chip1
+m03.chip2	quote	"P. 18, ""Dialogue with Donbas"": ""Since December 2021, the series has reached 1.6 million viewers, 10 percent of whom reside in Russia or Russian-occupied areas"""	m03.chip2
+m03.doc	doc	Disinformation Across Bureaus, pp. 18, 32 (memo of Feb. 14, 2022; TCA brief, September 2021); data sheet (a draft), p. 95	m03.doc
+m04.num	num	4	m04.num
+m04.date	date	August 2020: the launch date the page gives	m04.date
+m04.badge	badge	DONE	m04.badge
+m04.bold	own	UkraineNow.	m04.bold
+m04.what	label	"A campaign USAID ""was asked to support"" by ""the Office of the President"":"	m04.what
+m04.q1	quote	"""UkraineNow accurately depicts Ukraine as a modern country with a vibrant culture, a cutting edge IT sector, and a landscape full of tourist destinations."""	m04.q1
+m04.chip1	quote	"Same page: it ""reached over 2,500,000 people in the U.S. and across five European countries on social media within the first two weeks"""	m04.chip1
+m04.doc	doc	Deputies Committee briefer for a March 1, 2022 meeting, p. 18	m04.doc
+yr.2021.m05	year mark	2021	m05.num (sort key 2021-12-24)
+m05.num	num	5	m05.num
+m05.date	date	December 24, 2021: the launch date an OTI paper in the memo gives (p. 30)	m05.date
+m05.badge	badge	PAID FOR	m05.badge
+m05.bold	own	The government's video.	m05.bold
+m05.what	label	USAID backs the Ukrainian government's Center for Strategic Communications and Information Security:	m05.what
+m05.q1	quote	"""with USAID support, the CSC created the December 24 video (about Kremlin propaganda regarding its military escalation on Ukraine's border)"""	m05.q1
+m05.chip1	quote	"OTI paper, p. 28: ""embedding short-term technical experts, the provision of real time / daily monitoring tools"""	m05.chip1
+m05.chip2	quote	"P. 18, its January 14 post: ""leveraging civil society and media partners, most of which are USAID supported"""	m05.chip2
+m05.doc	doc	Disinformation Across Bureaus, pp. 18, 28, 30 (memo of Feb. 14, 2022; OTI's paper of January 2022)	m05.doc
+yr.2022.m06	year mark	2022	m06.num (sort key 2022-01)
+m06.num	num	6	m06.num
+m06.date	date	Reported in OTI's paper of January 2022, in the memo (p. 29)	m06.date
+m06.badge	badge	PAID FOR	m06.badge
+m06.bold	own	Comedians and memes.	m06.bold
+m06.what	label	"OTI ""works with content producers to infuse humor"":"	m06.what
+m06.q1	quote	"""This includes humorous videos, working with comedians, and memes."""	m06.q1
+m06.doc	doc	Disinformation Across Bureaus, p. 29 (OTI's paper of January 2022, attached to the memo of Feb. 14, 2022)	m06.doc
+m07.num	num	7	m07.num
+m07.date	date	"Proposed in a memo of February 14, 2022, among steps ""in response to a potential further invasion"""	m07.date
+m07.badge	badge	PROPOSED	m07.badge
+m07.bold	own	Scale up the monitoring.	m07.bold
+m07.what	label	Among the memo's next steps:	m07.what
+m07.q1	quote	"""Additionally, OTI's readily available media and disinformation monitoring tools and partners can be used and scaled."""	m07.q1
+m07.doc	doc	Disinformation Across Bureaus, p. 19 (memo of Feb. 14, 2022)	m07.doc
+m08.num	num	8	m08.num
+m08.date	date	Reported in a memo of February 14, 2022; it gives no date for the reports	m08.date
+m08.badge	badge	PAID FOR	m08.badge
+m08.bold	own	Accounts reported to Facebook.	m08.bold
+m08.what	label	"USAID-supported ""troll-hunting organizations"" report accounts:"	m08.what
+m08.q1	quote	"""in Ukraine and Moldova, USAID's support has enabled troll-hunting organizations to report more than 200 inauthentic accounts to Facebook, which later disabled these accounts."""	m08.q1
+m08.caveat1	own	The memo does not name the organizations or say how many of the accounts were in Ukraine.	m08.caveat1
+m08.doc	doc	Disinformation Across Bureaus, p. 24 (Tab 2 of the memo of Feb. 14, 2022)	m08.doc
+yr.2022.mk	year mark	2022	mk.date (sort key 2022-02-24)
+mk.date	date	February 24, 2022	mk.date
+mk.text	context	"In the files: ""Russia initiated a full scale invasion on February 24, 2022."" Briefer: Information Resilience Council Agency Kick-Off Meeting, p. 28 (page-image text)."	mk.text
+mk.note	own	A move below this line is not thereby later than the invasion: moves 9, 11, 12 and 15 are placed by the date of the document that reports them.	mk.note
+m09.num	num	9	m09.num
+m09.date	date	Reported in a briefer for a March 1, 2022 meeting; it gives no date for the launch, and the items beside it on the page are dated 2018 to 2021.	m09.date
+m09.badge	badge	DONE	m09.badge
+m09.bold	own	A TV channel.	m09.bold
+m09.what	label	"USAID ""helped the GOU"" (Ukraine's government) ""launch a new TV channel, DIM/DOM"":"	m09.what
+m09.q1	quote	"""specifically for the populations of the Non-Government Controlled Areas"""	m09.q1
+m09.q2	quote	"""engaging, quality entertainment programming that delivers a positive narrative about Ukraine's democratic transformation and reintegration process"""	m09.q2
+m09.doc	doc	Deputies Committee briefer, p. 18	m09.doc
+m10.num	num	10	m10.num
+m10.date	date	March 16, 2022: the date of USAID's reply	m10.date
+m10.badge	badge	PROPOSED	m10.badge
+m10.bold	own	Facebook's Trusted Partners.	m10.bold
+m10.what	label	"Facebook writes of ""how we might involve USAID in its expansion""; USAID replies:"	m10.what
+m10.q1	quote	"""it would be amazing if we could set up a larger system that worked for you."""	m10.q1
+m10.chip1	quote	"Facebook's one-pager, p. 6: its channel is ""an expedited way of reporting this content to Facebook"""	m10.chip1
+m10.chip2	quote	"The reply copies in a colleague ""leading many of our Ukraine efforts"""	m10.chip2
+m10.doc	doc	Re: Trusted Partners (e-mails with Facebook, March 2022), pp. 4-6	m10.doc
+m11.num	num	11	m11.num
+m11.date	date	"Listed in a USAID paper headed ""(5/11/22)"""	m11.date
+m11.badge	badge	PAID FOR	m11.badge
+m11.bold	own	Outlets listed for advertisers.	m11.bold
+m11.what	label	A Ukraine Mission partner, the Institute of Mass Information (IMI), rates media:	m11.what
+m11.q1	quote	"""IMI manages the Media Inclusion List: monitoring media and producing a list of those that perform best according to professional media standards, and therefore safe places for advertisers to promote their brands."""	m11.q1
+m11.doc	doc	USAID Disinformation Research Partners in Ukraine and the Region, p. 1	m11.doc
+m12.num	num	12	m12.num
+m12.date	date	"Listed in a USAID paper headed ""(5/11/22)"""	m12.date
+m12.badge	badge	PAID FOR	m12.badge
+m12.bold	own	Politicians' statements rated.	m12.bold
+m12.what	label	"Another listed partner, the Center for Analytics and Investigations, launched Bez Brekhni, ""examining politicians' statements"":"	m12.what
+m12.q1	quote	"""It created the first Ukrainian rating of Politicians' Truths and Lies."""	m12.q1
+m12.doc	doc	USAID Disinformation Research Partners in Ukraine and the Region, p. 1	m12.doc
+m13.num	num	13	m13.num
+m13.date	date	June 29, 2022: USAID's notes of a meeting with YouTube that day	m13.date
+m13.badge	badge	DONE	m13.badge
+m13.bold	own	A list for YouTube's flaggers.	m13.bold
+m13.what	label	"YouTube seeks ""trusted flaggers"", groups that ""can identify problematic content"". The notes:"	m13.what
+m13.q1	quote	"""we provided him list of Ukraine media observation groups"""	m13.q1
+m13.doc	doc	Re: YouTube (USAID e-mails, June and July 2022), pp. 1-2	m13.doc
+m14.num	num	14	m14.num
+m14.date	date	"2022, ""following Russia's full-scale invasion of Ukraine"", as a draft dates it"	m14.date
+m14.badge	badge	PAID FOR	m14.badge
+m14.bold	own	The Informational Resilience Network.	m14.bold
+m14.what	label	OTI piloted a network of media, analysts and fact-checkers:	m14.what
+m14.q1	quote	"""a coordination platform for strategic communication and counter-disinformation efforts"""	m14.q1
+m14.q2	quote	"""the StratCom working groups, have helped civil society partners, media experts, and Ukrainian government representatives coordinate their communication activities"""	m14.q2
+m14.chip1	quote	"Same page: ""IRN activities in 2022-2023 connected approximately 100 media entities with a combined reach of nearly 80 million people in Ukraine."""	m14.chip1
+m14.doc	doc	Justification Language for Information Integrity and Resilience (a draft), p. 2	m14.doc
+yr.2024.m15	year mark	2024	m15.num (sort key 2024-11-21)
+m15.num	num	15	m15.num
+m15.date	date	Reported in a USAID Office of Security analysis last updated November 21, 2024	m15.date
+m15.badge	badge	DONE	m15.badge
+m15.bold	own	USAID watches what is said of it.	m15.bold
+m15.what	label	USAID's Office of Security records a Sputnik article on its Ukraine aid:	m15.what
+m15.q1	quote	"""In Ukraine, a Sputnik article criticized USAID's oversight of aid programs, claiming a failure to monitor the effective use of funds."""	m15.q1
+m15.doc	doc	FMI engagement content A/AID, p. 22	m15.doc
+u.head	own	Undated: off the line	u.head
+u1.date	date	Draft talking points for a meeting with Google; their pages print no date of their own	u1.date
+u1.badge	badge	DONE	u1.badge
+u1.bold	own	A fast lane to the platforms.	u1.bold
+u1.what	label	"Agenda item one: ""Discussing MDM and a Rapid Escalation Process for Content Moderation Concerns"". USAID's points:"	u1.what
+u1.q1	quote	"""when they surface bad MDM actors, we want to raise awareness through the appropriate channels to get tech platforms to respond."""	u1.q1
+u1.cav1	quote	"Google's answer, as the notes give it (p. 3): ""if anyone sees something, Google wants to know and take action if it violates their process"""	u1.cav1
+u1.doc	doc	Talking Points and Asks for Google and YouTube (a draft), pp. 1-3	u1.doc
+f.sel	fixed	What this does not show. The administration chose which files to post, so nothing here is a share of USAID's work or budget.	f.sel
+f.dates	own	"A date that begins ""Reported in"", ""Listed in"" or ""Proposed in"" is the date of the document that reports the act, not of the act; moves that share a date are in the order the document gives them, and a year without a month comes after the dated moves of that year. No move is drawn as the cause of another."	f.dates
+f.memo	count	"13 of the 36 Ukraine activities take a passage from one document, Information Memo: USAID's Response to Disinformation Across Bureaus (""Disinformation Across Bureaus"" on the moves): a cover memo dated February 22, 2022 with an attached memo dated February 14, 2022 and its tabs. Its moves are dated from their own page or the attached memo, never from the cover; each move names its document and page."	f.memo
+f.umb	count	11 of the 610 activities are programs described as a whole whose 45 named parts are also counted.	f.umb
+f.left	own	Not drawn: activities that are not a plain fit under their test, the second of each pair the catalogue keeps apart, items that name Ukraine only in a list of countries, and, for room, the memo's line on thirty years of media support and other partners on the list of moves 11 and 12.	f.left
+f.src	own	Sources: the USAID Files as posted on usaid.gov (each move names its document and page); author's table of quoted passages.	f.src

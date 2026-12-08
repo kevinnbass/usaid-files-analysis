@@ -1,3 +1,3 @@
-data part: data-v1.0
-sha256 of its MANIFEST.sha256: f7f6915a6d52171e99ff23b24b12bd8e12404789796edfecc836c77d9ed9bf1b
+data part: data-v1.1
+sha256 of its MANIFEST.sha256: dde2b0a36abad7a5c2b48d4dcb4f0107d3b6d9c4882e65a3096c57dd98e3ab8e
 https://github.com/kevinnbass/usaid-files-data

@@ -1,0 +1,44 @@
+element	kind	text	source
+E001	title	86 of the 410 activities meet two or more tests, most often messaging and USAID's own image (53)	table|line=activities that meet two or more tests|activities ; table|line=activities with at least one test|activities ; table|line=activities that meet both;test_a=Paid or unattributed messaging to shift what audiences believe;test_b=Promoting USAID's own image|activities
+E002	subtitle	"The 410 activities of the first figure (those that meet at least one of six tests), by the tests each meets. ""Both"" means the same activity carries both tests, not necessarily in the same passage."	table|line=activities with at least one test|activities
+E003	big number	86	table|line=activities that meet two or more tests|activities
+E004	big number words	of the 410 activities meet two or more of the six tests	table|line=activities with at least one test|activities
+E005	exact counts	324 meet exactly one · 79 meet exactly two · 6 meet exactly three · 1 meets exactly four	table|line=activities that meet exactly 1 test|activities ; table|line=activities that meet exactly 2 tests|activities ; table|line=activities that meet exactly 3 tests|activities ; table|line=activities that meet exactly 4 tests|activities
+E006	bars title	Activities that meet both tests of a pair	
+E007	bar label T3+T5	Messaging + USAID's own image	
+E008	bar count T3+T5	53	table|line=activities that meet both;test_a=Paid or unattributed messaging to shift what audiences believe;test_b=Promoting USAID's own image|activities
+E009	bar label T2+T3	Monitoring + Messaging	
+E010	bar count T2+T3	16	table|line=activities that meet both;test_a=Monitoring what people, pages and outlets say;test_b=Paid or unattributed messaging to shift what audiences believe|activities
+E011	bar label T1+T2	Platforms + Monitoring	
+E012	bar count T1+T2	11	table|line=activities that meet both;test_a=Asking platforms to remove, restrict or flag content;test_b=Monitoring what people, pages and outlets say|activities
+E013	bar label T2+T5	Monitoring + USAID's own image	
+E014	bar count T2+T5	6	table|line=activities that meet both;test_a=Monitoring what people, pages and outlets say;test_b=Promoting USAID's own image|activities
+E015	bar label T3+T4	Messaging + Political actors	
+E016	bar count T3+T4	6	table|line=activities that meet both;test_a=Paid or unattributed messaging to shift what audiences believe;test_b=Support to political actors abroad|activities
+E017	bar label T2+T6	Monitoring + U.S. audiences	
+E018	bar count T2+T6	3	table|line=activities that meet both;test_a=Monitoring what people, pages and outlets say;test_b=Reaching or concerning audiences in the United States|activities
+E019	bar label T2+T4	Monitoring + Political actors	
+E020	bar count T2+T4	2	table|line=activities that meet both;test_a=Monitoring what people, pages and outlets say;test_b=Support to political actors abroad|activities
+E021	bar label T4+T5	Political actors + USAID's own image	
+E022	bar count T4+T5	2	table|line=activities that meet both;test_a=Support to political actors abroad;test_b=Promoting USAID's own image|activities
+E023	bar label T5+T6	USAID's own image + U.S. audiences	
+E024	bar count T5+T6	2	table|line=activities that meet both;test_a=Promoting USAID's own image;test_b=Reaching or concerning audiences in the United States|activities
+E025	bar label T3+T6	Messaging + U.S. audiences	
+E026	bar count T3+T6	1	table|line=activities that meet both;test_a=Paid or unattributed messaging to shift what audiences believe;test_b=Reaching or concerning audiences in the United States|activities
+E027	bar label T4+T6	Political actors + U.S. audiences	
+E028	bar count T4+T6	1	table|line=activities that meet both;test_a=Support to political actors abroad;test_b=Reaching or concerning audiences in the United States|activities
+E029	zero pairs	No activity meets both: platforms and messaging; platforms and political actors; platforms and USAID's own image; platforms and U.S. audiences.	zero|table|line=activities that meet both;test_a=Asking platforms to remove, restrict or flag content;test_b=Paid or unattributed messaging to shift what audiences believe|activities ; zero|table|line=activities that meet both;test_a=Asking platforms to remove, restrict or flag content;test_b=Support to political actors abroad|activities ; zero|table|line=activities that meet both;test_a=Asking platforms to remove, restrict or flag content;test_b=Promoting USAID's own image|activities ; zero|table|line=activities that meet both;test_a=Asking platforms to remove, restrict or flag content;test_b=Reaching or concerning audiences in the United States|activities
+E030	test key	The six tests: Platforms: asking platforms to remove, restrict or flag content; Monitoring: monitoring what people, pages and outlets say; Messaging: paid or unattributed messaging to shift what audiences believe; Political actors: support to them abroad; USAID's own image: promoting it; U.S. audiences: reaching or concerning audiences in the United States.	
+E031	foot	"What this does not show. The administration chose which files to post, so nothing here is a share of USAID's work or budget. Counts are activities documented in the posted files. An activity meets a test when the catalogue gives it a grade under that test; ""both"" means the same activity carries both tests, not necessarily in the same passage. The largest pair is partly by definition: a paid campaign about USAID's own reputation meets both the messaging test and the own-image test. These rest on the fields that were checked most (two final readers per activity and test). An activity that meets three tests is counted in each of its three pairs. 11 of the 410 activities of the first figure are programs described as a whole whose 45 named parts are also counted."	umbrella|activities with umbrella_of ; cuts|This version holds N activities ; umbrella|distinct parts named in umbrella_of
+E032	sources	Sources: USAID Files, usaid.gov; author's table of quoted passages, version of Dec. 7, 2026, the one in the first figure (every count resolves to document, page and quotation).	fixed|version date (day) ; fixed|version date (year)
+M001	mark: pair bar	53	table|line=activities that meet both;test_a=Paid or unattributed messaging to shift what audiences believe;test_b=Promoting USAID's own image|activities
+M002	mark: pair bar	16	table|line=activities that meet both;test_a=Monitoring what people, pages and outlets say;test_b=Paid or unattributed messaging to shift what audiences believe|activities
+M003	mark: pair bar	11	table|line=activities that meet both;test_a=Asking platforms to remove, restrict or flag content;test_b=Monitoring what people, pages and outlets say|activities
+M004	mark: pair bar	6	table|line=activities that meet both;test_a=Monitoring what people, pages and outlets say;test_b=Promoting USAID's own image|activities
+M005	mark: pair bar	6	table|line=activities that meet both;test_a=Paid or unattributed messaging to shift what audiences believe;test_b=Support to political actors abroad|activities
+M006	mark: pair bar	3	table|line=activities that meet both;test_a=Monitoring what people, pages and outlets say;test_b=Reaching or concerning audiences in the United States|activities
+M007	mark: pair bar	2	table|line=activities that meet both;test_a=Monitoring what people, pages and outlets say;test_b=Support to political actors abroad|activities
+M008	mark: pair bar	2	table|line=activities that meet both;test_a=Support to political actors abroad;test_b=Promoting USAID's own image|activities
+M009	mark: pair bar	2	table|line=activities that meet both;test_a=Promoting USAID's own image;test_b=Reaching or concerning audiences in the United States|activities
+M010	mark: pair bar	1	table|line=activities that meet both;test_a=Paid or unattributed messaging to shift what audiences believe;test_b=Reaching or concerning audiences in the United States|activities
+M011	mark: pair bar	1	table|line=activities that meet both;test_a=Support to political actors abroad;test_b=Reaching or concerning audiences in the United States|activities

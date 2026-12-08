@@ -1,0 +1,136 @@
+element	kind	text	source
+E001	title	The USAID Files' activities name 58 countries and territories; Georgia and Ukraine lead, with 28 each	rule|count of lines of kind country or territory with activities > 0 ; table|place=Georgia|activities
+E002	subtitle	The 410 activities of the first figure (those that meet at least one of six tests), by the countries named in their quoted passages. 248 name at least one country or territory; an activity naming two countries counts under each.	cuts|N of the M activities name at least one country or territory (M) ; cuts|N of the M activities name at least one country or territory (N)
+E003	map marker Georgia	28	table|place=Georgia|activities
+E004	map marker Ukraine	28	table|place=Ukraine|activities
+E005	map marker Libya	19	table|place=Libya|activities
+E006	map marker Kenya	17	table|place=Kenya|activities
+E007	map marker Kyrgyz Republic	14	table|place=Kyrgyz Republic|activities
+E008	map marker Nepal	14	table|place=Nepal|activities
+E009	map marker Serbia	14	table|place=Serbia|activities
+E010	map marker United States	13	table|place=United States|activities
+E011	map marker Moldova	12	table|place=Moldova|activities
+E012	map marker Solomon Islands	8	table|place=Solomon Islands|activities
+E013	map marker Belarus	7	table|place=Belarus|activities
+E014	map marker Sudan	7	table|place=Sudan|activities
+E015	map note United States	United States: 13, none paid for (4 done, 6 proposed, 3 discussed)	table|place=United States|activities ; zero|table|place=United States|strongest_grade_paid_for ; table|place=United States|strongest_grade_done ; table|place=United States|strongest_grade_proposed ; table|place=United States|strongest_grade_discussed
+E016	legend title	Activities naming the country	
+E017	legend step	none	
+E018	legend step	1 or 2	rule|step 1 of breaks [1, 3, 5, 10, 15, 20] from the largest count ; rule|step 1 of breaks [1, 3, 5, 10, 15, 20] from the largest count
+E019	legend step	3 or 4	rule|step 2 of breaks [1, 3, 5, 10, 15, 20] from the largest count ; rule|step 2 of breaks [1, 3, 5, 10, 15, 20] from the largest count
+E020	legend step	5 to 9	rule|step 3 of breaks [1, 3, 5, 10, 15, 20] from the largest count ; rule|step 3 of breaks [1, 3, 5, 10, 15, 20] from the largest count
+E021	legend step	10 to 14	rule|step 4 of breaks [1, 3, 5, 10, 15, 20] from the largest count ; rule|step 4 of breaks [1, 3, 5, 10, 15, 20] from the largest count
+E022	legend step	15 to 19	rule|step 5 of breaks [1, 3, 5, 10, 15, 20] from the largest count ; rule|step 5 of breaks [1, 3, 5, 10, 15, 20] from the largest count
+E023	legend step	20 or more	rule|step 6 of breaks [1, 3, 5, 10, 15, 20] from the largest count
+E024	list title	Named most	
+E025	list paid-for head	paid for	
+E026	list name Georgia	Georgia	
+E027	list count Georgia	28	table|place=Georgia|activities
+E028	list paid for Georgia	22	table|place=Georgia|strongest_grade_paid_for
+E029	list name Ukraine	Ukraine	
+E030	list count Ukraine	28	table|place=Ukraine|activities
+E031	list paid for Ukraine	21	table|place=Ukraine|strongest_grade_paid_for
+E032	list name Libya	Libya	
+E033	list count Libya	19	table|place=Libya|activities
+E034	list paid for Libya	16	table|place=Libya|strongest_grade_paid_for
+E035	list name Kenya	Kenya	
+E036	list count Kenya	17	table|place=Kenya|activities
+E037	list paid for Kenya	13	table|place=Kenya|strongest_grade_paid_for
+E038	list name Kyrgyz Republic	Kyrgyz Republic	
+E039	list count Kyrgyz Republic	14	table|place=Kyrgyz Republic|activities
+E040	list paid for Kyrgyz Republic	6	table|place=Kyrgyz Republic|strongest_grade_paid_for
+E041	list name Nepal	Nepal	
+E042	list count Nepal	14	table|place=Nepal|activities
+E043	list paid for Nepal	4	table|place=Nepal|strongest_grade_paid_for
+E044	list name Serbia	Serbia	
+E045	list count Serbia	14	table|place=Serbia|activities
+E046	list paid for Serbia	6	table|place=Serbia|strongest_grade_paid_for
+E047	list name United States	United States	
+E048	list count United States	13	table|place=United States|activities
+E049	list paid for United States	none	zero|table|place=United States|strongest_grade_paid_for
+E050	list name Moldova	Moldova	
+E051	list count Moldova	12	table|place=Moldova|activities
+E052	list paid for Moldova	5	table|place=Moldova|strongest_grade_paid_for
+E053	list name Solomon Islands	Solomon Islands	
+E054	list count Solomon Islands	8	table|place=Solomon Islands|activities
+E055	list paid for Solomon Islands	4	table|place=Solomon Islands|strongest_grade_paid_for
+E056	list name Belarus	Belarus	
+E057	list count Belarus	7	table|place=Belarus|activities
+E058	list paid for Belarus	4	table|place=Belarus|strongest_grade_paid_for
+E059	list name Sudan	Sudan	
+E060	list count Sudan	7	table|place=Sudan|activities
+E061	list paid for Sudan	4	table|place=Sudan|strongest_grade_paid_for
+E062	not-countries title	Not countries, counted apart:	
+E063	not-countries lines	no place named 132 · global 15 · 12 regions, 1 to 3 each · 6 groups not named by country, 1 each	table|place=no place named|activities ; table|place=global|activities ; rule|count of region lines ; rule|smallest and largest region line ; rule|smallest and largest region line ; rule|count of group lines ; rule|smallest and largest group line
+E064	foot	What this does not show. The administration chose which files to post, so nothing here is a share of USAID's work or budget. Counts are activities documented in the posted files, by the countries named in the quoted passages: not USAID's presence, programs or spending in a country. An activity naming two countries counts under each; parts of a country, such as Crimea and Donbas, count under the country. Russia (4) is there because audiences in Russia are named, not because USAID worked there. The United States line holds activities whose rows say they concern the United States; it is not the same as the U.S.-audiences test. Paid for: how many of them the documents show USAID funding or present as USAID's own program. A country in the lightest shade is named by one or two activities. 11 of the 410 activities of the first figure are programs described as a whole whose 45 named parts are also counted.	table|place=Russia|activities ; umbrella|activities with umbrella_of ; cuts|This version holds N activities ; umbrella|distinct parts named in umbrella_of
+E065	sources	Sources: USAID Files, usaid.gov; author's table of quoted passages, version of Dec. 7, 2026, the one in the first figure (every count resolves to document, page and quotation). Map: Natural Earth; Crimea drawn with Ukraine, where the table counts it.	fixed|version date (day) ; fixed|version date (year)
+M001	mark: country shade	13	table|place=United States|activities
+M002	mark: country shade	2	table|place=Kazakhstan|activities
+M003	mark: country shade	1	table|place=Uzbekistan|activities
+M004	mark: country shade	2	table|place=Papua New Guinea|activities
+M005	mark: country shade	5	table|place=Indonesia|activities
+M006	mark: country shade	17	table|place=Kenya|activities
+M007	mark: country shade	7	table|place=Sudan|activities
+M008	mark: country shade	1	table|place=Haiti|activities
+M009	mark: country shade	4	table|place=Russia|activities
+M010	mark: country shade	2	table|place=South Africa|activities
+M011	mark: country shade	5	table|place=Peru|activities
+M012	mark: country shade	2	table|place=Colombia|activities
+M013	mark: country shade	1	table|place=Nicaragua|activities
+M014	mark: country shade	5	table|place=Honduras|activities
+M015	mark: country shade	1	table|place=El Salvador|activities
+M016	mark: country shade	6	table|place=Guatemala|activities
+M017	mark: country shade	1	table|place=Venezuela|activities
+M018	mark: country shade	1	table|place=Ecuador|activities
+M019	mark: country shade	2	table|place=Zimbabwe|activities
+M020	mark: country shade	5	table|place=Mali|activities
+M021	mark: country shade	1	table|place=Benin|activities
+M022	mark: country shade	1	table|place=Niger|activities
+M023	mark: country shade	2	table|place=Nigeria|activities
+M024	mark: country shade	1	table|place=Togo|activities
+M025	mark: country shade	2	table|place=Burkina Faso|activities
+M026	mark: country shade	1	table|place=Central African Republic|activities
+M027	mark: country shade	4	table|place=Zambia|activities
+M028	mark: country shade	2	table|place=Malawi|activities
+M029	mark: country shade	1	table|place=Lebanon|activities
+M030	mark: country shade	2	table|place=West Bank and Gaza|activities
+M031	mark: country shade	4	table|place=Tunisia|activities
+M032	mark: country shade	5	table|place=Jordan|activities
+M033	mark: country shade	6	table|place=Iraq|activities
+M034	mark: country shade	3	table|place=Burma (Myanmar)|activities
+M035	mark: country shade	5	table|place=India|activities
+M036	mark: country shade	3	table|place=Bangladesh|activities
+M037	mark: country shade	14	table|place=Nepal|activities
+M038	mark: country shade	2	table|place=Afghanistan|activities
+M039	mark: country shade	14	table|place=Kyrgyz Republic|activities
+M040	mark: country shade	4	table|place=Syria|activities
+M041	mark: country shade	5	table|place=Armenia|activities
+M042	mark: country shade	7	table|place=Belarus|activities
+M043	mark: country shade	28	table|place=Ukraine|activities
+M044	mark: country shade	12	table|place=Moldova|activities
+M045	mark: country shade	8	table|place=Solomon Islands|activities
+M046	mark: country shade	5	table|place=Sri Lanka|activities
+M047	mark: country shade	28	table|place=Georgia|activities
+M048	mark: country shade	5	table|place=Philippines|activities
+M049	mark: country shade	2	table|place=Slovakia|activities
+M050	mark: country shade	1	table|place=Paraguay|activities
+M051	mark: country shade	1	table|place=Yemen|activities
+M052	mark: country shade	1	table|place=Morocco|activities
+M053	mark: country shade	2	table|place=Egypt|activities
+M054	mark: country shade	19	table|place=Libya|activities
+M055	mark: country shade	5	table|place=Ethiopia|activities
+M056	mark: country shade	1	table|place=Bosnia and Herzegovina|activities
+M057	mark: country shade	14	table|place=Serbia|activities
+M058	mark: country shade	2	table|place=Kosovo|activities
+M059	mark: list bar	28	table|place=Georgia|activities
+M060	mark: list bar	28	table|place=Ukraine|activities
+M061	mark: list bar	19	table|place=Libya|activities
+M062	mark: list bar	17	table|place=Kenya|activities
+M063	mark: list bar	14	table|place=Kyrgyz Republic|activities
+M064	mark: list bar	14	table|place=Nepal|activities
+M065	mark: list bar	14	table|place=Serbia|activities
+M066	mark: list bar	13	table|place=United States|activities
+M067	mark: list bar	12	table|place=Moldova|activities
+M068	mark: list bar	8	table|place=Solomon Islands|activities
+M069	mark: list bar	7	table|place=Belarus|activities
+M070	mark: list bar	7	table|place=Sudan|activities

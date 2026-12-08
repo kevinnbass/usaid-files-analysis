@@ -1,0 +1,549 @@
+element	kind	text	record_id	source	image	record_on_images
+A-E001	kicker	THE USAID FILES · THE AMOUNTS THEY PRINT	W_KICKER	wording.tsv: my wording	A	A B
+A-E002	title	The dollar amounts the USAID Files print, in the documents' own words (1 of 2): what the documents show paid for	W_TITLE_A	wording.tsv: the supervisor's title for image A (message of 2026-12-07); image number and count fixed by the build	A	A
+A-E003	subtitle	The documents print an amount for 45 of the 363 activities that the files posted on usaid.gov as the USAID Files plainly document under six tests. This image lists the 29 of them with an amount the documents show paid for, in 42 lines: each amount exactly as printed, the document's own words for what it is for, whether it is the activity's own total, and the document and page. Activities whose amounts are all printed in plans, drafts and requests are on the other image.	W_SUB_A	wording.tsv: first sentence as W_SUB; then my counts of image A (layout of the size order)	A	A
+A-E004	key title	How to read a line	W_KEY_TITLE	wording.tsv: my wording	A	A B
+A-E005	key badge word	PAID FOR	W_PAID	wording.tsv: BRIEF.md (badge words)	A	A
+A-E006	key definition	the document shows USAID funding (an award, an amount, a purchase, a named grantee) or presents the work as USAID's own program.	W_PAID_DEF	"wording.tsv: the owner's figure, figure_elements_plain_fit.tsv E050 (""Paid for: ..."")"	A	A
+A-E007	key badge word	PROPOSED	W_PROP	wording.tsv: BRIEF.md (badge words)	A	A B
+A-E008	key definition	the passage that prints this amount is a plan, draft, recommendation or funding request.	W_PROP_DEF	wording.tsv: the owner's v2 check (OWNER_CHECK_amounts_figure_and_twelve_rebuild_rules.txt), rule 5 (the legend, exactly)	A	A B
+A-E009	key note	Each badge is the grade of the passage that prints that amount; where its passages differ, the firmest, said beside it.	W_BADGE_RULE	wording.tsv: the owner's ruling c and the owner's v2 check (OWNER_CHECK_amounts_figure_and_twelve_rebuild_rules.txt), rule 4	A	A B
+A-E010	key note	Beside each amount, whose amount it is:	W_KEY_SCOPE_HEAD	wording.tsv: my wording (introduces the scope marks)	A	A B
+A-E011	key scope	the activity's own total	W_SC_OWN	wording.tsv: the owner's v2 check (OWNER_CHECK_amounts_figure_and_twelve_rebuild_rules.txt), rule 1	A	A B
+A-E012	key scope	the activity's own, not its total	W_SC_OWNPART	wording.tsv: the owner's v2 check (OWNER_CHECK_amounts_figure_and_twelve_rebuild_rules.txt), rule 1	A	A B
+A-E013	key scope	for part of it	W_SC_PART	wording.tsv: the owner's v2 check (OWNER_CHECK_amounts_figure_and_twelve_rebuild_rules.txt), rule 1	A	A B
+A-E014	key scope	a recurring cost	W_SC_RATE	wording.tsv: the owner's v2 check (OWNER_CHECK_amounts_figure_and_twelve_rebuild_rules.txt), rule 1	A	A B
+A-E015	key note	Lines in grey print the budget of the larger program the activity sits in, not the activity's own amount.	W_KEY_SCOPE	wording.tsv: the owner's v2 check (OWNER_CHECK_amounts_figure_and_twelve_rebuild_rules.txt), rule 1 (larger = grey)	A	A B
+A-E016	key note	Set apart and not ordered: every line that is not one dollar figure that is the activity's own total (a recurring cost, a part, a larger program's budget, a figure that is not the total, two figures in one, no dollar sign, a ceiling or bound, a range or words).	W_KEY_APART	wording.tsv: the owner's v2 check (OWNER_CHECK_amounts_figure_and_twelve_rebuild_rules.txt), rule 2, in my words	A	A B
+A-E017	key note	Lines with the same circled number, on this image or the other one, may be the same activity; the documents do not prove it.	W_KEY_PAIR_SPLIT	wording.tsv: BRIEF.md rule 5 (the legend phrase exactly); the owner's v2 check (OWNER_CHECK_amounts_figure_and_twelve_rebuild_rules.txt), rule 7 (one pair is the supervisor's, not the catalogue's)	A	A B
+A-E018	key note	A program's named parts are set under it, indented: never add a part to its program.	W_KEY_PART	wording.tsv: BRIEF.md rule 5; the owner's ruling 2 (a part goes under its program)	A	A
+A-E019	key note	Tests each activity plainly fits: platforms (asking platforms to remove, restrict or flag content), monitoring (what people, pages and outlets say), messaging (paid or unattributed, to shift what audiences believe), political actors (support abroad), own image (promoting USAID's own image), U.S. audiences.	W_KEY_TESTS	wording.tsv: the owner's test names (figure_table_plain_fit.tsv items; short names of OWNER_MESSAGE_version_c_final.txt)	A	A
+A-E020	group heading	PAID FOR	W_PAID	wording.tsv: BRIEF.md (badge words)	A	A
+A-E021	group definition	the document shows USAID funding (an award, an amount, a purchase, a named grantee) or presents the work as USAID's own program.	W_PAID_DEF	"wording.tsv: the owner's figure, figure_elements_plain_fit.tsv E050 (""Paid for: ..."")"	A	A
+A-E022	group note	an activity stands here when one of its amounts is shown paid for	W_G_PAID_NOTE	wording.tsv: my wording of the grouping rule	A	A
+A-E023	section heading	Ordered by the amount printed, largest first	W_S_ORD	wording.tsv: the owner's ruling e (first words)	A	A B
+A-E024	pair number	1	P_c1_02-a005	merge_decisions.version-2026-12-07c.tsv decision keep: c1_02-a005 with c1_02-a006	A	A
+A-E025	label	Media Program in Ukraine (MPU), Internews, including its media monitoring and supported blogger	L_c1_02-a005	catalogue_activities.tsv activity_id=c1_02-a005, label	A	A
+A-E026	tests	plain fit: monitoring	T_c1_02-a005	catalogue_activities.tsv activity_id=c1_02-a005, T*_fit = plain: T2	A	A
+A-E027	badge	PAID FOR	B_r1_33-005	amounts.v2.tsv row=r1_33-005, grade (the firmest of the line's rows)	A	A
+A-E028	amount	$75 million	A_r1_33-005	amounts.v2.tsv row=r1_33-005, amount_as_printed	A	A
+A-E029	scope mark	the activity's own total	K_r1_33-005	amounts.v2.tsv row=r1_33-005, scope_for_the_catalogue_activity	A	A
+A-E030	quotation	"""...to strengthen the civically relevant role of media in democratic processes in Ukraine..."""	Q_r1_33-005	amounts.v2.tsv row=r1_33-005, what_the_document_says_it_is_for; cited publication-022 p. 97 (page_of_the_for_words 97)	A	A
+A-E031	source line	Disinformation Activity Data Sheet, p. 97	S_r1_33-005	amounts.v2.tsv row=r1_33-005, document_title; page_of_the_for_words 97 (and the amount's page where it differs); catalogue_rows.tsv doc_status=final; documents of rows r1_33-005: publication-022	A	A
+A-E032	badge	PAID FOR	B_x1_20-005	amounts.v2.tsv row=x1_20-005, grade (the firmest of the line's rows)	A	A
+A-E033	amount	more than one million dollars	A_x1_20-005	amounts.v2.tsv row=x1_20-005, amount_as_printed	A	A
+A-E034	scope mark	for part of it	K_x1_20-005	amounts.v2.tsv row=x1_20-005, scope_for_the_catalogue_activity	A	A
+A-E035	quotation	"""...monitoring Ukrainian news media for its level of professionalism and providing media literacy education..."""	Q_x1_20-005	amounts.v2.tsv row=x1_20-005, what_the_document_says_it_is_for; cited publication-018 p. 72 (page_of_the_for_words 72)	A	A
+A-E036	source line	DRG-KER II Program Review of Information Integrity and Resilience Activities, p. 72	S_x1_20-005	amounts.v2.tsv row=x1_20-005, document_title; page_of_the_for_words 72 (and the amount's page where it differs); catalogue_rows.tsv doc_status=unknown; documents of rows x1_20-005: publication-018	A	A
+A-E037	badge	PAID FOR	B_x1_20-001	amounts.v2.tsv row=x1_20-001, grade (the firmest of the line's rows)	A	A
+A-E038	amount	Initially $35 million; extended by $40 million	A_x1_20-001	amounts.v2.tsv row=x1_20-001, amount_as_printed	A	A
+A-E039	scope mark	the activity's own total	K_x1_20-001	amounts.v2.tsv row=x1_20-001, scope_for_the_catalogue_activity	A	A
+A-E040	not-ordered reason	not ordered: two figures in one	Y_x1_20-001	parse of amount_as_printed (two figures)	A	A
+A-E041	quotation	"""The Media Program in Ukraine promotes information resilience by advocating for reforms to media laws..."""	Q_x1_20-001	amounts.v2.tsv row=x1_20-001, what_the_document_says_it_is_for; cited publication-018 pp. 70-71 (page_of_the_for_words 71)	A	A
+A-E042	source line	DRG-KER II Program Review of Information Integrity and Resilience Activities, pp. 70-71	S_x1_20-001	amounts.v2.tsv row=x1_20-001, document_title; page_of_the_for_words 71 (and the amount's page where it differs); catalogue_rows.tsv doc_status=unknown; documents of rows x1_20-001: publication-018	A	A
+A-E043	pair number	1	P_c1_02-a006	merge_decisions.version-2026-12-07c.tsv decision keep: c1_02-a006 with c1_02-a005	A	A
+A-E044	label	USAID/Ukraine media-related programs totalling $60 million	L_c1_02-a006	catalogue_activities.tsv activity_id=c1_02-a006, label	A	A
+A-E045	tests	plain fit: monitoring	T_c1_02-a006	catalogue_activities.tsv activity_id=c1_02-a006, T*_fit = plain: T2	A	A
+A-E046	badge	PAID FOR	B_x1_27-029	amounts.v2.tsv row=x1_27-029, grade (the firmest of the line's rows)	A	A
+A-E047	amount	$60 million	A_x1_27-029	amounts.v2.tsv row=x1_27-029, amount_as_printed	A	A
+A-E048	scope mark	the activity's own total	K_x1_27-029	amounts.v2.tsv row=x1_27-029, scope_for_the_catalogue_activity	A	A
+A-E049	line note	the memo's total for several media programs; other programs on this image may be counted in it	N_x1_27-029	wording.tsv W_NOTE_60M (the owner's rule 9)	A	A
+A-E050	quotation	"""...assist partners to address disinformation by augmenting high-quality, independent media production capacity..."""	Q_x1_27-029	amounts.v2.tsv row=x1_27-029, what_the_document_says_it_is_for; cited publication-003 p. 17 (page_of_the_for_words 17)	A	A
+A-E051	source line	Information Memo: USAID's Response to Disinformation Across Bureaus, p. 17	S_x1_27-029	amounts.v2.tsv row=x1_27-029, document_title; page_of_the_for_words 17 (and the amount's page where it differs); catalogue_rows.tsv doc_status=final; documents of rows x1_27-029: publication-003	A	A
+A-E052	label	Transformation Communications Activity (TCA), Chemonics, Ukraine, July 2020 to June 2025, and its campaigns	L_c1_02-a009	catalogue_activities.tsv activity_id=c1_02-a009, label	A	A
+A-E053	tests	plain fit: messaging	T_c1_02-a009	catalogue_activities.tsv activity_id=c1_02-a009, T*_fit = plain: T3	A	A
+A-E054	badge	PAID FOR	B_x1_33-059	amounts.v2.tsv row=x1_33-059, grade (the firmest of the line's rows)	A	A
+A-E055	amount	$24.7 million	A_x1_33-059	amounts.v2.tsv row=x1_33-059, amount_as_printed	A	A
+A-E056	scope mark	the activity's own total	K_x1_33-059	amounts.v2.tsv row=x1_33-059, scope_for_the_catalogue_activity	A	A
+A-E057	quotation	"""...to increase the resilience of Ukraine's democracy with innovative communications initiatives..."""	Q_x1_33-059	amounts.v2.tsv row=x1_33-059, what_the_document_says_it_is_for; cited publication-022 p. 95 (page_of_the_for_words 95)	A	A
+A-E058	source line	Disinformation Activity Data Sheet, p. 95, a draft	S_x1_33-059	amounts.v2.tsv row=x1_33-059, document_title; page_of_the_for_words 95 (and the amount's page where it differs); catalogue_rows.tsv doc_status=draft; documents of rows x1_33-059: publication-022	A	A
+A-E059	badge	PAID FOR	B_x1_27-036	amounts.v2.tsv row=x1_27-036, grade (the firmest of the line's rows)	A	A
+A-E060	amount	$24,000,000	A_x1_27-036	amounts.v2.tsv row=x1_27-036, amount_as_printed	A	A
+A-E061	scope mark	the activity's own total	K_x1_27-036	amounts.v2.tsv row=x1_27-036, scope_for_the_catalogue_activity	A	A
+A-E062	quotation	"""TOTAL PROJECTED INVESTMENT: $24,000,000..."""	Q_x1_27-036	amounts.v2.tsv row=x1_27-036, what_the_document_says_it_is_for; cited publication-003 p. 32 (page_of_the_for_words 32)	A	A
+A-E063	source line	Information Memo: USAID's Response to Disinformation Across Bureaus, p. 32	S_x1_27-036	amounts.v2.tsv row=x1_27-036, document_title; page_of_the_for_words 32 (and the amount's page where it differs); catalogue_rows.tsv doc_status=final; documents of rows x1_27-036: publication-003	A	A
+A-E064	label	Belarus Media Activity (Freedom House/Internews), including Sense Analytics disinformation monitoring reports	L_c1_03-a039	catalogue_activities.tsv activity_id=c1_03-a039, label	A	A
+A-E065	tests	plain fit: monitoring	T_c1_03-a039	catalogue_activities.tsv activity_id=c1_03-a039, T*_fit = plain: T2	A	A
+A-E066	badge	PAID FOR	B_x1_33-006	amounts.v2.tsv row=x1_33-006, grade (the firmest of the line's rows)	A	A
+A-E067	amount	$15 million	A_x1_33-006	amounts.v2.tsv row=x1_33-006, amount_as_printed	A	A
+A-E068	scope mark	the activity's own total	K_x1_33-006	amounts.v2.tsv row=x1_33-006, scope_for_the_catalogue_activity	A	A
+A-E069	quotation	"""...Dates of Activity: 9/2019-9/2026..."""	Q_x1_33-006	amounts.v2.tsv row=x1_33-006, what_the_document_says_it_is_for; cited publication-022 p. 11 (page_of_the_for_words 11)	A	A
+A-E070	source line	Disinformation Activity Data Sheet, p. 11, a draft	S_x1_33-006	amounts.v2.tsv row=x1_33-006, document_title; page_of_the_for_words 11 (and the amount's page where it differs); catalogue_rows.tsv doc_status=draft; documents of rows x1_33-006: publication-022	A	A
+A-E071	label	Georgia Information Integrity Program (GIIP), Zinc Network, $7.5 million, 2020-2025	L_c1_01-a002	catalogue_activities.tsv activity_id=c1_01-a002, label	A	A
+A-E072	tests	plain fit: monitoring, messaging	T_c1_01-a002	catalogue_activities.tsv activity_id=c1_01-a002, T*_fit = plain: T2 T3	A	A
+A-E073	badge	PAID FOR	B_x1_07-010	amounts.v2.tsv row=x1_07-010, grade (the firmest of the line's rows)	A	A
+A-E074	amount	$7.5 million	A_x1_07-010	amounts.v2.tsv row=x1_07-010, amount_as_printed	A	A
+A-E075	also printed as	"also printed as ""$7,500,000"""	X_x1_07-010	amounts.v2.tsv rows of c1_01-a002 printing the same figure with the same scope and grade: x1_07-010 x1_33-020 x1_20-025	A	A
+A-E076	scope mark	the activity's own total	K_x1_07-010	amounts.v2.tsv row=x1_07-010, scope_for_the_catalogue_activity	A	A
+A-E077	quotation	"""Georgia is the only country that has a standalone program..."""	Q_x1_07-010	amounts.v2.tsv row=x1_07-010, what_the_document_says_it_is_for; cited batch-2-116 p. 10 (page_of_the_for_words 10)	A	A
+A-E078	source line	MDM Report Readout, p. 10; the same amount in 3 documents	S_x1_07-010	amounts.v2.tsv row=x1_07-010, document_title; page_of_the_for_words 10 (and the amount's page where it differs); catalogue_rows.tsv doc_status=final; documents of rows x1_07-010 x1_33-020 x1_20-025: batch-2-116 publication-022 publication-018	A	A
+A-E079	label	CEPPS/NDI/IRI support for Belarusian pro-democratic forces, 2019-2024	L_c1_03-a040	catalogue_activities.tsv activity_id=c1_03-a040, label	A	A
+A-E080	tests	plain fit: political actors	T_c1_03-a040	catalogue_activities.tsv activity_id=c1_03-a040, T*_fit = plain: T4	A	A
+A-E081	badge	PAID FOR	B_x1_33-007	amounts.v2.tsv row=x1_33-007, grade (the firmest of the line's rows)	A	A
+A-E082	amount	$5 million	A_x1_33-007	amounts.v2.tsv row=x1_33-007, amount_as_printed	A	A
+A-E083	scope mark	the activity's own total	K_x1_33-007	amounts.v2.tsv row=x1_33-007, scope_for_the_catalogue_activity	A	A
+A-E084	quotation	"""The Increasing Political Participation in Belarus Program defines effective alternatives to Kremlin messaging..."""	Q_x1_33-007	amounts.v2.tsv row=x1_33-007, what_the_document_says_it_is_for; cited publication-022 p. 13 (page_of_the_for_words 13)	A	A
+A-E085	source line	Disinformation Activity Data Sheet, p. 13, a draft	S_x1_33-007	amounts.v2.tsv row=x1_33-007, document_title; page_of_the_for_words 13 (and the amount's page where it differs); catalogue_rows.tsv doc_status=draft; documents of rows x1_33-007: publication-022	A	A
+A-E086	label	USAID/Mali two-year $4.5M activity, Basiki ni Tagne Kunafoni, tracking disinformation and media literacy	L_c1_03-a013	catalogue_activities.tsv activity_id=c1_03-a013, label	A	A
+A-E087	tests	plain fit: monitoring	T_c1_03-a013	catalogue_activities.tsv activity_id=c1_03-a013, T*_fit = plain: T2	A	A
+A-E088	badge	PAID FOR	B_x1_08-003	amounts.v2.tsv row=x1_08-003, grade (the firmest of the line's rows)	A	A
+A-E089	amount	$4.5M	A_x1_08-003	amounts.v2.tsv row=x1_08-003, amount_as_printed	A	A
+A-E090	scope mark	the activity's own total	K_x1_08-003	amounts.v2.tsv row=x1_08-003, scope_for_the_catalogue_activity	A	A
+A-E091	quotation	"""2-year, $4.5M activity to track..."""	Q_x1_08-003	amounts.v2.tsv row=x1_08-003, what_the_document_says_it_is_for; cited batch-2-131 p. 6 (page_of_the_for_words 6)	A	A
+A-E092	source line	Information Integrity in the Sahel, p. 6; the same amount in 2 documents	S_x1_08-003	amounts.v2.tsv row=x1_08-003, document_title; page_of_the_for_words 6 (and the amount's page where it differs); catalogue_rows.tsv doc_status=final; documents of rows x1_03-085 x1_08-003: batch-2-050 batch-2-131	A	A
+A-E093	badge	PROPOSED	B_x1_33-043	amounts.v2.tsv row=x1_33-043, grade (the firmest of the line's rows)	A	A
+A-E094	amount	$4,500,000	A_x1_33-043	amounts.v2.tsv row=x1_33-043, amount_as_printed	A	A
+A-E095	scope mark	the activity's own total	K_x1_33-043	amounts.v2.tsv row=x1_33-043, scope_for_the_catalogue_activity	A	A
+A-E096	quotation	"""...to address information integrity in the Malian information ecosystem..."""	Q_x1_33-043	amounts.v2.tsv row=x1_33-043, what_the_document_says_it_is_for; cited publication-022 p. 62 (page_of_the_for_words 62)	A	A
+A-E097	source line	Disinformation Activity Data Sheet, p. 62, a draft	S_x1_33-043	amounts.v2.tsv row=x1_33-043, document_title; page_of_the_for_words 62 (and the amount's page where it differs); catalogue_rows.tsv doc_status=draft; documents of rows x1_33-043: publication-022	A	A
+A-E098	label	OTI Moldova Resilience Initiative (Dexis): independent media, Russian-language content, government strategic communications	L_c1_03-a020	catalogue_activities.tsv activity_id=c1_03-a020, label	A	A
+A-E099	tests	plain fit: messaging	T_c1_03-a020	catalogue_activities.tsv activity_id=c1_03-a020, T*_fit = plain: T3	A	A
+A-E100	badge	PAID FOR	B_x1_33-035	amounts.v2.tsv row=x1_33-035, grade (the firmest of the line's rows)	A	A
+A-E101	amount	$2.6M	A_x1_33-035	amounts.v2.tsv row=x1_33-035, amount_as_printed	A	A
+A-E102	scope mark	the activity's own total	K_x1_33-035	amounts.v2.tsv row=x1_33-035, scope_for_the_catalogue_activity	A	A
+A-E103	quotation	"""To ensure that Moldova's reform efforts withstand the destabilizing effects of Russia's war in Ukraine..."""	Q_x1_33-035	amounts.v2.tsv row=x1_33-035, what_the_document_says_it_is_for; cited publication-022 p. 54 (page_of_the_for_words 54)	A	A
+A-E104	source line	Disinformation Activity Data Sheet, p. 54, a draft	S_x1_33-035	amounts.v2.tsv row=x1_33-035, document_title; page_of_the_for_words 54 (and the amount's page where it differs); catalogue_rows.tsv doc_status=draft; documents of rows x1_33-035: publication-022	A	A
+A-E105	label	Citizen Voices and Engagement Activity (IDEA International), Peru, 2021-2023	L_c1_03-a105	catalogue_activities.tsv activity_id=c1_03-a105, label	A	A
+A-E106	tests	plain fit: political actors	T_c1_03-a105	catalogue_activities.tsv activity_id=c1_03-a105, T*_fit = plain: T4	A	A
+A-E107	badge	PAID FOR	B_x1_33-052	amounts.v2.tsv row=x1_33-052, grade (the firmest of the line's rows)	A	A
+A-E108	amount	$2,346,445.00	A_x1_33-052	amounts.v2.tsv row=x1_33-052, amount_as_printed	A	A
+A-E109	scope mark	the activity's own total	K_x1_33-052	amounts.v2.tsv row=x1_33-052, scope_for_the_catalogue_activity	A	A
+A-E110	quotation	"""This activity promotes policy dialogue among citizens, candidates, and elected officials..."""	Q_x1_33-052	amounts.v2.tsv row=x1_33-052, what_the_document_says_it_is_for; cited publication-022 p. 73 (page_of_the_for_words 73)	A	A
+A-E111	source line	Disinformation Activity Data Sheet, p. 73, a draft	S_x1_33-052	amounts.v2.tsv row=x1_33-052, document_title; page_of_the_for_words 73 (and the amount's page where it differs); catalogue_rows.tsv doc_status=draft; documents of rows x1_33-052: publication-022	A	A
+A-E112	label	OTI Belarus Regional Initiative (Chemonics) supporting CSOs, media and content producers	L_c1_03-a041	catalogue_activities.tsv activity_id=c1_03-a041, label	A	A
+A-E113	tests	plain fit: messaging, political actors	T_c1_03-a041	catalogue_activities.tsv activity_id=c1_03-a041, T*_fit = plain: T3 T4	A	A
+A-E114	badge	PAID FOR	B_x1_33-009	amounts.v2.tsv row=x1_33-009, grade (the firmest of the line's rows)	A	A
+A-E115	amount	$2.1M	A_x1_33-009	amounts.v2.tsv row=x1_33-009, amount_as_printed	A	A
+A-E116	scope mark	the activity's own total	K_x1_33-009	amounts.v2.tsv row=x1_33-009, scope_for_the_catalogue_activity	A	A
+A-E117	quotation	"""BRI supports independent media outlets and activists to find new ways to reach audiences..."""	Q_x1_33-009	amounts.v2.tsv row=x1_33-009, what_the_document_says_it_is_for; cited publication-022 p. 17 (page_of_the_for_words 17)	A	A
+A-E118	source line	Disinformation Activity Data Sheet, p. 17, a draft	S_x1_33-009	amounts.v2.tsv row=x1_33-009, document_title; page_of_the_for_words 17 (and the amount's page where it differs); catalogue_rows.tsv doc_status=draft; documents of rows x1_33-009: publication-022	A	A
+A-E119	label	Libya Transition Initiative 3 (Chemonics) moderate messaging, OTI, 2017-2022	L_c1_01-a056	catalogue_activities.tsv activity_id=c1_01-a056, label	A	A
+A-E120	tests	plain fit: messaging	T_c1_01-a056	catalogue_activities.tsv activity_id=c1_01-a056, T*_fit = plain: T3	A	A
+A-E121	badge	PAID FOR	B_x1_33-031	amounts.v2.tsv row=x1_33-031, grade (the firmest of the line's rows)	A	A
+A-E122	amount	Approx. $631,350 for disinformation related activities	A_x1_33-031	amounts.v2.tsv row=x1_33-031, amount_as_printed	A	A
+A-E123	scope mark	the activity's own total	K_x1_33-031	amounts.v2.tsv row=x1_33-031, scope_for_the_catalogue_activity	A	A
+A-E124	quotation	"""Funding Amount: Approx. $631,350 for disinformation related activities"""	Q_x1_33-031	amounts.v2.tsv row=x1_33-031, what_the_document_says_it_is_for; cited publication-022 p. 50 (page_of_the_for_words 50)	A	A
+A-E125	source line	Disinformation Activity Data Sheet, p. 50, a draft	S_x1_33-031	amounts.v2.tsv row=x1_33-031, document_title; page_of_the_for_words 50 (and the amount's page where it differs); catalogue_rows.tsv doc_status=draft; documents of rows x1_33-031: publication-022	A	A
+A-E126	label	OTI Peace Support Initiative (DAI), Afghanistan, 2020-2021	L_c1_03-a083	catalogue_activities.tsv activity_id=c1_03-a083, label	A	A
+A-E127	tests	plain fit: monitoring, messaging	T_c1_03-a083	catalogue_activities.tsv activity_id=c1_03-a083, T*_fit = plain: T2 T3	A	A
+A-E128	badge	PAID FOR	B_x1_33-002	amounts.v2.tsv row=x1_33-002, grade (the firmest of the line's rows)	A	A
+A-E129	amount	$464,368	A_x1_33-002	amounts.v2.tsv row=x1_33-002, amount_as_printed	A	A
+A-E130	scope mark	the activity's own total	K_x1_33-002	amounts.v2.tsv row=x1_33-002, scope_for_the_catalogue_activity	A	A
+A-E131	quotation	"""...Dates of Activity: 8/2020 - 8/2021..."""	Q_x1_33-002	amounts.v2.tsv row=x1_33-002, what_the_document_says_it_is_for; cited publication-022 p. 5 (page_of_the_for_words 5)	A	A
+A-E132	source line	Disinformation Activity Data Sheet, p. 5, a draft	S_x1_33-002	amounts.v2.tsv row=x1_33-002, document_title; page_of_the_for_words 5 (and the amount's page where it differs); catalogue_rows.tsv doc_status=draft; documents of rows x1_33-002: publication-022	A	A
+A-E133	tag	a program: its parts with amounts are set under it	TAG_c1_01-a027	catalogue_activities.tsv activity_id=c1_01-a027, umbrella_of (drawn parts: c1_01-a028 c1_02-a043 c1_02-a053 c1_02-a031 c1_01-a041)	A	A
+A-E134	label	IRC strategic communications campaigns in Kenya, Nepal, Serbia, Solomon Islands, $299,000, 2022-2024	L_c1_01-a027	catalogue_activities.tsv activity_id=c1_01-a027, label	A	A
+A-E135	tests	plain fit: messaging, own image	T_c1_01-a027	catalogue_activities.tsv activity_id=c1_01-a027, T*_fit = plain: T3 T5	A	A
+A-E136	badge	PAID FOR	B_x1_06-036	amounts.v2.tsv row=x1_06-036, grade (the firmest of the line's rows)	A	A
+A-E137	amount	$299,000	A_x1_06-036	amounts.v2.tsv row=x1_06-036, amount_as_printed	A	A
+A-E138	scope mark	the activity's own, not its total: one funding source	K_x1_06-036	amounts.v2.tsv row=x1_06-036, scope_for_the_catalogue_activity; scope_note words: so it is one funding source	A	A
+A-E139	quotation	"""...USAID Missions in four countries - Kenya, Serbia, Nepal, and the Solomon Islands - launched and executed proactive, strategic, reputation-building campaigns."""	Q_x1_06-036	amounts.v2.tsv row=x1_06-036, what_the_document_says_it_is_for; cited batch-2-103 p. 2 (page_of_the_for_words 2)	A	A
+A-E140	source line	Information Resilience Council: Strategic Communications Campaigns Summary Report, p. 2; the same amount in 4 documents	S_x1_06-036	amounts.v2.tsv row=x1_06-036, document_title; page_of_the_for_words 2 (and the amount's page where it differs); catalogue_rows.tsv doc_status=final; documents of rows x1_05-115 x1_06-036 x1_07-160 r1_07-005: batch-2-095 batch-2-103 batch-2-126 batch-2-117	A	A
+A-E141	pair number	2	P_c1_02-a031	merge_decisions.version-2026-12-07c.tsv decision keep: c1_02-a031 with c1_02-a032	A	A
+A-E142	tag	a part of the program above	TAG_c1_02-a031	catalogue_activities.tsv activity_id=c1_02-a031, part_of=c1_01-a027	A	A
+A-E143	label	USAID/Nepal Partnership for Progress strategic communications campaign, Facebook, radio, roadshow, 2023-2024	L_c1_02-a031	catalogue_activities.tsv activity_id=c1_02-a031, label	A	A
+A-E144	tests	plain fit: messaging, own image	T_c1_02-a031	catalogue_activities.tsv activity_id=c1_02-a031, T*_fit = plain: T3 T5	A	A
+A-E145	badge	PAID FOR	B_x1_08-054	amounts.v2.tsv row=x1_08-054, grade (the firmest of the line's rows)	A	A
+A-E146	amount	$207,638	A_x1_08-054	amounts.v2.tsv row=x1_08-054, amount_as_printed	A	A
+A-E147	scope mark	the activity's own total	K_x1_08-054	amounts.v2.tsv row=x1_08-054, scope_for_the_catalogue_activity	A	A
+A-E148	quotation	"""USAID/Nepal carried out a short-term public relations campaign..."""	Q_x1_08-054	amounts.v2.tsv row=x1_08-054, what_the_document_says_it_is_for; cited batch-2-140 p. 6 (page_of_the_for_words 6)	A	A
+A-E149	source line	IRC Campaigns Report, p. 6, a draft	S_x1_08-054	amounts.v2.tsv row=x1_08-054, document_title; page_of_the_for_words 6 (and the amount's page where it differs); catalogue_rows.tsv doc_status=draft; documents of rows x1_08-054: batch-2-140	A	A
+A-E150	badge	PAID FOR	B_x1_06-051	amounts.v2.tsv row=x1_06-051, grade (the firmest of the line's rows)	A	A
+A-E151	amount	$83,000 from Washington and $124,000 from the Mission	A_x1_06-051	amounts.v2.tsv row=x1_06-051, amount_as_printed	A	A
+A-E152	scope mark	the activity's own total	K_x1_06-051	amounts.v2.tsv row=x1_06-051, scope_for_the_catalogue_activity	A	A
+A-E153	not-ordered reason	not ordered: two figures in one	Y_x1_06-051	parse of amount_as_printed (two figures)	A	A
+A-E154	quotation	"""these strategic communications efforts focused on the U.S. and Nepal's long-standing partnership..."""	Q_x1_06-051	amounts.v2.tsv row=x1_06-051, what_the_document_says_it_is_for; cited batch-2-103 p. 5 (page_of_the_for_words 5)	A	A
+A-E155	source line	Information Resilience Council: Strategic Communications Campaigns Summary Report, p. 5; the same amount in 3 documents	S_x1_06-051	amounts.v2.tsv row=x1_06-051, document_title; page_of_the_for_words 5 (and the amount's page where it differs); catalogue_rows.tsv doc_status=final; documents of rows x1_05-126 x1_06-051 x1_07-179: batch-2-095 batch-2-103 batch-2-126	A	A
+A-E156	badge	PAID FOR	B_x1_06-052	amounts.v2.tsv row=x1_06-052, grade (the firmest of the line's rows)	A	A
+A-E157	amount	$3,725	A_x1_06-052	amounts.v2.tsv row=x1_06-052, amount_as_printed	A	A
+A-E158	scope mark	for part of it	K_x1_06-052	amounts.v2.tsv row=x1_06-052, scope_for_the_catalogue_activity	A	A
+A-E159	quotation	"""In April and May 2024, USAID/Nepal boosted posts with $3,725 to reach 4.7 million users on Facebook"""	Q_x1_06-052	amounts.v2.tsv row=x1_06-052, what_the_document_says_it_is_for; cited batch-2-103 p. 5 (page_of_the_for_words 5)	A	A
+A-E160	source line	Information Resilience Council: Strategic Communications Campaigns Summary Report, p. 5	S_x1_06-052	amounts.v2.tsv row=x1_06-052, document_title; page_of_the_for_words 5 (and the amount's page where it differs); catalogue_rows.tsv doc_status=final; documents of rows x1_06-052: batch-2-103	A	A
+A-E161	badge	PAID FOR	B_x1_07-067	amounts.v2.tsv row=x1_07-067, grade (the firmest of the line's rows)	A	A
+A-E162	amount	$299,000	A_x1_07-067	amounts.v2.tsv row=x1_07-067, amount_as_printed	A	A
+A-E163	scope mark	the budget of the larger program it sits in	K_x1_07-067	amounts.v2.tsv row=x1_07-067, scope_for_the_catalogue_activity	A	A
+A-E164	quotation	"""...$299,000 investment from the DA's discretionary funds"""	Q_x1_07-067	amounts.v2.tsv row=x1_07-067, what_the_document_says_it_is_for; cited batch-2-117 p. 4 (page_of_the_for_words 4)	A	A
+A-E165	source line	IRC Strategic Communication Campaigns Report, p. 4	S_x1_07-067	amounts.v2.tsv row=x1_07-067, document_title; page_of_the_for_words 4 (and the amount's page where it differs); catalogue_rows.tsv doc_status=final; documents of rows x1_07-067: batch-2-117	A	A
+A-E166	pair number	3	P_c1_02-a043	merge_decisions.version-2026-12-07c.tsv decision keep: c1_02-a043 with c1_02-a045	A	A
+A-E167	tag	a part of the program above	TAG_c1_02-a043	catalogue_activities.tsv activity_id=c1_02-a043, part_of=c1_01-a027	A	A
+A-E168	label	"USAID/Serbia ""Connected"" campaign with Propulsion for youth, October 2023 to May 2024"	L_c1_02-a043	catalogue_activities.tsv activity_id=c1_02-a043, label	A	A
+A-E169	tests	plain fit: messaging, own image	T_c1_02-a043	catalogue_activities.tsv activity_id=c1_02-a043, T*_fit = plain: T3 T5	A	A
+A-E170	badge	PAID FOR	B_x1_11-097	amounts.v2.tsv row=x1_11-097, grade (the firmest of the line's rows)	A	A
+A-E171	amount	$83,000	A_x1_11-097	amounts.v2.tsv row=x1_11-097, amount_as_printed	A	A
+A-E172	scope mark	the activity's own total	K_x1_11-097	amounts.v2.tsv row=x1_11-097, scope_for_the_catalogue_activity	A	A
+A-E173	quotation	"""...Total budget: $83,000"""	Q_x1_11-097	amounts.v2.tsv row=x1_11-097, what_the_document_says_it_is_for; cited batch-2-209 p. 9 (page_of_the_for_words 9)	A	A
+A-E174	source line	IRC Strategic Communication Successes, p. 9	S_x1_11-097	amounts.v2.tsv row=x1_11-097, document_title; page_of_the_for_words 9 (and the amount's page where it differs); catalogue_rows.tsv doc_status=final; documents of rows x1_11-097: batch-2-209	A	A
+A-E175	badge	PAID FOR	B_x1_06-048	amounts.v2.tsv row=x1_06-048, grade (the firmest of the line's rows)	A	A
+A-E176	amount	$80,000	A_x1_06-048	amounts.v2.tsv row=x1_06-048, amount_as_printed	A	A
+A-E177	scope mark	the activity's own total	K_x1_06-048	amounts.v2.tsv row=x1_06-048, scope_for_the_catalogue_activity	A	A
+A-E178	quotation	"""With $80,000 from USAID/Washington, the 'Connected' campaign contributed to keeping Serbian youth interested in EU - Serbian integration."""	Q_x1_06-048	amounts.v2.tsv row=x1_06-048, what_the_document_says_it_is_for; cited batch-2-103 p. 4 (page_of_the_for_words 4)	A	A
+A-E179	source line	Information Resilience Council: Strategic Communications Campaigns Summary Report, p. 4; the same amount in 5 documents	S_x1_06-048	amounts.v2.tsv row=x1_06-048, document_title; page_of_the_for_words 4 (and the amount's page where it differs); catalogue_rows.tsv doc_status=final; documents of rows x1_05-123 x1_06-048 x1_07-174 x1_08-052 x1_10-129: batch-2-095 batch-2-103 batch-2-126 batch-2-140 batch-2-190	A	A
+A-E180	badge	PAID FOR	B_x1_07-065	amounts.v2.tsv row=x1_07-065, grade (the firmest of the line's rows)	A	A
+A-E181	amount	$299,000	A_x1_07-065	amounts.v2.tsv row=x1_07-065, amount_as_printed	A	A
+A-E182	scope mark	the budget of the larger program it sits in	K_x1_07-065	amounts.v2.tsv row=x1_07-065, scope_for_the_catalogue_activity	A	A
+A-E183	quotation	"""...$299,000 investment from the DA's discretionary funds"""	Q_x1_07-065	amounts.v2.tsv row=x1_07-065, what_the_document_says_it_is_for; cited batch-2-117 p. 4 (page_of_the_for_words 4)	A	A
+A-E184	source line	IRC Strategic Communication Campaigns Report, p. 4	S_x1_07-065	amounts.v2.tsv row=x1_07-065, document_title; page_of_the_for_words 4 (and the amount's page where it differs); catalogue_rows.tsv doc_status=final; documents of rows x1_07-065: batch-2-117	A	A
+A-E185	pair number	4	P_c1_02-a053	merge_decisions.version-2026-12-07c.tsv decision keep: c1_02-a053 with c1_02-a054	A	A
+A-E186	tag	a part of the program above	TAG_c1_02-a053	catalogue_activities.tsv activity_id=c1_02-a053, part_of=c1_01-a027	A	A
+A-E187	label	USAID/Solomon Islands strategic communications campaign, tok-stori, Facebook, radio, December 2023 onward	L_c1_02-a053	catalogue_activities.tsv activity_id=c1_02-a053, label	A	A
+A-E188	tests	plain fit: messaging, own image	T_c1_02-a053	catalogue_activities.tsv activity_id=c1_02-a053, T*_fit = plain: T3 T5	A	A
+A-E189	badge	PAID FOR	B_x1_06-055	amounts.v2.tsv row=x1_06-055, grade (the firmest of the line's rows)	A	A
+A-E190	amount	$83,000	A_x1_06-055	amounts.v2.tsv row=x1_06-055, amount_as_printed	A	A
+A-E191	scope mark	the activity's own total	K_x1_06-055	amounts.v2.tsv row=x1_06-055, scope_for_the_catalogue_activity	A	A
+A-E192	quotation	"""USAID/Solomon Islands received $83,000 from Washington to support this campaign."""	Q_x1_06-055	amounts.v2.tsv row=x1_06-055, what_the_document_says_it_is_for; cited batch-2-103 p. 6 (page_of_the_for_words 6)	A	A
+A-E193	source line	Information Resilience Council: Strategic Communications Campaigns Summary Report, p. 6; the same amount in 3 documents	S_x1_06-055	amounts.v2.tsv row=x1_06-055, document_title; page_of_the_for_words 6 (and the amount's page where it differs); catalogue_rows.tsv doc_status=final; documents of rows x1_05-128 x1_06-055 x1_07-182: batch-2-095 batch-2-103 batch-2-126	A	A
+A-E194	badge	PAID FOR	B_x1_07-069	amounts.v2.tsv row=x1_07-069, grade (the firmest of the line's rows)	A	A
+A-E195	amount	$299,000	A_x1_07-069	amounts.v2.tsv row=x1_07-069, amount_as_printed	A	A
+A-E196	scope mark	the budget of the larger program it sits in	K_x1_07-069	amounts.v2.tsv row=x1_07-069, scope_for_the_catalogue_activity	A	A
+A-E197	quotation	"""...$299,000 investment from the DA's discretionary funds"""	Q_x1_07-069	amounts.v2.tsv row=x1_07-069, what_the_document_says_it_is_for; cited batch-2-117 p. 4 (page_of_the_for_words 4)	A	A
+A-E198	source line	IRC Strategic Communication Campaigns Report, p. 4	S_x1_07-069	amounts.v2.tsv row=x1_07-069, document_title; page_of_the_for_words 4 (and the amount's page where it differs); catalogue_rows.tsv doc_status=final; documents of rows x1_07-069: batch-2-117	A	A
+A-E199	pair number	5	P_c1_01-a028	merge_decisions.version-2026-12-07c.tsv decision keep: c1_01-a028 with c1_01-a032	A	A
+A-E200	tag	a part of the program above	TAG_c1_01-a028	catalogue_activities.tsv activity_id=c1_01-a028, part_of=c1_01-a027	A	A
+A-E201	label	Kenya food security digital ad pilot 'We stand with Kenya', November 2022-March 2023	L_c1_01-a028	catalogue_activities.tsv activity_id=c1_01-a028, label	A	A
+A-E202	tests	plain fit: monitoring, messaging, own image	T_c1_01-a028	catalogue_activities.tsv activity_id=c1_01-a028, T*_fit = plain: T2 T3 T5	A	A
+A-E203	badge	PAID FOR	B_x1_05-140	amounts.v2.tsv row=x1_05-140, grade (the firmest of the line's rows)	A	A
+A-E204	amount	$50,000	A_x1_05-140	amounts.v2.tsv row=x1_05-140, amount_as_printed	A	A
+A-E205	scope mark	the activity's own total	K_x1_05-140	amounts.v2.tsv row=x1_05-140, scope_for_the_catalogue_activity	A	A
+A-E206	quotation	"""...to raise awareness of USAID's water, food security, and nutrition in Kenya..."""	Q_x1_05-140	amounts.v2.tsv row=x1_05-140, what_the_document_says_it_is_for; cited batch-2-098 p. 3 (page_of_the_for_words 3)	A	A
+A-E207	source line	IRC Kenya Ad Pilot Debrief (Extended), p. 3; the same amount in 5 documents	S_x1_05-140	amounts.v2.tsv row=x1_05-140, document_title; page_of_the_for_words 3 (and the amount's page where it differs); catalogue_rows.tsv doc_status=final; documents of rows x1_05-140 x1_08-036 x1_09-157 x1_11-096 x1_03-002: batch-2-098 batch-2-138 batch-2-172 batch-2-209 batch-2-039	A	A
+A-E208	badge	PAID FOR	B_x1_05-037	amounts.v2.tsv row=x1_05-037, grade (the firmest of the line's rows)	A	A
+A-E209	amount	$50K budget, with $20K for ad buys	A_x1_05-037	amounts.v2.tsv row=x1_05-037, amount_as_printed	A	A
+A-E210	scope mark	the activity's own total	K_x1_05-037	amounts.v2.tsv row=x1_05-037, scope_for_the_catalogue_activity	A	A
+A-E211	not-ordered reason	not ordered: two figures in one	Y_x1_05-037	parse of amount_as_printed (two figures)	A	A
+A-E212	quotation	"""...ads ran on FB, YT, IG, and Eskimi"""	Q_x1_05-037	amounts.v2.tsv row=x1_05-037, what_the_document_says_it_is_for; cited batch-2-090 p. 1 (page_of_the_for_words 1)	A	A
+A-E213	source line	Information Resilience Council Communications Working Group Update, p. 1	S_x1_05-037	amounts.v2.tsv row=x1_05-037, document_title; page_of_the_for_words 1 (and the amount's page where it differs); catalogue_rows.tsv doc_status=final; documents of rows x1_05-037: batch-2-090	A	A
+A-E214	badge	PAID FOR	B_x1_05-038	amounts.v2.tsv row=x1_05-038, grade (the firmest of the line's rows)	A	A
+A-E215	amount	$30K	A_x1_05-038	amounts.v2.tsv row=x1_05-038, amount_as_printed	A	A
+A-E216	scope mark	for part of it	K_x1_05-038	amounts.v2.tsv row=x1_05-038, scope_for_the_catalogue_activity	A	A
+A-E217	quotation	"""...$30K for social listening, data analysis"""	Q_x1_05-038	amounts.v2.tsv row=x1_05-038, what_the_document_says_it_is_for; cited batch-2-090 p. 1 (page_of_the_for_words 1)	A	A
+A-E218	source line	Information Resilience Council Communications Working Group Update, p. 1	S_x1_05-038	amounts.v2.tsv row=x1_05-038, document_title; page_of_the_for_words 1 (and the amount's page where it differs); catalogue_rows.tsv doc_status=final; documents of rows x1_05-038: batch-2-090	A	A
+A-E219	badge	PAID FOR	B_x1_06-041	amounts.v2.tsv row=x1_06-041, grade (the firmest of the line's rows)	A	A
+A-E220	amount	$20,000	A_x1_06-041	amounts.v2.tsv row=x1_06-041, amount_as_printed	A	A
+A-E221	scope mark	for part of it	K_x1_06-041	amounts.v2.tsv row=x1_06-041, scope_for_the_catalogue_activity	A	A
+A-E222	quotation	"""...with a budget of $20,000, reached over 13.6 million people..."""	Q_x1_06-041	amounts.v2.tsv row=x1_06-041, what_the_document_says_it_is_for; cited batch-2-103 p. 3 (page_of_the_for_words 3)	A	A
+A-E223	source line	Information Resilience Council: Strategic Communications Campaigns Summary Report, p. 3; the same amount in 7 documents	S_x1_06-041	amounts.v2.tsv row=x1_06-041, document_title; page_of_the_for_words 3 (and the amount's page where it differs); catalogue_rows.tsv doc_status=final; documents of rows x1_03-239 x1_05-120 x1_06-041 x1_06-091 x1_07-110 x1_07-161 x1_08-050: batch-2-067 batch-2-095 batch-2-103 batch-2-105 batch-2-122 batch-2-126 batch-2-140	A	A
+A-E224	tag	a part of the program above	TAG_c1_01-a041	catalogue_activities.tsv activity_id=c1_01-a041, part_of=c1_01-a027	A	A
+A-E225	label	USAID/Kenya 'Kenyan Prosperity' private sector partnership campaign, August-September 2024	L_c1_01-a041	catalogue_activities.tsv activity_id=c1_01-a041, label	A	A
+A-E226	tests	plain fit: messaging, own image	T_c1_01-a041	catalogue_activities.tsv activity_id=c1_01-a041, T*_fit = plain: T3 T5	A	A
+A-E227	badge	PAID FOR	B_x1_07-171	amounts.v2.tsv row=x1_07-171, grade (the firmest of the line's rows)	A	A
+A-E228	amount	$5,000	A_x1_07-171	amounts.v2.tsv row=x1_07-171, amount_as_printed	A	A
+A-E229	scope mark	the activity's own total	K_x1_07-171	amounts.v2.tsv row=x1_07-171, scope_for_the_catalogue_activity	A	A
+A-E230	quotation	"""...$5,000 on ad buys across various platforms over a five-week period, the Kenyan Prosperity campaign reached over 18M people"""	Q_x1_07-171	amounts.v2.tsv row=x1_07-171, what_the_document_says_it_is_for; cited batch-2-126 p. 4 (page_of_the_for_words 4)	A	A
+A-E231	source line	Information Memo: IRC Communications Campaigns, with DAPP Queries, p. 4	S_x1_07-171	amounts.v2.tsv row=x1_07-171, document_title; page_of_the_for_words 4 (and the amount's page where it differs); catalogue_rows.tsv doc_status=final; documents of rows x1_07-171: batch-2-126	A	A
+A-E232	label	"USAID/Jordan ""With drive, nothing is impossible"" economic growth ad campaign, May"	L_c1_03-a095	catalogue_activities.tsv activity_id=c1_03-a095, label	A	A
+A-E233	tests	plain fit: messaging, own image	T_c1_03-a095	catalogue_activities.tsv activity_id=c1_03-a095, T*_fit = plain: T3 T5	A	A
+A-E234	badge	PAID FOR	B_x1_09-091	amounts.v2.tsv row=x1_09-091, grade (the firmest of the line's rows)	A	A
+A-E235	amount	$2,000	A_x1_09-091	amounts.v2.tsv row=x1_09-091, amount_as_printed	A	A
+A-E236	scope mark	the activity's own total	K_x1_09-091	amounts.v2.tsv row=x1_09-091, scope_for_the_catalogue_activity	A	A
+A-E237	quotation	"""With just $2,000 on digital ads placed over a two-week period in May, the campaign has reached more than 3.9 million people."""	Q_x1_09-091	amounts.v2.tsv row=x1_09-091, what_the_document_says_it_is_for; cited batch-2-166 p. 11 (page_of_the_for_words 11)	A	A
+A-E238	source line	Counselor Trip Report, May 2023, p. 11	S_x1_09-091	amounts.v2.tsv row=x1_09-091, document_title; page_of_the_for_words 11 (and the amount's page where it differs); catalogue_rows.tsv doc_status=final; documents of rows x1_09-091: batch-2-166	A	A
+A-E239	section heading	Set apart, not ordered	W_S_APART	wording.tsv: the owner's ruling b	A	A B
+A-E240	label	Notre Dame Advancing Media Literacy project and Misinformation Early Warning System (MEWS), Indonesia	L_c1_03-a030	catalogue_activities.tsv activity_id=c1_03-a030, label	A	A
+A-E241	tests	plain fit: monitoring, messaging	T_c1_03-a030	catalogue_activities.tsv activity_id=c1_03-a030, T*_fit = plain: T2 T3	A	A
+A-E242	badge	PAID FOR	B_x1_33-021	amounts.v2.tsv row=x1_33-021, grade (the firmest of the line's rows)	A	A
+A-E243	amount	1,792,898	A_x1_33-021	amounts.v2.tsv row=x1_33-021, amount_as_printed	A	A
+A-E244	scope mark	the activity's own total	K_x1_33-021	amounts.v2.tsv row=x1_33-021, scope_for_the_catalogue_activity	A	A
+A-E245	not-ordered reason	not ordered: no dollar sign printed	Y_x1_33-021	parse of amount_as_printed (single)	A	A
+A-E246	quotation	"""The activity will seek to improve media literacy among new digital arrivals..."""	Q_x1_33-021	amounts.v2.tsv row=x1_33-021, what_the_document_says_it_is_for; cited publication-022 p. 36 (page_of_the_for_words 36)	A	A
+A-E247	source line	Disinformation Activity Data Sheet, p. 36, a draft	S_x1_33-021	amounts.v2.tsv row=x1_33-021, document_title; page_of_the_for_words 36 (and the amount's page where it differs); catalogue_rows.tsv doc_status=draft; documents of rows x1_33-021: publication-022	A	A
+A-E248	label	CEPPS/IRI work with Iraqi CSOs exposing Iranian influence and counternarratives, 2018-2023	L_c1_03-a037	catalogue_activities.tsv activity_id=c1_03-a037, label	A	A
+A-E249	tests	plain fit: messaging	T_c1_03-a037	catalogue_activities.tsv activity_id=c1_03-a037, T*_fit = plain: T3	A	A
+A-E250	badge	PAID FOR	B_x1_33-023	amounts.v2.tsv row=x1_33-023, grade (the firmest of the line's rows)	A	A
+A-E251	amount	USD 25,400,000	A_x1_33-023	amounts.v2.tsv row=x1_33-023, amount_as_printed	A	A
+A-E252	scope mark	the budget of the larger program it sits in	K_x1_33-023	amounts.v2.tsv row=x1_33-023, scope_for_the_catalogue_activity	A	A
+A-E253	quotation	"""To build resilience against Iranian malign influence on democratic and civic institutions..."""	Q_x1_33-023	amounts.v2.tsv row=x1_33-023, what_the_document_says_it_is_for; cited publication-022 p. 39 (page_of_the_for_words 39)	A	A
+A-E254	source line	Disinformation Activity Data Sheet, p. 39, a draft	S_x1_33-023	amounts.v2.tsv row=x1_33-023, document_title; page_of_the_for_words 39 (and the amount's page where it differs); catalogue_rows.tsv doc_status=draft; documents of rows x1_33-023: publication-022	A	A
+A-E255	label	USAID/Iraq roughly $5.5K monthly digital ads through media partner	L_c1_03-a036	catalogue_activities.tsv activity_id=c1_03-a036, label	A	A
+A-E256	tests	plain fit: messaging	T_c1_03-a036	catalogue_activities.tsv activity_id=c1_03-a036, T*_fit = plain: T3	A	A
+A-E257	badge	PAID FOR	B_x1_02-020	amounts.v2.tsv row=x1_02-020, grade (the firmest of the line's rows)	A	A
+A-E258	amount	roughly $5.5K in digital ads monthly	A_x1_02-020	amounts.v2.tsv row=x1_02-020, amount_as_printed	A	A
+A-E259	scope mark	a recurring cost	K_x1_02-020	amounts.v2.tsv row=x1_02-020, scope_for_the_catalogue_activity	A	A
+A-E260	quotation	"""Mission already runs roughly $5.5K in digital ads monthly through media partner"""	Q_x1_02-020	amounts.v2.tsv row=x1_02-020, what_the_document_says_it_is_for; cited batch-2-024 p. 11 (page_of_the_for_words 11)	A	A
+A-E261	source line	Disinformation Pilot Campaigns Concept Note, p. 11, a draft	S_x1_02-020	amounts.v2.tsv row=x1_02-020, document_title; page_of_the_for_words 11 (and the amount's page where it differs); catalogue_rows.tsv doc_status=draft; documents of rows x1_02-020: batch-2-024	A	A
+A-E262	pair number	5	P_c1_01-a032	merge_decisions.version-2026-12-07c.tsv decision keep: c1_01-a032 with c1_01-a028	A	A
+A-E263	label	USAID/KEA $50,000 public opinion research and message testing, Kenya	L_c1_01-a032	catalogue_activities.tsv activity_id=c1_01-a032, label	A	A
+A-E264	tests	plain fit: own image	T_c1_01-a032	catalogue_activities.tsv activity_id=c1_01-a032, T*_fit = plain: T5	A	A
+A-E265	badge	PAID FOR	B_x1_06-042	amounts.v2.tsv row=x1_06-042, grade (the firmest of the line's rows)	A	A
+A-E266	amount	$50,000	A_x1_06-042	amounts.v2.tsv row=x1_06-042, amount_as_printed	A	A
+A-E267	scope mark	the budget of the larger program it sits in	K_x1_06-042	amounts.v2.tsv row=x1_06-042, scope_for_the_catalogue_activity	A	A
+A-E268	quotation	"""USAID/KEA used the $50,000 budget provided by Washington to conduct public opinion research..."""	Q_x1_06-042	amounts.v2.tsv row=x1_06-042, what_the_document_says_it_is_for; cited batch-2-103 p. 3 (page_of_the_for_words 3)	A	A
+A-E269	source line	Information Resilience Council: Strategic Communications Campaigns Summary Report, p. 3; the same amount in 2 documents	S_x1_06-042	amounts.v2.tsv row=x1_06-042, document_title; page_of_the_for_words 3 (and the amount's page where it differs); catalogue_rows.tsv doc_status=final; documents of rows x1_06-042 x1_07-162: batch-2-103 batch-2-126	A	A
+A-E270	label	USAID/KEA continued post boosting and $60,000 FY25 social media ad budget	L_c1_01-a034	catalogue_activities.tsv activity_id=c1_01-a034, label	A	A
+A-E271	tests	plain fit: messaging, own image	T_c1_01-a034	catalogue_activities.tsv activity_id=c1_01-a034, T*_fit = plain: T3 T5	A	A
+A-E272	badge	PAID FOR	B_x1_07-164	amounts.v2.tsv row=x1_07-164, grade (the firmest of the line's rows)	A	A
+A-E273	amount	$60,000	A_x1_07-164	amounts.v2.tsv row=x1_07-164, amount_as_printed	A	A
+A-E274	scope mark	the activity's own, not its total: one year's allocation	K_x1_07-164	amounts.v2.tsv row=x1_07-164, scope_for_the_catalogue_activity; scope_note words: One year's allocation (FY25)	A	A
+A-E275	grade note	the firmest grade of its passages: 2 paid for, 1 a proposal	G_x1_07-164	amounts.v2.tsv grade of rows x1_05-122 x1_06-044 x1_07-164	A	A
+A-E276	quotation	"""USAID/Kenya has allocated $60,000 for FY25 to conduct ad buy focused campaigns..."""	Q_x1_07-164	amounts.v2.tsv row=x1_07-164, what_the_document_says_it_is_for; cited batch-2-126 p. 4 (page_of_the_for_words 4)	A	A
+A-E277	source line	Information Memo: IRC Communications Campaigns, with DAPP Queries, p. 4; the same amount in 3 documents	S_x1_07-164	amounts.v2.tsv row=x1_07-164, document_title; page_of_the_for_words 4 (and the amount's page where it differs); catalogue_rows.tsv doc_status=final; documents of rows x1_05-122 x1_06-044 x1_07-164: batch-2-095 batch-2-103 batch-2-126	A	A
+A-E278	label	Cultivating Media Independence (Media-K) program, Kyrgyz Republic	L_c1_03-a008	catalogue_activities.tsv activity_id=c1_03-a008, label	A	A
+A-E279	tests	plain fit: monitoring	T_c1_03-a008	catalogue_activities.tsv activity_id=c1_03-a008, T*_fit = plain: T2	A	A
+A-E280	badge	PAID FOR	B_r1_33-003	amounts.v2.tsv row=r1_33-003, grade (the firmest of the line's rows)	A	A
+A-E281	amount	10,650,000	A_r1_33-003	amounts.v2.tsv row=r1_33-003, amount_as_printed	A	A
+A-E282	scope mark	the activity's own total	K_r1_33-003	amounts.v2.tsv row=r1_33-003, scope_for_the_catalogue_activity	A	A
+A-E283	not-ordered reason	not ordered: no dollar sign printed	Y_r1_33-003	parse of amount_as_printed (single)	A	A
+A-E284	quotation	"""Activity Name: CULTIVATING MEDIA INDEPENDENCEINITIATIVE (MEDIA-K)"""	Q_r1_33-003	amounts.v2.tsv row=r1_33-003, what_the_document_says_it_is_for; cited publication-022 p. 44 (page_of_the_for_words 44)	A	A
+A-E285	source line	Disinformation Activity Data Sheet, p. 44	S_r1_33-003	amounts.v2.tsv row=r1_33-003, document_title; page_of_the_for_words 44 (and the amount's page where it differs); catalogue_rows.tsv doc_status=final; documents of rows r1_33-003: publication-022	A	A
+A-E286	label	Initiative for Media Freedom (Internews), Philippines	L_c1_03-a072	catalogue_activities.tsv activity_id=c1_03-a072, label	A	A
+A-E287	tests	plain fit: monitoring	T_c1_03-a072	catalogue_activities.tsv activity_id=c1_03-a072, T*_fit = plain: T2	A	A
+A-E288	badge	PAID FOR	B_x1_33-053	amounts.v2.tsv row=x1_33-053, grade (the firmest of the line's rows)	A	A
+A-E289	amount	7,000,000	A_x1_33-053	amounts.v2.tsv row=x1_33-053, amount_as_printed	A	A
+A-E290	scope mark	the activity's own total	K_x1_33-053	amounts.v2.tsv row=x1_33-053, scope_for_the_catalogue_activity	A	A
+A-E291	not-ordered reason	not ordered: no dollar sign printed	Y_x1_33-053	parse of amount_as_printed (single)	A	A
+A-E292	quotation	"""Supporting an independent and free press to counter disinformation..."""	Q_x1_33-053	amounts.v2.tsv row=x1_33-053, what_the_document_says_it_is_for; cited publication-022 pp. 75-76 (page_of_the_for_words 76)	A	A
+A-E293	source line	Disinformation Activity Data Sheet, pp. 75-76, a draft	S_x1_33-053	amounts.v2.tsv row=x1_33-053, document_title; page_of_the_for_words 76 (and the amount's page where it differs); catalogue_rows.tsv doc_status=draft; documents of rows x1_33-053: publication-022	A	A
+A-E294	label	USAID/Serbia media monitoring by a local firm, $6,000 a year	L_c1_02-a047	catalogue_activities.tsv activity_id=c1_02-a047, label	A	A
+A-E295	tests	plain fit: monitoring	T_c1_02-a047	catalogue_activities.tsv activity_id=c1_02-a047, T*_fit = plain: T2	A	A
+A-E296	badge	PAID FOR	B_x1_07-042	amounts.v2.tsv row=x1_07-042, grade (the firmest of the line's rows)	A	A
+A-E297	amount	$6,000 per year	A_x1_07-042	amounts.v2.tsv row=x1_07-042, amount_as_printed	A	A
+A-E298	also printed as	"also printed as ""$6 K a year"""	X_x1_07-042	amounts.v2.tsv rows of c1_02-a047 printing the same figure with the same scope and grade: x1_05-015 x1_07-042	A	A
+A-E299	scope mark	a recurring cost	K_x1_07-042	amounts.v2.tsv row=x1_07-042, scope_for_the_catalogue_activity	A	A
+A-E300	quotation	"""...has a budget of $6,000 per year on media monitoring (research done by a local firm)."""	Q_x1_07-042	amounts.v2.tsv row=x1_07-042, what_the_document_says_it_is_for; cited batch-2-116 p. 14 (page_of_the_for_words 14)	A	A
+A-E301	source line	MDM Report Readout, p. 14; the same amount in 2 documents	S_x1_07-042	amounts.v2.tsv row=x1_07-042, document_title; page_of_the_for_words 14 (and the amount's page where it differs); catalogue_rows.tsv doc_status=final; documents of rows x1_05-015 x1_07-042: batch-2-089 batch-2-116	A	A
+A-E302	label	Political Transitions Project, Tunisia, 2020-2025	L_c1_03-a113	catalogue_activities.tsv activity_id=c1_03-a113, label	A	A
+A-E303	tests	plain fit: political actors	T_c1_03-a113	catalogue_activities.tsv activity_id=c1_03-a113, T*_fit = plain: T4	A	A
+A-E304	badge	PAID FOR	B_x1_33-058	amounts.v2.tsv row=x1_33-058, grade (the firmest of the line's rows)	A	A
+A-E305	amount	$19M ($2M focusing on Combatting Disinformation activities)	A_x1_33-058	amounts.v2.tsv row=x1_33-058, amount_as_printed	A	A
+A-E306	scope mark	the activity's own total	K_x1_33-058	amounts.v2.tsv row=x1_33-058, scope_for_the_catalogue_activity	A	A
+A-E307	not-ordered reason	not ordered: two figures in one	Y_x1_33-058	parse of amount_as_printed (two figures)	A	A
+A-E308	quotation	"""The Political Transitions Project (PTP) aims to strengthen key electoral institutions..."""	Q_x1_33-058	amounts.v2.tsv row=x1_33-058, what_the_document_says_it_is_for; cited publication-022 p. 94 (page_of_the_for_words 94)	A	A
+A-E309	source line	Disinformation Activity Data Sheet, p. 94, a draft	S_x1_33-058	amounts.v2.tsv row=x1_33-058, document_title; page_of_the_for_words 94 (and the amount's page where it differs); catalogue_rows.tsv doc_status=draft; documents of rows x1_33-058: publication-022	A	A
+A-E310	label	Ukraine Confidence Building Initiative (UCBI), OTI, Chemonics, content against malign narratives	L_c1_02-a010	catalogue_activities.tsv activity_id=c1_02-a010, label	A	A
+A-E311	tests	plain fit: messaging	T_c1_02-a010	catalogue_activities.tsv activity_id=c1_02-a010, T*_fit = plain: T3	A	A
+A-E312	badge	PAID FOR	B_x1_33-061	amounts.v2.tsv row=x1_33-061, grade (the firmest of the line's rows)	A	A
+A-E313	amount	(SBU) Approximately $14M since February 2022	A_x1_33-061	amounts.v2.tsv row=x1_33-061, amount_as_printed	A	A
+A-E314	scope mark	the activity's own, not its total: since February 2022	K_x1_33-061	amounts.v2.tsv row=x1_33-061, scope_for_the_catalogue_activity; scope_note words: Funding since February 2022 only	A	A
+A-E315	quotation	"""...Dates of Activity: 4/2017-9/2026..."""	Q_x1_33-061	amounts.v2.tsv row=x1_33-061, what_the_document_says_it_is_for; cited publication-022 p. 98 (page_of_the_for_words 98)	A	A
+A-E316	source line	Disinformation Activity Data Sheet, p. 98, a draft	S_x1_33-061	amounts.v2.tsv row=x1_33-061, document_title; page_of_the_for_words 98 (and the amount's page where it differs); catalogue_rows.tsv doc_status=draft; documents of rows x1_33-061: publication-022	A	A
+A-E317	foot heading	What this does not show.	W_F_HEAD	wording.tsv: the house foot (the owner's figure E080)	A	A B
+A-E318	foot	The administration chose which files to post, so nothing here is a share of USAID's work or budget.	W_F_SEL	wording.tsv: BRIEF.md rule 2 (exactly)	A	A B
+A-E319	foot	A list, not a total: amounts are of different kinds and years, and the lines in grey are the budget of a program or award the activity sits in. No sum is given.	W_F_LIST	"wording.tsv: CUTS.md, section amounts.tsv (""A list, not a total: amounts are of different kinds and years; lines marked larger are the budget of a program or award the activity sits in. No sum and no ranking is given."")"	A	A B
+A-E320	foot	Ordered by the amount printed, largest first, within each group. The amounts are of different kinds and periods (a budget, an award, a purchase; one year or several); the order is not a ranking of what was spent.	W_F_ORDER	wording.tsv: the owner's ruling e (exactly)	A	A B
+A-E321	foot	The same amount printed in several documents, or printed two ways, is one line; an activity's different amounts stand under its label, each with its own words and page, and are never added together.	W_F_LINES	wording.tsv: the owner's ruling a and the owner's v2 check (OWNER_CHECK_amounts_figure_and_twelve_rebuild_rules.txt), rule 3	A	A B
+A-E322	foot	The same money can stand on more than one line: a program and its part, a pair kept apart, a total and its pieces.	W_F_SAME	wording.tsv: the owner's v2 check (OWNER_CHECK_amounts_figure_and_twelve_rebuild_rules.txt), rule 10 (exactly)	A	A B
+A-E323	foot	Not named: 9 activities that print an amount but are a strained or split fit under every test, and 1 plain fit whose one amount the readers could not tie to it or to a larger program.	W_F_LEFT	"wording.tsv: BRIEF.md rule 4 and the scope ""unclear""; my counts"	A	A B
+A-E324	foot	11 of the 363 are programs described as a whole whose 37 named parts are also counted.	W_F_PROGS	wording.tsv: the owner's ruling 2 (exactly, for a picture that prints the 363); my counts from umbrella_of	A	A B
+A-E325	sources	Sources: USAID Files, usaid.gov; author's table of quoted passages, version 2026-12-07c (every amount resolves to document, page and quotation).	W_F_SRC	wording.tsv: house sources line for a version other than the first (house.py version_info)	A	A B
+A-M001	mark: key badge	paid for	W_PAID	wording.tsv: BRIEF.md (badge words)	A	
+A-M002	mark: key badge	proposed	W_PROP	wording.tsv: BRIEF.md (badge words)	A	
+A-M003	mark: badge	paid for	B_r1_33-005	amounts.v2.tsv row=r1_33-005, grade (the firmest of the line's rows)	A	
+A-M004	mark: badge	paid for	B_x1_20-005	amounts.v2.tsv row=x1_20-005, grade (the firmest of the line's rows)	A	
+A-M005	mark: badge	paid for	B_x1_20-001	amounts.v2.tsv row=x1_20-001, grade (the firmest of the line's rows)	A	
+A-M006	mark: badge	paid for	B_x1_27-029	amounts.v2.tsv row=x1_27-029, grade (the firmest of the line's rows)	A	
+A-M007	mark: badge	paid for	B_x1_33-059	amounts.v2.tsv row=x1_33-059, grade (the firmest of the line's rows)	A	
+A-M008	mark: badge	paid for	B_x1_27-036	amounts.v2.tsv row=x1_27-036, grade (the firmest of the line's rows)	A	
+A-M009	mark: badge	paid for	B_x1_33-006	amounts.v2.tsv row=x1_33-006, grade (the firmest of the line's rows)	A	
+A-M010	mark: badge	paid for	B_x1_07-010	amounts.v2.tsv row=x1_07-010, grade (the firmest of the line's rows)	A	
+A-M011	mark: badge	paid for	B_x1_33-007	amounts.v2.tsv row=x1_33-007, grade (the firmest of the line's rows)	A	
+A-M012	mark: badge	paid for	B_x1_08-003	amounts.v2.tsv row=x1_08-003, grade (the firmest of the line's rows)	A	
+A-M013	mark: badge	proposed	B_x1_33-043	amounts.v2.tsv row=x1_33-043, grade (the firmest of the line's rows)	A	
+A-M014	mark: badge	paid for	B_x1_33-035	amounts.v2.tsv row=x1_33-035, grade (the firmest of the line's rows)	A	
+A-M015	mark: badge	paid for	B_x1_33-052	amounts.v2.tsv row=x1_33-052, grade (the firmest of the line's rows)	A	
+A-M016	mark: badge	paid for	B_x1_33-009	amounts.v2.tsv row=x1_33-009, grade (the firmest of the line's rows)	A	
+A-M017	mark: badge	paid for	B_x1_33-031	amounts.v2.tsv row=x1_33-031, grade (the firmest of the line's rows)	A	
+A-M018	mark: badge	paid for	B_x1_33-002	amounts.v2.tsv row=x1_33-002, grade (the firmest of the line's rows)	A	
+A-M019	mark: badge	paid for	B_x1_06-036	amounts.v2.tsv row=x1_06-036, grade (the firmest of the line's rows)	A	
+A-M020	mark: badge	paid for	B_x1_08-054	amounts.v2.tsv row=x1_08-054, grade (the firmest of the line's rows)	A	
+A-M021	mark: badge	paid for	B_x1_06-051	amounts.v2.tsv row=x1_06-051, grade (the firmest of the line's rows)	A	
+A-M022	mark: badge	paid for	B_x1_06-052	amounts.v2.tsv row=x1_06-052, grade (the firmest of the line's rows)	A	
+A-M023	mark: badge	paid for	B_x1_07-067	amounts.v2.tsv row=x1_07-067, grade (the firmest of the line's rows)	A	
+A-M024	mark: badge	paid for	B_x1_11-097	amounts.v2.tsv row=x1_11-097, grade (the firmest of the line's rows)	A	
+A-M025	mark: badge	paid for	B_x1_06-048	amounts.v2.tsv row=x1_06-048, grade (the firmest of the line's rows)	A	
+A-M026	mark: badge	paid for	B_x1_07-065	amounts.v2.tsv row=x1_07-065, grade (the firmest of the line's rows)	A	
+A-M027	mark: badge	paid for	B_x1_06-055	amounts.v2.tsv row=x1_06-055, grade (the firmest of the line's rows)	A	
+A-M028	mark: badge	paid for	B_x1_07-069	amounts.v2.tsv row=x1_07-069, grade (the firmest of the line's rows)	A	
+A-M029	mark: badge	paid for	B_x1_05-140	amounts.v2.tsv row=x1_05-140, grade (the firmest of the line's rows)	A	
+A-M030	mark: badge	paid for	B_x1_05-037	amounts.v2.tsv row=x1_05-037, grade (the firmest of the line's rows)	A	
+A-M031	mark: badge	paid for	B_x1_05-038	amounts.v2.tsv row=x1_05-038, grade (the firmest of the line's rows)	A	
+A-M032	mark: badge	paid for	B_x1_06-041	amounts.v2.tsv row=x1_06-041, grade (the firmest of the line's rows)	A	
+A-M033	mark: badge	paid for	B_x1_07-171	amounts.v2.tsv row=x1_07-171, grade (the firmest of the line's rows)	A	
+A-M034	mark: badge	paid for	B_x1_09-091	amounts.v2.tsv row=x1_09-091, grade (the firmest of the line's rows)	A	
+A-M035	mark: badge	paid for	B_x1_33-021	amounts.v2.tsv row=x1_33-021, grade (the firmest of the line's rows)	A	
+A-M036	mark: badge	paid for	B_x1_33-023	amounts.v2.tsv row=x1_33-023, grade (the firmest of the line's rows)	A	
+A-M037	mark: badge	paid for	B_x1_02-020	amounts.v2.tsv row=x1_02-020, grade (the firmest of the line's rows)	A	
+A-M038	mark: badge	paid for	B_x1_06-042	amounts.v2.tsv row=x1_06-042, grade (the firmest of the line's rows)	A	
+A-M039	mark: badge	paid for	B_x1_07-164	amounts.v2.tsv row=x1_07-164, grade (the firmest of the line's rows)	A	
+A-M040	mark: badge	paid for	B_r1_33-003	amounts.v2.tsv row=r1_33-003, grade (the firmest of the line's rows)	A	
+A-M041	mark: badge	paid for	B_x1_33-053	amounts.v2.tsv row=x1_33-053, grade (the firmest of the line's rows)	A	
+A-M042	mark: badge	paid for	B_x1_07-042	amounts.v2.tsv row=x1_07-042, grade (the firmest of the line's rows)	A	
+A-M043	mark: badge	paid for	B_x1_33-058	amounts.v2.tsv row=x1_33-058, grade (the firmest of the line's rows)	A	
+A-M044	mark: badge	paid for	B_x1_33-061	amounts.v2.tsv row=x1_33-061, grade (the firmest of the line's rows)	A	
+B-E001	kicker	THE USAID FILES · THE AMOUNTS THEY PRINT	W_KICKER	wording.tsv: my wording	B	A B
+B-E002	title	The dollar amounts the USAID Files print, in the documents' own words (2 of 2): amounts printed in plans, drafts and requests	W_TITLE_B	wording.tsv: the owner's v2 check (OWNER_CHECK_amounts_figure_and_twelve_rebuild_rules.txt), rule 5 (title)	B	B
+B-E003	subtitle	The documents print an amount for 45 of the 363 activities that the files posted on usaid.gov as the USAID Files plainly document under six tests. This image lists the 15 of them whose amounts are all printed in a plan, draft, recommendation or funding request, in 17 lines: each amount exactly as printed, the document's own words for what it is for, whether it is the activity's own total, and the document and page.	W_SUB_B	wording.tsv: first sentence as W_SUB; then my counts of image B; the owner's v2 check (OWNER_CHECK_amounts_figure_and_twelve_rebuild_rules.txt), rule 5	B	B
+B-E004	key title	How to read a line	W_KEY_TITLE	wording.tsv: my wording	B	A B
+B-E005	key badge word	PROPOSED	W_PROP	wording.tsv: BRIEF.md (badge words)	B	A B
+B-E006	key definition	the passage that prints this amount is a plan, draft, recommendation or funding request.	W_PROP_DEF	wording.tsv: the owner's v2 check (OWNER_CHECK_amounts_figure_and_twelve_rebuild_rules.txt), rule 5 (the legend, exactly)	B	A B
+B-E007	key note	Each badge is the grade of the passage that prints that amount; where its passages differ, the firmest, said beside it.	W_BADGE_RULE	wording.tsv: the owner's ruling c and the owner's v2 check (OWNER_CHECK_amounts_figure_and_twelve_rebuild_rules.txt), rule 4	B	A B
+B-E008	key note	Beside each amount, whose amount it is:	W_KEY_SCOPE_HEAD	wording.tsv: my wording (introduces the scope marks)	B	A B
+B-E009	key scope	the activity's own total	W_SC_OWN	wording.tsv: the owner's v2 check (OWNER_CHECK_amounts_figure_and_twelve_rebuild_rules.txt), rule 1	B	A B
+B-E010	key scope	the activity's own, not its total	W_SC_OWNPART	wording.tsv: the owner's v2 check (OWNER_CHECK_amounts_figure_and_twelve_rebuild_rules.txt), rule 1	B	A B
+B-E011	key scope	for part of it	W_SC_PART	wording.tsv: the owner's v2 check (OWNER_CHECK_amounts_figure_and_twelve_rebuild_rules.txt), rule 1	B	A B
+B-E012	key scope	a recurring cost	W_SC_RATE	wording.tsv: the owner's v2 check (OWNER_CHECK_amounts_figure_and_twelve_rebuild_rules.txt), rule 1	B	A B
+B-E013	key note	Lines in grey print the budget of the larger program the activity sits in, not the activity's own amount.	W_KEY_SCOPE	wording.tsv: the owner's v2 check (OWNER_CHECK_amounts_figure_and_twelve_rebuild_rules.txt), rule 1 (larger = grey)	B	A B
+B-E014	key note	Lines with the same circled number, on this image or the other one, may be the same activity; the documents do not prove it.	W_KEY_PAIR_SPLIT	wording.tsv: BRIEF.md rule 5 (the legend phrase exactly); the owner's v2 check (OWNER_CHECK_amounts_figure_and_twelve_rebuild_rules.txt), rule 7 (one pair is the supervisor's, not the catalogue's)	B	A B
+B-E015	key note	Set apart and not ordered: every line that is not one dollar figure that is the activity's own total (a recurring cost, a part, a larger program's budget, a figure that is not the total, two figures in one, no dollar sign, a ceiling or bound, a range or words).	W_KEY_APART	wording.tsv: the owner's v2 check (OWNER_CHECK_amounts_figure_and_twelve_rebuild_rules.txt), rule 2, in my words	B	A B
+B-E016	group heading	PROPOSED	W_PROP	wording.tsv: BRIEF.md (badge words)	B	A B
+B-E017	group definition	the passage that prints this amount is a plan, draft, recommendation or funding request.	W_PROP_DEF	wording.tsv: the owner's v2 check (OWNER_CHECK_amounts_figure_and_twelve_rebuild_rules.txt), rule 5 (the legend, exactly)	B	A B
+B-E018	group note	an activity stands here when every passage that prints its amounts is a plan, draft, recommendation or funding request	W_G_PROP_NOTE	wording.tsv: the owner's v2 check (OWNER_CHECK_amounts_figure_and_twelve_rebuild_rules.txt), rule 5, in my words	B	B
+B-E019	section heading	Ordered by the amount printed, largest first	W_S_ORD	wording.tsv: the owner's ruling e (first words)	B	A B
+B-E020	pair number	6	P_c1_05-a002	merge_decisions.version-2026-12-07c.tsv decision keep: c1_05-a002 with c1_05-a003	B	B
+B-E021	label	IRC request: $4 million LPA contract mechanism for MDM reputation management and crisis communications	L_c1_05-a002	catalogue_activities.tsv activity_id=c1_05-a002, label	B	B
+B-E022	tests	plain fit: monitoring, messaging, own image	T_c1_05-a002	catalogue_activities.tsv activity_id=c1_05-a002, T*_fit = plain: T2 T3 T5	B	B
+B-E023	badge	PROPOSED	B_x1_05-145	amounts.v2.tsv row=x1_05-145, grade (the firmest of the line's rows)	B	B
+B-E024	amount	$4M	A_x1_05-145	amounts.v2.tsv row=x1_05-145, amount_as_printed	B	B
+B-E025	also printed as	"also printed as ""$4 million"""	X_x1_05-145	amounts.v2.tsv rows of c1_05-a002 printing the same figure with the same scope and grade: x1_05-099 x1_06-065 x1_11-003 x1_05-145	B	B
+B-E026	scope mark	the activity's own total	K_x1_05-145	amounts.v2.tsv row=x1_05-145, scope_for_the_catalogue_activity	B	B
+B-E027	quotation	"""MDM reputation management and crisis coms capability..."""	Q_x1_05-145	amounts.v2.tsv row=x1_05-145, what_the_document_says_it_is_for; cited batch-2-099 p. 2 (page_of_the_for_words 2)	B	B
+B-E028	source line	Information Resilience Council - LPA Budget Request, p. 2; the same amount in 4 documents	S_x1_05-145	amounts.v2.tsv row=x1_05-145, document_title; page_of_the_for_words 2 (and the amount's page where it differs); catalogue_rows.tsv doc_status=final; documents of rows x1_05-099 x1_06-065 x1_11-003 x1_05-145: batch-2-092 batch-2-104 batch-2-204 batch-2-099	B	B
+B-E029	pair number	6	P_c1_05-a003	merge_decisions.version-2026-12-07c.tsv decision keep: c1_05-a003 with c1_05-a002	B	B
+B-E030	label	Proposed LPA funding mechanism for surge communications support and reputation management campaigns at Missions	L_c1_05-a003	catalogue_activities.tsv activity_id=c1_05-a003, label	B	B
+B-E031	tests	plain fit: messaging, own image	T_c1_05-a003	catalogue_activities.tsv activity_id=c1_05-a003, T*_fit = plain: T3 T5	B	B
+B-E032	badge	PROPOSED	B_x1_09-045	amounts.v2.tsv row=x1_09-045, grade (the firmest of the line's rows)	B	B
+B-E033	amount	$4 million per year for 5 years ($20 million total)	A_x1_09-045	amounts.v2.tsv row=x1_09-045, amount_as_printed	B	B
+B-E034	scope mark	the activity's own total	K_x1_09-045	amounts.v2.tsv row=x1_09-045, scope_for_the_catalogue_activity	B	B
+B-E035	not-ordered reason	not ordered: a rate	Y_x1_09-045	parse of amount_as_printed (rate)	B	B
+B-E036	quotation	"""IF ASKED ON FUNDING FOR CRISIS COMMS MECH: We'd need a minimum of $4 million per year for 5 years ($20 million total)"""	Q_x1_09-045	amounts.v2.tsv row=x1_09-045, what_the_document_says_it_is_for; cited batch-2-165 p. 7 (page_of_the_for_words 7)	B	B
+B-E037	source line	Talking Points: Agency Information Integrity and Resilience OKRs, p. 7	S_x1_09-045	amounts.v2.tsv row=x1_09-045, document_title; page_of_the_for_words 7 (and the amount's page where it differs); catalogue_rows.tsv doc_status=final; documents of rows x1_09-045: batch-2-165	B	B
+B-E038	badge	PROPOSED	B_x1_22-028	amounts.v2.tsv row=x1_22-028, grade (the firmest of the line's rows)	B	B
+B-E039	amount	$20 Million	A_x1_22-028	amounts.v2.tsv row=x1_22-028, amount_as_printed	B	B
+B-E040	scope mark	the activity's own total	K_x1_22-028	amounts.v2.tsv row=x1_22-028, scope_for_the_catalogue_activity	B	B
+B-E041	not-ordered reason	not ordered: a ceiling, as the page prints it	Y_x1_22-028	parse of amount_as_printed (single); page flag ceiling (quotes.tsv)	B	B
+B-E042	quotation	"""...Create a funding mechanism..."""	Q_x1_22-028	amounts.v2.tsv row=x1_22-028, what_the_document_says_it_is_for; cited publication-011 p. 9 (page_of_the_for_words 9)	B	B
+B-E043	source line	Agency Information Integrity Efforts, p. 9	S_x1_22-028	amounts.v2.tsv row=x1_22-028, document_title; page_of_the_for_words 9 (and the amount's page where it differs); catalogue_rows.tsv doc_status=unknown; documents of rows x1_22-028: publication-011	B	B
+B-E044	label	IRC-proposed LPA-led annual global public opinion polling on USAID reputation, 2023 ($3 million)	L_c1_05-a001	catalogue_activities.tsv activity_id=c1_05-a001, label	B	B
+B-E045	tests	plain fit: own image	T_c1_05-a001	catalogue_activities.tsv activity_id=c1_05-a001, T*_fit = plain: T5	B	B
+B-E046	badge	PROPOSED	B_x1_05-098	amounts.v2.tsv row=x1_05-098, grade (the firmest of the line's rows)	B	B
+B-E047	amount	$3 million	A_x1_05-098	amounts.v2.tsv row=x1_05-098, amount_as_printed	B	B
+B-E048	scope mark	the activity's own total	K_x1_05-098	amounts.v2.tsv row=x1_05-098, scope_for_the_catalogue_activity	B	B
+B-E049	quotation	"""...this level of funding would allow us to conduct baseline public perception research in 60-70 countries..."""	Q_x1_05-098	amounts.v2.tsv row=x1_05-098, what_the_document_says_it_is_for; cited batch-2-092 p. 31 (page_of_the_for_words 31)	B	B
+B-E050	source line	Information Memo: Digital Democracy Update, June 2023 (Annotated), p. 31, a draft; the same amount in 3 documents	S_x1_05-098	amounts.v2.tsv row=x1_05-098, document_title; page_of_the_for_words 31 (and the amount's page where it differs); catalogue_rows.tsv doc_status=draft; documents of rows x1_05-098 x1_06-064 x1_11-002: batch-2-092 batch-2-104 batch-2-204	B	B
+B-E051	label	IRC request: $1.5 million LPA-led communications training for all USAID staff	L_c1_05-a006	catalogue_activities.tsv activity_id=c1_05-a006, label	B	B
+B-E052	tests	plain fit: own image	T_c1_05-a006	catalogue_activities.tsv activity_id=c1_05-a006, T*_fit = plain: T5	B	B
+B-E053	badge	PROPOSED	B_x1_05-100	amounts.v2.tsv row=x1_05-100, grade (the firmest of the line's rows)	B	B
+B-E054	amount	$1.5 million	A_x1_05-100	amounts.v2.tsv row=x1_05-100, amount_as_printed	B	B
+B-E055	scope mark	the activity's own total	K_x1_05-100	amounts.v2.tsv row=x1_05-100, scope_for_the_catalogue_activity	B	B
+B-E056	quotation	"""...LPA-led communications training for all USAID staff..."""	Q_x1_05-100	amounts.v2.tsv row=x1_05-100, what_the_document_says_it_is_for; cited batch-2-092 p. 32 (page_of_the_for_words 32)	B	B
+B-E057	source line	Information Memo: Digital Democracy Update, June 2023 (Annotated), p. 32, a draft; the same amount in 3 documents	S_x1_05-100	amounts.v2.tsv row=x1_05-100, document_title; page_of_the_for_words 32 (and the amount's page where it differs); catalogue_rows.tsv doc_status=draft; documents of rows x1_05-100 x1_06-067 x1_11-005: batch-2-092 batch-2-104 batch-2-204	B	B
+B-E058	label	IRC request: $1 million counter-MDM technology from MIT Lincoln Lab under interagency agreement	L_c1_05-a008	catalogue_activities.tsv activity_id=c1_05-a008, label	B	B
+B-E059	tests	plain fit: monitoring, messaging	T_c1_05-a008	catalogue_activities.tsv activity_id=c1_05-a008, T*_fit = plain: T2 T3	B	B
+B-E060	badge	PROPOSED	B_x1_05-102	amounts.v2.tsv row=x1_05-102, grade (the firmest of the line's rows)	B	B
+B-E061	amount	$1 million	A_x1_05-102	amounts.v2.tsv row=x1_05-102, amount_as_printed	B	B
+B-E062	scope mark	the activity's own total	K_x1_05-102	amounts.v2.tsv row=x1_05-102, scope_for_the_catalogue_activity	B	B
+B-E063	quotation	"""Funding to initiate counter-MDM technology development through this IAA..."""	Q_x1_05-102	amounts.v2.tsv row=x1_05-102, what_the_document_says_it_is_for; cited batch-2-092 p. 33 (page_of_the_for_words 33)	B	B
+B-E064	source line	Information Memo: Digital Democracy Update, June 2023 (Annotated), p. 33, a draft; the same amount in 2 documents	S_x1_05-102	amounts.v2.tsv row=x1_05-102, document_title; page_of_the_for_words 33 (and the amount's page where it differs); catalogue_rows.tsv doc_status=draft; documents of rows x1_05-102 x1_06-071: batch-2-092 batch-2-104	B	B
+B-E065	pair number	7	P_c1_06-a003	merge_decisions.version-2026-12-07c.tsv decision keep: c1_06-a003 with c1_05-a009 c1_06-a080	B	B
+B-E066	label	IRC request of $450,000 for 12-month OSINT media monitoring pilot	L_c1_06-a003	catalogue_activities.tsv activity_id=c1_06-a003, label	B	B
+B-E067	tests	plain fit: monitoring	T_c1_06-a003	catalogue_activities.tsv activity_id=c1_06-a003, T*_fit = plain: T2	B	B
+B-E068	badge	PROPOSED	B_x1_05-103	amounts.v2.tsv row=x1_05-103, grade (the firmest of the line's rows)	B	B
+B-E069	amount	$450,000	A_x1_05-103	amounts.v2.tsv row=x1_05-103, amount_as_printed	B	B
+B-E070	scope mark	the activity's own total	K_x1_05-103	amounts.v2.tsv row=x1_05-103, scope_for_the_catalogue_activity	B	B
+B-E071	quotation	"""Subcontract to an appropriate vendor for a pilot program to monitor, report on, and/or mitigate MDM challenges facing USAID..."""	Q_x1_05-103	amounts.v2.tsv row=x1_05-103, what_the_document_says_it_is_for; cited batch-2-092 p. 33 (page_of_the_for_words 33)	B	B
+B-E072	source line	Information Memo: Digital Democracy Update, June 2023 (Annotated), p. 33, a draft; the same amount in 2 documents	S_x1_05-103	amounts.v2.tsv row=x1_05-103, document_title; page_of_the_for_words 33 (and the amount's page where it differs); catalogue_rows.tsv doc_status=draft; documents of rows x1_05-103 x1_11-016 x2_11-a001: batch-2-092 batch-2-204	B	B
+B-E073	pair number	7	P_c1_05-a009	merge_decisions.version-2026-12-07c.tsv decision keep: c1_05-a009 with c1_06-a003 c1_06-a080	B	B
+B-E074	label	IRC request: $450,000 12-month vendor pilot monitoring MDM threats to USAID	L_c1_05-a009	catalogue_activities.tsv activity_id=c1_05-a009, label	B	B
+B-E075	tests	plain fit: monitoring	T_c1_05-a009	catalogue_activities.tsv activity_id=c1_05-a009, T*_fit = plain: T2	B	B
+B-E076	badge	PROPOSED	B_x1_05-149	amounts.v2.tsv row=x1_05-149, grade (the firmest of the line's rows)	B	B
+B-E077	amount	$0.450M	A_x1_05-149	amounts.v2.tsv row=x1_05-149, amount_as_printed	B	B
+B-E078	also printed as	"also printed as ""$450,000"""	X_x1_05-149	amounts.v2.tsv rows of c1_05-a009 printing the same figure with the same scope and grade: x1_06-072 x1_05-149	B	B
+B-E079	scope mark	the activity's own total	K_x1_05-149	amounts.v2.tsv row=x1_05-149, scope_for_the_catalogue_activity	B	B
+B-E080	quotation	"""...OSINT threat analytics, monitoring, detection pilot..."""	Q_x1_05-149	amounts.v2.tsv row=x1_05-149, what_the_document_says_it_is_for; cited batch-2-099 p. 2 (page_of_the_for_words 2)	B	B
+B-E081	source line	Information Resilience Council - LPA Budget Request, p. 2; the same amount in 2 documents	S_x1_05-149	amounts.v2.tsv row=x1_05-149, document_title; page_of_the_for_words 2 (and the amount's page where it differs); catalogue_rows.tsv doc_status=final; documents of rows x1_06-072 x1_05-149: batch-2-104 batch-2-099	B	B
+B-E082	pair number	7	P_c1_06-a080	merge_decisions.version-2026-12-07c.tsv decision keep: c1_06-a080 with c1_05-a009 c1_06-a003	B	B
+B-E083	label	IRC request of $200,000 for vendor monitoring MDM, six months	L_c1_06-a080	catalogue_activities.tsv activity_id=c1_06-a080, label	B	B
+B-E084	tests	plain fit: monitoring	T_c1_06-a080	catalogue_activities.tsv activity_id=c1_06-a080, T*_fit = plain: T2	B	B
+B-E085	badge	PROPOSED	B_x1_10-004	amounts.v2.tsv row=x1_10-004, grade (the firmest of the line's rows)	B	B
+B-E086	amount	$200,000	A_x1_10-004	amounts.v2.tsv row=x1_10-004, amount_as_printed	B	B
+B-E087	scope mark	the activity's own total	K_x1_10-004	amounts.v2.tsv row=x1_10-004, scope_for_the_catalogue_activity	B	B
+B-E088	quotation	"""Subcontract to an appropriate vendor to monitor, report on and/or mitigage MDM challenges facing USAID in key regions/globally"""	Q_x1_10-004	amounts.v2.tsv row=x1_10-004, what_the_document_says_it_is_for; cited batch-2-183 p. 1 (page_of_the_for_words 1)	B	B
+B-E089	source line	IRC Initial Resource Asks, p. 1	S_x1_10-004	amounts.v2.tsv row=x1_10-004, document_title; page_of_the_for_words 1 (and the amount's page where it differs); catalogue_rows.tsv doc_status=unknown; documents of rows x1_10-004: batch-2-183	B	B
+B-E090	section heading	Set apart, not ordered	W_S_APART	wording.tsv: the owner's ruling b	B	A B
+B-E091	pair number	2	P_c1_02-a032	merge_decisions.version-2026-12-07c.tsv decision keep: c1_02-a032 with c1_02-a031	B	B
+B-E092	label	IRC Communications Working Group recommended Nepal reputational campaign with roadshow, summer 2023	L_c1_02-a032	catalogue_activities.tsv activity_id=c1_02-a032, label	B	B
+B-E093	tests	plain fit: messaging, own image	T_c1_02-a032	catalogue_activities.tsv activity_id=c1_02-a032, T*_fit = plain: T3 T5	B	B
+B-E094	badge	PROPOSED	B_x1_11-057	amounts.v2.tsv row=x1_11-057, grade (the firmest of the line's rows)	B	B
+B-E095	amount	up to $80,000 per country	A_x1_11-057	amounts.v2.tsv row=x1_11-057, amount_as_printed	B	B
+B-E096	scope mark	the activity's own total	K_x1_11-057	amounts.v2.tsv row=x1_11-057, scope_for_the_catalogue_activity	B	B
+B-E097	not-ordered reason	not ordered: a bound, not a figure	Y_x1_11-057	parse of amount_as_printed (bound)	B	B
+B-E098	quotation	"""...recommends Missions split the FY 2022 Development Assistance (DA) unallocated reserve recommended by BRM, up to $80,000 per country"""	Q_x1_11-057	amounts.v2.tsv row=x1_11-057, what_the_document_says_it_is_for; cited batch-2-207 p. 1 (page_of_the_for_words 1)	B	B
+B-E099	source line	Information Memo: IRC Communications Pilot, p. 1	S_x1_11-057	amounts.v2.tsv row=x1_11-057, document_title; page_of_the_for_words 1 (and the amount's page where it differs); catalogue_rows.tsv doc_status=final; documents of rows x1_11-057: batch-2-207	B	B
+B-E100	pair number	3	P_c1_02-a045	merge_decisions.version-2026-12-07c.tsv decision keep: c1_02-a045 with c1_02-a043	B	B
+B-E101	label	IRC Communications Working Group recommended Serbia pilot reputational campaign, 2023	L_c1_02-a045	catalogue_activities.tsv activity_id=c1_02-a045, label	B	B
+B-E102	tests	plain fit: messaging, own image	T_c1_02-a045	catalogue_activities.tsv activity_id=c1_02-a045, T*_fit = plain: T3 T5	B	B
+B-E103	badge	PROPOSED	B_x1_11-058	amounts.v2.tsv row=x1_11-058, grade (the firmest of the line's rows)	B	B
+B-E104	amount	up to $80,000 per country	A_x1_11-058	amounts.v2.tsv row=x1_11-058, amount_as_printed	B	B
+B-E105	scope mark	the activity's own total	K_x1_11-058	amounts.v2.tsv row=x1_11-058, scope_for_the_catalogue_activity	B	B
+B-E106	not-ordered reason	not ordered: a bound, not a figure	Y_x1_11-058	parse of amount_as_printed (bound)	B	B
+B-E107	quotation	"""...recommends Missions split the FY 2022 Development Assistance (DA) unallocated reserve recommended by BRM, up to $80,000 per country"""	Q_x1_11-058	amounts.v2.tsv row=x1_11-058, what_the_document_says_it_is_for; cited batch-2-207 p. 1 (page_of_the_for_words 1)	B	B
+B-E108	source line	Information Memo: IRC Communications Pilot, p. 1	S_x1_11-058	amounts.v2.tsv row=x1_11-058, document_title; page_of_the_for_words 1 (and the amount's page where it differs); catalogue_rows.tsv doc_status=final; documents of rows x1_11-058: batch-2-207	B	B
+B-E109	pair number	4	P_c1_02-a054	merge_decisions.version-2026-12-07c.tsv decision keep: c1_02-a054 with c1_02-a053	B	B
+B-E110	label	IRC Communications Working Group recommended Solomon Islands pilot campaign with Asia Bureau TDY, 2023	L_c1_02-a054	catalogue_activities.tsv activity_id=c1_02-a054, label	B	B
+B-E111	tests	plain fit: messaging, own image	T_c1_02-a054	catalogue_activities.tsv activity_id=c1_02-a054, T*_fit = plain: T3 T5	B	B
+B-E112	badge	PROPOSED	B_x1_11-059	amounts.v2.tsv row=x1_11-059, grade (the firmest of the line's rows)	B	B
+B-E113	amount	up to $80,000 per country	A_x1_11-059	amounts.v2.tsv row=x1_11-059, amount_as_printed	B	B
+B-E114	scope mark	the activity's own total	K_x1_11-059	amounts.v2.tsv row=x1_11-059, scope_for_the_catalogue_activity	B	B
+B-E115	not-ordered reason	not ordered: a bound, not a figure	Y_x1_11-059	parse of amount_as_printed (bound)	B	B
+B-E116	quotation	"""...recommends Missions split the FY 2022 Development Assistance (DA) unallocated reserve recommended by BRM, up to $80,000 per country..."""	Q_x1_11-059	amounts.v2.tsv row=x1_11-059, what_the_document_says_it_is_for; cited batch-2-207 p. 1 (page_of_the_for_words 1)	B	B
+B-E117	source line	Information Memo: IRC Communications Pilot, p. 1	S_x1_11-059	amounts.v2.tsv row=x1_11-059, document_title; page_of_the_for_words 1 (and the amount's page where it differs); catalogue_rows.tsv doc_status=final; documents of rows x1_11-059: batch-2-207	B	B
+B-E118	pair number	8	P_c1_05-a020	merge_decisions.version-2026-12-07c.tsv decision keep: c1_05-a020 with c1_05-a018	B	B
+B-E119	label	2022 policy paper: Missions set aside 1-3 percent of program budget for communications	L_c1_05-a020	catalogue_activities.tsv activity_id=c1_05-a020, label	B	B
+B-E120	tests	plain fit: messaging, own image	T_c1_05-a020	catalogue_activities.tsv activity_id=c1_05-a020, T*_fit = plain: T3 T5	B	B
+B-E121	badge	PROPOSED	B_x1_09-167	amounts.v2.tsv row=x1_09-167, grade (the firmest of the line's rows)	B	B
+B-E122	amount	1-3 percent of the OU’s total program budget	A_x1_09-167	amounts.v2.tsv row=x1_09-167, amount_as_printed	B	B
+B-E123	scope mark	a recurring cost	K_x1_09-167	amounts.v2.tsv row=x1_09-167, scope_for_the_catalogue_activity	B	B
+B-E124	quotation	"""Each Mission should be required to set aside funds on an annual basis..."""	Q_x1_09-167	amounts.v2.tsv row=x1_09-167, what_the_document_says_it_is_for; cited batch-2-172 p. 4 (page_of_the_for_words 4)	B	B
+B-E125	source line	Possible Questions and Answers: Kenya Ad Pilot IRC Presentation, p. 4, a draft	S_x1_09-167	amounts.v2.tsv row=x1_09-167, document_title; page_of_the_for_words 4 (and the amount's page where it differs); catalogue_rows.tsv doc_status=draft; documents of rows x1_09-167: batch-2-172	B	B
+B-E126	pair number	8	P_c1_05-a018	merge_decisions.version-2026-12-07c.tsv decision keep: c1_05-a018 with c1_05-a020	B	B
+B-E127	label	Kenya ad pilot recommendation: Missions fund communications at 1-3 percent of budget	L_c1_05-a018	catalogue_activities.tsv activity_id=c1_05-a018, label	B	B
+B-E128	tests	plain fit: monitoring, messaging, own image	T_c1_05-a018	catalogue_activities.tsv activity_id=c1_05-a018, T*_fit = plain: T2 T3 T5	B	B
+B-E129	badge	PROPOSED	B_x1_07-078	amounts.v2.tsv row=x1_07-078, grade (the firmest of the line's rows)	B	B
+B-E130	amount	1-3% of total budget	A_x1_07-078	amounts.v2.tsv row=x1_07-078, amount_as_printed	B	B
+B-E131	scope mark	a recurring cost	K_x1_07-078	amounts.v2.tsv row=x1_07-078, scope_for_the_catalogue_activity	B	B
+B-E132	quotation	"""Increase communications capacity and funding (1-3% of total budget) at Missions..."""	Q_x1_07-078	amounts.v2.tsv row=x1_07-078, what_the_document_says_it_is_for; cited batch-2-117 p. 13 (page_of_the_for_words 13)	B	B
+B-E133	source line	IRC Strategic Communication Campaigns Report, p. 13; the same amount in 2 documents	S_x1_07-078	amounts.v2.tsv row=x1_07-078, document_title; page_of_the_for_words 13 (and the amount's page where it differs); catalogue_rows.tsv doc_status=final; documents of rows x1_07-078 x1_08-039: batch-2-117 batch-2-138	B	B
+B-E134	label	Administrator request to pilot Information Resilience programs with paid placements in three missions	L_c1_05-a017	catalogue_activities.tsv activity_id=c1_05-a017, label	B	B
+B-E135	tests	plain fit: messaging	T_c1_05-a017	catalogue_activities.tsv activity_id=c1_05-a017, T*_fit = plain: T3	B	B
+B-E136	badge	PROPOSED	B_x1_06-122	amounts.v2.tsv row=x1_06-122, grade (the firmest of the line's rows)	B	B
+B-E137	amount	a couple of hundred thousand dollars for each	A_x1_06-122	amounts.v2.tsv row=x1_06-122, amount_as_printed	B	B
+B-E138	scope mark	a recurring cost	K_x1_06-122	amounts.v2.tsv row=x1_06-122, scope_for_the_catalogue_activity	B	B
+B-E139	quotation	"""...some paid placements to push out positive messages /counter false narratives"""	Q_x1_06-122	amounts.v2.tsv row=x1_06-122, what_the_document_says_it_is_for; cited batch-2-109 p. 1 (page_of_the_for_words 1)	B	B
+B-E140	source line	Information Resilience Pilot, p. 1	S_x1_06-122	amounts.v2.tsv row=x1_06-122, document_title; page_of_the_for_words 1 (and the amount's page where it differs); catalogue_rows.tsv doc_status=final; documents of rows x1_06-122: batch-2-109	B	B
+B-E141	label	Regional Mission hubs for MDM monitoring and reputation management, proposed with pilot hub	L_c1_05-a004	catalogue_activities.tsv activity_id=c1_05-a004, label	B	B
+B-E142	tests	plain fit: monitoring, messaging, own image	T_c1_05-a004	catalogue_activities.tsv activity_id=c1_05-a004, T*_fit = plain: T2 T3 T5	B	B
+B-E143	badge	PROPOSED	B_x1_09-046	amounts.v2.tsv row=x1_09-046, grade (the firmest of the line's rows)	B	B
+B-E144	amount	$1 million per year	A_x1_09-046	amounts.v2.tsv row=x1_09-046, amount_as_printed	B	B
+B-E145	scope mark	a recurring cost	K_x1_09-046	amounts.v2.tsv row=x1_09-046, scope_for_the_catalogue_activity	B	B
+B-E146	quotation	"""IF ASKED ON FUNDING FOR REGIONAL HUB: We assume $1 million per year."""	Q_x1_09-046	amounts.v2.tsv row=x1_09-046, what_the_document_says_it_is_for; cited batch-2-165 p. 7 (page_of_the_for_words 7)	B	B
+B-E147	source line	Talking Points: Agency Information Integrity and Resilience OKRs, p. 7	S_x1_09-046	amounts.v2.tsv row=x1_09-046, document_title; page_of_the_for_words 7 (and the amount's page where it differs); catalogue_rows.tsv doc_status=final; documents of rows x1_09-046: batch-2-165	B	B
+B-E148	badge	PROPOSED	B_x1_22-029	amounts.v2.tsv row=x1_22-029, grade (the firmest of the line's rows)	B	B
+B-E149	amount	$2 Million	A_x1_22-029	amounts.v2.tsv row=x1_22-029, amount_as_printed	B	B
+B-E150	scope mark	for part of it	K_x1_22-029	amounts.v2.tsv row=x1_22-029, scope_for_the_catalogue_activity	B	B
+B-E151	quotation	"""...establishes a Regional Mission Hub pilot of 3 communicators..."""	Q_x1_22-029	amounts.v2.tsv row=x1_22-029, what_the_document_says_it_is_for; cited publication-011 p. 9 (page_of_the_for_words 9)	B	B
+B-E152	source line	Agency Information Integrity Efforts, p. 9	S_x1_22-029	amounts.v2.tsv row=x1_22-029, document_title; page_of_the_for_words 9 (and the amount's page where it differs); catalogue_rows.tsv doc_status=unknown; documents of rows x1_22-029: publication-011	B	B
+B-E153	foot heading	What this does not show.	W_F_HEAD	wording.tsv: the house foot (the owner's figure E080)	B	A B
+B-E154	foot	The administration chose which files to post, so nothing here is a share of USAID's work or budget.	W_F_SEL	wording.tsv: BRIEF.md rule 2 (exactly)	B	A B
+B-E155	foot	A list, not a total: amounts are of different kinds and years, and the lines in grey are the budget of a program or award the activity sits in. No sum is given.	W_F_LIST	"wording.tsv: CUTS.md, section amounts.tsv (""A list, not a total: amounts are of different kinds and years; lines marked larger are the budget of a program or award the activity sits in. No sum and no ranking is given."")"	B	A B
+B-E156	foot	Ordered by the amount printed, largest first, within each group. The amounts are of different kinds and periods (a budget, an award, a purchase; one year or several); the order is not a ranking of what was spent.	W_F_ORDER	wording.tsv: the owner's ruling e (exactly)	B	A B
+B-E157	foot	The same amount printed in several documents, or printed two ways, is one line; an activity's different amounts stand under its label, each with its own words and page, and are never added together.	W_F_LINES	wording.tsv: the owner's ruling a and the owner's v2 check (OWNER_CHECK_amounts_figure_and_twelve_rebuild_rules.txt), rule 3	B	A B
+B-E158	foot	The same money can stand on more than one line: a program and its part, a pair kept apart, a total and its pieces.	W_F_SAME	wording.tsv: the owner's v2 check (OWNER_CHECK_amounts_figure_and_twelve_rebuild_rules.txt), rule 10 (exactly)	B	A B
+B-E159	foot	Not named: 9 activities that print an amount but are a strained or split fit under every test, and 1 plain fit whose one amount the readers could not tie to it or to a larger program.	W_F_LEFT	"wording.tsv: BRIEF.md rule 4 and the scope ""unclear""; my counts"	B	A B
+B-E160	foot	11 of the 363 are programs described as a whole whose 37 named parts are also counted.	W_F_PROGS	wording.tsv: the owner's ruling 2 (exactly, for a picture that prints the 363); my counts from umbrella_of	B	A B
+B-E161	sources	Sources: USAID Files, usaid.gov; author's table of quoted passages, version 2026-12-07c (every amount resolves to document, page and quotation).	W_F_SRC	wording.tsv: house sources line for a version other than the first (house.py version_info)	B	A B
+B-M001	mark: key badge	proposed	W_PROP	wording.tsv: BRIEF.md (badge words)	B	
+B-M002	mark: badge	proposed	B_x1_05-145	amounts.v2.tsv row=x1_05-145, grade (the firmest of the line's rows)	B	
+B-M003	mark: badge	proposed	B_x1_09-045	amounts.v2.tsv row=x1_09-045, grade (the firmest of the line's rows)	B	
+B-M004	mark: badge	proposed	B_x1_22-028	amounts.v2.tsv row=x1_22-028, grade (the firmest of the line's rows)	B	
+B-M005	mark: badge	proposed	B_x1_05-098	amounts.v2.tsv row=x1_05-098, grade (the firmest of the line's rows)	B	
+B-M006	mark: badge	proposed	B_x1_05-100	amounts.v2.tsv row=x1_05-100, grade (the firmest of the line's rows)	B	
+B-M007	mark: badge	proposed	B_x1_05-102	amounts.v2.tsv row=x1_05-102, grade (the firmest of the line's rows)	B	
+B-M008	mark: badge	proposed	B_x1_05-103	amounts.v2.tsv row=x1_05-103, grade (the firmest of the line's rows)	B	
+B-M009	mark: badge	proposed	B_x1_05-149	amounts.v2.tsv row=x1_05-149, grade (the firmest of the line's rows)	B	
+B-M010	mark: badge	proposed	B_x1_10-004	amounts.v2.tsv row=x1_10-004, grade (the firmest of the line's rows)	B	
+B-M011	mark: badge	proposed	B_x1_11-057	amounts.v2.tsv row=x1_11-057, grade (the firmest of the line's rows)	B	
+B-M012	mark: badge	proposed	B_x1_11-058	amounts.v2.tsv row=x1_11-058, grade (the firmest of the line's rows)	B	
+B-M013	mark: badge	proposed	B_x1_11-059	amounts.v2.tsv row=x1_11-059, grade (the firmest of the line's rows)	B	
+B-M014	mark: badge	proposed	B_x1_09-167	amounts.v2.tsv row=x1_09-167, grade (the firmest of the line's rows)	B	
+B-M015	mark: badge	proposed	B_x1_07-078	amounts.v2.tsv row=x1_07-078, grade (the firmest of the line's rows)	B	
+B-M016	mark: badge	proposed	B_x1_06-122	amounts.v2.tsv row=x1_06-122, grade (the firmest of the line's rows)	B	
+B-M017	mark: badge	proposed	B_x1_09-046	amounts.v2.tsv row=x1_09-046, grade (the firmest of the line's rows)	B	
+B-M018	mark: badge	proposed	B_x1_22-029	amounts.v2.tsv row=x1_22-029, grade (the firmest of the line's rows)	B	

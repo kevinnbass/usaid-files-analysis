@@ -1,0 +1,48 @@
+element	kind	text	source
+E001	title	Of the 51 activities under the platforms test, 24 name Meta or its products (Facebook, Instagram, WhatsApp), 8 Google or YouTube, 4 Twitter	cuts|among the N activities under the platforms test ; table|platform_named=Facebook, Instagram, WhatsApp (Meta)|activities_under_the_platforms_test ; table|platform_named=Google, YouTube|activities_under_the_platforms_test ; table|platform_named=Twitter|activities_under_the_platforms_test
+E002	subtitle	"The 51 activities of the first figure under the test ""asking platforms to remove, restrict or flag content"", by the company whose name (or a product of it) stands in their quoted words. An activity naming two companies counts under each."	cuts|among the N activities under the platforms test
+E003	legend	Paid for	
+E004	legend	Done	
+E005	legend	Proposed	
+E006	legend	Discussed	
+E007	legend title	How firmly the documents show it	
+E008	bar label Facebook, Instagram, WhatsApp (Meta)	Facebook, Instagram, WhatsApp (Meta)	
+E009	bar total Facebook, Instagram, WhatsApp (Meta)	24	table|platform_named=Facebook, Instagram, WhatsApp (Meta)|activities_under_the_platforms_test
+E010	cell Facebook, Instagram, WhatsApp (Meta) Paid for	6	table|platform_named=Facebook, Instagram, WhatsApp (Meta)|paid_for
+E011	cell Facebook, Instagram, WhatsApp (Meta) Done	8	table|platform_named=Facebook, Instagram, WhatsApp (Meta)|done
+E012	cell Facebook, Instagram, WhatsApp (Meta) Proposed	10	table|platform_named=Facebook, Instagram, WhatsApp (Meta)|proposed
+E013	cell Facebook, Instagram, WhatsApp (Meta) Discussed	0	table|platform_named=Facebook, Instagram, WhatsApp (Meta)|discussed
+E014	bar label Google, YouTube	Google, YouTube	
+E015	bar total Google, YouTube	8	table|platform_named=Google, YouTube|activities_under_the_platforms_test
+E016	cell Google, YouTube Paid for	1	table|platform_named=Google, YouTube|paid_for
+E017	cell Google, YouTube Done	4	table|platform_named=Google, YouTube|done
+E018	cell Google, YouTube Proposed	2	table|platform_named=Google, YouTube|proposed
+E019	cell Google, YouTube Discussed	1	table|platform_named=Google, YouTube|discussed
+E020	bar label Twitter	Twitter	
+E021	bar total Twitter	4	table|platform_named=Twitter|activities_under_the_platforms_test
+E022	cell Twitter Paid for	2	table|platform_named=Twitter|paid_for
+E023	cell Twitter Done	2	table|platform_named=Twitter|done
+E024	cell Twitter Proposed	0	table|platform_named=Twitter|proposed
+E025	cell Twitter Discussed	0	table|platform_named=Twitter|discussed
+E026	bar label no company named in the quoted words	No company named	
+E027	bar total no company named in the quoted words	20	table|platform_named=no company named in the quoted words|activities_under_the_platforms_test
+E028	cell no company named in the quoted words Paid for	5	table|platform_named=no company named in the quoted words|paid_for
+E029	cell no company named in the quoted words Done	7	table|platform_named=no company named in the quoted words|done
+E030	cell no company named in the quoted words Proposed	7	table|platform_named=no company named in the quoted words|proposed
+E031	cell no company named in the quoted words Discussed	1	table|platform_named=no company named in the quoted words|discussed
+E032	grade note	Paid for: the document shows USAID funding (an award, an amount, a purchase, a named grantee) or presents the work as USAID's own program. Done: staff shown doing it, or reported as done or under way, no funding shown. Proposed: a plan, draft, recommendation or funding request. Discussed: raised or briefed, no USAID action shown.	
+E033	foot	"What this does not show. The administration chose which files to post, so nothing here is a share of USAID's work or budget. Counts are activities documented in the posted files. This shows which company the quoted passage names, not what the company did. A company is counted when its name (or a product of it) stands in the quoted words (the row's main quotation, in upper or lower case; ""Meta"", ""FB"" and ""Alphabet"" only as capitalised) of one of the activity's rows that carry the platforms test. 11 of the 410 activities of the first figure are programs described as a whole whose 45 named parts are also counted."	umbrella|activities with umbrella_of ; cuts|This version holds N activities ; umbrella|distinct parts named in umbrella_of
+E034	sources	Sources: USAID Files, usaid.gov; author's table of quoted passages, version of Dec. 7, 2026, the one in the first figure (every count resolves to document, page and quotation).	fixed|version date (day) ; fixed|version date (year)
+M001	mark: bar segment Paid for	6	table|platform_named=Facebook, Instagram, WhatsApp (Meta)|paid_for
+M002	mark: bar segment Done	8	table|platform_named=Facebook, Instagram, WhatsApp (Meta)|done
+M003	mark: bar segment Proposed	10	table|platform_named=Facebook, Instagram, WhatsApp (Meta)|proposed
+M004	mark: bar segment Paid for	1	table|platform_named=Google, YouTube|paid_for
+M005	mark: bar segment Done	4	table|platform_named=Google, YouTube|done
+M006	mark: bar segment Proposed	2	table|platform_named=Google, YouTube|proposed
+M007	mark: bar segment Discussed	1	table|platform_named=Google, YouTube|discussed
+M008	mark: bar segment Paid for	2	table|platform_named=Twitter|paid_for
+M009	mark: bar segment Done	2	table|platform_named=Twitter|done
+M010	mark: bar segment Paid for	5	table|platform_named=no company named in the quoted words|paid_for
+M011	mark: bar segment Done	7	table|platform_named=no company named in the quoted words|done
+M012	mark: bar segment Proposed	7	table|platform_named=no company named in the quoted words|proposed
+M013	mark: bar segment Discussed	1	table|platform_named=no company named in the quoted words|discussed

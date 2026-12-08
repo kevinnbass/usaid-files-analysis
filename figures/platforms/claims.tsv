@@ -1,0 +1,54 @@
+element	kind	text	number	table_cell_or_source	cell_value_now
+E001	title	Of the 51 activities under the platforms test, 24 name Meta or its products (Facebook, Instagram, WhatsApp), 8 Google or YouTube, 4 Twitter	51	cuts|among the N activities under the platforms test	51 (CUTS.md)
+E001	title	(same element)	24	table|platform_named=Facebook, Instagram, WhatsApp (Meta)|activities_under_the_platforms_test	24
+E001	title	(same element)	8	table|platform_named=Google, YouTube|activities_under_the_platforms_test	8
+E001	title	(same element)	4	table|platform_named=Twitter|activities_under_the_platforms_test	4
+E002	subtitle	"The 51 activities of the first figure under the test ""asking platforms to remove, restrict or flag content"", by the company whose name (or a product of it) stands in their quoted words. An activity naming two companies counts under each."	51	cuts|among the N activities under the platforms test	51 (CUTS.md)
+E003	legend	Paid for		wording (no number)	
+E004	legend	Done		wording (no number)	
+E005	legend	Proposed		wording (no number)	
+E006	legend	Discussed		wording (no number)	
+E007	legend title	How firmly the documents show it		wording (no number)	
+E008	bar label Facebook, Instagram, WhatsApp (Meta)	Facebook, Instagram, WhatsApp (Meta)		wording (no number)	
+E009	bar total Facebook, Instagram, WhatsApp (Meta)	24	24	table|platform_named=Facebook, Instagram, WhatsApp (Meta)|activities_under_the_platforms_test	24
+E010	cell Facebook, Instagram, WhatsApp (Meta) Paid for	6	6	table|platform_named=Facebook, Instagram, WhatsApp (Meta)|paid_for	6
+E011	cell Facebook, Instagram, WhatsApp (Meta) Done	8	8	table|platform_named=Facebook, Instagram, WhatsApp (Meta)|done	8
+E012	cell Facebook, Instagram, WhatsApp (Meta) Proposed	10	10	table|platform_named=Facebook, Instagram, WhatsApp (Meta)|proposed	10
+E013	cell Facebook, Instagram, WhatsApp (Meta) Discussed	0	0	table|platform_named=Facebook, Instagram, WhatsApp (Meta)|discussed	0
+E014	bar label Google, YouTube	Google, YouTube		wording (no number)	
+E015	bar total Google, YouTube	8	8	table|platform_named=Google, YouTube|activities_under_the_platforms_test	8
+E016	cell Google, YouTube Paid for	1	1	table|platform_named=Google, YouTube|paid_for	1
+E017	cell Google, YouTube Done	4	4	table|platform_named=Google, YouTube|done	4
+E018	cell Google, YouTube Proposed	2	2	table|platform_named=Google, YouTube|proposed	2
+E019	cell Google, YouTube Discussed	1	1	table|platform_named=Google, YouTube|discussed	1
+E020	bar label Twitter	Twitter		wording (no number)	
+E021	bar total Twitter	4	4	table|platform_named=Twitter|activities_under_the_platforms_test	4
+E022	cell Twitter Paid for	2	2	table|platform_named=Twitter|paid_for	2
+E023	cell Twitter Done	2	2	table|platform_named=Twitter|done	2
+E024	cell Twitter Proposed	0	0	table|platform_named=Twitter|proposed	0
+E025	cell Twitter Discussed	0	0	table|platform_named=Twitter|discussed	0
+E026	bar label no company named in the quoted words	No company named		wording (no number)	
+E027	bar total no company named in the quoted words	20	20	table|platform_named=no company named in the quoted words|activities_under_the_platforms_test	20
+E028	cell no company named in the quoted words Paid for	5	5	table|platform_named=no company named in the quoted words|paid_for	5
+E029	cell no company named in the quoted words Done	7	7	table|platform_named=no company named in the quoted words|done	7
+E030	cell no company named in the quoted words Proposed	7	7	table|platform_named=no company named in the quoted words|proposed	7
+E031	cell no company named in the quoted words Discussed	1	1	table|platform_named=no company named in the quoted words|discussed	1
+E032	grade note	Paid for: the document shows USAID funding (an award, an amount, a purchase, a named grantee) or presents the work as USAID's own program. Done: staff shown doing it, or reported as done or under way, no funding shown. Proposed: a plan, draft, recommendation or funding request. Discussed: raised or briefed, no USAID action shown.		wording (no number)	
+E033	foot	"What this does not show. The administration chose which files to post, so nothing here is a share of USAID's work or budget. Counts are activities documented in the posted files. This shows which company the quoted passage names, not what the company did. A company is counted when its name (or a product of it) stands in the quoted words (the row's main quotation, in upper or lower case; ""Meta"", ""FB"" and ""Alphabet"" only as capitalised) of one of the activity's rows that carry the platforms test. 11 of the 410 activities of the first figure are programs described as a whole whose 45 named parts are also counted."	11	umbrella|activities with umbrella_of	11 (umbrella_of)
+E033	foot	(same element)	410	cuts|This version holds N activities	410 (CUTS.md)
+E033	foot	(same element)	45	umbrella|distinct parts named in umbrella_of	45 (umbrella_of)
+E034	sources	Sources: USAID Files, usaid.gov; author's table of quoted passages, version of Dec. 7, 2026, the one in the first figure (every count resolves to document, page and quotation).	7	fixed|version date (day)	
+E034	sources	(same element)	2026	fixed|version date (year)	
+M001	mark: bar segment Paid for		6	table|platform_named=Facebook, Instagram, WhatsApp (Meta)|paid_for	6
+M002	mark: bar segment Done		8	table|platform_named=Facebook, Instagram, WhatsApp (Meta)|done	8
+M003	mark: bar segment Proposed		10	table|platform_named=Facebook, Instagram, WhatsApp (Meta)|proposed	10
+M004	mark: bar segment Paid for		1	table|platform_named=Google, YouTube|paid_for	1
+M005	mark: bar segment Done		4	table|platform_named=Google, YouTube|done	4
+M006	mark: bar segment Proposed		2	table|platform_named=Google, YouTube|proposed	2
+M007	mark: bar segment Discussed		1	table|platform_named=Google, YouTube|discussed	1
+M008	mark: bar segment Paid for		2	table|platform_named=Twitter|paid_for	2
+M009	mark: bar segment Done		2	table|platform_named=Twitter|done	2
+M010	mark: bar segment Paid for		5	table|platform_named=no company named in the quoted words|paid_for	5
+M011	mark: bar segment Done		7	table|platform_named=no company named in the quoted words|done	7
+M012	mark: bar segment Proposed		7	table|platform_named=no company named in the quoted words|proposed	7
+M013	mark: bar segment Discussed		1	table|platform_named=no company named in the quoted words|discussed	1
