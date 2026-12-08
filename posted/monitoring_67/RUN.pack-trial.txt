@@ -1,0 +1,162 @@
+RUN.txt: the trial of posted/monitoring_67/ (paths relative to the trial folder <trial>)
+started 2026-12-08T08:26:56Z; the command ended 2026-12-08T08:26:59Z; the checks ended 2026-12-08T08:26:59Z (clock: the trial script's UTC time)
+<trial>/analysis: a copy of release analysis-v1.3 (276 files of its MANIFEST.sha256 checked, 0 differ), with this pack placed at <trial>/analysis/posted/monitoring_67/ (14 files: the pack without RUN.txt and PACK.tsv, which are written after the trials); the copy made read-only before the command
+<trial>/data: a copy of the text/ folder of release data-v1.2 and its MANIFEST.sha256 (459 files of text/ checked, 0 differ), read-only (the check reads only text/)
+Python: <trials>/venv, a new virtual environment of the system Python with only these packages copied in: Python 3.14.4; playwright 1.62.0, greenlet 3.5.5, pyee 13.0.1, typing_extensions 4.16.0, pillow 12.3.0
+environment of the shell (all of it): PATH=<trials>/venv/bin:/usr/bin:/bin HOME=<trial>/home ANALYSIS=<trial>/analysis DATA=<trial>/data OUT=<trial>/out
+the command block, as written in REPRODUCE.md ("## The command"), run with bash -e from <trial>:
+  cd "$ANALYSIS"
+  python3 -I -B posted/monitoring_67/build/build_record.py --out "$OUT/record"
+  python3 -I -B posted/monitoring_67/build/build.py --record "$OUT/record/record.tsv" --browser chrome --out "$OUT/figure"
+  sha256sum "$OUT"/record/* "$OUT"/figure/*
+exit status 0
+its output:
+  record rows 547
+  n.all 610 | rows of the table
+  n.t2 235 | T2_grade not empty
+  n.t2.paid_for 92 | T2_grade = paid for
+  n.t2.done 52 | T2_grade = done
+  n.t2.proposed 79 | T2_grade = proposed
+  n.t2.discussed 12 | T2_grade = discussed
+  n.t2.plain 131 | T2_fit = plain
+  n.t2.strained 70 | T2_fit = strained
+  n.t2.split 34 | T2_fit = split
+  n.t2.largest yes | T1=90 T2=235 T3=214 T4=49 T5=141 T6=30
+  n.u 67 | T2_grade = paid for and T2_fit = plain
+  n.u.programs 5 | universe, umbrella_of not empty
+  n.u.parts 9 | universe, part_of not empty
+  n.u.parts_with_program_in_u 8 | universe parts whose program is also in the universe
+  n.u.t6 0 | universe with a T6 grade
+  n.programs_all 11 | umbrella_of not empty
+  n.parts_all 45 | distinct parts named in umbrella_of
+  n.u.each1 1 | bucket label: countries named by this many activities each
+  n.u.each2 2 | bucket label: countries named by this many activities each
+  n.u.countries 28 | distinct countries or territories
+  n.u.with_country 55 | activities naming a country
+  n.u.no_country 12 | activities naming no country (a region, global, or no place)
+  n.u.no_place 7 | activities with an empty countries field
+  n.u.place1 Ukraine 15 | activities naming it
+  n.u.place2 Georgia 10 | activities naming it
+  n.u.place3 Libya 6 | activities naming it
+  n.u.place4 Kyrgyz Republic 4 | activities naming it
+  n.u.place5 Moldova 4 | activities naming it
+  n.u.place6 Philippines 4 | activities naming it
+  n.u.place7 Ethiopia 3 | activities naming it
+  n.u.place8 Afghanistan 2 | activities naming it
+  n.u.place9 Belarus 2 | activities naming it
+  n.u.place10 Ecuador 2 | activities naming it
+  n.u.place11 Iraq 2 | activities naming it
+  n.u.place12 Armenia 1 | activities naming it
+  n.u.place13 Burkina Faso 1 | activities naming it
+  n.u.place14 Burma (Myanmar) 1 | activities naming it
+  n.u.place15 Honduras 1 | activities naming it
+  n.u.place16 Indonesia 1 | activities naming it
+  n.u.place17 Kenya 1 | activities naming it
+  n.u.place18 Kosovo 1 | activities naming it
+  n.u.place19 Lebanon 1 | activities naming it
+  n.u.place20 Mali 1 | activities naming it
+  n.u.place21 Nepal 1 | activities naming it
+  n.u.place22 Niger 1 | activities naming it
+  n.u.place23 Nigeria 1 | activities naming it
+  n.u.place24 Peru 1 | activities naming it
+  n.u.place25 Serbia 1 | activities naming it
+  n.u.place26 Sudan 1 | activities naming it
+  n.u.place27 Yemen 1 | activities naming it
+  n.u.place28 Zambia 1 | activities naming it
+  n.class.social 26 | activities drawn under the class
+  n.tag.social 26 | activities whose drawn words name the class
+  n.class.news 10 | activities drawn under the class
+  n.tag.news 13 | activities whose drawn words name the class
+  n.class.hate 2 | activities drawn under the class
+  n.tag.hate 6 | activities whose drawn words name the class
+  n.class.politicians 3 | activities drawn under the class
+  n.tag.politicians 3 | activities whose drawn words name the class
+  n.class.actors 8 | activities drawn under the class
+  n.tag.actors 13 | activities whose drawn words name the class
+  n.class.elections 5 | activities drawn under the class
+  n.tag.elections 7 | activities whose drawn words name the class
+  n.class.general 12 | activities drawn under the class
+  n.tag.general 17 | activities whose drawn words name the class
+  n.class.notsaid 1 | activities drawn under the class
+  n.tag.notsaid 1 | activities whose drawn words name the class
+  n.u.red 3 | rows with a red line (the passage says accounts or pages were removed, disabled or deactiv
+  n.social.countries 16 | Afghanistan, Belarus, Burkina Faso, Burma (Myanmar), Ethiopia, Georgia, Indonesia, Iraq, K
+  n.img1 36 | drawn on image 1: social media and news media
+  n.img2 31 | drawn on image 2: every other class
+  written to <trial>/out/record/record.tsv sha256 c8ae27cefd75dfe0a3cc3d31dbcc80f58dd07609748318d6cb5dd4ac8c23888b
+  {"images": {"monitoring_67_1": {"css height": 3064, "overflow": 0, "size": [3000, 7354], "sha256": "e8f7815a8459e6f5e54e32cfdb028b3b342f68eb0ea1fb4091d0704cb5c2b93c"}, "monitoring_67_2": {"css height": 2923, "overflow": 0, "size": [3000, 7015], "sha256": "d33aca1cb75011da75e9fe1800e9a7a5f6725758ac91f8e04bb31a7316f881ae"}}, "elements": 379, "browser": "158.0.8127.88", "written to": "<trial>/out/fig
+  c8ae27cefd75dfe0a3cc3d31dbcc80f58dd07609748318d6cb5dd4ac8c23888b  <trial>/out/record/record.tsv
+  aa7ad70e0f8469270bdb53baf22ed3ea6d1f66470672dcd2509b4a3f8ba735df  <trial>/out/figure/elements.tsv
+  148cce85d6a3b1fcec005f5d2cc07e6cee0fef605edb8bbc3156a4c1a5a9f3e5  <trial>/out/figure/monitoring_67_1.html
+  e8f7815a8459e6f5e54e32cfdb028b3b342f68eb0ea1fb4091d0704cb5c2b93c  <trial>/out/figure/monitoring_67_1.png
+  79d14cfd28d74e19c3e8d1961f21dd3ca22f51fdb8fe085d49df6735bc9b04e2  <trial>/out/figure/monitoring_67_2.html
+  d33aca1cb75011da75e9fe1800e9a7a5f6725758ac91f8e04bb31a7316f881ae  <trial>/out/figure/monitoring_67_2.png
+files written under $OUT (path, bytes, sha256):
+  figure/elements.tsv	44636	aa7ad70e0f8469270bdb53baf22ed3ea6d1f66470672dcd2509b4a3f8ba735df
+  figure/monitoring_67_1.html	30174	148cce85d6a3b1fcec005f5d2cc07e6cee0fef605edb8bbc3156a4c1a5a9f3e5
+  figure/monitoring_67_1.png	3155872	e8f7815a8459e6f5e54e32cfdb028b3b342f68eb0ea1fb4091d0704cb5c2b93c
+  figure/monitoring_67_2.html	23372	79d14cfd28d74e19c3e8d1961f21dd3ca22f51fdb8fe085d49df6735bc9b04e2
+  figure/monitoring_67_2.png	2364692	d33aca1cb75011da75e9fe1800e9a7a5f6725758ac91f8e04bb31a7316f881ae
+  record/record.tsv	102297	c8ae27cefd75dfe0a3cc3d31dbcc80f58dd07609748318d6cb5dd4ac8c23888b
+files written or changed in the copies of the two repositories: none
+the pictures:
+  figure/monitoring_67_1.png: sha256 e8f7815a8459e6f5e54e32cfdb028b3b342f68eb0ea1fb4091d0704cb5c2b93c EQUALS the pack's monitoring_67_1.png (the picture as delivered)
+  figure/monitoring_67_2.png: sha256 d33aca1cb75011da75e9fe1800e9a7a5f6725758ac91f8e04bb31a7316f881ae EQUALS the pack's monitoring_67_2.png (the picture as delivered)
+the element texts: figure/elements.tsv: identical to round 2's elements, image names aside (379 elements)
+  figure/monitoring_67_1.html: the same bytes as the HTML round 2 drew from
+  figure/monitoring_67_2.html: the same bytes as the HTML round 2 drew from
+  record/record.tsv: the same bytes as the pack's build/inputs/record.tsv
+
+the checks, as written in REPRODUCE.md ("## How to check every element"), run the same way:
+  cd "$ANALYSIS"
+  python3 -I -B posted/monitoring_67/check_figure.py --data "$DATA"
+  python3 -I -B posted/monitoring_67/check_figure.py --data "$DATA" --control
+exit status 0
+their output:
+  class_def: 8 elements, 0 failures
+  class_label: 24 elements, 0 failures
+  classes, part also: 17 elements, 0 failures
+  count: 28 elements, 0 failures
+  count, part bucket: 2 elements, 0 failures
+  count, part grade: 4 elements, 0 failures
+  count, part n: 7 elements, 0 failures
+  count, part name: 28 elements, 0 failures
+  document: 67 elements, 0 failures
+  note: 3 elements, 0 failures
+  owner_line: 1 elements, 0 failures
+  place: 67 elements, 0 failures
+  program_mark: 14 elements, 0 failures
+  quotation: 67 elements, 0 failures
+  quotation_plain: 4 elements, 0 failures
+  quotation_red: 3 elements, 0 failures
+  text: 35 elements, 0 failures
+  (counts and wording of the whole figure): 0 failures
+  (quotations placed on their page in the data repository): 74 of 74; inside their row's quotation: all checked above
+  CHECK PASS 379 elements
+  class_def: 8 elements, 0 failures
+  class_label: 24 elements, 0 failures
+  classes, part also: 17 elements, 0 failures
+  count: 28 elements, 0 failures
+  count, part bucket: 2 elements, 0 failures
+  count, part grade: 4 elements, 0 failures
+  count, part n: 7 elements, 0 failures
+  count, part name: 28 elements, 0 failures
+  document: 67 elements, 0 failures
+  note: 3 elements, 0 failures
+  owner_line: 1 elements, 0 failures
+  place: 67 elements, 0 failures
+  program_mark: 14 elements, 0 failures
+  quotation: 67 elements, 0 failures
+  quotation_plain: 4 elements, 0 failures
+  quotation_red: 3 elements, 0 failures
+  text: 35 elements, 0 failures
+  (counts and wording of the whole figure): 0 failures
+  (quotations placed on their page in the data repository): 74 of 74; inside their row's quotation: all checked above
+  control: one number changed (n.u.place1.n: Ukraine 15 -> 16): REPORTED: n.u.place1.n: drawn text differs from record n.u.place1
+  control: one word of a quotation changed (a.c1_03-a063.q: "reports" -> "notes"): REPORTED: a.c1_03-a063.q: not inside the quotation of row x1_27-021
+  CONTROL PASS: 2 of 2 changes reported
+trial: PASS
+
+the same trial twice more, each from new copies (run 2 and run 3):
+  run 2: started 2026-12-08T08:26:59Z; 2 of 2 pictures EQUAL the pack's; CHECK PASS 379 elements; CONTROL PASS: 2 of 2 changes reported; files written under $OUT: the same list, bytes and sha256 as run 1: yes; trial: PASS
+  run 3: started 2026-12-08T08:27:03Z; 2 of 2 pictures EQUAL the pack's; CHECK PASS 379 elements; CONTROL PASS: 2 of 2 changes reported; files written under $OUT: the same list, bytes and sha256 as run 1: yes; trial: PASS

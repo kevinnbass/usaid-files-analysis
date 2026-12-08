@@ -1,0 +1,35 @@
+path	repository	sha256	what	catalogue_version
+versions/2026-12-07c/catalogue_activities.tsv	analysis	e1d9857b677701cc0b4a3f68ecdd290047c1afb06465be05427ae86fe725b9d0	the activities, their places, grades, fits, programs and parts	2026-12-07c
+versions/2026-12-07c/catalogue_rows.tsv	analysis	e0c249ea1603527b5acb575c6a69f0e63cd6107dc721e26381b1e199c7b164bc	the rows: quotations, documents, pages, grades, tests	2026-12-07c
+versions/2026-12-07c/CATALOGUE.md	analysis	31579e6b97bcabbadcb1c208cedca67fcbc813dc57ccef946223efa9a4b3b634	the test's section heading (build) and counts (second route of the check)	2026-12-07c
+versions/2026-12-07c/cuts/CUTS.md	analysis	89c87b5386e39bd5881ea1225118a597515a71b5a210fcd223977aa5f4f39cb0	the selection sentence, the programs sentence and the attribution rule	2026-12-07c
+versions/2026-12-07c/cuts/audience.tsv	analysis	88fb26e44b3b45a23a9ae33ad1968ddef553a4d3c91328f8a4267a844dcf68df	the attribution lines of all 214 under the test (check only)	2026-12-07c
+row_tests.tsv	analysis	32d10e2ea2f9ff4a61c1eb7885936fe36fafc946813b2cbccd31af04c749ce25	the attribution field of each row	2026-12-07c
+method/checks/place_mapping.tsv	analysis	887a232f5625246b5f7170c98ea8c83be1e3fe19769dd163ac046feac3ebe151	how each place string maps to a place (country, territory, region, group, global)	2026-12-07c
+text/batch-2-011.txt	data	678c123296b2561d69a181b7d7006dc289f080803ffb576d965a812ff75559d6	the page texts of a document a row is drawn from (check only)	2026-12-07c (data-v1.2)
+text/batch-2-013.txt	data	59aa0f24e41db513281444d0b00844f1fe599d1e064e87777087c8eb56beb3b1	the page texts of a document a row is drawn from (check only)	2026-12-07c (data-v1.2)
+text/batch-2-014.txt	data	aa788c78ee2fc77b7c889050811c1752ed3927aa47fe0b09a1dfcdf6f7f2371c	the page texts of a document a row is drawn from (check only)	2026-12-07c (data-v1.2)
+text/batch-2-024.txt	data	408f9ebbdacd23c23dd251b82864e9c962c5212541c816794dc1a7c9bf3b1a71	the page texts of a document a row is drawn from (check only)	2026-12-07c (data-v1.2)
+text/batch-2-026.txt	data	bf16945e70164dc62161cc7d6823e7c9e6b0a1295bf5cb179a156751268bcd00	the page texts of a document a row is drawn from (check only)	2026-12-07c (data-v1.2)
+text/batch-2-030.txt	data	a2536adaad40f4d7acf905565b97f919e4678b090708e4d6b0eb709bcd6e357d	the page texts of a document a row is drawn from (check only)	2026-12-07c (data-v1.2)
+text/batch-2-037.txt	data	bbfd8b1174be70df4c70ea0b214b00a4524df066ff0027fd90163c3a04a37d25	the page texts of a document a row is drawn from (check only)	2026-12-07c (data-v1.2)
+text/batch-2-066.txt	data	f453cff469050cbf42934a52c16e37caccc1ec66667e2619e91b1ea218efd76b	the page texts of a document a row is drawn from (check only)	2026-12-07c (data-v1.2)
+text/batch-2-103.txt	data	e3b89758d487a2d56972476aef81c027a420ea23999edf2c30b1df38a5f5131c	the page texts of a document a row is drawn from (check only)	2026-12-07c (data-v1.2)
+text/batch-2-111.txt	data	ef20204cb843ac409c9d26f5bf91e845c57b324b408891d12be868f29c2ec934	the page texts of a document a row is drawn from (check only)	2026-12-07c (data-v1.2)
+text/batch-2-116.txt	data	204ce0ee9ce5aba926f94d0f776302f3f5045ad254555fd9c61db9bdb1dee204	the page texts of a document a row is drawn from (check only)	2026-12-07c (data-v1.2)
+text/batch-2-126.txt	data	d24a5c7f50f976771ccd36b07320bd735d6b6eddcf26b6397b0d3b5655a7e2fd	the page texts of a document a row is drawn from (check only)	2026-12-07c (data-v1.2)
+text/batch-2-140.txt	data	5a7a7155cf028cdee056ad7a2727b63653395e8fe12eebfc930b89157fc0b814	the page texts of a document a row is drawn from (check only)	2026-12-07c (data-v1.2)
+text/batch-2-142.txt	data	94bcbd51225d427ac43d71ce8495a7037448475e239b8d692f452698c7a5e41e	the page texts of a document a row is drawn from (check only)	2026-12-07c (data-v1.2)
+text/batch-2-153.txt	data	791ac065eb3d6e4f866ccf3663aaa6c869ce0cde5638f0ce405b5ba81db432e9	the page texts of a document a row is drawn from (check only)	2026-12-07c (data-v1.2)
+text/batch-2-166.txt	data	ae8b7742cc8b5794d791b3f8bfc9f995a25ec8c044a68214eb4de051b8900f21	the page texts of a document a row is drawn from (check only)	2026-12-07c (data-v1.2)
+text/batch-2-208.txt	data	034ccbdb07da9aa20dfd6b3a40043dc0c9505d2f9331508b8c7e24e4751b4ada	the page texts of a document a row is drawn from (check only)	2026-12-07c (data-v1.2)
+text/publication-003.txt	data	d924fe441c0dd1fa1d1f0abffa248fd9d4a5737e620b9dbde562809dcaadcce0	the page texts of a document a row is drawn from (check only)	2026-12-07c (data-v1.2)
+text/publication-018.txt	data	f87a5982d0a89da46e6b562c8a0d4bd8b690d4fb205152d7d5d880bb6453318c	the page texts of a document a row is drawn from (check only)	2026-12-07c (data-v1.2)
+text/publication-022.txt	data	13cedd8cc0f95371554322e628c52d5e77b74ea53f8b2c5e8a7aca77aec57bdc	the page texts of a document a row is drawn from (check only)	2026-12-07c (data-v1.2)
+text/publication-024.txt	data	3700adadd0c0a2eaa3447c96e963b2f87e6f37b5423f68383bf94915fe7152a0	the page texts of a document a row is drawn from (check only)	2026-12-07c (data-v1.2)
+text/publication-149.txt	data	2ca6ad912cdb75612911ac7aca0a8b7533fcea303fa12eac0334f385ed96f638	the page texts of a document a row is drawn from (check only)	2026-12-07c (data-v1.2)
+text/publication-247.txt	data	d6bdd7ca23af0de1923d3f1cee3dd4d592cd789d4619c42153bf8e2899b96d35	the page texts of a document a row is drawn from (check only)	2026-12-07c (data-v1.2)
+posted/messaging_61/build/inputs/spec.tsv	this pack	32de9795dbb5234be813cfa605cfe1b84ae3ac9690a79fb0581a876ba6a519af	the choice per activity: its row, the drawn stretch, the classes and their deciding words, a note	2026-12-07c
+posted/messaging_61/build/inputs/texts.tsv	this pack	a98e93dcd7f9d044dc791e28538680fcfd451741a020a1098178ac5555a34898	every other string, with placeholders filled from the counts	2026-12-07c
+posted/messaging_61/build/inputs/selection_rule.md	this pack	d72d1279b89e2635c3c0c22d139585e954654bef50e2d07dc07548eeaeec73eb	the written rule, as text	2026-12-07c
+posted/messaging_61/build/inputs/record.tsv	this pack	b06db9afd65b28839f75265aae87dd074e67cfbbc5f9abfe13e412296827e1dd	the record the pictures were drawn from (output of build_record.py, kept so the drawing can be redone without it)	2026-12-07c

@@ -38,11 +38,17 @@ project and is part `none`.
 `posted/power_cards` joins the places of the figure packs (the Samantha Power cards, posted 2026-12-08; staged whole by
 scripts/stage_posted.py); the assembler and the trial of that pack (make_power_cards_pack.py, trial_power_cards_pack.py) are pack tools,
 part `none`; so is scripts/list_changed_statements_rc5.py (data/rows/readme_changed_since_rc5.tsv), a README-check tool.
+2026-12-08 (builder repofigs4, docs/waves/REPO_INTEGRATE4_BRIEF.md; old copy make_release_parts.before-repofigs4-20261208T085722Z.py.txt):
+the places of the posted packs are read from data/release/posted_packs.tsv (column `name`; scripts/add_posted_pack.py adds a line for a
+new pack), so that a new pack needs no edit here; the tools that add and try a posted pack (add_posted_pack.py, trial_posted_pack.py,
+test_add_posted_pack.py) are part `none`. USAID_RELEASE_STAGE, when set, is read instead of data/release (the list) and the table is
+written there (a ladder's copy).
 """
 import argparse, csv, json, os, re, sys, time
 
 P = '.'
 R = P + '/data/rows'
+STAGE = os.environ.get('USAID_RELEASE_STAGE') or P + '/data/release'      # repofigs4: a ladder's copy may stand in
 LEFT_OUT = ['tests', 'tests_why', 'tests_unclear', 'attribution', 'confidence', 'note', 'status_before_final', 'added_id', 'joins_row',
             'overlaps_recorded', 'refound_of', 'same_activity_as']
 TCODE = re.compile(r'\bT[1-6]\b')
@@ -67,6 +73,16 @@ README_CHECK_TABLES = ['readme_check_findings.tsv', 'readme_check_dispositions.t
 # The places of the figure packs in the analysis part (release v1.4; scripts/stage_figure_packs_v14.py stages them)
 PACK_PLACES = ['figure', 'cuts'] + [f'figures/{n}' for n in ('map', 'overlaps', 'platforms', 'georgia_timeline', 'own_image', 'ukraine_timeline', 'amounts')] \
     + [f'posted/{n}' for n in ('platforms_90', 'places_68', 'quote_card_facebook', 'power_cards')]      # power_cards: repofigs3
+
+
+def posted_places():
+    """The places of the posted packs, from data/release/posted_packs.tsv (repofigs4): the four above first, in their order, then each
+    later line of the list; the list must hold the four."""
+    names = [r['name'] for r in csv.DictReader(open(STAGE + '/posted_packs.tsv', newline='', encoding='utf-8'), delimiter='\t')]
+    have = [pl for pl in PACK_PLACES if pl.startswith('posted/')]
+    if [f'posted/{n}' for n in names[:len(have)]] != have or len(set(names)) != len(names):
+        sys.exit(f'{STAGE}/posted_packs.tsv does not begin with the four posted packs {have}, or names a pack twice: nothing written')
+    return [pl for pl in PACK_PLACES] + [f'posted/{n}' for n in names[len(have):]]
 SET_ASIDE = ('.before-', '.rescored-', '.superseded-', '.partial-')
 LATER_TABLES = ['actcheck_results.tsv', 'actcheck_dispositions.tsv', 'labelcheck_results.tsv', 'labelcheck_dispositions.tsv', 'label_corrections.tsv',
                 'figcheck_findings.tsv', 'figcheck_dispositions.tsv', 'activity_fit_supervisor.tsv', 'addition_pairs_for_supervisor.tsv']
@@ -97,9 +113,11 @@ NOT_RELEASED = {'check_post_claims.py', 'make_postcheck_given.py', 'make_storych
                 'make_power_cards_pack.py', 'trial_power_cards_pack.py',
                 'list_changed_statements_rc5.py',      # repofigs3: a README-check tool (it reads lane rc5_02's given texts)
                 # repofigs2: the names of the compiler's messages in the packs and staged tables (it names another project)
-                'owner_message_names.py'}
+                'owner_message_names.py',
+                # repofigs4: the tools that add a posted pack, try it and test the adder (they name the project's folders)
+                'add_posted_pack.py', 'trial_posted_pack.py', 'test_add_posted_pack.py'}
 PACK_TOOLS = {'make_figure_packs.py', 'trial_figure_pack.py', 'stage_figure_packs_b.py', 'figpack_c_inputs.py', 'stage_figure_packs_v14.py', 'run_agents_commands.py',
-              'make_power_cards_pack.py', 'trial_power_cards_pack.py'}
+              'make_power_cards_pack.py', 'trial_power_cards_pack.py', 'add_posted_pack.py', 'trial_posted_pack.py', 'test_add_posted_pack.py'}
 # Scripts and contracts written for the NEXT version's readings (docs/waves/nextver.md; waves k1, k1b, n1a, n1b ...): not steps of a
 # release built from version 2026-12-07c, so part `none` until the version they belong to is released (README-corrections builder,
 # 2026-12-08, for the supervisor's correction: without this the erratum releases analysis v1.3 / data v1.2 would carry them).
@@ -160,7 +178,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--replace', action='store_true')
     a = ap.parse_args()
-    O = P + '/data/release/parts.tsv'
+    O = STAGE + '/parts.tsv'
     if os.path.exists(O) and not a.replace:
         sys.exit(f'{O} exists: give --replace (the earlier file is kept beside it)')
     lines = [
@@ -175,7 +193,7 @@ def main():
         ('TESTS.md', 'analysis', 'the six tests'), ('DATA_PIN.txt', 'analysis', 'the data part this analysis rests on'),
         ('row_tests.tsv', 'analysis', 'the test fields of the rows'), ('CATALOGUE.md', 'analysis', 'the catalogue'),
     ]
-    for pl in PACK_PLACES:      # before the patterns of the figure folders, so that these lines name what the files are
+    for pl in posted_places():      # before the patterns of the figure folders, so that these lines name what the files are
         lines += [(f'{pl}/build/*', 'analysis', 'a figure pack: the scripts and inputs that rebuild the pictures or tables of this folder'),
                   (f'{pl}/REPRODUCE.md', 'analysis', 'a figure pack: how to rebuild and check this folder, and what the last rebuild gave'),
                   (f'{pl}/RUN*.txt', 'analysis', 'a figure pack: the record of its trials'), (f'{pl}/PACK.tsv', 'analysis', 'a figure pack: every file of the pack'),

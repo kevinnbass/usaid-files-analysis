@@ -1,0 +1,145 @@
+RUN.txt: the trial of posted/messaging_61/ (paths relative to the trial folder <trial>)
+started 2026-12-08T08:58:37Z; the command ended 2026-12-08T08:58:40Z; the checks ended 2026-12-08T08:58:40Z (clock: the trial script's UTC time)
+<trial>/analysis: a copy of release analysis-v1.3 (276 files of its MANIFEST.sha256 checked, 0 differ), with this pack placed at <trial>/analysis/posted/messaging_61/ (13 files: the pack without RUN.txt and PACK.tsv, which are written after the trials); the copy made read-only before the command
+<trial>/data: a copy of the text/ folder of release data-v1.2 and its MANIFEST.sha256 (459 files of text/ checked, 0 differ), read-only (the check reads only text/)
+Python: <trials>/venv, a new virtual environment of the system Python with only these packages copied in: Python 3.14.4; playwright 1.62.0, greenlet 3.5.5, pyee 13.0.1, typing_extensions 4.16.0, pillow 12.3.0
+environment of the shell (all of it): PATH=<trials>/venv/bin:/usr/bin:/bin HOME=<trial>/home ANALYSIS=<trial>/analysis DATA=<trial>/data OUT=<trial>/out
+the command block, as written in REPRODUCE.md ("## The command"), run with bash -e from <trial>:
+  cd "$ANALYSIS"
+  python3 -I -B posted/messaging_61/build/build_record.py --analysis "$ANALYSIS" --out "$OUT/record/record.tsv"
+  python3 -I -B posted/messaging_61/build/build.py --record "$OUT/record/record.tsv" --browser chrome --out "$OUT/figure"
+  sha256sum "$OUT"/record/* "$OUT"/figure/*
+exit status 0
+its output:
+  record rows 562
+  n.all 610
+  n.t3 214
+  n.t3.paid_for 92
+  n.t3.done 37
+  n.t3.proposed 82
+  n.t3.discussed 3
+  n.t3.plain 133
+  n.t3.strained 58
+  n.t3.split 23
+  n.u 61
+  n.u.programs 5
+  n.u.parts 20
+  n.u.parts_with_program_in_u 20
+  n.u.t6 0
+  n.u.told 6
+  n.u.hidden 0
+  n.u.notstated 55
+  n.u.each1 1
+  n.u.each2 2
+  n.u.countries 22
+  n.u.no_country 8
+  n.u.place1 Georgia 11
+  n.u.place2 Kenya 8
+  n.u.place3 Ukraine 8
+  n.u.place4 Libya 6
+  n.u.place5 Serbia 5
+  n.u.place6 Iraq 4
+  n.u.place7 Solomon Islands 4
+  n.u.place8 Indonesia 2
+  n.u.place9 Kyrgyz Republic 2
+  n.u.place10 Nepal 2
+  n.u.place11 Afghanistan 1
+  n.u.place12 Belarus 1
+  n.u.place13 Benin 1
+  n.u.place14 El Salvador 1
+  n.u.place15 Jordan 1
+  n.u.place16 Mali 1
+  n.u.place17 Moldova 1
+  n.u.place18 Nigeria 1
+  n.u.place19 Peru 1
+  n.u.place20 Russia 1
+  n.u.place21 Sudan 1
+  n.u.place22 Togo 1
+  n.class.ads 16
+  n.tag.ads 16
+  n.class.creators 9
+  n.tag.creators 12
+  n.class.outlets 5
+  n.tag.outlets 10
+  n.class.partners 14
+  n.tag.partners 22
+  n.class.social 1
+  n.tag.social 13
+  n.class.campaigns 15
+  n.tag.campaigns 15
+  n.class.notsaid 1
+  n.tag.notsaid 1
+  n.img1 30
+  n.img2 31
+  {"images": {"messaging_61_1": {"css height": 2902, "overflow": 0, "size": [3000, 6965], "sha256": "547addb3b0c8aaaf591093e8421e3bc280342768c013e5c000a260fde1398424"}, "messaging_61_2": {"css height": 2830, "overflow": 0, "size": [3000, 6792], "sha256": "a8ad65663f125b43a8b5d5a8447377d6fa49e014bac764da77241b6c149f4bad"}}, "elements": 363, "browser": "158.0.8127.88", "written to": "<trial>/out/figur
+  b06db9afd65b28839f75265aae87dd074e67cfbbc5f9abfe13e412296827e1dd  <trial>/out/record/record.tsv
+  7bffeee400a3830756b06d15504b03e5ff9c9406f90572000824d7a1f06448a0  <trial>/out/figure/elements.tsv
+  299145d0bbd0ee40438ffa889668e4dfe0bce3277adf31ef8f25291d5c540c93  <trial>/out/figure/messaging_61_1.html
+  547addb3b0c8aaaf591093e8421e3bc280342768c013e5c000a260fde1398424  <trial>/out/figure/messaging_61_1.png
+  7168cc606a6685c950f6f5f64729e3d6af7c66920cc6efd6449df3cd7dcfd5b0  <trial>/out/figure/messaging_61_2.html
+  a8ad65663f125b43a8b5d5a8447377d6fa49e014bac764da77241b6c149f4bad  <trial>/out/figure/messaging_61_2.png
+files written under $OUT (path, bytes, sha256):
+  figure/elements.tsv	42818	7bffeee400a3830756b06d15504b03e5ff9c9406f90572000824d7a1f06448a0
+  figure/messaging_61_1.html	28220	299145d0bbd0ee40438ffa889668e4dfe0bce3277adf31ef8f25291d5c540c93
+  figure/messaging_61_1.png	2668568	547addb3b0c8aaaf591093e8421e3bc280342768c013e5c000a260fde1398424
+  figure/messaging_61_2.html	23730	7168cc606a6685c950f6f5f64729e3d6af7c66920cc6efd6449df3cd7dcfd5b0
+  figure/messaging_61_2.png	2566919	a8ad65663f125b43a8b5d5a8447377d6fa49e014bac764da77241b6c149f4bad
+  record/record.tsv	113393	b06db9afd65b28839f75265aae87dd074e67cfbbc5f9abfe13e412296827e1dd
+files written or changed in the copies of the two repositories: none
+the pictures:
+  figure/messaging_61_1.png: sha256 547addb3b0c8aaaf591093e8421e3bc280342768c013e5c000a260fde1398424 EQUALS the pack's messaging_61_1.png (the picture as delivered)
+  figure/messaging_61_2.png: sha256 a8ad65663f125b43a8b5d5a8447377d6fa49e014bac764da77241b6c149f4bad EQUALS the pack's messaging_61_2.png (the picture as delivered)
+the element texts: figure/elements.tsv: identical to round 3's elements, image names aside (363 elements)
+  figure/messaging_61_1.html: the same bytes as the HTML round 3 drew from
+  figure/messaging_61_2.html: the same bytes as the HTML round 3 drew from
+  record/record.tsv: the same bytes as the pack's build/inputs/record.tsv
+
+the checks, as written in REPRODUCE.md ("## How to check every element"), run the same way:
+  cd "$ANALYSIS"
+  python3 -I -B posted/messaging_61/check_figure.py --analysis "$ANALYSIS" --data "$DATA"
+  python3 -I -B posted/messaging_61/check_figure.py --analysis "$ANALYSIS" --data "$DATA" --control
+exit status 0
+their output:
+  class_def: 7 elements, 0 failures
+  class_label: 21 elements, 0 failures
+  classes, part also: 23 elements, 0 failures
+  count: 28 elements, 0 failures
+  count, part bucket: 2 elements, 0 failures
+  count, part grade: 4 elements, 0 failures
+  count, part n: 7 elements, 0 failures
+  count, part name: 22 elements, 0 failures
+  document: 61 elements, 0 failures
+  note: 4 elements, 0 failures
+  owner_sentence: 4 elements, 0 failures
+  place: 61 elements, 0 failures
+  program_mark: 24 elements, 0 failures
+  quotation: 61 elements, 0 failures
+  text: 34 elements, 0 failures
+  (counts and wording of the whole figure): 0 failures
+  (quotations placed on their page in the data repository): 61 of 61; inside their row's quotation: all checked above
+  CHECK PASS 363 elements
+  class_def: 7 elements, 0 failures
+  class_label: 21 elements, 0 failures
+  classes, part also: 23 elements, 0 failures
+  count: 28 elements, 0 failures
+  count, part bucket: 2 elements, 0 failures
+  count, part grade: 4 elements, 0 failures
+  count, part n: 7 elements, 0 failures
+  count, part name: 22 elements, 0 failures
+  document: 61 elements, 0 failures
+  note: 4 elements, 0 failures
+  owner_sentence: 4 elements, 0 failures
+  place: 61 elements, 0 failures
+  program_mark: 24 elements, 0 failures
+  quotation: 61 elements, 0 failures
+  text: 34 elements, 0 failures
+  (counts and wording of the whole figure): 0 failures
+  (quotations placed on their page in the data repository): 61 of 61; inside their row's quotation: all checked above
+  control: one number changed (n.u.place1.n: Georgia 11 -> 12): REPORTED: n.u.place1.n: drawn text differs from record n.u.place1
+  control: one word of a quotation changed (a.c1_05-a031.q: "networks" -> "circles"): REPORTED: a.c1_05-a031.q: not inside the quotation of row x1_19-068
+  CONTROL PASS: 2 of 2 changes reported
+trial: PASS
+
+Two more trials, each the same way from new copies (the second and third):
+  141 log lines; started 2026-12-08T08:58:40Z; pictures: 2 of 2 equal; CHECK PASS 363 elements; CONTROL PASS: 2 of 2 changes reported; trial: PASS
+  141 log lines; started 2026-12-08T08:58:44Z; pictures: 2 of 2 equal; CHECK PASS 363 elements; CONTROL PASS: 2 of 2 changes reported; trial: PASS

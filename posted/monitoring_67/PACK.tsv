@@ -1,0 +1,17 @@
+path	sha256	copied_from_or_written	published_already
+REPRODUCE.md	3079b24cab4db62151b71bd650ae4e6404431a3d5278c8b201544b6784d36492	written by the pack builder	no
+RUN.txt	dc88b8d1129fa23d900851cbc498d602ab10529ed8bb4cdeee8be903eb9a0233	written by the trial at this place, posted/monitoring_67/, on copies of release analysis-v1.5 and release data-v1.2 under env -i (the project's scripts/trial_posted_pack.py)	no
+RUN.pack-trial.txt	b448549a1d1510c3b925654761ae05b0200a4eb7b4dbf42f635e26b8369c474d	the trial record the pack was handed over with (its RUN.txt), kept beside the trial at this place: written from the trial log (the first of three trials; runs 2 and 3 summarised)	no
+check_figure.py	20094aab54cc9dc6f3335837b9d81ad9409d2a913e493f6300fbf738a40e592d	written by the pack builder; its rules from the drawing lane's check.py	no
+claims.tsv	eb89b04ffdba9f3f1cf0be5c54c43f1eb3780d9b53c17c45b45f40cfc3695487	written from the drawing lane's record.tsv and elements.tsv, one line per element, in the columns of the published claim tables	no
+elements.tsv	d3f1e55736ae59d0b6a267c0e2111319ab2c502045ac8d8a34909db1ec413cec	from the drawing lane's out/elements.tsv, its image names changed to monitoring_67_1.png and monitoring_67_2.png, in the columns of the published two-image pack (kind from the record; part folded into kind)	no
+monitoring_67_1.png	e8f7815a8459e6f5e54e32cfdb028b3b342f68eb0ea1fb4091d0704cb5c2b93c	copied byte for byte from the drawing lane's out/figure.png (round 2, after the data owner's check)	no
+monitoring_67_2.png	d33aca1cb75011da75e9fe1800e9a7a5f6725758ac91f8e04bb31a7316f881ae	copied byte for byte from the drawing lane's out/figure_2.png (round 2, after the data owner's check)	no
+build/INPUTS.tsv	eb093e4fecc362ac00bc74f7aa51f55d6d97da0b556d6b63eb691642468c5401	written by the pack builder	no
+build/build.py	f83555c5a430f080823513a1a9105ff5e5580d032ddca8939a3ab31d977fa494	repackaged from the drawing lane's scripts/build.py (arguments, output names, browser choice; the page byte for byte)	no
+build/build_record.py	d71c389074c510f18c517e6e24f9ed34cb9b468edcc3e8a3ba9759304bf7f82d	repackaged from the drawing lane's scripts/build_record.py (paths are arguments, pins, output to --out)	no
+build/inputs/owner_lines.tsv	9841baa8fa359285b15658f987193c32e7476482fdc56b6b6c624bdd87fb5215	from the drawing lane's scripts/owner_lines.tsv; its item column worded without a message name	no
+build/inputs/record.tsv	c8ae27cefd75dfe0a3cc3d31dbcc80f58dd07609748318d6cb5dd4ac8c23888b	written by build/build_record.py from the analysis repository; its strings equal the drawing lane's record.tsv (one source cell, of the line under Kenya's quotation, worded without a message name)	no
+build/inputs/selection_rule.md	52d6ae598f902161cefe825a25eef0d6d64c403fb90428cff4e30fefc007b4bb	the written rule, as text, written by the pack builder from the drawing lane's rule	no
+build/inputs/spec.tsv	d9834318dc0d54cd74f46f3cb2913c7c73871743f8260936a7b2d0d09ce03573	copied byte for byte from the drawing lane's scripts/spec.tsv	no
+build/inputs/texts.tsv	96f27a20e883db3b75606064d6a42f4c1edc5a485def9a2d175081283bf3c902	copied byte for byte from the drawing lane's scripts/texts.tsv	no

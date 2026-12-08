@@ -1,0 +1,24 @@
+id	text	source
+t.kicker	THE USAID FILES · MONITORING WHAT PEOPLE, PAGES AND OUTLETS SAY · IMAGE 1 OF 2	lane wording; test name from CATALOGUE.md section heading
+t.title	{n.u} activities the USAID Files show as paid for, each a plain fit to "Monitoring what people, pages and outlets say": the quoted words of {n.class.social} name social media, online posts or accounts	lane wording from record counts
+t.sub	Of the {n.all} activities that the published version of the catalogue (2026-12-07c) finds in the 459 files posted on usaid.gov as the "USAID Files", {n.t2} meet its test "Monitoring what people, pages and outlets say", the largest of its six tests. Drawn below, all of them: the {n.u} of the {n.t2} that the documents show as paid for and that the readers found a plain fit to the test.	CATALOGUE.md lines 3 and 238; record counts
+t.strip1.h	ALL {n.t2} UNDER THE TEST	record counts
+t.strip1.fit	{n.t2.plain} a plain fit · {n.t2.strained} strained · {n.t2.split} split	record counts
+t.strip2.h	DRAWN: PAID FOR AND A PLAIN FIT	lane wording
+t.strip2.n	{n.u}	record count
+t.strip2.lab	every one is a row below, grouped by what its quoted words say was watched	lane wording
+t.strip3.h	WHAT WAS WATCHED, BY THE QUOTED WORDS (EACH ACTIVITY ONCE)	lane wording
+t.strip4.h	COUNTRIES NAMED (ACTIVITIES OF THE {n.u})	lane wording; CUTS.md "countries named in the quoted passages"
+t.strip4.note	{n.u.countries} countries in all; {n.u.no_country} of the {n.u} name no country (a region, "global" or no place). An activity naming two countries counts under each.	record counts; CUTS.md places rule
+t.legend.red	Red: the same passage says accounts or pages were removed, disabled or deactivated; the red words are the page's own.	lane wording
+t.legend.class	Each activity is drawn once, under the first class its drawn words name in the order of the bars above; "also names" gives the others.	lane wording
+t.foot.selection	{t.selection}	CUTS.md
+t.foot.passage	A passage shows what a document says was paid for, not what was then done with what was watched.	lane wording (CUTS.md has no wording for this test)
+t.foot.programs	{t.programs} Of the {n.u} drawn here, {n.u.programs} are programs described as a whole and {n.u.parts} are named parts of a program ({n.u.parts_with_program_in_u} of them parts of a program also drawn here).	CUTS.md word for word, then record counts
+t.foot.grades	Paid for: the document shows USAID funding: an award, an amount, a purchase, a named grantee, or it presents the work as USAID's own program. At least two independent readers, all of them AI models, judged every activity under every test against its pages; a plain fit is one every reader who judged the fit found plain.	CATALOGUE.md line 4 (grade definition); pattern foot passed by the owner
+t.foot.t6	None of the {n.u} meets the catalogue's sixth test, "Reaching or concerning audiences in the United States".	record count n.u.t6 = 0; test name from CATALOGUE.md heading
+t.foot.classes	The classes are this figure's, read from the drawn words only; quotations are cut from the row's quoted passage, "..." where words are left out, curly marks straightened. A third reader still missed about one known passage in five, so the files hold more than any version lists.	lane wording; last sentence from CUTS.md
+t.foot.src	Sources: the USAID Files as posted on usaid.gov (each row names its document and page); the catalogue and its tables, github.com/kevinnbass/usaid-files-analysis.	pattern foot
+t.kicker2	THE USAID FILES · MONITORING WHAT PEOPLE, PAGES AND OUTLETS SAY · IMAGE 2 OF 2	lane wording
+t.title2	The other {n.img2} of the {n.u}: disinformation with no medium named, who spreads it, elections, politicians and hate speech	lane wording from record counts
+t.sub2	The same {n.u} activities as image 1 (paid for, a plain fit to the catalogue's test "Monitoring what people, pages and outlets say", {n.t2} activities in all): image 1 draws the {n.img1} whose quoted words name social media or news media; this image draws the rest.	lane wording from record counts

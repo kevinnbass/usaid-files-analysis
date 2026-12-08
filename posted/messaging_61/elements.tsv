@@ -1,0 +1,364 @@
+image	element	kind	text	record_id	draft_basis
+messaging_61_1.png	t.kicker	text	THE USAID FILES · PAID OR UNATTRIBUTED MESSAGING TO SHIFT WHAT AUDIENCES BELIEVE · IMAGE 1 OF 2	t.kicker	
+messaging_61_1.png	t.title	text	"61 activities the USAID Files show as paid for, each a plain fit to ""Paid or unattributed messaging to shift what audiences believe"": the quoted words of 16 name ads or boosted posts"	t.title	
+messaging_61_1.png	t.sub	text	"Of the 610 activities that the published version of the catalogue (2026-12-07c) finds in the 459 files posted on usaid.gov as the ""USAID Files"", 214 meet its test ""Paid or unattributed messaging to shift what audiences believe"". Drawn below, all of them: the 61 of the 214 that the documents show as paid for and that the readers found a plain fit to the test."	t.sub	
+messaging_61_1.png	t.strip2.h	text	DRAWN: PAID FOR AND A PLAIN FIT	t.strip2.h	
+messaging_61_1.png	t.strip2.n	text	61	t.strip2.n	
+messaging_61_1.png	t.strip2.lab	text	every one is a row below, grouped by what its quoted words name	t.strip2.lab	
+messaging_61_1.png	t.strip3.h	text	WHAT THE QUOTED WORDS NAME (EACH ACTIVITY ONCE)	t.strip3.h	
+messaging_61_1.png	c.ads.bar	class_label	Ads and boosted posts	c.ads.label	
+messaging_61_1.png	n.class.ads.bar	count	16	n.class.ads	
+messaging_61_1.png	c.creators.bar	class_label	Influencers and content creators	c.creators.label	
+messaging_61_1.png	n.class.creators.bar	count	9	n.class.creators	
+messaging_61_1.png	c.outlets.bar	class_label	Media and broadcasts	c.outlets.label	
+messaging_61_1.png	n.class.outlets.bar	count	5	n.class.outlets	
+messaging_61_1.png	c.partners.bar	class_label	Partners and local groups	c.partners.label	
+messaging_61_1.png	n.class.partners.bar	count	14	n.class.partners	
+messaging_61_1.png	c.social.bar	class_label	Social media	c.social.label	
+messaging_61_1.png	n.class.social.bar	count	1	n.class.social	
+messaging_61_1.png	c.campaigns.bar	class_label	Campaigns or narratives, no channel named	c.campaigns.label	
+messaging_61_1.png	n.class.campaigns.bar	count	15	n.class.campaigns	
+messaging_61_1.png	c.notsaid.bar	class_label	Messaging not named	c.notsaid.label	
+messaging_61_1.png	n.class.notsaid.bar	count	1	n.class.notsaid	
+messaging_61_1.png	t.strip1.h	text	ALL 214 UNDER THE TEST	t.strip1.h	
+messaging_61_1.png	n.t3.paid_for	count	92	n.t3.paid_for	
+messaging_61_1.png	n.t3.paid_for.lab	count, part grade	paid for	n.t3.paid_for	
+messaging_61_1.png	n.t3.done	count	37	n.t3.done	
+messaging_61_1.png	n.t3.done.lab	count, part grade	done	n.t3.done	
+messaging_61_1.png	n.t3.proposed	count	82	n.t3.proposed	
+messaging_61_1.png	n.t3.proposed.lab	count, part grade	proposed	n.t3.proposed	
+messaging_61_1.png	n.t3.discussed	count	3	n.t3.discussed	
+messaging_61_1.png	n.t3.discussed.lab	count, part grade	discussed	n.t3.discussed	
+messaging_61_1.png	t.strip1.fit	text	133 a plain fit · 58 strained · 23 split	t.strip1.fit	
+messaging_61_1.png	t.strip4.h	text	COUNTRIES NAMED (ACTIVITIES OF THE 61)	t.strip4.h	
+messaging_61_1.png	n.u.place1.name	count, part name	Georgia	n.u.place1	
+messaging_61_1.png	n.u.place1.n	count, part n	11	n.u.place1	
+messaging_61_1.png	n.u.place2.name	count, part name	Kenya	n.u.place2	
+messaging_61_1.png	n.u.place2.n	count, part n	8	n.u.place2	
+messaging_61_1.png	n.u.place3.name	count, part name	Ukraine	n.u.place3	
+messaging_61_1.png	n.u.place3.n	count, part n	8	n.u.place3	
+messaging_61_1.png	n.u.place4.name	count, part name	Libya	n.u.place4	
+messaging_61_1.png	n.u.place4.n	count, part n	6	n.u.place4	
+messaging_61_1.png	n.u.place5.name	count, part name	Serbia	n.u.place5	
+messaging_61_1.png	n.u.place5.n	count, part n	5	n.u.place5	
+messaging_61_1.png	n.u.place6.name	count, part name	Iraq	n.u.place6	
+messaging_61_1.png	n.u.place6.n	count, part n	4	n.u.place6	
+messaging_61_1.png	n.u.place7.name	count, part name	Solomon Islands	n.u.place7	
+messaging_61_1.png	n.u.place7.n	count, part n	4	n.u.place7	
+messaging_61_1.png	n.u.each2	count, part bucket	2	n.u.each2	
+messaging_61_1.png	n.u.place8.name	count, part name	Indonesia	n.u.place8	
+messaging_61_1.png	n.u.place9.name	count, part name	Kyrgyz Republic	n.u.place9	
+messaging_61_1.png	n.u.place10.name	count, part name	Nepal	n.u.place10	
+messaging_61_1.png	n.u.each1	count, part bucket	1	n.u.each1	
+messaging_61_1.png	n.u.place11.name	count, part name	Afghanistan	n.u.place11	
+messaging_61_1.png	n.u.place12.name	count, part name	Belarus	n.u.place12	
+messaging_61_1.png	n.u.place13.name	count, part name	Benin	n.u.place13	
+messaging_61_1.png	n.u.place14.name	count, part name	El Salvador	n.u.place14	
+messaging_61_1.png	n.u.place15.name	count, part name	Jordan	n.u.place15	
+messaging_61_1.png	n.u.place16.name	count, part name	Mali	n.u.place16	
+messaging_61_1.png	n.u.place17.name	count, part name	Moldova	n.u.place17	
+messaging_61_1.png	n.u.place18.name	count, part name	Nigeria	n.u.place18	
+messaging_61_1.png	n.u.place19.name	count, part name	Peru	n.u.place19	
+messaging_61_1.png	n.u.place20.name	count, part name	Russia	n.u.place20	
+messaging_61_1.png	n.u.place21.name	count, part name	Sudan	n.u.place21	
+messaging_61_1.png	n.u.place22.name	count, part name	Togo	n.u.place22	
+messaging_61_1.png	t.strip4.note	text	"22 countries in all; 8 of the 61 name no country (a region, ""global"" or no place). An activity naming two countries counts under each."	t.strip4.note	
+messaging_61_1.png	t.att.h	text	WHAT THE PASSAGES SAY OF THE SOURCE (THE 61)	t.att.h	
+messaging_61_1.png	n.u.told.att	count	6	n.u.told	
+messaging_61_1.png	t.att.told	text	a passage shows the audience was told that USAID or the U.S. government was behind the messaging	t.att.told	
+messaging_61_1.png	n.u.hidden.att	count	0	n.u.hidden	
+messaging_61_1.png	t.att.hidden	text	a passage shows an audience was not told	t.att.hidden	
+messaging_61_1.png	n.u.notstated.att	count	55	n.u.notstated	
+messaging_61_1.png	t.att.ns	text	the passages do not address it	t.att.ns	
+messaging_61_1.png	t.legend.class	text	"Each activity is drawn once, under the first class its drawn words name, in the order of the bars above; ""also names"" gives the others."	t.legend.class	
+messaging_61_1.png	n.class.ads	count	16	n.class.ads	
+messaging_61_1.png	c.ads.label	class_label	Ads and boosted posts	c.ads.label	
+messaging_61_1.png	c.ads.def	class_def	the quoted words say ads were bought, placed or run, or posts or content boosted	c.ads.def	
+messaging_61_1.png	a.c1_03-a030.place	place	Indonesia	a.c1_03-a030.place	
+messaging_61_1.png	a.c1_03-a030.q	quotation	its digital media literacy campaigns (making use of advertisements, short-form video produced by social media influencers, and online games)	a.c1_03-a030.q	
+messaging_61_1.png	a.c1_03-a030.also	classes, part also	also names influencers and content creators	a.c1_03-a030.tags	
+messaging_61_1.png	a.c1_03-a030.doc	document	DRG-KER II Program Review of Information Integrity and Resilience Activities, p. 51	a.c1_03-a030.doc	
+messaging_61_1.png	a.c1_03-a036.place	place	Iraq	a.c1_03-a036.place	
+messaging_61_1.png	a.c1_03-a036.q	quotation	Mission already runs roughly ... in digital ads monthly through media partner	a.c1_03-a036.q	
+messaging_61_1.png	a.c1_03-a036.note	note	The words left out are a dollar amount.	a.c1_03-a036.note	
+messaging_61_1.png	a.c1_03-a036.also	classes, part also	also names partners and local groups	a.c1_03-a036.tags	
+messaging_61_1.png	a.c1_03-a036.doc	document	Disinformation Pilot Campaigns Concept Note, p. 11	a.c1_03-a036.doc	
+messaging_61_1.png	a.c1_03-a095.place	place	Jordan	a.c1_03-a095.place	
+messaging_61_1.png	a.c1_03-a095.q	quotation	"the Mission launched a new campaign to promote economic growth, titled ""With drive, nothing is impossible."" ... digital ads placed over a two-week period in May"	a.c1_03-a095.q	
+messaging_61_1.png	a.c1_03-a095.note	note	The words left out include a dollar amount.	a.c1_03-a095.note	
+messaging_61_1.png	a.c1_03-a095.doc	document	Counselor Trip Report, May 2023, p. 11	a.c1_03-a095.doc	
+messaging_61_1.png	a.c1_01-a029.place	place	Kenya	a.c1_01-a029.place	
+messaging_61_1.png	a.c1_01-a029.q	quotation	in the summer of 2022, USAID conducted a Facebook ad buy campaign in Kenya to raise awareness of the Agency's food security efforts	a.c1_01-a029.q	
+messaging_61_1.png	a.c1_01-a029.also	classes, part also	also names social media	a.c1_01-a029.tags	
+messaging_61_1.png	a.c1_01-a029.doc	document	Action Memo: Agency Information Integrity and Resilience Guidance (Approved), p. 7	a.c1_01-a029.doc	
+messaging_61_1.png	a.c1_01-a034.place	place	Kenya	a.c1_01-a034.place	
+messaging_61_1.png	a.c1_01-a034.q	quotation	Since the campaign ended, USAID/KEA has continued to put ad dollars behind important social media posts	a.c1_01-a034.q	
+messaging_61_1.png	a.c1_01-a034.also	classes, part also	also names social media	a.c1_01-a034.tags	
+messaging_61_1.png	a.c1_01-a034.doc	document	Information Resilience Council: Strategic Communications Campaigns Summary Report, p. 4	a.c1_01-a034.doc	
+messaging_61_1.png	a.c1_01-a041.place	place	Kenya	a.c1_01-a041.place	
+messaging_61_1.png	a.c1_01-a041.q	quotation	"the ""Kenyan Prosperity"" campaign highlights USAID's partnership with Kenyan companies to create jobs ... on ad buys across various platforms over a five-week period"	a.c1_01-a041.q	
+messaging_61_1.png	a.c1_01-a041.note	note	The words left out include a dollar amount.	a.c1_01-a041.note	
+messaging_61_1.png	a.c1_01-a041.prog	program_mark	A named part of a program also drawn here	a.c1_01-a041.prog	
+messaging_61_1.png	a.c1_01-a041.doc	document	Information Memo: IRC Communications Campaigns, with DAPP Queries, p. 4	a.c1_01-a041.doc	
+messaging_61_1.png	a.c1_01-a028.place	place	Kenya; East Africa	a.c1_01-a028.place	
+messaging_61_1.png	a.c1_01-a028.q	quotation	piloting an innovative ad buy campaign in Kenya and East Africa to better tell USAID's story on food security as a way to address disinformation	a.c1_01-a028.q	
+messaging_61_1.png	a.c1_01-a028.prog	program_mark	A named part of a program also drawn here	a.c1_01-a028.prog	
+messaging_61_1.png	a.c1_01-a028.doc	document	MDM Response to February 2022 Disinformation Memo, p. 3	a.c1_01-a028.doc	
+messaging_61_1.png	a.c1_03-a001.place	place	Kyrgyz Republic	a.c1_03-a001.place	
+messaging_61_1.png	a.c1_03-a001.q	quotation	we are launching similar ad buy campaigns in Serbia, the Kyrgyz Republic, and the Solomon Islands to reach audiences across multiple channels.	a.c1_03-a001.q	
+messaging_61_1.png	a.c1_03-a001.doc	document	Briefer: Disinformation Spotlight Meeting, p. 11	a.c1_03-a001.doc	
+messaging_61_1.png	a.c1_02-a031.place	place	Nepal	a.c1_02-a031.place	
+messaging_61_1.png	a.c1_02-a031.q	quotation	During phase one of the campaign in April and May 2024, USAID/Nepal boosted content on Facebook.	a.c1_02-a031.q	
+messaging_61_1.png	a.c1_02-a031.prog	program_mark	A named part of a program also drawn here	a.c1_02-a031.prog	
+messaging_61_1.png	a.c1_02-a031.also	classes, part also	also names social media	a.c1_02-a031.tags	
+messaging_61_1.png	a.c1_02-a031.doc	document	IRC Campaigns Report, p. 6	a.c1_02-a031.doc	
+messaging_61_1.png	a.c1_01-a027.place	place	Nepal; Serbia; Solomon Islands; Kenya	a.c1_01-a027.place	
+messaging_61_1.png	a.c1_01-a027.q	quotation	using a range of tools to include social media ad buying, radio, road shows, etc - we can reach audiences to better tell our story	a.c1_01-a027.q	
+messaging_61_1.png	a.c1_01-a027.prog	program_mark	A program described as a whole; its named parts are also counted	a.c1_01-a027.prog	
+messaging_61_1.png	a.c1_01-a027.also	classes, part also	also names media and broadcasts, social media	a.c1_01-a027.tags	
+messaging_61_1.png	a.c1_01-a027.doc	document	IIR Campaign Report, p. 1	a.c1_01-a027.doc	
+messaging_61_1.png	a.c1_02-a043.place	place	Serbia	a.c1_02-a043.place	
+messaging_61_1.png	a.c1_02-a043.q	quotation	The campaign used a mix of online ads, influencers, offline engagement to promote economic and innovation opportunities as well as broader integration.	a.c1_02-a043.q	
+messaging_61_1.png	a.c1_02-a043.prog	program_mark	A named part of a program also drawn here	a.c1_02-a043.prog	
+messaging_61_1.png	a.c1_02-a043.also	classes, part also	also names influencers and content creators	a.c1_02-a043.tags	
+messaging_61_1.png	a.c1_02-a043.doc	document	My Trip Report to Serbia and Kosovo, p. 1	a.c1_02-a043.doc	
+messaging_61_1.png	a.c1_02-a046.place	place	Serbia	a.c1_02-a046.place	
+messaging_61_1.png	a.c1_02-a046.q	quotation	we are launching similar ad buy campaigns in Serbia, the Kyrgyz Republic, and the Solomon Islands to reach audiences across multiple channels.	a.c1_02-a046.q	
+messaging_61_1.png	a.c1_02-a046.prog	program_mark	A named part of a program also drawn here	a.c1_02-a046.prog	
+messaging_61_1.png	a.c1_02-a046.doc	document	Briefer: Disinformation Spotlight Meeting, p. 11	a.c1_02-a046.doc	
+messaging_61_1.png	a.c1_02-a029.place	place	Serbia; Kyrgyz Republic; Solomon Islands	a.c1_02-a029.place	
+messaging_61_1.png	a.c1_02-a029.q	quotation	we are launching similar ad buy campaigns in Serbia, the Kyrgyz Republic, and the Solomon Islands to reach audiences across multiple channels.	a.c1_02-a029.q	
+messaging_61_1.png	a.c1_02-a029.prog	program_mark	A program described as a whole; its named parts are also counted	a.c1_02-a029.prog	
+messaging_61_1.png	a.c1_02-a029.doc	document	Information Memo: Digital Democracy Update, June 2023, p. 3	a.c1_02-a029.doc	
+messaging_61_1.png	a.c1_02-a053.place	place	Solomon Islands	a.c1_02-a053.place	
+messaging_61_1.png	a.c1_02-a053.q	quotation	Social media boosting is so far attracting positive reactions. Four posts have been shared and boosted since the campaign resumed in late July.	a.c1_02-a053.q	
+messaging_61_1.png	a.c1_02-a053.prog	program_mark	A named part of a program also drawn here	a.c1_02-a053.prog	
+messaging_61_1.png	a.c1_02-a053.also	classes, part also	also names social media	a.c1_02-a053.tags	
+messaging_61_1.png	a.c1_02-a053.doc	document	IRC Campaigns Report, p. 9	a.c1_02-a053.doc	
+messaging_61_1.png	a.c1_02-a057.place	place	Solomon Islands	a.c1_02-a057.place	
+messaging_61_1.png	a.c1_02-a057.q	quotation	we are launching similar ad buy campaigns in Serbia, the Kyrgyz Republic, and the Solomon Islands to reach audiences across multiple channels.	a.c1_02-a057.q	
+messaging_61_1.png	a.c1_02-a057.prog	program_mark	A named part of a program also drawn here	a.c1_02-a057.prog	
+messaging_61_1.png	a.c1_02-a057.doc	document	Briefer: Disinformation Spotlight Meeting, p. 11	a.c1_02-a057.doc	
+messaging_61_1.png	a.c1_05-a011.place	place	No place named	a.c1_05-a011.place	
+messaging_61_1.png	a.c1_05-a011.q	quotation	DOCs have also leveraged social media, digital ads, and influencers to ensure our messages reach a wider audience	a.c1_05-a011.q	
+messaging_61_1.png	a.c1_05-a011.also	classes, part also	also names influencers and content creators, social media	a.c1_05-a011.tags	
+messaging_61_1.png	a.c1_05-a011.doc	document	Information Resilience Council: Strategic Communications Campaigns Summary Report, p. 1	a.c1_05-a011.doc	
+messaging_61_1.png	n.class.creators	count	9	n.class.creators	
+messaging_61_1.png	c.creators.label	class_label	Influencers and content creators	c.creators.label	
+messaging_61_1.png	c.creators.def	class_def	the quoted words name influencers, content creators or producers, creatives or comedians	c.creators.def	
+messaging_61_1.png	a.c1_03-a041.place	place	Belarus	a.c1_03-a041.place	
+messaging_61_1.png	a.c1_03-a041.q	quotation	USAID works with CSOs, independent media, and content producers that strive to: ... expand the audience of Belarusians receiving tailored non-regime messaging and independent media content	a.c1_03-a041.q	
+messaging_61_1.png	a.c1_03-a041.also	classes, part also	also names media and broadcasts, partners and local groups	a.c1_03-a041.tags	
+messaging_61_1.png	a.c1_03-a041.doc	document	Disinformation Activity Data Sheet, p. 17	a.c1_03-a041.doc	
+messaging_61_1.png	a.c1_01-a002.place	place	Georgia	a.c1_01-a002.place	
+messaging_61_1.png	a.c1_01-a002.q	quotation	The Georgia Information Integrity Program (GIIP) brings together civil society, the private sector, academia, and individual influencers to increase access to fact-based information	a.c1_01-a002.q	
+messaging_61_1.png	a.c1_01-a002.prog	program_mark	A program described as a whole; its named parts are also counted	a.c1_01-a002.prog	
+messaging_61_1.png	a.c1_01-a002.also	classes, part also	also names partners and local groups	a.c1_01-a002.tags	
+messaging_61_1.png	a.c1_01-a002.doc	document	Primer: Regional Best Practices, p. 3	a.c1_01-a002.doc	
+messaging_61_1.png	a.c1_03-a037.place	place	Iraq	a.c1_03-a037.place	
+messaging_61_1.png	a.c1_03-a037.q	quotation	will work with local civil society organizations ... to support counternarratives through independent media and influencers	a.c1_03-a037.q	
+messaging_61_1.png	a.c1_03-a037.also	classes, part also	also names media and broadcasts, partners and local groups	a.c1_03-a037.tags	
+messaging_61_1.png	a.c1_03-a037.doc	document	Disinformation Activity Data Sheet, p. 39	a.c1_03-a037.doc	
+messaging_61_1.png	a.c1_01-a055.place	place	Libya	a.c1_01-a055.place	
+messaging_61_1.png	a.c1_01-a055.q	quotation	working with young content creators to develop new materials that promoting positive experiences of local reconciliation	a.c1_01-a055.q	
+messaging_61_1.png	a.c1_01-a055.doc	document	DRG-KER II Program Review of Information Integrity and Resilience Activities, p. 108	a.c1_01-a055.doc	
+messaging_61_1.png	a.c3_04-a006.place	place	Libya	a.c3_04-a006.place	
+messaging_61_1.png	a.c3_04-a006.q	quotation	Tunis-based BBC Media Action content producers make daily El Kul content that promotes the inclusion and participation of women in society	a.c3_04-a006.q	
+messaging_61_1.png	a.c3_04-a006.also	classes, part also	also names partners and local groups	a.c3_04-a006.tags	
+messaging_61_1.png	a.c3_04-a006.doc	document	USAID Meta engagement, p. 12	a.c3_04-a006.doc	
+messaging_61_1.png	a.c1_02-a010.place	place	Ukraine	a.c1_02-a010.place	
+messaging_61_1.png	a.c1_02-a010.q	quotation	works with CSOs, media and content producers to create and disseminate content that challenges the malign narratives and disinformation threatening Ukraine's stability and national unity.	a.c1_02-a010.q	
+messaging_61_1.png	a.c1_02-a010.also	classes, part also	also names media and broadcasts, partners and local groups	a.c1_02-a010.tags	
+messaging_61_1.png	a.c1_02-a010.doc	document	MDM Report Readout, p. 11	a.c1_02-a010.doc	
+messaging_61_1.png	a.c1_02-a012.place	place	Ukraine	a.c1_02-a012.place	
+messaging_61_1.png	a.c1_02-a012.q	quotation	PitchUA, created and designed by OTI, is an open call for Ukrainian creatives to pitch their concepts in line with themes	a.c1_02-a012.q	
+messaging_61_1.png	a.c1_02-a012.doc	document	Information Memo: USAID's Response to Disinformation Across Bureaus, p. 27	a.c1_02-a012.doc	
+messaging_61_1.png	a.c1_02-a015.place	place	Ukraine	a.c1_02-a015.place	
+messaging_61_1.png	a.c1_02-a015.q	quotation	OTI works with content producers to infuse humor into their products to resonate with audiences ... This includes humorous videos, working with comedians, and memes.	a.c1_02-a015.q	
+messaging_61_1.png	a.c1_02-a015.doc	document	Information Memo: USAID's Response to Disinformation Across Bureaus, p. 29	a.c1_02-a015.doc	
+messaging_61_1.png	a.c1_05-a041.place	place	No place named	a.c1_05-a041.place	
+messaging_61_1.png	a.c1_05-a041.q	quotation	Piloting approaches to effectively amplify credible voices and foster networks of journalists and media-savvy influencers	a.c1_05-a041.q	
+messaging_61_1.png	a.c1_05-a041.also	classes, part also	also names media and broadcasts	a.c1_05-a041.tags	
+messaging_61_1.png	a.c1_05-a041.doc	document	Justification Language for Information Integrity and Resilience, p. 1	a.c1_05-a041.doc	
+messaging_61_1.png	n.class.outlets	count	5	n.class.outlets	
+messaging_61_1.png	c.outlets.label	class_label	Media and broadcasts	c.outlets.label	
+messaging_61_1.png	c.outlets.def	class_def	the quoted words name broadcasters, radio, TV, the press, channels, media, journalists or reporting	c.outlets.def	
+messaging_61_1.png	a.c1_03-a020.place	place	Moldova	a.c1_03-a020.place	
+messaging_61_1.png	a.c1_03-a020.q	quotation	With OTI support, local media and civil society partners in Moldova are incorporating political and social themes into their reporting (especially anti-war messaging)	a.c1_03-a020.q	
+messaging_61_1.png	a.c1_03-a020.also	classes, part also	also names partners and local groups	a.c1_03-a020.tags	
+messaging_61_1.png	a.c1_03-a020.doc	document	Justification Language for Information Integrity and Resilience, p. 1	a.c1_03-a020.doc	
+messaging_61_1.png	a.c1_04-a017.place	place	Togo; Benin	a.c1_04-a017.place	
+messaging_61_1.png	a.c1_04-a017.q	quotation	OTI is using radio soap operas dramas across the northern regions of Togo and Benin to counter mis/disinformation	a.c1_04-a017.q	
+messaging_61_1.png	a.c1_04-a017.doc	document	Justification Language for Information Integrity and Resilience, p. 2	a.c1_04-a017.doc	
+messaging_61_1.png	a.c1_02-a002.place	place	Ukraine	a.c1_02-a002.place	
+messaging_61_1.png	a.c1_02-a002.q	quotation	USAID works with government, civil society, and broadcasters to create Russian-language content to challenge the Pro-Kremlin and anti-democratic narratives	a.c1_02-a002.q	
+messaging_61_1.png	a.c1_02-a002.also	classes, part also	also names partners and local groups	a.c1_02-a002.tags	
+messaging_61_1.png	a.c1_02-a002.doc	document	Deputies Committee Briefer: USG Efforts to Counter Information Manipulation, p. 18	a.c1_02-a002.doc	
+messaging_61_1.png	a.c1_02-a011.place	place	Ukraine	a.c1_02-a011.place	
+messaging_61_1.png	a.c1_02-a011.q	quotation	targeted campaigns on key narratives and other creative communications products, such as podcasts and video blogs that air on national channels	a.c1_02-a011.q	
+messaging_61_1.png	a.c1_02-a011.doc	document	Information Memo: USAID's Response to Disinformation Across Bureaus, p. 28	a.c1_02-a011.doc	
+messaging_61_1.png	a.c1_02-a009.place	place	Ukraine; Russia	a.c1_02-a009.place	
+messaging_61_1.png	a.c1_02-a009.q	quotation	TCA's securing 410 publications in regional and national press, 3 TV broadcasts, and a social media trend resulting in 20,000 Facebook followers for Land Reform	a.c1_02-a009.q	
+messaging_61_1.png	a.c1_02-a009.also	classes, part also	also names social media	a.c1_02-a009.tags	
+messaging_61_1.png	a.c1_02-a009.doc	document	Information Memo: USAID's Response to Disinformation Across Bureaus, p. 32	a.c1_02-a009.doc	
+messaging_61_1.png	t.foot.selection	owner_sentence	The administration chose which files to post: nothing here is a share of USAID's work or budget.	t.selection	
+messaging_61_1.png	t.foot.attribution	owner_sentence	For 6 of the 61 a passage shows the audience was told that USAID or the U.S. government was behind the messaging. The catalogue has no passage showing an audience was not told. For the other 55 the passages do not address it, which is not a finding that the source was hidden.	t.attribution	
+messaging_61_1.png	t.foot.passage	text	The quoted words are the documents' own; the classes say what those words name, not what reached an audience.	t.foot.passage	
+messaging_61_1.png	t.foot.programs	text	11 of the 610 activities are programs described as a whole (for example a four-country campaign program); their 45 named parts (for example each country's campaign) are separate activities and are also counted. Without the 11 programs there would be 599. Of the 61 drawn here, 5 are programs described as a whole and 20 are named parts of a program (20 of them parts of a program also drawn here).	t.foot.programs	
+messaging_61_1.png	t.foot.grades	text	Paid for: the document shows USAID funding: an award, an amount, a purchase, a named grantee, or it presents the work as USAID's own program. At least two independent readers, all of them AI models, judged every activity under every test against its pages; a plain fit is one every reader who judged the fit found plain.	t.foot.grades	
+messaging_61_1.png	t.foot.classes	text	"The classes are this figure's, read from the drawn words only; quotations are cut from the row's quoted passage, ""..."" where words are left out, curly marks straightened. A third reader still missed about one known passage in five, so the files hold more than any version lists."	t.foot.classes	
+messaging_61_1.png	t.foot.src	text	Sources: the USAID Files as posted on usaid.gov (each row names its document and page); the catalogue and its tables, github.com/kevinnbass/usaid-files-analysis.	t.foot.src	
+messaging_61_2.png	t.kicker2	text	THE USAID FILES · PAID OR UNATTRIBUTED MESSAGING TO SHIFT WHAT AUDIENCES BELIEVE · IMAGE 2 OF 2	t.kicker2	
+messaging_61_2.png	t.title2	text	The other 31 of the 61: partners and local groups, social media, campaigns or narratives with no channel named, and 1 whose quoted words do not name the messaging	t.title2	
+messaging_61_2.png	t.sub2	text	"The same 61 activities as image 1 (paid for, a plain fit to the catalogue's test ""Paid or unattributed messaging to shift what audiences believe"", 214 activities in all): image 1 draws the 30 whose quoted words name ads, influencers or creators, or media and broadcasts; this image draws the rest."	t.sub2	
+messaging_61_2.png	t.strip2.h	text	DRAWN: PAID FOR AND A PLAIN FIT	t.strip2.h	
+messaging_61_2.png	t.strip2.n	text	61	t.strip2.n	
+messaging_61_2.png	t.strip2.lab	text	every one is a row below, grouped by what its quoted words name	t.strip2.lab	
+messaging_61_2.png	t.strip3.h	text	WHAT THE QUOTED WORDS NAME (EACH ACTIVITY ONCE)	t.strip3.h	
+messaging_61_2.png	c.ads.bar	class_label	Ads and boosted posts	c.ads.label	
+messaging_61_2.png	n.class.ads.bar	count	16	n.class.ads	
+messaging_61_2.png	c.creators.bar	class_label	Influencers and content creators	c.creators.label	
+messaging_61_2.png	n.class.creators.bar	count	9	n.class.creators	
+messaging_61_2.png	c.outlets.bar	class_label	Media and broadcasts	c.outlets.label	
+messaging_61_2.png	n.class.outlets.bar	count	5	n.class.outlets	
+messaging_61_2.png	c.partners.bar	class_label	Partners and local groups	c.partners.label	
+messaging_61_2.png	n.class.partners.bar	count	14	n.class.partners	
+messaging_61_2.png	c.social.bar	class_label	Social media	c.social.label	
+messaging_61_2.png	n.class.social.bar	count	1	n.class.social	
+messaging_61_2.png	c.campaigns.bar	class_label	Campaigns or narratives, no channel named	c.campaigns.label	
+messaging_61_2.png	n.class.campaigns.bar	count	15	n.class.campaigns	
+messaging_61_2.png	c.notsaid.bar	class_label	Messaging not named	c.notsaid.label	
+messaging_61_2.png	n.class.notsaid.bar	count	1	n.class.notsaid	
+messaging_61_2.png	t.legend.class	text	"Each activity is drawn once, under the first class its drawn words name, in the order of the bars above; ""also names"" gives the others."	t.legend.class	
+messaging_61_2.png	n.class.partners	count	14	n.class.partners	
+messaging_61_2.png	c.partners.label	class_label	Partners and local groups	c.partners.label	
+messaging_61_2.png	c.partners.def	class_def	the quoted words name a partner, CSOs, a coalition or civic actors making or carrying the messaging	c.partners.def	
+messaging_61_2.png	a.c1_01-a008.place	place	Georgia	a.c1_01-a008.place	
+messaging_61_2.png	a.c1_01-a008.q	quotation	the Coalition's activities primarily involve strategic communications campaigns providing alternative narratives to audiences vulnerable to MDM	a.c1_01-a008.q	
+messaging_61_2.png	a.c1_01-a008.prog	program_mark	A program described as a whole; its named parts are also counted	a.c1_01-a008.prog	
+messaging_61_2.png	a.c1_01-a008.doc	document	DRG-KER II Program Review of Information Integrity and Resilience Activities, p. 79	a.c1_01-a008.doc	
+messaging_61_2.png	a.c1_01-a011.place	place	Georgia	a.c1_01-a011.place	
+messaging_61_2.png	a.c1_01-a011.q	quotation	"the ""Fruits of Heroism"" social media campaign developed by the GIIP and its Georgian partners was designed to promote cohesion within Georgia"	a.c1_01-a011.q	
+messaging_61_2.png	a.c1_01-a011.prog	program_mark	A named part of a program also drawn here	a.c1_01-a011.prog	
+messaging_61_2.png	a.c1_01-a011.also	classes, part also	also names social media	a.c1_01-a011.tags	
+messaging_61_2.png	a.c1_01-a011.doc	document	DRG-KER II Program Review of Information Integrity and Resilience Activities, p. 25	a.c1_01-a011.doc	
+messaging_61_2.png	a.c1_01-a013.place	place	Georgia	a.c1_01-a013.place	
+messaging_61_2.png	a.c1_01-a013.q	quotation	the Coalition designed and promoted social media messages refuting Russian narratives about the war.	a.c1_01-a013.q	
+messaging_61_2.png	a.c1_01-a013.prog	program_mark	A named part of a program also drawn here	a.c1_01-a013.prog	
+messaging_61_2.png	a.c1_01-a013.also	classes, part also	also names social media	a.c1_01-a013.tags	
+messaging_61_2.png	a.c1_01-a013.doc	document	DRG-KER II Program Review of Information Integrity and Resilience Activities, p. 79	a.c1_01-a013.doc	
+messaging_61_2.png	a.c1_01-a014.place	place	Georgia	a.c1_01-a014.place	
+messaging_61_2.png	a.c1_01-a014.q	quotation	The GIIP and its partners created a social media campaign designed to elevate other sources of civic pride in Gori.	a.c1_01-a014.q	
+messaging_61_2.png	a.c1_01-a014.prog	program_mark	A named part of a program also drawn here	a.c1_01-a014.prog	
+messaging_61_2.png	a.c1_01-a014.also	classes, part also	also names social media	a.c1_01-a014.tags	
+messaging_61_2.png	a.c1_01-a014.doc	document	DRG-KER II Program Review of Information Integrity and Resilience Activities, p. 55	a.c1_01-a014.doc	
+messaging_61_2.png	a.c1_03-a034.place	place	Indonesia	a.c1_03-a034.place	
+messaging_61_2.png	a.c1_03-a034.q	quotation	MADANI works to improve the way CSOs access and create content so that they can ... 3) create alternate narratives to counter mis/disinformation.	a.c1_03-a034.q	
+messaging_61_2.png	a.c1_03-a034.doc	document	DRG-KER II Program Review of Information Integrity and Resilience Activities, p. 94	a.c1_03-a034.doc	
+messaging_61_2.png	a.c1_03-a038.place	place	Iraq	a.c1_03-a038.place	
+messaging_61_2.png	a.c1_03-a038.q	quotation	CPS/OTI supported an Iraqi CSO with technical and material assistance to call attention to hate speech by using memes and cartoons	a.c1_03-a038.q	
+messaging_61_2.png	a.c1_03-a038.doc	document	Disinformation Activity Data Sheet, p. 41	a.c1_03-a038.doc	
+messaging_61_2.png	a.c1_01-a054.place	place	Libya	a.c1_01-a054.place	
+messaging_61_2.png	a.c1_01-a054.q	quotation	ABA ROLI also supports the Bedaya social media campaign, which uses multiple social media platforms to build awareness of current social issues	a.c1_01-a054.q	
+messaging_61_2.png	a.c1_01-a054.also	classes, part also	also names social media	a.c1_01-a054.tags	
+messaging_61_2.png	a.c1_01-a054.doc	document	DRG-KER II Program Review of Information Integrity and Resilience Activities, p. 108	a.c1_01-a054.doc	
+messaging_61_2.png	a.c1_01-a056.place	place	Libya	a.c1_01-a056.place	
+messaging_61_2.png	a.c1_01-a056.q	quotation	CPS/OTI helped civic actors produce and disseminate moderate messaging relevant to current issues.	a.c1_01-a056.q	
+messaging_61_2.png	a.c1_01-a056.prog	program_mark	A program described as a whole; its named parts are also counted	a.c1_01-a056.prog	
+messaging_61_2.png	a.c1_01-a056.doc	document	Disinformation Activity Data Sheet, p. 50	a.c1_01-a056.doc	
+messaging_61_2.png	a.c1_01-a057.place	place	Libya	a.c1_01-a057.place	
+messaging_61_2.png	a.c1_01-a057.q	quotation	CPS/OTI supported a Libyan CSO with technical and material assistance to support the implementation of a campaign to calls attention to hate speech	a.c1_01-a057.q	
+messaging_61_2.png	a.c1_01-a057.prog	program_mark	A named part of a program also drawn here	a.c1_01-a057.prog	
+messaging_61_2.png	a.c1_01-a057.doc	document	Disinformation Activity Data Sheet, p. 50	a.c1_01-a057.doc	
+messaging_61_2.png	a.c1_01-a060.place	place	Libya	a.c1_01-a060.place	
+messaging_61_2.png	a.c1_01-a060.q	quotation	Our implementing partner BBC media action (BBCMA) is blocked by Meta from boosting their postings to share public interest stories ... countering mis/disinformation	a.c1_01-a060.q	
+messaging_61_2.png	a.c1_01-a060.doc	document	USAID Meta engagement, p. 12	a.c1_01-a060.doc	
+messaging_61_2.png	a.c1_03-a101.place	place	Nigeria	a.c1_03-a101.place	
+messaging_61_2.png	a.c1_03-a101.q	quotation	we (though our Breakthrough partner) are collaborating with BMGF and its partner Saatchi in Nigeria to use social media to strengthen vaccine confidence	a.c1_03-a101.q	
+messaging_61_2.png	a.c1_03-a101.also	classes, part also	also names social media	a.c1_03-a101.tags	
+messaging_61_2.png	a.c1_03-a101.doc	document	Re: Alliance for Advancing Health Online 20210618, p. 1	a.c1_03-a101.doc	
+messaging_61_2.png	a.c3_03-a003.place	place	Serbia	a.c3_03-a003.place	
+messaging_61_2.png	a.c3_03-a003.q	quotation	USAID/Serbia has continued to work with their partner, Propulsion, to engage more youth on issues of economic growth through connection to the West.	a.c3_03-a003.q	
+messaging_61_2.png	a.c3_03-a003.doc	document	Information Resilience Council: Strategic Communications Campaigns Summary Report, p. 5	a.c3_03-a003.doc	
+messaging_61_2.png	a.c1_02-a001.place	place	Ukraine	a.c1_02-a001.place	
+messaging_61_2.png	a.c1_02-a001.q	quotation	the StratCom working groups, have helped civil society partners, media experts, and Ukrainian government representatives coordinate their communication activities	a.c1_02-a001.q	
+messaging_61_2.png	a.c1_02-a001.doc	document	Justification Language for Information Integrity and Resilience, p. 2	a.c1_02-a001.doc	
+messaging_61_2.png	a.c1_05-a064.place	place	No place named	a.c1_05-a064.place	
+messaging_61_2.png	a.c1_05-a064.q	quotation	USAID provides grants to health organizations to conduct public health campaigns combatting COVID-19 disinformation	a.c1_05-a064.q	
+messaging_61_2.png	a.c1_05-a064.doc	document	Information Memo: USAID's Response to Disinformation Across Bureaus, p. 1	a.c1_05-a064.doc	
+messaging_61_2.png	n.class.social	count	1	n.class.social	
+messaging_61_2.png	c.social.label	class_label	Social media	c.social.label	
+messaging_61_2.png	c.social.def	class_def	the quoted words name social media, social networks or Facebook	c.social.def	
+messaging_61_2.png	a.c1_05-a031.place	place	No place named	a.c1_05-a031.place	
+messaging_61_2.png	a.c1_05-a031.q	quotation	Carried out gender awareness campaigns within social networks.	a.c1_05-a031.q	
+messaging_61_2.png	a.c1_05-a031.doc	document	DRG-KER II Program Review of Information Integrity and Resilience Activities, p. 40	a.c1_05-a031.doc	
+messaging_61_2.png	n.class.campaigns	count	15	n.class.campaigns	
+messaging_61_2.png	c.campaigns.label	class_label	Campaigns or narratives, no channel named	c.campaigns.label	
+messaging_61_2.png	c.campaigns.def	class_def	the quoted words name only campaigns, messaging, narratives or communications	c.campaigns.def	
+messaging_61_2.png	a.c1_03-a093.place	place	El Salvador; Peru	a.c1_03-a093.place	
+messaging_61_2.png	a.c1_03-a093.q	quotation	to produce formative and actionable research rooted in local values to support strategic messaging that fortifies democratic values	a.c1_03-a093.q	
+messaging_61_2.png	a.c1_03-a093.doc	document	Disinformation Activity Data Sheet, p. 32	a.c1_03-a093.doc	
+messaging_61_2.png	a.c1_01-a004.place	place	Georgia	a.c1_01-a004.place	
+messaging_61_2.png	a.c1_01-a004.q	quotation	Used audience research and focus groups to inform and design collaborative communications campaigns	a.c1_01-a004.q	
+messaging_61_2.png	a.c1_01-a004.prog	program_mark	A named part of a program also drawn here	a.c1_01-a004.prog	
+messaging_61_2.png	a.c1_01-a004.doc	document	Talking Points from NORC's Program Review, OGP Conference, p. 3	a.c1_01-a004.doc	
+messaging_61_2.png	a.c1_01-a010.place	place	Georgia	a.c1_01-a010.place	
+messaging_61_2.png	a.c1_01-a010.q	quotation	"activities supported by the Communications Hub include ""Disinformation Dishonors our Heroes,"" which attempted to use Georgian patriotism to discourage sharing of untrustworthy media content"	a.c1_01-a010.q	
+messaging_61_2.png	a.c1_01-a010.prog	program_mark	A named part of a program also drawn here	a.c1_01-a010.prog	
+messaging_61_2.png	a.c1_01-a010.doc	document	DRG-KER II Program Review of Information Integrity and Resilience Activities, p. 80	a.c1_01-a010.doc	
+messaging_61_2.png	a.c1_01-a012.place	place	Georgia	a.c1_01-a012.place	
+messaging_61_2.png	a.c1_01-a012.q	quotation	"The ""EU NOW"" campaign spreads awareness of the tangible benefits of EU membership ... this large-scale multimedia campaign has reached about a third of Georgia's population."	a.c1_01-a012.q	
+messaging_61_2.png	a.c1_01-a012.prog	program_mark	A named part of a program also drawn here	a.c1_01-a012.prog	
+messaging_61_2.png	a.c1_01-a012.doc	document	Primer: Regional Best Practices, p. 4	a.c1_01-a012.doc	
+messaging_61_2.png	a.c1_01-a015.place	place	Georgia	a.c1_01-a015.place	
+messaging_61_2.png	a.c1_01-a015.q	quotation	The GIIP's design sprints develop communications campaigns, for example around reclaiming patriotic Georgian symbols from the far right	a.c1_01-a015.q	
+messaging_61_2.png	a.c1_01-a015.prog	program_mark	A named part of a program also drawn here	a.c1_01-a015.prog	
+messaging_61_2.png	a.c1_01-a015.doc	document	DRG-KER II Program Review of Information Integrity and Resilience Activities, p. 80	a.c1_01-a015.doc	
+messaging_61_2.png	a.c1_01-a016.place	place	Georgia	a.c1_01-a016.place	
+messaging_61_2.png	a.c1_01-a016.q	quotation	their communications campaigns sometimes focus on minority communities in regions where speakers of minority languages are more vulnerable to disinformation narratives.	a.c1_01-a016.q	
+messaging_61_2.png	a.c1_01-a016.prog	program_mark	A named part of a program also drawn here	a.c1_01-a016.prog	
+messaging_61_2.png	a.c1_01-a016.doc	document	DRG-KER II Program Review of Information Integrity and Resilience Activities, p. 81	a.c1_01-a016.doc	
+messaging_61_2.png	a.c1_03-a035.place	place	Iraq	a.c1_03-a035.place	
+messaging_61_2.png	a.c1_03-a035.q	quotation	Embassy is already putting out a large reputational campaign for USG that Mission is feeding into	a.c1_03-a035.q	
+messaging_61_2.png	a.c1_03-a035.doc	document	Disinformation Pilot Campaigns Concept Note, p. 11	a.c1_03-a035.doc	
+messaging_61_2.png	a.c1_01-a035.place	place	Kenya	a.c1_01-a035.place	
+messaging_61_2.png	a.c1_01-a035.q	quotation	Flood response - Campaign reached 765 times more people, boosted video views January 1,652-fold, and increased engagement by 489x compared to organic performance.	a.c1_01-a035.q	
+messaging_61_2.png	a.c1_01-a035.prog	program_mark	A named part of a program also drawn here	a.c1_01-a035.prog	
+messaging_61_2.png	a.c1_01-a035.doc	document	Information Memo: IRC Communications Campaigns, with DAPP Queries, p. 3	a.c1_01-a035.doc	
+messaging_61_2.png	a.c1_01-a037.place	place	Kenya	a.c1_01-a037.place	
+messaging_61_2.png	a.c1_01-a037.q	quotation	AMCHAM Plenary Campaign amplified reach by 1,257 times, boosted video views 671-fold, and increased engagement by 321x compared to organic performance.	a.c1_01-a037.q	
+messaging_61_2.png	a.c1_01-a037.prog	program_mark	A named part of a program also drawn here	a.c1_01-a037.prog	
+messaging_61_2.png	a.c1_01-a037.doc	document	Information Memo: IRC Communications Campaigns, with DAPP Queries, p. 3	a.c1_01-a037.doc	
+messaging_61_2.png	a.c1_01-a040.place	place	Kenya	a.c1_01-a040.place	
+messaging_61_2.png	a.c1_01-a040.q	quotation	the international youth day campaign that the mission created to promote USAID's positive partnership with the youth as a result of the Gen Z protests	a.c1_01-a040.q	
+messaging_61_2.png	a.c1_01-a040.prog	program_mark	A named part of a program also drawn here	a.c1_01-a040.prog	
+messaging_61_2.png	a.c1_01-a040.doc	document	Information Memo: IRC Communications Campaigns, with DAPP Queries, p. 4	a.c1_01-a040.doc	
+messaging_61_2.png	a.c1_02-a025.place	place	Ukraine; Georgia; Sudan; Mali	a.c1_02-a025.place	
+messaging_61_2.png	a.c1_02-a025.q	quotation	regional bureaus have been using evidence-based affirmative messaging, including value based narratives on democracy	a.c1_02-a025.q	
+messaging_61_2.png	a.c1_02-a025.doc	document	Information Resilience Council: Strategic Communications Campaigns Summary Report, p. 1	a.c1_02-a025.doc	
+messaging_61_2.png	a.c1_05-a039.place	place	No place named	a.c1_05-a039.place	
+messaging_61_2.png	a.c1_05-a039.q	quotation	USAID is investing in more proactive strategic communication and crisis response capability for affirmative positive messaging about USAID's efforts to help partner countries	a.c1_05-a039.q	
+messaging_61_2.png	a.c1_05-a039.doc	document	Action Memo: Agency Information Integrity and Resilience Guidance (Approved), p. 19	a.c1_05-a039.doc	
+messaging_61_2.png	a.c1_05-a040.place	place	No place named	a.c1_05-a040.place	
+messaging_61_2.png	a.c1_05-a040.q	quotation	Funding public information campaigns to raise awareness about violence or atrocities and build pressure for action	a.c1_05-a040.q	
+messaging_61_2.png	a.c1_05-a040.doc	document	Justification Language for Information Integrity and Resilience, p. 1	a.c1_05-a040.doc	
+messaging_61_2.png	a.c3_11-a010.place	place	No place named	a.c3_11-a010.place	
+messaging_61_2.png	a.c3_11-a010.q	quotation	increasing Missions' capacities to conduct strategic communication campaigns in countries with USAID activities	a.c3_11-a010.q	
+messaging_61_2.png	a.c3_11-a010.doc	document	Briefer: Administrator Power's Remarks for a Senior-Level IRC Meeting (Final), p. 3	a.c3_11-a010.doc	
+messaging_61_2.png	a.c3_11-a012.place	place	No place named	a.c3_11-a012.place	
+messaging_61_2.png	a.c3_11-a012.q	quotation	Develop proactive values-based narratives that can advance democratic principles more effectively	a.c3_11-a012.q	
+messaging_61_2.png	a.c3_11-a012.doc	document	Information Integrity and Resilience Workshop: Values-Based Narratives, p. 2	a.c3_11-a012.doc	
+messaging_61_2.png	n.class.notsaid	count	1	n.class.notsaid	
+messaging_61_2.png	c.notsaid.label	class_label	Messaging not named	c.notsaid.label	
+messaging_61_2.png	c.notsaid.def	class_def	the quoted words do not name the messaging itself	c.notsaid.def	
+messaging_61_2.png	a.c1_03-a083.place	place	Afghanistan	a.c1_03-a083.place	
+messaging_61_2.png	a.c1_03-a083.q	quotation	Through social listening this activity identified, analyzed and contextualized narrative trends, particularly of disinformation and hate speech, across social and traditional media.	a.c1_03-a083.q	
+messaging_61_2.png	a.c1_03-a083.note	note	The activity's only passage graded paid for under the test.	a.c1_03-a083.note	
+messaging_61_2.png	a.c1_03-a083.doc	document	Disinformation Activity Data Sheet, p. 5	a.c1_03-a083.doc	
+messaging_61_2.png	t.foot.selection	owner_sentence	The administration chose which files to post: nothing here is a share of USAID's work or budget.	t.selection	
+messaging_61_2.png	t.foot.attribution	owner_sentence	For 6 of the 61 a passage shows the audience was told that USAID or the U.S. government was behind the messaging. The catalogue has no passage showing an audience was not told. For the other 55 the passages do not address it, which is not a finding that the source was hidden.	t.attribution	
+messaging_61_2.png	t.foot.passage	text	The quoted words are the documents' own; the classes say what those words name, not what reached an audience.	t.foot.passage	
+messaging_61_2.png	t.foot.programs	text	11 of the 610 activities are programs described as a whole (for example a four-country campaign program); their 45 named parts (for example each country's campaign) are separate activities and are also counted. Without the 11 programs there would be 599. Of the 61 drawn here, 5 are programs described as a whole and 20 are named parts of a program (20 of them parts of a program also drawn here).	t.foot.programs	
+messaging_61_2.png	t.foot.grades	text	Paid for: the document shows USAID funding: an award, an amount, a purchase, a named grantee, or it presents the work as USAID's own program. At least two independent readers, all of them AI models, judged every activity under every test against its pages; a plain fit is one every reader who judged the fit found plain.	t.foot.grades	
+messaging_61_2.png	t.foot.classes	text	"The classes are this figure's, read from the drawn words only; quotations are cut from the row's quoted passage, ""..."" where words are left out, curly marks straightened. A third reader still missed about one known passage in five, so the files hold more than any version lists."	t.foot.classes	
+messaging_61_2.png	t.foot.src	text	Sources: the USAID Files as posted on usaid.gov (each row names its document and page); the catalogue and its tables, github.com/kevinnbass/usaid-files-analysis.	t.foot.src	

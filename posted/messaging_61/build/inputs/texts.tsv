@@ -1,0 +1,25 @@
+id	text	source
+t.kicker	THE USAID FILES · PAID OR UNATTRIBUTED MESSAGING TO SHIFT WHAT AUDIENCES BELIEVE · IMAGE 1 OF 2	lane wording; test name from the CATALOGUE.md section heading
+t.title	"{n.u} activities the USAID Files show as paid for, each a plain fit to ""Paid or unattributed messaging to shift what audiences believe"": the quoted words of {n.class.ads} name ads or boosted posts"	lane wording from record counts (the data owner's form at its ruling of 2026-12-08)
+t.sub	"Of the {n.all} activities that the published version of the catalogue (2026-12-07c) finds in the 459 files posted on usaid.gov as the ""USAID Files"", {n.t3} meet its test ""Paid or unattributed messaging to shift what audiences believe"". Drawn below, all of them: the {n.u} of the {n.t3} that the documents show as paid for and that the readers found a plain fit to the test."	CATALOGUE.md; record counts
+t.strip1.h	ALL {n.t3} UNDER THE TEST	record counts
+t.strip1.fit	{n.t3.plain} a plain fit · {n.t3.strained} strained · {n.t3.split} split	record counts
+t.strip2.h	DRAWN: PAID FOR AND A PLAIN FIT	lane wording
+t.strip2.n	{n.u}	record count
+t.strip2.lab	every one is a row below, grouped by what its quoted words name	lane wording
+t.strip3.h	WHAT THE QUOTED WORDS NAME (EACH ACTIVITY ONCE)	lane wording
+t.strip4.h	COUNTRIES NAMED (ACTIVITIES OF THE {n.u})	lane wording; CUTS.md places rule
+t.strip4.note	"{n.u.countries} countries in all; {n.u.no_country} of the {n.u} name no country (a region, ""global"" or no place). An activity naming two countries counts under each."	record counts; CUTS.md places rule
+t.att.h	WHAT THE PASSAGES SAY OF THE SOURCE (THE {n.u})	lane wording
+t.att.told	a passage shows the audience was told that USAID or the U.S. government was behind the messaging	the data owner's attribution sentence, its words
+t.att.hidden	a passage shows an audience was not told	the data owner's attribution sentence, its words
+t.att.ns	the passages do not address it	the data owner's attribution sentence, its words
+t.legend.class	"Each activity is drawn once, under the first class its drawn words name, in the order of the bars above; ""also names"" gives the others."	lane wording
+t.foot.passage	The quoted words are the documents' own; the classes say what those words name, not what reached an audience.	lane wording
+t.foot.programs	{t.programs} Of the {n.u} drawn here, {n.u.programs} are programs described as a whole and {n.u.parts} are named parts of a program ({n.u.parts_with_program_in_u} of them parts of a program also drawn here).	CUTS.md word for word, then record counts
+t.foot.grades	Paid for: the document shows USAID funding: an award, an amount, a purchase, a named grantee, or it presents the work as USAID's own program. At least two independent readers, all of them AI models, judged every activity under every test against its pages; a plain fit is one every reader who judged the fit found plain.	CATALOGUE.md grade definition; the foot the data owner passed on the monitoring figure
+t.foot.classes	"The classes are this figure's, read from the drawn words only; quotations are cut from the row's quoted passage, ""..."" where words are left out, curly marks straightened. A third reader still missed about one known passage in five, so the files hold more than any version lists."	lane wording; last sentence from CUTS.md
+t.foot.src	Sources: the USAID Files as posted on usaid.gov (each row names its document and page); the catalogue and its tables, github.com/kevinnbass/usaid-files-analysis.	pattern foot
+t.kicker2	THE USAID FILES · PAID OR UNATTRIBUTED MESSAGING TO SHIFT WHAT AUDIENCES BELIEVE · IMAGE 2 OF 2	lane wording
+t.title2	The other {n.img2} of the {n.u}: partners and local groups, social media, campaigns or narratives with no channel named, and {n.class.notsaid} whose quoted words do not name the messaging	lane wording from record counts
+t.sub2	"The same {n.u} activities as image 1 (paid for, a plain fit to the catalogue's test ""Paid or unattributed messaging to shift what audiences believe"", {n.t3} activities in all): image 1 draws the {n.img1} whose quoted words name ads, influencers or creators, or media and broadcasts; this image draws the rest."	lane wording from record counts

@@ -1,0 +1,380 @@
+image	element	kind	text	record_id	draft_basis
+monitoring_67_1.png	t.kicker	text	THE USAID FILES · MONITORING WHAT PEOPLE, PAGES AND OUTLETS SAY · IMAGE 1 OF 2	t.kicker	
+monitoring_67_1.png	t.title	text	"67 activities the USAID Files show as paid for, each a plain fit to ""Monitoring what people, pages and outlets say"": the quoted words of 26 name social media, online posts or accounts"	t.title	
+monitoring_67_1.png	t.sub	text	"Of the 610 activities that the published version of the catalogue (2026-12-07c) finds in the 459 files posted on usaid.gov as the ""USAID Files"", 235 meet its test ""Monitoring what people, pages and outlets say"", the largest of its six tests. Drawn below, all of them: the 67 of the 235 that the documents show as paid for and that the readers found a plain fit to the test."	t.sub	
+monitoring_67_1.png	t.strip1.h	text	ALL 235 UNDER THE TEST	t.strip1.h	
+monitoring_67_1.png	n.t2.paid_for	count	92	n.t2.paid_for	
+monitoring_67_1.png	n.t2.paid_for.lab	count, part grade	paid for	n.t2.paid_for	
+monitoring_67_1.png	n.t2.done	count	52	n.t2.done	
+monitoring_67_1.png	n.t2.done.lab	count, part grade	done	n.t2.done	
+monitoring_67_1.png	n.t2.proposed	count	79	n.t2.proposed	
+monitoring_67_1.png	n.t2.proposed.lab	count, part grade	proposed	n.t2.proposed	
+monitoring_67_1.png	n.t2.discussed	count	12	n.t2.discussed	
+monitoring_67_1.png	n.t2.discussed.lab	count, part grade	discussed	n.t2.discussed	
+monitoring_67_1.png	t.strip1.fit	text	131 a plain fit · 70 strained · 34 split	t.strip1.fit	
+monitoring_67_1.png	t.strip2.h	text	DRAWN: PAID FOR AND A PLAIN FIT	t.strip2.h	
+monitoring_67_1.png	t.strip2.n	text	67	t.strip2.n	
+monitoring_67_1.png	t.strip2.lab	text	every one is a row below, grouped by what its quoted words say was watched	t.strip2.lab	
+monitoring_67_1.png	t.strip3.h	text	WHAT WAS WATCHED, BY THE QUOTED WORDS (EACH ACTIVITY ONCE)	t.strip3.h	
+monitoring_67_1.png	c.social.bar	class_label	Social media	c.social.label	
+monitoring_67_1.png	n.class.social.bar	count	26	n.class.social	
+monitoring_67_1.png	c.general.bar	class_label	Disinformation, no medium named	c.general.label	
+monitoring_67_1.png	n.class.general.bar	count	12	n.class.general	
+monitoring_67_1.png	c.news.bar	class_label	News media	c.news.label	
+monitoring_67_1.png	n.class.news.bar	count	10	n.class.news	
+monitoring_67_1.png	c.actors.bar	class_label	Who spreads it	c.actors.label	
+monitoring_67_1.png	n.class.actors.bar	count	8	n.class.actors	
+monitoring_67_1.png	c.elections.bar	class_label	Elections	c.elections.label	
+monitoring_67_1.png	n.class.elections.bar	count	5	n.class.elections	
+monitoring_67_1.png	c.politicians.bar	class_label	Politicians and candidates	c.politicians.label	
+monitoring_67_1.png	n.class.politicians.bar	count	3	n.class.politicians	
+monitoring_67_1.png	c.hate.bar	class_label	Hate speech	c.hate.label	
+monitoring_67_1.png	n.class.hate.bar	count	2	n.class.hate	
+monitoring_67_1.png	c.notsaid.bar	class_label	Not said in the quoted words	c.notsaid.label	
+monitoring_67_1.png	n.class.notsaid.bar	count	1	n.class.notsaid	
+monitoring_67_1.png	t.strip4.h	text	COUNTRIES NAMED (ACTIVITIES OF THE 67)	t.strip4.h	
+monitoring_67_1.png	n.u.place1.name	count, part name	Ukraine	n.u.place1	
+monitoring_67_1.png	n.u.place1.n	count, part n	15	n.u.place1	
+monitoring_67_1.png	n.u.place2.name	count, part name	Georgia	n.u.place2	
+monitoring_67_1.png	n.u.place2.n	count, part n	10	n.u.place2	
+monitoring_67_1.png	n.u.place3.name	count, part name	Libya	n.u.place3	
+monitoring_67_1.png	n.u.place3.n	count, part n	6	n.u.place3	
+monitoring_67_1.png	n.u.place4.name	count, part name	Kyrgyz Republic	n.u.place4	
+monitoring_67_1.png	n.u.place4.n	count, part n	4	n.u.place4	
+monitoring_67_1.png	n.u.place5.name	count, part name	Moldova	n.u.place5	
+monitoring_67_1.png	n.u.place5.n	count, part n	4	n.u.place5	
+monitoring_67_1.png	n.u.place6.name	count, part name	Philippines	n.u.place6	
+monitoring_67_1.png	n.u.place6.n	count, part n	4	n.u.place6	
+monitoring_67_1.png	n.u.place7.name	count, part name	Ethiopia	n.u.place7	
+monitoring_67_1.png	n.u.place7.n	count, part n	3	n.u.place7	
+monitoring_67_1.png	n.u.each2	count, part bucket	2	n.u.each2	
+monitoring_67_1.png	n.u.place8.name	count, part name	Afghanistan	n.u.place8	
+monitoring_67_1.png	n.u.place9.name	count, part name	Belarus	n.u.place9	
+monitoring_67_1.png	n.u.place10.name	count, part name	Ecuador	n.u.place10	
+monitoring_67_1.png	n.u.place11.name	count, part name	Iraq	n.u.place11	
+monitoring_67_1.png	n.u.each1	count, part bucket	1	n.u.each1	
+monitoring_67_1.png	n.u.place12.name	count, part name	Armenia	n.u.place12	
+monitoring_67_1.png	n.u.place13.name	count, part name	Burkina Faso	n.u.place13	
+monitoring_67_1.png	n.u.place14.name	count, part name	Burma (Myanmar)	n.u.place14	
+monitoring_67_1.png	n.u.place15.name	count, part name	Honduras	n.u.place15	
+monitoring_67_1.png	n.u.place16.name	count, part name	Indonesia	n.u.place16	
+monitoring_67_1.png	n.u.place17.name	count, part name	Kenya	n.u.place17	
+monitoring_67_1.png	n.u.place18.name	count, part name	Kosovo	n.u.place18	
+monitoring_67_1.png	n.u.place19.name	count, part name	Lebanon	n.u.place19	
+monitoring_67_1.png	n.u.place20.name	count, part name	Mali	n.u.place20	
+monitoring_67_1.png	n.u.place21.name	count, part name	Nepal	n.u.place21	
+monitoring_67_1.png	n.u.place22.name	count, part name	Niger	n.u.place22	
+monitoring_67_1.png	n.u.place23.name	count, part name	Nigeria	n.u.place23	
+monitoring_67_1.png	n.u.place24.name	count, part name	Peru	n.u.place24	
+monitoring_67_1.png	n.u.place25.name	count, part name	Serbia	n.u.place25	
+monitoring_67_1.png	n.u.place26.name	count, part name	Sudan	n.u.place26	
+monitoring_67_1.png	n.u.place27.name	count, part name	Yemen	n.u.place27	
+monitoring_67_1.png	n.u.place28.name	count, part name	Zambia	n.u.place28	
+monitoring_67_1.png	t.strip4.note	text	"28 countries in all; 12 of the 67 name no country (a region, ""global"" or no place). An activity naming two countries counts under each."	t.strip4.note	
+monitoring_67_1.png	t.legend.red	text	Red: the same passage says accounts or pages were removed, disabled or deactivated; the red words are the page's own.	t.legend.red	
+monitoring_67_1.png	t.legend.class	text	"Each activity is drawn once, under the first class its drawn words name in the order of the bars above; ""also names"" gives the others."	t.legend.class	
+monitoring_67_1.png	n.class.social	count	26	n.class.social	
+monitoring_67_1.png	c.social.label	class_label	Social media	c.social.label	
+monitoring_67_1.png	c.social.def	class_def	the quoted words name social media, a platform, social listening, or online posts, pages, accounts or conversation	c.social.def	
+monitoring_67_1.png	a.c1_03-a083.place	place	Afghanistan	a.c1_03-a083.place	
+monitoring_67_1.png	a.c1_03-a083.q	quotation	Through social listening this activity identified, analyzed and contextualized narrative trends, particularly of disinformation and hate speech, across social and traditional media.	a.c1_03-a083.q	
+monitoring_67_1.png	a.c1_03-a083.also	classes, part also	also names news media, hate speech	a.c1_03-a083.tags	
+monitoring_67_1.png	a.c1_03-a083.doc	document	Disinformation Activity Data Sheet, p. 5	a.c1_03-a083.doc	
+monitoring_67_1.png	a.c1_03-a039.place	place	Belarus	a.c1_03-a039.place	
+monitoring_67_1.png	a.c1_03-a039.q	quotation	USAID, through our media activity implemented by Internews, has funded Sense Analytics and the Center for New Ideas to track disinformation on social media platforms.	a.c1_03-a039.q	
+monitoring_67_1.png	a.c1_03-a039.doc	document	Information Integrity Social Media Monitoring: Disinformation Report, July–August 2024, p. 1	a.c1_03-a039.doc	
+monitoring_67_1.png	a.c1_01-a001.place	place	Burkina Faso	a.c1_01-a001.place	
+monitoring_67_1.png	a.c1_01-a001.q	quotation	Supporting CENI to better track and ... report accounts spreading ... manipulated content	a.c1_01-a001.q	
+monitoring_67_1.png	a.c1_01-a001.note	note	The slide's two columns run together in the row's words; the left-out words belong to the other column.	a.c1_01-a001.note	
+monitoring_67_1.png	a.c1_01-a001.doc	document	Information Integrity in the Sahel, p. 6	a.c1_01-a001.doc	
+monitoring_67_1.png	a.c1_03-a063.place	place	Ethiopia	a.c1_03-a063.place	
+monitoring_67_1.png	a.c1_03-a063.q	quotation	OTI also supports a local organization in producing biweekly social media monitoring reports.	a.c1_03-a063.q	
+monitoring_67_1.png	a.c1_03-a063.doc	document	Information Memo: USAID's Response to Disinformation Across Bureaus, p. 6	a.c1_03-a063.doc	
+monitoring_67_1.png	a.c3_07-a004.place	place	Ethiopia	a.c3_07-a004.place	
+monitoring_67_1.png	a.c3_07-a004.q	quotation	With platforms on Facebook, Twitter, and Telegram, EthiopiaCheck investigates and verifies or debunks media information, images and social media posts.	a.c3_07-a004.q	
+monitoring_67_1.png	a.c3_07-a004.doc	document	Information Integrity and Resilience in Electoral Processes, p. 2	a.c3_07-a004.doc	
+monitoring_67_1.png	a.c1_01-a006.place	place	Georgia	a.c1_01-a006.place	
+monitoring_67_1.png	a.c1_01-a006.q	quotation	The GIIP uses survey data, focus groups, sentiment analysis from social media, and other tools to study potential audiences and identify MDM narratives	a.c1_01-a006.q	
+monitoring_67_1.png	a.c1_01-a006.doc	document	DRG-KER II Program Review of Information Integrity and Resilience Activities, p. 55	a.c1_01-a006.doc	
+monitoring_67_1.png	a.c1_01-a017.place	place	Georgia	a.c1_01-a017.place	
+monitoring_67_1.png	a.c1_01-a017.q	quotation	"Analyze online narratives and identify actors engaging in ""coordinated inauthentic behavior""."	a.c1_01-a017.q	
+monitoring_67_1.png	a.c1_01-a017.q2	quotation_plain	The partner will share a list of accounts with Facebook/Meta who in turn will dig deeper and ultimately take them down or de-promote content.	a.c1_01-a017.q2	
+monitoring_67_1.png	a.c1_01-a017.prog	program_mark	A named part of a program also drawn here	a.c1_01-a017.prog	
+monitoring_67_1.png	a.c1_01-a017.also	classes, part also	also names who spreads it	a.c1_01-a017.tags	
+monitoring_67_1.png	a.c1_01-a017.doc	document	Responding to Social Media Targeting 2022 03 30, p. 2	a.c1_01-a017.doc	
+monitoring_67_1.png	a.c1_01-a020.place	place	Georgia	a.c1_01-a020.place	
+monitoring_67_1.png	a.c1_01-a020.q	quotation	have helped uncover several incidents of coordinated inauthentic behavior on Facebook by multiple groups, foreign and domestic, engaging in disinformation efforts	a.c1_01-a020.q	
+monitoring_67_1.png	a.c1_01-a020.q2	quotation_red	As a result of their digital forensics efforts, Facebook removed dozens of accounts and pages.	a.c1_01-a020.q2	
+monitoring_67_1.png	a.c1_01-a020.doc	document	Deputies Committee Briefer: USG Efforts to Counter Information Manipulation, p. 17	a.c1_01-a020.doc	
+monitoring_67_1.png	a.c1_03-a030.place	place	Indonesia	a.c1_03-a030.place	
+monitoring_67_1.png	a.c1_03-a030.q	quotation	scrapes approximately 8500 images per day from Indonesian social media on Twitter, Instagram, Facebook based on misinformation keywords identified by local partners	a.c1_03-a030.q	
+monitoring_67_1.png	a.c1_03-a030.doc	document	Deputies Committee Briefer: USG Efforts to Counter Information Manipulation, p. 14	a.c1_03-a030.doc	
+monitoring_67_1.png	a.c1_03-a038.place	place	Iraq	a.c1_03-a038.place	
+monitoring_67_1.png	a.c1_03-a038.q	quotation	CPS/OTI also conducted a social media analysis in 2020 that identified overarching narratives, influencers and influencing groups, and inauthentic behavior that influenced Iraqi social media.	a.c1_03-a038.q	
+monitoring_67_1.png	a.c1_03-a038.also	classes, part also	also names who spreads it	a.c1_03-a038.tags	
+monitoring_67_1.png	a.c1_03-a038.doc	document	Disinformation Activity Data Sheet, p. 41	a.c1_03-a038.doc	
+monitoring_67_1.png	a.c1_01-a028.place	place	Kenya; East Africa	a.c1_01-a028.place	
+monitoring_67_1.png	a.c1_01-a028.q	quotation	Social listening consisted of keyword monitoring across multiple platforms.	a.c1_01-a028.q	
+monitoring_67_1.png	a.c1_01-a028.paid	owner_line	"These words are from a passage graded done. Paid for: the pilot's budget lists ""social listening, data analysis"" (Information Resilience Council Communications Working Group Update, p. 1)."	a.c1_01-a028.paid	
+monitoring_67_1.png	a.c1_01-a028.prog	program_mark	A named part of a program not drawn here	a.c1_01-a028.prog	
+monitoring_67_1.png	a.c1_01-a028.doc	document	IRC Kenya Ad Pilot Debrief (Extended), p. 16	a.c1_01-a028.doc	
+monitoring_67_1.png	a.c1_03-a099.place	place	Kosovo	a.c1_03-a099.place	
+monitoring_67_1.png	a.c1_03-a099.q	quotation	conducted an analysis of social media posts and online news articles from January 2022 to November 2023 to identify the prevalence of gendered information manipulation	a.c1_03-a099.q	
+monitoring_67_1.png	a.c1_03-a099.also	classes, part also	also names news media	a.c1_03-a099.tags	
+monitoring_67_1.png	a.c1_03-a099.doc	document	IIR Primer: Gendered Disinformation, p. 3	a.c1_03-a099.doc	
+monitoring_67_1.png	a.c1_03-a006.place	place	Kyrgyz Republic	a.c1_03-a006.place	
+monitoring_67_1.png	a.c1_03-a006.q	quotation	USAID has trained a cohort of cyber activists composed of journalists from multiple newsrooms to monitor social media for unauthentic and/or coordinated behavior	a.c1_03-a006.q	
+monitoring_67_1.png	a.c1_03-a006.q2	quotation_red	Hundreds of troll accounts have been deactivated because of their diligent efforts.	a.c1_03-a006.q2	
+monitoring_67_1.png	a.c1_03-a006.prog	program_mark	A named part of a program also drawn here	a.c1_03-a006.prog	
+monitoring_67_1.png	a.c1_03-a006.doc	document	Information Memo: USAID's Response to Disinformation Across Bureaus, p. 44	a.c1_03-a006.doc	
+monitoring_67_1.png	a.c1_03-a008.place	place	Kyrgyz Republic	a.c1_03-a008.place	
+monitoring_67_1.png	a.c1_03-a008.q	quotation	Employ custom software to identify what kind of socially harmful content and disinformation is prevalent ... within a specific region, event, or social media landscape	a.c1_03-a008.q	
+monitoring_67_1.png	a.c1_03-a008.note	note	"The words left out are ""and how it is being spread""."	a.c1_03-a008.note	
+monitoring_67_1.png	a.c1_03-a008.prog	program_mark	A program described as a whole; its named parts are also counted	a.c1_03-a008.prog	
+monitoring_67_1.png	a.c1_03-a008.doc	document	Disinformation Activity Data Sheet, p. 44	a.c1_03-a008.doc	
+monitoring_67_1.png	a.c1_01-a044.place	place	Libya	a.c1_01-a044.place	
+monitoring_67_1.png	a.c1_01-a044.q	quotation	supporting civil society-led fact-checking and monitoring social media page	a.c1_01-a044.q	
+monitoring_67_1.png	a.c1_01-a044.prog	program_mark	A program described as a whole; its named parts are also counted	a.c1_01-a044.prog	
+monitoring_67_1.png	a.c1_01-a044.doc	document	Primer: Regional Best Practices, p. 7	a.c1_01-a044.doc	
+monitoring_67_1.png	a.c1_01-a045.place	place	Libya	a.c1_01-a045.place	
+monitoring_67_1.png	a.c1_01-a045.q	quotation	create a hate speech lexicon and study the sources of online hate speech and MDM	a.c1_01-a045.q	
+monitoring_67_1.png	a.c1_01-a045.prog	program_mark	A named part of a program also drawn here	a.c1_01-a045.prog	
+monitoring_67_1.png	a.c1_01-a045.also	classes, part also	also names hate speech, who spreads it	a.c1_01-a045.tags	
+monitoring_67_1.png	a.c1_01-a045.doc	document	Talking Points from NORC's Program Review, OGP Conference, p. 3	a.c1_01-a045.doc	
+monitoring_67_1.png	a.c1_01-a050.place	place	Libya	a.c1_01-a050.place	
+monitoring_67_1.png	a.c1_01-a050.q	quotation	"the ""KAFA"" Facebook platform, which monitors and combats hate speech and dangerous speech that incites violence against activists"	a.c1_01-a050.q	
+monitoring_67_1.png	a.c1_01-a050.prog	program_mark	A program described as a whole; its named parts are also counted	a.c1_01-a050.prog	
+monitoring_67_1.png	a.c1_01-a050.also	classes, part also	also names hate speech	a.c1_01-a050.tags	
+monitoring_67_1.png	a.c1_01-a050.doc	document	DRG-KER II Program Review of Information Integrity and Resilience Activities, p. 108	a.c1_01-a050.doc	
+monitoring_67_1.png	a.c1_03-a076.place	place	Myanmar; the Philippines	a.c1_03-a076.place	
+monitoring_67_1.png	a.c1_03-a076.q	quotation	USAID supports local civil society and media organizations that monitor, identify, and expose hate speech and disinformation online.	a.c1_03-a076.q	
+monitoring_67_1.png	a.c1_03-a076.also	classes, part also	also names hate speech	a.c1_03-a076.tags	
+monitoring_67_1.png	a.c1_03-a076.doc	document	Consolidated Q&A, p. 8	a.c1_03-a076.doc	
+monitoring_67_1.png	a.c1_03-a100.place	place	Nigeria	a.c1_03-a100.place	
+monitoring_67_1.png	a.c1_03-a100.q	quotation	USAID supported social media monitoring and analysis during Nigeria's elections to address disinformation	a.c1_03-a100.q	
+monitoring_67_1.png	a.c1_03-a100.q2	quotation_plain	These efforts helped expose coordinated fake news networks and signs of inauthentic automated accounts.	a.c1_03-a100.q2	
+monitoring_67_1.png	a.c1_03-a100.also	classes, part also	also names elections	a.c1_03-a100.tags	
+monitoring_67_1.png	a.c1_03-a100.doc	document	Information Integrity and Resilience in Electoral Processes, p. 2	a.c1_03-a100.doc	
+monitoring_67_1.png	a.c1_03-a073.place	place	Philippines	a.c1_03-a073.place	
+monitoring_67_1.png	a.c1_03-a073.q	quotation	an information manipulation reporting platform under its Initiative for Media Freedom activity that has exposed more than 17,000 online articles or posts	a.c1_03-a073.q	
+monitoring_67_1.png	a.c1_03-a073.prog	program_mark	A named part of a program also drawn here	a.c1_03-a073.prog	
+monitoring_67_1.png	a.c1_03-a073.doc	document	Information Integrity and Resilience Field Guidance Outline, p. 1	a.c1_03-a073.doc	
+monitoring_67_1.png	a.c1_03-a075.place	place	Philippines	a.c1_03-a075.place	
+monitoring_67_1.png	a.c1_03-a075.q	quotation	"PR firm ""ALPAS"" conducted daily monitoring and quick analysis of news reports and social media trends on COVID-19."	a.c1_03-a075.q	
+monitoring_67_1.png	a.c1_03-a075.also	classes, part also	also names news media	a.c1_03-a075.tags	
+monitoring_67_1.png	a.c1_03-a075.doc	document	MDM Report Readout, p. 12	a.c1_03-a075.doc	
+monitoring_67_1.png	a.c1_02-a020.place	place	Ukraine; Moldova	a.c1_02-a020.place	
+monitoring_67_1.png	a.c1_02-a020.q	quotation	USAID's support also improves the skills of civil-society actors to understand, track, and educate audiences about disinformation efforts	a.c1_02-a020.q	
+monitoring_67_1.png	a.c1_02-a020.q2	quotation_red	in Ukraine and Moldova, USAID's support has enabled troll-hunting organizations to report more than 200 inauthentic accounts to Facebook, which later disabled these accounts.	a.c1_02-a020.q2	
+monitoring_67_1.png	a.c1_02-a020.doc	document	Information Memo: USAID's Response to Disinformation Across Bureaus, p. 24	a.c1_02-a020.doc	
+monitoring_67_1.png	a.c1_04-a001.place	place	Asia; E&E	a.c1_04-a001.place	
+monitoring_67_1.png	a.c1_04-a001.q	quotation	USAID has strong media and civil society programs that track the online conversation and point out inappropriate use.	a.c1_04-a001.q	
+monitoring_67_1.png	a.c1_04-a001.doc	document	Responding to Social Media Targeting 2022 03 30, p. 1	a.c1_04-a001.doc	
+monitoring_67_1.png	a.c1_06-a017.place	place	No place named	a.c1_06-a017.place	
+monitoring_67_1.png	a.c1_06-a017.q	quotation	builds domestic capacity among local actors to collect, analyze and visualize public media content across social media platforms and websites	a.c1_06-a017.q	
+monitoring_67_1.png	a.c1_06-a017.doc	document	Deputies Committee Briefer: USG Efforts to Counter Information Manipulation, p. 13	a.c1_06-a017.doc	
+monitoring_67_1.png	a.c1_06-a059.place	place	No place named	a.c1_06-a059.place	
+monitoring_67_1.png	a.c1_06-a059.q	quotation	financial support to organizations conducting gender and social media monitoring, among other approaches	a.c1_06-a059.q	
+monitoring_67_1.png	a.c1_06-a059.doc	document	Information Memo: USAID's Response to Disinformation Across Bureaus, p. 1	a.c1_06-a059.doc	
+monitoring_67_1.png	a.c1_06-a066.place	place	No place named	a.c1_06-a066.place	
+monitoring_67_1.png	a.c1_06-a066.q	quotation	investigative journalists or think tanks doing online investigations are able to map out the bad actors on social media platforms.	a.c1_06-a066.q	
+monitoring_67_1.png	a.c1_06-a066.q2	quotation_plain	"They use the evidence to petition the platforms to get 'inauthentic"" accounts taken down."	a.c1_06-a066.q2	
+monitoring_67_1.png	a.c1_06-a066.also	classes, part also	also names who spreads it	a.c1_06-a066.tags	
+monitoring_67_1.png	a.c1_06-a066.doc	document	Responding to Social Media Targeting 2022 03 30, p. 2	a.c1_06-a066.doc	
+monitoring_67_1.png	n.class.news	count	10	n.class.news	
+monitoring_67_1.png	c.news.label	class_label	News media	c.news.label	
+monitoring_67_1.png	c.news.def	class_def	"the quoted words name media monitoring, a media watchdog or observatory, media outlets, news, TV, radio or ""the media"""	c.news.def	
+monitoring_67_1.png	a.c3_07-a009.place	place	Lebanon; Libya; Yemen	a.c3_07-a009.place	
+monitoring_67_1.png	a.c3_07-a009.q	quotation	USAID's partners examined representation / misrepresentation of religious and ethnic minority groups by analyzing media outlets in Lebanon, Libya, and Yemen	a.c3_07-a009.q	
+monitoring_67_1.png	a.c3_07-a009.doc	document	IRC Four Streams, p. 1	a.c3_07-a009.doc	
+monitoring_67_1.png	a.c1_01-a053.place	place	Libya	a.c1_01-a053.place	
+monitoring_67_1.png	a.c1_01-a053.q	quotation	helping the High National Electoral Commission (HNEC) establish a functional media observatory to counter misinformation,	a.c1_01-a053.q	
+monitoring_67_1.png	a.c1_01-a053.prog	program_mark	A named part of a program also drawn here	a.c1_01-a053.prog	
+monitoring_67_1.png	a.c1_01-a053.also	classes, part also	also names elections	a.c1_01-a053.tags	
+monitoring_67_1.png	a.c1_01-a053.doc	document	DRG-KER II Program Review of Information Integrity and Resilience Activities, p. 108	a.c1_01-a053.doc	
+monitoring_67_1.png	a.c1_02-a047.place	place	Serbia	a.c1_02-a047.place	
+monitoring_67_1.png	a.c1_02-a047.q	quotation	media monitoring (research done by a local firm)	a.c1_02-a047.q	
+monitoring_67_1.png	a.c1_02-a047.doc	document	MDM Report Readout, p. 14	a.c1_02-a047.doc	
+monitoring_67_1.png	a.c1_02-a001.place	place	Ukraine	a.c1_02-a001.place	
+monitoring_67_1.png	a.c1_02-a001.q	quotation	OTI's Ukrainian media partners use the IRN's regular data validation meetings and analytical and media monitoring reports	a.c1_02-a001.q	
+monitoring_67_1.png	a.c1_02-a001.doc	document	Justification Language for Information Integrity and Resilience, p. 2	a.c1_02-a001.doc	
+monitoring_67_1.png	a.c1_02-a005.place	place	Ukraine	a.c1_02-a005.place	
+monitoring_67_1.png	a.c1_02-a005.q	quotation	the Media Program in Ukraine uses media monitoring and fact-checking to collect data on the professionalism and objectivity of the media sector	a.c1_02-a005.q	
+monitoring_67_1.png	a.c1_02-a005.doc	document	DRG-KER II Program Review of Information Integrity and Resilience Activities, p. 54	a.c1_02-a005.doc	
+monitoring_67_1.png	a.c1_02-a021.place	place	Ukraine	a.c1_02-a021.place	
+monitoring_67_1.png	a.c1_02-a021.q	quotation	a media watchdog carrying out reviews, in-depth analysis and critical assessments of Ukrainian TV and radio content	a.c1_02-a021.q	
+monitoring_67_1.png	a.c1_02-a021.doc	document	USAID Disinformation Research Partners in Ukraine and the Region, p. 1	a.c1_02-a021.doc	
+monitoring_67_1.png	a.c1_02-a023.place	place	Ukraine	a.c1_02-a023.place	
+monitoring_67_1.png	a.c1_02-a023.q	quotation	IMI manages the Media Inclusion List: monitoring media and producing a list of those that perform best according to professional media standards	a.c1_02-a023.q	
+monitoring_67_1.png	a.c1_02-a023.doc	document	USAID Disinformation Research Partners in Ukraine and the Region, p. 1	a.c1_02-a023.doc	
+monitoring_67_1.png	a.c3_01-a009.place	place	Ukraine	a.c3_01-a009.place	
+monitoring_67_1.png	a.c3_01-a009.q	quotation	Texty.org is a data journalism agency which focuses on studying Russian propaganda and disinformation in the media.	a.c3_01-a009.q	
+monitoring_67_1.png	a.c3_01-a009.doc	document	USAID Disinformation Research Partners in Ukraine and the Region, p. 1	a.c3_01-a009.doc	
+monitoring_67_1.png	a.c1_02-a007.place	place	Ukraine; Belarus	a.c1_02-a007.place	
+monitoring_67_1.png	a.c1_02-a007.q	quotation	creating strong local media support organizations that conduct expert polling and media monitoring and mentor other burgeoning organizations in the region, such as in Belarus	a.c1_02-a007.q	
+monitoring_67_1.png	a.c1_02-a007.doc	document	Information Memo: USAID's Response to Disinformation Across Bureaus, p. 17	a.c1_02-a007.doc	
+monitoring_67_1.png	a.c1_06-a052.place	place	No place named	a.c1_06-a052.place	
+monitoring_67_1.png	a.c1_06-a052.q	quotation	Media-Monitoring: Analyzing content to understand what citizens are seeing.	a.c1_06-a052.q	
+monitoring_67_1.png	a.c1_06-a052.doc	document	SA Resilience and Integrity Program Review, Draft Report, p. 23	a.c1_06-a052.doc	the document's title as the catalogue row gives it
+monitoring_67_1.png	t.foot.selection	text	The administration chose which files to post: nothing here is a share of USAID's work or budget.	t.foot.selection	
+monitoring_67_1.png	t.foot.passage	text	A passage shows what a document says was paid for, not what was then done with what was watched.	t.foot.passage	
+monitoring_67_1.png	t.foot.programs	text	11 of the 610 activities are programs described as a whole (for example a four-country campaign program); their 45 named parts (for example each country's campaign) are separate activities and are also counted. Without the 11 programs there would be 599. Of the 67 drawn here, 5 are programs described as a whole and 9 are named parts of a program (8 of them parts of a program also drawn here).	t.foot.programs	
+monitoring_67_1.png	t.foot.t6	text	"None of the 67 meets the catalogue's sixth test, ""Reaching or concerning audiences in the United States""."	t.foot.t6	
+monitoring_67_1.png	t.foot.grades	text	Paid for: the document shows USAID funding: an award, an amount, a purchase, a named grantee, or it presents the work as USAID's own program. At least two independent readers, all of them AI models, judged every activity under every test against its pages; a plain fit is one every reader who judged the fit found plain.	t.foot.grades	
+monitoring_67_1.png	t.foot.classes	text	"The classes are this figure's, read from the drawn words only; quotations are cut from the row's quoted passage, ""..."" where words are left out, curly marks straightened. A third reader still missed about one known passage in five, so the files hold more than any version lists."	t.foot.classes	
+monitoring_67_1.png	t.foot.src	text	Sources: the USAID Files as posted on usaid.gov (each row names its document and page); the catalogue and its tables, github.com/kevinnbass/usaid-files-analysis.	t.foot.src	
+monitoring_67_2.png	t.kicker2	text	THE USAID FILES · MONITORING WHAT PEOPLE, PAGES AND OUTLETS SAY · IMAGE 2 OF 2	t.kicker2	
+monitoring_67_2.png	t.title2	text	The other 31 of the 67: disinformation with no medium named, who spreads it, elections, politicians and hate speech	t.title2	
+monitoring_67_2.png	t.sub2	text	"The same 67 activities as image 1 (paid for, a plain fit to the catalogue's test ""Monitoring what people, pages and outlets say"", 235 activities in all): image 1 draws the 36 whose quoted words name social media or news media; this image draws the rest."	t.sub2	
+monitoring_67_2.png	t.strip2.h	text	DRAWN: PAID FOR AND A PLAIN FIT	t.strip2.h	
+monitoring_67_2.png	t.strip2.n	text	67	t.strip2.n	
+monitoring_67_2.png	t.strip2.lab	text	every one is a row below, grouped by what its quoted words say was watched	t.strip2.lab	
+monitoring_67_2.png	t.strip3.h	text	WHAT WAS WATCHED, BY THE QUOTED WORDS (EACH ACTIVITY ONCE)	t.strip3.h	
+monitoring_67_2.png	c.social.bar	class_label	Social media	c.social.label	
+monitoring_67_2.png	n.class.social.bar	count	26	n.class.social	
+monitoring_67_2.png	c.general.bar	class_label	Disinformation, no medium named	c.general.label	
+monitoring_67_2.png	n.class.general.bar	count	12	n.class.general	
+monitoring_67_2.png	c.news.bar	class_label	News media	c.news.label	
+monitoring_67_2.png	n.class.news.bar	count	10	n.class.news	
+monitoring_67_2.png	c.actors.bar	class_label	Who spreads it	c.actors.label	
+monitoring_67_2.png	n.class.actors.bar	count	8	n.class.actors	
+monitoring_67_2.png	c.elections.bar	class_label	Elections	c.elections.label	
+monitoring_67_2.png	n.class.elections.bar	count	5	n.class.elections	
+monitoring_67_2.png	c.politicians.bar	class_label	Politicians and candidates	c.politicians.label	
+monitoring_67_2.png	n.class.politicians.bar	count	3	n.class.politicians	
+monitoring_67_2.png	c.hate.bar	class_label	Hate speech	c.hate.label	
+monitoring_67_2.png	n.class.hate.bar	count	2	n.class.hate	
+monitoring_67_2.png	c.notsaid.bar	class_label	Not said in the quoted words	c.notsaid.label	
+monitoring_67_2.png	n.class.notsaid.bar	count	1	n.class.notsaid	
+monitoring_67_2.png	t.legend.class	text	"Each activity is drawn once, under the first class its drawn words name in the order of the bars above; ""also names"" gives the others."	t.legend.class	
+monitoring_67_2.png	n.class.general	count	12	n.class.general	
+monitoring_67_2.png	c.general.label	class_label	Disinformation, no medium named	c.general.label	
+monitoring_67_2.png	c.general.def	class_def	the quoted words name only disinformation, narratives, threats, campaigns or stories	c.general.def	
+monitoring_67_2.png	a.c1_03-a082.place	place	Afghanistan	a.c1_03-a082.place	
+monitoring_67_2.png	a.c1_03-a082.q	quotation	USAID provided support to the Afghan news wire, Pajhowk, for fact checking services that examine key stories and issues emerging from ongoing negotiations.	a.c1_03-a082.q	
+monitoring_67_2.png	a.c1_03-a082.doc	document	Deputies Committee Briefer: USG Efforts to Counter Information Manipulation, p. 19	a.c1_03-a082.doc	
+monitoring_67_2.png	a.c1_03-a078.place	place	Ecuador	a.c1_03-a078.place	
+monitoring_67_2.png	a.c1_03-a078.q	quotation	USAID activities work with public officials and other key stakeholders to improve media literacy and monitor disinformation narratives affecting the country	a.c1_03-a078.q	
+monitoring_67_2.png	a.c1_03-a078.doc	document	DRG-KER II Program Review of Information Integrity and Resilience Activities, p. 35	a.c1_03-a078.doc	
+monitoring_67_2.png	a.c1_03-a013.place	place	Mali	a.c1_03-a013.place	
+monitoring_67_2.png	a.c1_03-a013.q	quotation	activity to track ... inaccurate information	a.c1_03-a013.q	
+monitoring_67_2.png	a.c1_03-a013.note	note	The slide's two columns run together in the row's words; the left-out words belong to the other column.	a.c1_03-a013.note	
+monitoring_67_2.png	a.c1_03-a013.doc	document	Information Integrity in the Sahel, p. 6	a.c1_03-a013.doc	
+monitoring_67_2.png	a.c1_03-a023.place	place	Moldova	a.c1_03-a023.place	
+monitoring_67_2.png	a.c1_03-a023.q	quotation	a self-sustaining network of media creators who can track and respond to specific disinformation campaigns or topics	a.c1_03-a023.q	
+monitoring_67_2.png	a.c1_03-a023.doc	document	Anti-Viral Media Squad Fact Sheet, p. 2	a.c1_03-a023.doc	
+monitoring_67_2.png	a.c1_03-a072.place	place	Philippines	a.c1_03-a072.place	
+monitoring_67_2.png	a.c1_03-a072.q	quotation	Map disinformation ecosystem • Build awareness and report disinformation	a.c1_03-a072.q	
+monitoring_67_2.png	a.c1_03-a072.prog	program_mark	A program described as a whole; its named parts are also counted	a.c1_03-a072.prog	
+monitoring_67_2.png	a.c1_03-a072.doc	document	Disinformation Activity Data Sheet, p. 75	a.c1_03-a072.doc	
+monitoring_67_2.png	a.c1_03-a061.place	place	Sudan	a.c1_03-a061.place	
+monitoring_67_2.png	a.c1_03-a061.q	quotation	On March 18, USAID delivered IT equipment for a Disinformation, Research, and Monitoring Hub (DRMH).	a.c1_03-a061.q	
+monitoring_67_2.png	a.c1_03-a061.doc	document	Deputies Committee Briefer: USG Efforts to Counter Information Manipulation, p. 18	a.c1_03-a061.doc	
+monitoring_67_2.png	a.c1_02-a006.place	place	Ukraine	a.c1_02-a006.place	
+monitoring_67_2.png	a.c1_02-a006.q	quotation	assist partners to address disinformation by augmenting high-quality, independent media production capacity and providing content monitoring and analysis support	a.c1_02-a006.q	
+monitoring_67_2.png	a.c1_02-a006.doc	document	Information Memo: USAID's Response to Disinformation Across Bureaus, p. 17	a.c1_02-a006.doc	
+monitoring_67_2.png	a.c1_02-a011.place	place	Ukraine	a.c1_02-a011.place	
+monitoring_67_2.png	a.c1_02-a011.q	quotation	the provision of real time / daily monitoring tools to quickly identify information threats	a.c1_02-a011.q	
+monitoring_67_2.png	a.c1_02-a011.doc	document	Information Memo: USAID's Response to Disinformation Across Bureaus, p. 28	a.c1_02-a011.doc	
+monitoring_67_2.png	a.c1_02-a014.place	place	Ukraine	a.c1_02-a014.place	
+monitoring_67_2.png	a.c1_02-a014.q	quotation	OTI partners with the MCIP, civil society experts, and the MRTOT to monitor, analyze, and respond to specific disinformation threats	a.c1_02-a014.q	
+monitoring_67_2.png	a.c1_02-a014.doc	document	Information Memo: USAID's Response to Disinformation Across Bureaus, p. 28	a.c1_02-a014.doc	
+monitoring_67_2.png	a.c3_01-a028.place	place	Ukraine	a.c3_01-a028.place	
+monitoring_67_2.png	a.c3_01-a028.q	quotation	They do regular explainers and analysis of Russian disinformation trends in the Ukrainian infosphere.	a.c3_01-a028.q	
+monitoring_67_2.png	a.c3_01-a028.doc	document	USAID Disinformation Research Partners in Ukraine and the Region, p. 1	a.c3_01-a028.doc	
+monitoring_67_2.png	a.c1_04-a002.place	place	Europe and Eurasia	a.c1_04-a002.place	
+monitoring_67_2.png	a.c1_04-a002.q	quotation	components within media strengthening programs that track, expose, and explain disinformation efforts	a.c1_04-a002.q	
+monitoring_67_2.png	a.c1_04-a002.doc	document	Deputies Committee Briefer: USG Efforts to Counter Information Manipulation, p. 17	a.c1_04-a002.doc	
+monitoring_67_2.png	a.c1_06-a020.place	place	Global	a.c1_06-a020.place	
+monitoring_67_2.png	a.c1_06-a020.q	quotation	the Civil Society Innovation Initiative created regional hubs that develop research and monitoring activities to understand MDM	a.c1_06-a020.q	
+monitoring_67_2.png	a.c1_06-a020.doc	document	DRG-KER II Program Review of Information Integrity and Resilience Activities, p. 55	a.c1_06-a020.doc	
+monitoring_67_2.png	n.class.actors	count	8	n.class.actors	
+monitoring_67_2.png	c.actors.label	class_label	Who spreads it	c.actors.label	
+monitoring_67_2.png	c.actors.def	class_def	the quoted words name the actors, networks, sources, trolls or producers of disinformation	c.actors.def	
+monitoring_67_2.png	a.c1_01-a002.place	place	Georgia	a.c1_01-a002.place	
+monitoring_67_2.png	a.c1_01-a002.q	quotation	co-creating new approaches to map the sources and measure the impacts of disinformation	a.c1_01-a002.q	
+monitoring_67_2.png	a.c1_01-a002.prog	program_mark	A program described as a whole; its named parts are also counted	a.c1_01-a002.prog	
+monitoring_67_2.png	a.c1_01-a002.doc	document	Disinformation Activity Data Sheet, p. 34	a.c1_01-a002.doc	
+monitoring_67_2.png	a.c1_01-a003.place	place	Georgia	a.c1_01-a003.place	
+monitoring_67_2.png	a.c1_01-a003.q	quotation	Ongoing mapping of actors spreading disinformation to identify their partners, funders and supporters	a.c1_01-a003.q	
+monitoring_67_2.png	a.c1_01-a003.prog	program_mark	A named part of a program also drawn here	a.c1_01-a003.prog	
+monitoring_67_2.png	a.c1_01-a003.doc	document	IR Council Briefing Slides, p. 19	a.c1_01-a003.doc	
+monitoring_67_2.png	a.c1_01-a007.place	place	Georgia	a.c1_01-a007.place	
+monitoring_67_2.png	a.c1_01-a007.q	quotation	IP staff produce monitoring reports every two weeks covering key narratives, sources, channels, and audiences for MDM.	a.c1_01-a007.q	
+monitoring_67_2.png	a.c1_01-a007.prog	program_mark	A named part of a program also drawn here	a.c1_01-a007.prog	
+monitoring_67_2.png	a.c1_01-a007.also	classes, part also	also names disinformation, no medium named	a.c1_01-a007.tags	
+monitoring_67_2.png	a.c1_01-a007.doc	document	DRG-KER II Program Review of Information Integrity and Resilience Activities, p. 78	a.c1_01-a007.doc	
+monitoring_67_2.png	a.c1_01-a019.place	place	Georgia	a.c1_01-a019.place	
+monitoring_67_2.png	a.c1_01-a019.q	quotation	USAID implementing partners continue to populate a live map of the network of disinformation actors in that country	a.c1_01-a019.q	
+monitoring_67_2.png	a.c1_01-a019.doc	document	Deputies Committee Briefer: USG Efforts to Counter Information Manipulation, p. 5	a.c1_01-a019.doc	
+monitoring_67_2.png	a.c1_03-a007.place	place	Kyrgyz Republic	a.c1_03-a007.place	
+monitoring_67_2.png	a.c1_03-a007.q	quotation	USAID also provides grant and expert support to a local Anti-Trolling Investigative Group to investigate troll farms and other coordinated disinformation activities	a.c1_03-a007.q	
+monitoring_67_2.png	a.c1_03-a007.doc	document	Information Memo: USAID's Response to Disinformation Across Bureaus, p. 44	a.c1_03-a007.doc	
+monitoring_67_2.png	a.c1_04-a014.place	place	Niger	a.c1_04-a014.place	
+monitoring_67_2.png	a.c1_04-a014.q	quotation	Aid in identifying the producers/disseminators of disinformation, understanding types of disinformation, and the pathways of disinformation in the media ecosystem of Niger	a.c1_04-a014.q	
+monitoring_67_2.png	a.c1_04-a014.doc	document	Disinformation Activity Data Sheet, p. 71	a.c1_04-a014.doc	
+monitoring_67_2.png	a.c1_06-a053.place	place	No place named	a.c1_06-a053.place	
+monitoring_67_2.png	a.c1_06-a053.q	quotation	This category includes efforts to monitor disinformation, expose its sources, understand how it spreads, and evaluate or pursue appropriate responses.	a.c1_06-a053.q	
+monitoring_67_2.png	a.c1_06-a053.also	classes, part also	also names disinformation, no medium named	a.c1_06-a053.tags	
+monitoring_67_2.png	a.c1_06-a053.doc	document	SA Resilience and Integrity Program Review, Draft Report, p. 27	a.c1_06-a053.doc	the document's title as the catalogue row gives it
+monitoring_67_2.png	a.c1_03-a077.place	place	Southeast Asia	a.c1_03-a077.place	
+monitoring_67_2.png	a.c1_03-a077.q	quotation	Internews will support journalists and civil society researchers to jointly investigate, map and document disinformation actors and networks	a.c1_03-a077.q	
+monitoring_67_2.png	a.c1_03-a077.doc	document	Re: Potential synergies with YouTube, p. 4	a.c1_03-a077.doc	
+monitoring_67_2.png	n.class.elections	count	5	n.class.elections	
+monitoring_67_2.png	c.elections.label	class_label	Elections	c.elections.label	
+monitoring_67_2.png	c.elections.def	class_def	the quoted words name election monitoring or an election	c.elections.def	
+monitoring_67_2.png	a.c1_03-a066.place	place	Ethiopia; Zambia; Honduras; Peru; Iraq; Armenia; Georgia; Kyrgyzstan; Moldova; Ukraine	a.c1_03-a066.place	
+monitoring_67_2.png	a.c1_03-a066.q	quotation	adapting international and citizen (domestic) election monitoring to focus on assessing and exposing disinformation	a.c1_03-a066.q	
+monitoring_67_2.png	a.c1_03-a066.doc	document	Deputies Committee Briefer: USG Efforts to Counter Information Manipulation, p. 15	a.c1_03-a066.doc	
+monitoring_67_2.png	a.c1_03-a022.place	place	Moldova	a.c1_03-a022.place	
+monitoring_67_2.png	a.c1_03-a022.q	quotation	strengthened the members' skills in gathering near real-time data on disinformation efforts in advance of the 2019 parliamentary elections	a.c1_03-a022.q	
+monitoring_67_2.png	a.c1_03-a022.also	classes, part also	also names disinformation, no medium named	a.c1_03-a022.tags	
+monitoring_67_2.png	a.c1_03-a022.doc	document	Information Memo: USAID's Response to Disinformation Across Bureaus, p. 24	a.c1_03-a022.doc	
+monitoring_67_2.png	a.c1_02-a026.place	place	Nepal; Georgia; Ukraine	a.c1_02-a026.place	
+monitoring_67_2.png	a.c1_02-a026.q	quotation	USAID has supported the development of innovative methods and tools for information manipulation monitoring efforts by citizen election observer groups	a.c1_02-a026.q	
+monitoring_67_2.png	a.c1_02-a026.also	classes, part also	also names disinformation, no medium named	a.c1_02-a026.tags	
+monitoring_67_2.png	a.c1_02-a026.doc	document	Briefer: Summit for Democracy, Information Integrity and Elections, p. 3	a.c1_02-a026.doc	
+monitoring_67_2.png	a.c1_06-a079.place	place	Global	a.c1_06-a079.place	
+monitoring_67_2.png	a.c1_06-a079.q	quotation	strengthen and adapt citizen and international election monitoring methodologies and tools to assess, expose, and discourage the use of information manipulation in elections.	a.c1_06-a079.q	
+monitoring_67_2.png	a.c1_06-a079.doc	document	Information Integrity and Resilience in Electoral Processes, p. 2	a.c1_06-a079.doc	
+monitoring_67_2.png	a.c3_09-a024.place	place	No place named	a.c3_09-a024.place	
+monitoring_67_2.png	a.c3_09-a024.q	quotation	our elections mechanism partners with NDI, IRI, and IFES to examine election related disinformation campaigns	a.c3_09-a024.q	
+monitoring_67_2.png	a.c3_09-a024.also	classes, part also	also names disinformation, no medium named	a.c3_09-a024.tags	
+monitoring_67_2.png	a.c3_09-a024.doc	document	Talking Points: MDM Webinar, p. 2	a.c3_09-a024.doc	
+monitoring_67_2.png	n.class.politicians	count	3	n.class.politicians	
+monitoring_67_2.png	c.politicians.label	class_label	Politicians and candidates	c.politicians.label	
+monitoring_67_2.png	c.politicians.def	class_def	the quoted words name politicians' or candidates' statements, plans or debates	c.politicians.def	
+monitoring_67_2.png	a.c3_04-a010.place	place	Ecuador	a.c3_04-a010.place	
+monitoring_67_2.png	a.c3_04-a010.q	quotation	Ecuador Chequea has fact-checked all eight presidential candidates' plans to tackle insecurity, public discourse about security issues, and two live presidential debates.	a.c3_04-a010.q	
+monitoring_67_2.png	a.c3_04-a010.doc	document	Justification Language for Information Integrity and Resilience, p. 3	a.c3_04-a010.doc	
+monitoring_67_2.png	a.c1_02-a022.place	place	Ukraine	a.c1_02-a022.place	
+monitoring_67_2.png	a.c1_02-a022.q	quotation	VoxCheck is a fact-checking project that monitors and verifies the statements of politicians and opinion leaders.	a.c1_02-a022.q	
+monitoring_67_2.png	a.c1_02-a022.doc	document	USAID Disinformation Research Partners in Ukraine and the Region, p. 1	a.c1_02-a022.doc	
+monitoring_67_2.png	a.c1_02-a024.place	place	Ukraine	a.c1_02-a024.place	
+monitoring_67_2.png	a.c1_02-a024.q	quotation	Center for Analytics and Investigations launched the fact-checking project Bez Brekhni (Without a Lie) examining politicians' statements	a.c1_02-a024.q	
+monitoring_67_2.png	a.c1_02-a024.doc	document	USAID Disinformation Research Partners in Ukraine and the Region, p. 1	a.c1_02-a024.doc	
+monitoring_67_2.png	n.class.hate	count	2	n.class.hate	
+monitoring_67_2.png	c.hate.label	class_label	Hate speech	c.hate.label	
+monitoring_67_2.png	c.hate.def	class_def	the quoted words name hate speech	c.hate.def	
+monitoring_67_2.png	a.c1_01-a049.place	place	Libya	a.c1_01-a049.place	
+monitoring_67_2.png	a.c1_01-a049.q	quotation	LOFIM works closely with the Tahra team to monitor and report hate speech and disinformation	a.c1_01-a049.q	
+monitoring_67_2.png	a.c1_01-a049.q2	quotation_plain	works with several human rights partners to coordinate action with Facebook, YouTube, and Twitter, including the removal of divisive content.	a.c1_01-a049.q2	
+monitoring_67_2.png	a.c1_01-a049.doc	document	DRG-KER II Program Review of Information Integrity and Resilience Activities, p. 108	a.c1_01-a049.doc	
+monitoring_67_2.png	a.c1_06-a025.place	place	No place named	a.c1_06-a025.place	
+monitoring_67_2.png	a.c1_06-a025.q	quotation	Supporting independent research and reporting on the mechanics, networks, pathways, and topics used to spread disinformation and hate speech	a.c1_06-a025.q	
+monitoring_67_2.png	a.c1_06-a025.also	classes, part also	also names who spreads it	a.c1_06-a025.tags	
+monitoring_67_2.png	a.c1_06-a025.doc	document	Justification Language for Information Integrity and Resilience, p. 1	a.c1_06-a025.doc	
+monitoring_67_2.png	n.class.notsaid	count	1	n.class.notsaid	
+monitoring_67_2.png	c.notsaid.label	class_label	Not said in the quoted words	c.notsaid.label	
+monitoring_67_2.png	c.notsaid.def	class_def	the quoted words do not say what was watched	c.notsaid.def	
+monitoring_67_2.png	a.c1_01-a009.place	place	Georgia	a.c1_01-a009.place	
+monitoring_67_2.png	a.c1_01-a009.q	quotation	USAID supported innovation competitions to create locally- driven tools that strengthen information integrity and tackle information manipulation	a.c1_01-a009.q	
+monitoring_67_2.png	a.c1_01-a009.prog	program_mark	A named part of a program also drawn here	a.c1_01-a009.prog	
+monitoring_67_2.png	a.c1_01-a009.doc	document	Briefer: Summit for Democracy, Information Integrity and Elections, p. 5	a.c1_01-a009.doc	
+monitoring_67_2.png	t.foot.selection	text	The administration chose which files to post: nothing here is a share of USAID's work or budget.	t.foot.selection	
+monitoring_67_2.png	t.foot.passage	text	A passage shows what a document says was paid for, not what was then done with what was watched.	t.foot.passage	
+monitoring_67_2.png	t.foot.programs	text	11 of the 610 activities are programs described as a whole (for example a four-country campaign program); their 45 named parts (for example each country's campaign) are separate activities and are also counted. Without the 11 programs there would be 599. Of the 67 drawn here, 5 are programs described as a whole and 9 are named parts of a program (8 of them parts of a program also drawn here).	t.foot.programs	
+monitoring_67_2.png	t.foot.t6	text	"None of the 67 meets the catalogue's sixth test, ""Reaching or concerning audiences in the United States""."	t.foot.t6	
+monitoring_67_2.png	t.foot.grades	text	Paid for: the document shows USAID funding: an award, an amount, a purchase, a named grantee, or it presents the work as USAID's own program. At least two independent readers, all of them AI models, judged every activity under every test against its pages; a plain fit is one every reader who judged the fit found plain.	t.foot.grades	
+monitoring_67_2.png	t.foot.classes	text	"The classes are this figure's, read from the drawn words only; quotations are cut from the row's quoted passage, ""..."" where words are left out, curly marks straightened. A third reader still missed about one known passage in five, so the files hold more than any version lists."	t.foot.classes	
+monitoring_67_2.png	t.foot.src	text	Sources: the USAID Files as posted on usaid.gov (each row names its document and page); the catalogue and its tables, github.com/kevinnbass/usaid-files-analysis.	t.foot.src	

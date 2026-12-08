@@ -1,0 +1,16 @@
+path	sha256	copied_from_or_written	published_already
+REPRODUCE.md	12c713c7d4dfc504b5328e4adee24206838fc9ec24315f3906a782310842c3ce	written for this pack	no
+RUN.txt	f136ddf8e4ab19511dfb285bf1c8752f94bb6ac34d93376906347f4fc44204f1	written by the trial at this place, posted/messaging_61/, on copies of release analysis-v1.5 and release data-v1.2 under env -i (the project's scripts/trial_posted_pack.py)	no
+RUN.pack-trial.txt	c9df314ebdfd2e62576b5bf073a5da5da7f1f3a4c4d40054498b6a8214948080	the trial record the pack was handed over with (its RUN.txt), kept beside the trial at this place: the first passing trial's log, written by the trial script	no
+build/INPUTS.tsv	0a7a9fba4929d40265216eb3bf4bbd6bd9b57a9c04ce38c70a7a34e857a7783b	written for this pack	no
+build/build.py	e70975d00709e4ba80e19a4017c84a76ccab68d09fdea910a7714ce307448318	the drawing's own script	no
+build/build_record.py	e39c48fca834c0e0de3fd75a359d8c7154c909d46d4905e671e153dde5d1a3bd	the drawing's own script	no
+build/inputs/record.tsv	b06db9afd65b28839f75265aae87dd074e67cfbbc5f9abfe13e412296827e1dd	output of build/build_record.py	no
+build/inputs/selection_rule.md	d72d1279b89e2635c3c0c22d139585e954654bef50e2d07dc07548eeaeec73eb	written for this pack	no
+build/inputs/spec.tsv	32de9795dbb5234be813cfa605cfe1b84ae3ac9690a79fb0581a876ba6a519af	the drawing's choices file	no
+build/inputs/texts.tsv	a98e93dcd7f9d044dc791e28538680fcfd451741a020a1098178ac5555a34898	the drawing's texts file	no
+check_figure.py	7c7359a94c2803a9058986544780f6cf12863b5422d1e0c0766f7b6af99214fd	written for this pack	no
+claims.tsv	0bf683c769a8b376063b5e0606e2a7a3d3c30d680ecb4465c32763da51d3f237	written from the drawing's elements and record	no
+elements.tsv	9fe56882fd483e27b5f0e2754c340b6912a70e09cf89e9a9ab1ef5da3cbadb44	written from the drawing's elements and record	no
+messaging_61_1.png	547addb3b0c8aaaf591093e8421e3bc280342768c013e5c000a260fde1398424	the picture as built (round 3 of the drawing)	no
+messaging_61_2.png	a8ad65663f125b43a8b5d5a8447377d6fa49e014bac764da77241b6c149f4bad	the picture as built (round 3 of the drawing)	no
