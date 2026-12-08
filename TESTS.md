@@ -1,6 +1,6 @@
 # The six tests
 
-Each row and activity is asked whether its quoted words show any of these (wording of the catalogue; full definitions in `method/contracts/COMMON_extract_v1.md`, section "The six tests", and the rulings in its addenda):
+Each row and activity is asked whether its quoted words show any of these (wording of the catalogue; full definitions in the data repository's `method/contracts/COMMON_extract_v1.md` (https://github.com/kevinnbass/usaid-files-data), section "The six tests", and the rulings in its addenda there and in this repository's `method/contracts/`):
 
 - `T1` Asking platforms to remove, restrict or flag content
 - `T2` Monitoring what people, pages and outlets say

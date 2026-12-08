@@ -1,0 +1,30 @@
+element	kind	text	record_id
+title	title	"USAID memo, 2022: ""In Georgia, Facebook credited the USAID-supported International Society for Fair Elections and Democracy for its removal of more than 500 pages, 100 Facebook accounts and 120 groups, and 56 Instagram accounts that were spreading disinformation."""	c00;c01
+head1	column head	WHERE, WHAT, GRADE	
+head2	column head	THE DOCUMENT'S WORDS	
+head3	column head	IN ITS WORDS	
+r1.place	place	GEORGIA	c02
+r1.label	label of the activity, shortened	ISFED credited by Facebook for removals	c02
+r1.grade	grade	Paid for	c02
+r1.quote	quotation	"""Facebook credited the USAID-supported International Society for Fair Elections and Democracy for its removal of more than 500 pages"""	c02
+r1.cite	document and page	Information Memo: USAID's Response to Disinformation Across Bureaus, p. 24	c02
+r1.large	words of the quotation, large	MORE THAN 500 PAGES	c02
+r2.place	place	KYRGYZ REPUBLIC	c03
+r2.label	label of the activity, shortened	Media-K training of journalist cyber activists to report suspicious accounts	c03
+r2.grade	grade	Paid for	c03
+r2.quote	quotation	"""compile lists of suspicious accounts, and report them to social networks. Hundreds of troll accounts have been deactivated"""	c03
+r2.cite	document and page	Information Memo: USAID's Response to Disinformation Across Bureaus, p. 44	c03
+r2.large	words of the quotation, large	HUNDREDS OF TROLL ACCOUNTS	c03
+r3.place	place	LIBYA	c04
+r3.label	label of the activity, shortened	KAFA removal of posts and accounts, Oct. 2022-March 2023	c04
+r3.grade	grade	Paid for	c04
+r3.quote	quotation	"""KAFA worked with Facebook to remove 23 posts and shut down five accounts (and replica accounts) linked to Libyan and proxy threat actors (including the Wagner Group)"""	c04
+r3.cite	document and page	DRG-KER II Program Review of Information Integrity and Resilience Activities, p. 108	c04
+r3.large	words of the quotation, large	23 POSTS	c04
+r4.place	place	NO COUNTRY NAMED	c05
+r4.label	label of the activity, shortened	List of USAID partners given to Google for research and Trusted Flagger, May 2022	c05
+r4.grade	grade	Done	c05
+r4.quote	quotation	"""a list of potential partners for you to consider for dis/misinformation research projects, Trusted Flagger Program, and any reports of problematic content / behavior -- each of these is a USAID partner."""	c05
+r4.cite	document and page	Re: USAID - Google Meeting Follow-up, p. 1	c05
+r4.large	words of the quotation, large	TRUSTED FLAGGER	c05
+foot	foot note	From the files posted on usaid.gov as the USAID Files; the administration chose which files to post, so nothing here is a share of USAID's work or budget. Each row cites the document's title and page on usaid.gov.	

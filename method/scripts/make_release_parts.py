@@ -14,6 +14,17 @@ Rules: the data part holds the proven files and neutral structured rows; nothing
   - a script goes to data when it is about copies, text, quotations or rows AND names no test code; otherwise to analysis.
 The tables and scripts are read here to apply those rules; nothing is written but parts.tsv (refuses to overwrite it unless
 --replace, and keeps the earlier file as parts.<UTC time>.tsv).
+2026-12-08 (README check): the page-image check of second quotations (wave v3: ocr_quote_checks_quote2.tsv and its two scripts) is a
+check of quotations like waves v1 and v2 and is listed with them. Old copy: make_release_parts.v4-20261208.py.txt.
+2026-12-08 (readmefix2): the next version's scripts and contracts written since (person, person cards, keynet fix, status) are part
+`none` like the others of NEXT_VERSION; the README-check tools and the builders' installer are not released (NOT_RELEASED). Old copy:
+make_release_parts.v5-20261208.py.txt.
+2026-12-08 (readmefix3, docs/waves/README_FIX3_BRIEF.md, rulings 3 and 4; old copy make_release_parts.v6-20261208.py.txt): the analysis
+part gets `method/keys/` (KEYS: the keys and scores of the finished checks of the published version whose counts of planted faults or
+hidden passages a README, CHANGES, figures/README or CUTS text states; scripts/build_release.py copies them from data/keys and writes
+method/keys/README.md) and the findings and dispositions tables of the README checks (README_CHECK_TABLES). A table set aside under a
+dated name (`.before-`, `.rescored-`, `.superseded-`, `.partial-`) is never listed: two `.rescored-` copies of 2026-12-08T04:45:59Z had
+been listed and released in the draft.
 """
 import argparse, csv, json, os, re, sys, time
 
@@ -24,16 +35,28 @@ LEFT_OUT = ['tests', 'tests_why', 'tests_unclear', 'attribution', 'confidence', 
 TCODE = re.compile(r'\bT[1-6]\b')
 DATA_CONTRACTS = ['COMMON_extract_v1.md', 'ADDENDUM_extract_v1_1.md', 'COMMON_audit_v1.md', 'ADDENDUM_audit_v1_1.md', 'COMMON_adjudicate_v1.md',
                   'ADDENDUM_adjudicate_v1_1.md', 'COMMON_third_v1.md', 'COMMON_thirdaudit_v1.md']
-ROW_TABLES = ['transcript_quote_checks.tsv', 'ocr_quote_checks_supervisor.tsv', 'ocr_quote_checks.tsv', 'ocr_quote_checks_additions.tsv', 'image_pages_read.tsv',
+ROW_TABLES = ['transcript_quote_checks.tsv', 'ocr_quote_checks_supervisor.tsv', 'ocr_quote_checks.tsv', 'ocr_quote_checks_additions.tsv',
+              'ocr_quote_checks_quote2.tsv', 'image_pages_read.tsv',
               'third_reading_docs.tsv', 'x2_docs_audit.tsv', 'dispositions_docs.tsv', 'x2_findings.jsonl', 'x2_added_rows.jsonl', 'dispositions.jsonl',
               'supervisor_decisions.jsonl', 'corrections_ledger.jsonl', 'final_corrections.jsonl',
               'struck_text_docs.tsv', 'struck_text_pages.tsv', 'struck_text_unlocated.tsv', 'struck_text_hits.tsv', 'struck_text_decisions.tsv',
               'struck_text_corrections.tsv']
+# Keys and scores published in the analysis part (readmefix3, ruling 3): each supports a count a released text states; see the README
+# that scripts/build_release.py writes beside them. Not published: the README checks' own keys (readmecheck*), keys of checks under way
+# or of the next version (k1, k3, k4, n2, pc1, p1, p2 ...), and anything of data/rows/nextver or data/rows/power.
+KEYS = ['x2_plants.jsonl', 'x2_seed.txt', 'x2_score.tsv', 'x3_plants.jsonl', 'x3_score.tsv', 'r1_key.tsv', 'r1_key_weak.tsv', 'r1_score.tsv',
+        'fw1_key.tsv', 'fw1b_key.tsv', 'a1b_key.tsv', 'fieldcheck_score.tsv',
+        'storycheck_20261207_story_georgia_timeline.tsv', 'storycheck_20261207_story_own_image.tsv',
+        'storycheck_20261207_story_ukraine_timeline.tsv', 'storycheck_20261207_story_price_list.tsv']
+# The README checks' findings (statements found not to hold, planted figures left out) and their dispositions (readmefix3, ruling 4)
+README_CHECK_TABLES = ['readme_check_findings.tsv', 'readme_check_dispositions.tsv', 'readme_check2_findings.tsv', 'readme_check2_dispositions.tsv',
+                       'readme_check3_findings.tsv', 'readme_check3_dispositions.tsv']
+SET_ASIDE = ('.before-', '.rescored-', '.superseded-', '.partial-')
 LATER_TABLES = ['actcheck_results.tsv', 'actcheck_dispositions.tsv', 'labelcheck_results.tsv', 'labelcheck_dispositions.tsv', 'label_corrections.tsv',
                 'figcheck_findings.tsv', 'figcheck_dispositions.tsv', 'activity_fit_supervisor.tsv', 'addition_pairs_for_supervisor.tsv']
 ROW_SCRIPTS = ['verify_originals.py', 'fetch_mirror_bytes.sh', 'archive_record.sh', 'finish_batch2_proof.py', 'extract_text.py', 'ocr_gemini.py',
                'transcribe_gemini.py', 'recheck_transcript_quotes.py', 'make_pagecheck_lane.py', 'score_pagecheck.py', 'check_pagecheck.py',
-               'make_pagecheck_additions.py', 'score_pagecheck_additions.py', 'award_join.py', 'award_verify.py', 'check_rows.py', 'collect_x1.py',
+               'make_pagecheck_additions.py', 'score_pagecheck_additions.py', 'make_pagecheck_quote2.py', 'score_pagecheck_quote2.py', 'award_join.py', 'award_verify.py', 'check_rows.py', 'collect_x1.py',
                'make_extract_lanes.py', 'make_audit_lanes.py', 'check_audit.py', 'score_audit.py', 'make_adjudicate_lanes.py', 'check_adjudicate.py',
                'apply_decisions.py', 'make_third_lanes.py', 'check_third.py', 'score_third.py', 'make_thirdaudit_lanes.py', 'check_thirdaudit.py',
                'score_thirdaudit.py', 'third_reading_dispose.py', 'make_image_lane.py', 'check_image.py', 'score_image.py', 'build_release.py',
@@ -45,7 +68,30 @@ ROW_SCRIPTS = ['verify_originals.py', 'fetch_mirror_bytes.sh', 'archive_record.s
 # check_amounts_figure.py (added 2026-12-07 22:11Z, checks another project's amounts picture) put here by the query-layer builder as its
 # reading of this rule, for the supervisor's correction; without a line every build refused, and as `analysis` it changed that part's files.
 NOT_RELEASED = {'check_post_claims.py', 'make_postcheck_given.py', 'make_storycheck_pack.py', 'check_cut_picture.py', 'build_extract.py',
-                'check_amounts_figure.py', 'stage_story_figures.py'}
+                'check_amounts_figure.py', 'stage_story_figures.py', 'stage_posted.py', 'make_longcheck_pack.py',
+                # the checks of the release texts themselves (README checks rc2, rc3) and the builders' installer: not steps of the analysis;
+                # the lane makers hold the planted figures, so they must never stand in a part a check lane is given (readmefix2, 2026-12-08)
+                'check_readmecheck.py', 'check_readmecheck2_nokey.py', 'make_readmecheck2_lane.py', 'score_readmecheck.py', 'install_builder_tree.py',
+                'make_readme_check1_findings.py', 'list_changed_statements.py'}      # readmefix3: README-check tools as well
+# Scripts and contracts written for the NEXT version's readings (docs/waves/nextver.md; waves k1, k1b, n1a, n1b ...): not steps of a
+# release built from version 2026-12-07c, so part `none` until the version they belong to is released (README-corrections builder,
+# 2026-12-08, for the supervisor's correction: without this the erratum releases analysis v1.3 / data v1.2 would carry them).
+NEXT_VERSION = {'build_nextver_results.py', 'check_keynet.py', 'check_structure.py', 'driver_nextver_wave.sh', 'inventory_next_version.py',
+                'make_keynet_lanes.py', 'make_structure_lanes.py', 'nextver_lib.py', 'score_keynet.py', 'score_structure.py',
+                'test_nextver_ladder.py', 'driver_recheck_wave.sh', 'nextver_supervisor_tables.py',      # the last two: re-checks l4, u4, u4b (2026-12-08)
+                # added by the readmefix2 builder (2026-12-08): the next version's person, person-card, keynet-fix, status and fix-round work,
+                # written after the parts table of the first README round; without a line every build refused
+                'build_nextver_results2.py', 'build_person_cards.py', 'build_person_results.py', 'capture_person_cards.py', 'check_person.py',
+                'check_person_keys.py', 'check_personaudit.py', 'check_personcard.py', 'driver_nextver_fix.sh', 'driver_person_wave.sh',
+                'inventory_person.py', 'make_keynet_audit_lanes.py', 'make_keynet_fix_lanes.py', 'make_person_cards_sample.py',
+                'make_person_lanes.py', 'make_personaudit_lanes.py', 'make_personcard_lanes.py', 'make_status_lanes.py', 'nextver_fix_lib.py',
+                'person_lib.py', 'score_keynet_fix.py', 'score_person.py', 'score_personaudit.py', 'score_personcard.py', 'score_status2.py',
+                'test_nextver_fix_ladder.py', 'test_person_cards_ladder.py', 'test_person_ladder.py',
+                # added by the readmefix3 builder (2026-12-08): the person pass's checked-rows script, written after the second round,
+                # and the re-screen of the keyword net's hand-ins (docs/waves/NEXTVER_FIXROUND_BRIEF.md), released by the second round
+                'make_person_rows_checked.py', 'rescreen_keynet.py'}
+NEXT_VERSION_CONTRACTS = {'COMMON_keynet_v1.md', 'COMMON_structure_v1.md', 'ADDENDUM_thirdaudit_keynet_v1.md',
+                          'COMMON_keynet_v1_1.md', 'COMMON_person_v1.md', 'COMMON_personaudit_v1.md'}
 
 
 def test_fields(path):
@@ -103,6 +149,8 @@ def main():
         ('row_tests.tsv', 'analysis', 'the test fields of the rows'), ('CATALOGUE.md', 'analysis', 'the catalogue'),
         ('activities/*', 'analysis', 'activities under the tests'), ('figure/*', 'analysis', 'the figures'),
         ('figures/*', 'analysis', 'topic figures drawn from the frozen tables, each with its claim table (staged by scripts/stage_story_figures.py)'), ('cuts/*', 'analysis', 'cuts of the catalogue'),
+        ('posted/*', 'analysis', 'the pictures the author posted that are not among the topic figures, each with its element and claim tables (staged by scripts/stage_posted.py)'),
+        ('POSTED.md', 'analysis', 'which post shows which file of the repository'),
         ('baseline/*', 'analysis', 'polls'), ('versions/*', 'analysis', 'the frozen outputs of each version'),
         ('method/planted.txt', 'both', 'the private-string control (--plant-private)'),
     ]
@@ -120,7 +168,9 @@ def main():
         ('QUERY.md', 'data', QL + 'worked questions with their SQL and real results'),
     ]
     for f in sorted(os.listdir(P + '/lanes')):
-        if f.endswith('.md'):
+        if f.endswith('.md') and f in NEXT_VERSION_CONTRACTS:
+            lines.append((f'method/contracts/{f}', 'none', 'a contract of the next version\'s readings; released with that version'))
+        elif f.endswith('.md'):
             lines.append((f'method/contracts/{f}', 'data' if f in DATA_CONTRACTS else 'analysis',
                           'a reading that made or checked rows, as given to the lanes (it defines the six tests too)' if f in DATA_CONTRACTS else
                           'a contract of the analysis under the six tests'))
@@ -133,7 +183,7 @@ def main():
             why = test_fields(f'{R}/{f}')
             lines.append((f'method/checks/{f}', 'analysis' if why else 'data', why or 'about copies, text, quotations or rows; no test in it'))
     later = [f for f in sorted(os.listdir(R)) if (f.startswith(('doubt_', 'third_reading_', 'fieldcheck_', 'c3_', 'c4_')) and f.endswith(('.tsv', '.jsonl'))
-             and not f.startswith('fieldcheck_items') and '.before-' not in f and '.v1' not in f)] + LATER_TABLES
+             and not f.startswith('fieldcheck_items') and not any(x in f for x in SET_ASIDE) and '.v1' not in f)] + LATER_TABLES
     for f in later:
         if f in ROW_TABLES or f.startswith('struck_text_') or not os.path.exists(f'{R}/{f}'):
             continue
@@ -141,11 +191,23 @@ def main():
             continue
         lines.append((f'method/checks/{f}', 'analysis', 'a check after the rows: ' + (test_fields(f'{R}/{f}') or 'part of the analysis')))
     lines.append(('method/checks/place_mapping.tsv', 'analysis', 'the cuts\' joining of place spellings'))
+    for f in README_CHECK_TABLES:
+        if not os.path.exists(f'{R}/{f}'):
+            sys.exit(f'{R}/{f} is missing: nothing written')
+        lines.append((f'method/checks/{f}', 'analysis', 'a check of the release texts: the statements found not to hold (planted figures left out) and their dispositions'))
+    for f in KEYS:
+        if not os.path.exists(f'{P}/data/keys/{f}'):
+            sys.exit(f'{P}/data/keys/{f} is missing: nothing written')
+        lines.append((f'method/keys/{f}', 'analysis', 'a key or score of a finished check whose count a released text states (method/keys/README.md)'))
+    lines.append(('method/keys/README.md', 'analysis', 'what each key is, which script scored it, and the command that recounts each stated count'))
     for f in sorted(os.listdir(P + '/scripts')):
         if not f.endswith(('.py', '.sh')):
             continue
         if f in NOT_RELEASED:      # part `none`: build_release.py emits it in neither part and does not count it as unassigned
             lines.append((f'method/scripts/{f}', 'none', 'a tool for checking texts drafted elsewhere from the catalogue; not a step of the analysis; not released'))
+            continue
+        if f in NEXT_VERSION:
+            lines.append((f'method/scripts/{f}', 'none', 'a script of the next version\'s readings; released with that version'))
             continue
         s = open(f'{P}/scripts/{f}', encoding='utf-8').read()
         if f in ROW_SCRIPTS and not TCODE.search(s):

@@ -12,7 +12,10 @@ Writes data/rows/doc_checks.tsv, one line per document of usaid.gov's listing:
                     agrees with a second transcription (data/rows/transcript_quote_checks.tsv). Since the additions of 2026-12-07
                     a second quotation (quote2) set or changed after data/rows/rows_v2.before-additions-20261207.jsonl (or on a row
                     added since) that stands
-                    only in OCR text needs the same (wave v2), and only a replaced `quote` (not quote2) voids a wave-v1 check
+                    only in OCR text needs the same (wave v2), and only a replaced `quote` (not quote2) voids a wave-v1 check.
+                    Since 2026-12-08 EVERY second quotation that stands only in OCR text needs it, whenever it was set (wave v3,
+                    data/rows/ocr_quote_checks_quote2.tsv: 29 that waves v1 and v2 had not taken, found by the independent check
+                    of the READMEs)
   label_check       `ok` when the catalogue label of every activity with a row in the document was judged by a label-check lane
                     (data/rows/labelcheck_results.tsv, wave l1b, or wave l3 for the activities made from the additions of
                     2026-12-07) and every verdict other than `faithful` has a written disposition (data/rows/labelcheck_dispositions.tsv)
@@ -66,7 +69,7 @@ def main():
             if d.get('decision') == 'final_correction' and 'quote' in d['changed']:
                 requoted.add(d['uid'])
     sha16 = lambda t: hashlib.sha256((t or '').encode('utf-8')).hexdigest()[:16]
-    v2 = {(r['uid'], r['field'], r['text_sha16']): r['verdict'] for r in tsv(R + '/ocr_quote_checks_additions.tsv')}
+    v2 = {(r['uid'], r['field'], r['text_sha16']): r['verdict'] for r in tsv(R + '/ocr_quote_checks_additions.tsv') + tsv(R + '/ocr_quote_checks_quote2.tsv')}
     q2_before = {}
     bp = R + '/rows_v2.before-additions-20261207.jsonl'
     if os.path.exists(bp):
@@ -165,7 +168,7 @@ def main():
                 if audio.get(r['uid']) != 'agrees':
                     miss.append(r['uid'])
             q2 = r.get('quote2') or ''
-            if q2 and q2_before and q2 != q2_before.get(r['uid'], '') and \
+            if q2 and \
                     qs(r['doc_id'], int(r.get('quote2_page') or r['page']), q2) in ('OCR of page image', 'spans text layer and OCR'):
                 need += 1
                 if v2.get((r['uid'], 'quote2', sha16(q2))) != 'exact':

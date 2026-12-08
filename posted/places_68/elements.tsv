@@ -1,0 +1,162 @@
+element	kind	text	record_ids	draft_basis
+E001	kicker	THE USAID FILES · EVERY PLACE THE ACTIVITIES NAME	LAYOUT	
+E002	title	Activities catalogued from the USAID Files name 68 countries and territories, led by Ukraine and Georgia	N:68 ; P:Ukraine:total ; P:Georgia:total	
+E003	subtitle	"Every country and territory named in the quoted passages of the 610 activities that meet at least one of six tests, counting every fit (391 if every pair the documents leave in doubt were one), ranked by how many activities name it. From the 459 files the administration posted on usaid.gov as the ""USAID Files""."	N:610 ; N:391 ; N:459	
+E004n	strip number	327	N:327	
+E005n	strip number	47	N:47only	
+E006n	strip number	236	N:236	
+E004	strip key	327 of the 610 activities name a country or territory	N:327 ; N:610	
+E005	strip key	"47 name only a region, a group not named by country or ""global"""	N:47only ; N:only_region ; N:only_group ; N:only_global	
+E006	strip key	236 name no place	N:236	
+E007	legend title	How firmly the documents show it	S:legend	
+E008	legend	Paid for	S:gloss	
+E009	legend	Done	S:gloss	
+E010	legend	Proposed	S:gloss	
+E011	legend	Discussed	S:gloss	
+E012	legend note	(each activity's strongest grade)	LAYOUT	
+E013	section head	NAMED BY 10 OR MORE ACTIVITIES (12 PLACES), EACH WITH ONE LINE FROM THE DOCUMENTS	N:12lead	
+A01n	place	Ukraine	P:Ukraine:total	
+A01c	count	36	P:Ukraine:total	
+A01s	grade split	23 paid for · 10 done · 3 proposed	P:Ukraine:paid for ; P:Ukraine:done ; P:Ukraine:proposed	
+A01q	quotation	"""The Media Program in Ukraine (Implementing Partner- Internews Network) aims to strengthen the civically relevant role of media in democratic processes in Ukraine and to expand citizens' access to quality information to counter malign influence and support European integration."""	Q:Ukraine	
+A01d	document and page	MDM Report Readout, p. 11	Q:Ukraine:cite ; Q:Ukraine:page ; Q:Ukraine:status	
+A01g	grade of the passage	Paid for	Q:Ukraine:grade	
+A02n	place	Georgia	P:Georgia:total	
+A02c	count	31	P:Georgia:total	
+A02s	grade split	25 paid for · 3 done · 3 proposed	P:Georgia:paid for ; P:Georgia:done ; P:Georgia:proposed	
+A02q	quotation	"""The Georgia Information Integrity Program (GIIP) brings together civil society, the private sector, academia, and individual influencers to increase access to fact-based information and counter and debunk mis/disinformation in Georgia."""	Q:Georgia	
+A02d	document and page	Primer: Regional Best Practices, p. 3	Q:Georgia:cite ; Q:Georgia:page ; Q:Georgia:status	
+A02g	grade of the passage	Paid for	Q:Georgia:grade	
+A03n	place	Libya	P:Libya:total	
+A03c	count	22	P:Libya:total	
+A03s	grade split	18 paid for · 3 done · 1 proposed	P:Libya:paid for ; P:Libya:done ; P:Libya:proposed	
+A03q	quotation	"""The Libya Elections and Legislative Strengthening Activity (LELSA) is supported by the CEPPS consortium (NDI, IRI, and IFES) as well as subawards to domestic and international organizations to 1) bolster civic processes, 2) build democratic institutions, and 3) counter corrosive influences."""	Q:Libya	
+A03d	document and page	Primer: Regional Best Practices, p. 7	Q:Libya:cite ; Q:Libya:page ; Q:Libya:status	
+A03g	grade of the passage	Paid for	Q:Libya:grade	
+A04n	place	Kenya	P:Kenya:total	
+A04c	count	20	P:Kenya:total	
+A04s	grade split	14 paid for · 1 done · 5 proposed	P:Kenya:paid for ; P:Kenya:done ; P:Kenya:proposed	
+A04q	quotation	"""Given the success of the food security pilot, USAID/Kenya has allocated $60,000 for FY25 to conduct ad buy focused campaigns because they are highly effective and inexpensive to reach local audiences and communicate USAID's story."""	Q:Kenya	
+A04d	document and page	Information Memo: IRC Communications Campaigns, with DAPP Queries, p. 4	Q:Kenya:cite ; Q:Kenya:page ; Q:Kenya:status	
+A04g	grade of the passage	Paid for	Q:Kenya:grade	
+A05n	place	Moldova	P:Moldova:total	
+A05c	count	19	P:Moldova:total	
+A05s	grade split	7 paid for · 7 done · 5 proposed	P:Moldova:paid for ; P:Moldova:done ; P:Moldova:proposed	
+A05q	quotation	"""(SBU) OTI's Moldova program provides alternative, fact-based information by supporting Moldovan independent media outlets, strategic communications, and by implementing activities that aim to unite Moldovans around shared civic and cultural values."""	Q:Moldova	
+A05d	document and page	Disinformation Activity Data Sheet (draft), p. 54	Q:Moldova:cite ; Q:Moldova:page ; Q:Moldova:status ; D:publication-022	reviewers' comment cells shown in the file, pp. 4 and 37
+A05g	grade of the passage	Paid for	Q:Moldova:grade	
+A06n	place	Serbia	P:Serbia:total	
+A06c	count	19	P:Serbia:total	
+A06s	grade split	8 paid for · 4 done · 7 proposed	P:Serbia:paid for ; P:Serbia:done ; P:Serbia:proposed	
+A06q	quotation	"""With $80,000 from USAID/Washington, the ""Connected"" campaign contributed to keeping Serbian youth interested in EU - Serbian integration."""	Q:Serbia	
+A06d	document and page	Information Memo: IRC Communications Campaigns, with DAPP Queries, p. 8	Q:Serbia:cite ; Q:Serbia:page ; Q:Serbia:status	
+A06g	grade of the passage	Paid for	Q:Serbia:grade	
+A07n	place	Nepal	P:Nepal:total	
+A07c	count	18	P:Nepal:total	
+A07s	grade split	5 paid for · 6 done · 7 proposed	P:Nepal:paid for ; P:Nepal:done ; P:Nepal:proposed	
+A07q	quotation	"""With $83,000 from Washington and $124,000 from the Mission, these strategic communications efforts focused on the United States' and Nepal's long-standing partnership and circulated messages about the impacts and progress we have made together."""	Q:Nepal	
+A07d	document and page	Information Resilience Council: Strategic Communications Campaigns Summary Report (Draft), p. 5	Q:Nepal:cite ; Q:Nepal:page ; Q:Nepal:status ; D:batch-2-095	"the posted title: ""(Draft)"""
+A07g	grade of the passage	Paid for	Q:Nepal:grade	
+A08n	place	Kyrgyz Republic	P:Kyrgyz Republic:total	
+A08c	count	15	P:Kyrgyz Republic:total	
+A08s	grade split	6 paid for · 2 done · 7 proposed	P:Kyrgyz Republic:paid for ; P:Kyrgyz Republic:done ; P:Kyrgyz Republic:proposed	
+A08q	quotation	"""Category IV: Strategic Communications (2 of 23 activities). Only two activities—the GIIP and Cultivating Media Independent in the Kyrgyz Republic—contained significant strategic communications components."""	Q:Kyrgyz Republic	
+A08d	document and page	DRG-KER II Program Review of Information Integrity and Resilience Activities, p. 35	Q:Kyrgyz Republic:cite ; Q:Kyrgyz Republic:page ; Q:Kyrgyz Republic:status	
+A08g	grade of the passage	Paid for	Q:Kyrgyz Republic:grade	
+A09n	place	Belarus	P:Belarus:total	
+A09c	count	14	P:Belarus:total	
+A09s	grade split	4 paid for · 6 done · 4 proposed	P:Belarus:paid for ; P:Belarus:done ; P:Belarus:proposed	
+A09q	quotation	"""USAID's strategic approach is to support the Belarusian pro-democracy movement who offer Belarusians an alternative to the current regime."""	Q:Belarus	
+A09d	document and page	Disinformation Activity Data Sheet (draft), p. 13	Q:Belarus:cite ; Q:Belarus:page ; Q:Belarus:status ; D:publication-022	reviewers' comment cells shown in the file, pp. 4 and 37
+A09g	grade of the passage	Paid for	Q:Belarus:grade	
+A10n	place	United States	P:United States:total	
+A10c	count	13	P:United States:total	
+A10s	grade split	none paid for · 4 done · 6 proposed · 3 discussed	P:United States:paid for ; P:United States:done ; P:United States:proposed ; P:United States:discussed	
+A10q	quotation	"UkraineNow, a campaign USAID ""was asked to support"", which ""reached over 2,500,000 people in the U.S. and across five European countries"""	Q:United States ; Q:United States:span1 ; Q:United States:span2	
+A10d	document and page	Deputies Committee Briefer: USG Efforts to Counter Information Manipulation, p. 18	Q:United States:cite ; Q:United States:page ; Q:United States:status	
+A10g	grade of the passage	Done	Q:United States:grade	
+A11n	place	Guatemala	P:Guatemala:total	
+A11c	count	11	P:Guatemala:total	
+A11s	grade split	none paid for · 5 done · 6 proposed	P:Guatemala:paid for ; P:Guatemala:done ; P:Guatemala:proposed	
+A11q	quotation	"""In response, USAID successfully mounted a coordinated 10-day strategic communication campaign highlighting USAID's contributions to improving lives and rallied broad Guatemalan public support for USAID's continued presence."""	Q:Guatemala	
+A11d	document and page	Information Integrity and Resilience Field Guidance Outline (draft), p. 2	Q:Guatemala:cite ; Q:Guatemala:page ; Q:Guatemala:status ; D:batch-2-177	"""PRE-DECISIONAL DRAFT"", p. 1"
+A11g	grade of the passage	Done	Q:Guatemala:grade	
+A12n	place	Indonesia	P:Indonesia:total	
+A12c	count	10	P:Indonesia:total	
+A12s	grade split	6 paid for · 3 done · 1 proposed	P:Indonesia:paid for ; P:Indonesia:done ; P:Indonesia:proposed	
+A12q	quotation	"""Example: In Indonesia, computer scientists from the University of Notre Dame work with local groups to develop a ""Misinformation Early Warning System"" that scrapes approximately 8500 images per day from Indonesian social media on Twitter, Instagram, Facebook based on misinformation keywords identified by local partners."""	Q:Indonesia	
+A12d	document and page	Deputies Committee Briefer: USG Efforts to Counter Information Manipulation, p. 14	Q:Indonesia:cite ; Q:Indonesia:page ; Q:Indonesia:status	
+A12g	grade of the passage	Paid for	Q:Indonesia:grade	
+E014	section head	NAMED BY 3 TO 9 ACTIVITIES (27 PLACES)	N:27mid	
+B01n	place	Honduras	P:Honduras:total	
+B01c	count	9	P:Honduras:total	
+B02n	place	Russia	P:Russia:total	
+B02c	count	9	P:Russia:total	
+B03n	place	Sudan	P:Sudan:total	
+B03c	count	9	P:Sudan:total	
+B04n	place	Armenia	P:Armenia:total	
+B04c	count	8	P:Armenia:total	
+B05n	place	Ethiopia	P:Ethiopia:total	
+B05c	count	8	P:Ethiopia:total	
+B06n	place	Solomon Islands	P:Solomon Islands:total	
+B06c	count	8	P:Solomon Islands:total	
+B07n	place	Jordan	P:Jordan:total	
+B07c	count	7	P:Jordan:total	
+B08n	place	Zambia	P:Zambia:total	
+B08c	count	7	P:Zambia:total	
+B09n	place	India	P:India:total	
+B09c	count	6	P:India:total	
+B10n	place	Iraq	P:Iraq:total	
+B10c	count	6	P:Iraq:total	
+B11n	place	Mali	P:Mali:total	
+B11c	count	6	P:Mali:total	
+B12n	place	Peru	P:Peru:total	
+B12c	count	6	P:Peru:total	
+B13n	place	Sri Lanka	P:Sri Lanka:total	
+B13c	count	6	P:Sri Lanka:total	
+B14n	place	Bangladesh	P:Bangladesh:total	
+B14c	count	5	P:Bangladesh:total	
+B15n	place	Burma (Myanmar)	P:Burma (Myanmar):total	
+B15c	count	5	P:Burma (Myanmar):total	
+B16n	place	Philippines	P:Philippines:total	
+B16c	count	5	P:Philippines:total	
+B17n	place	Colombia	P:Colombia:total	
+B17c	count	4	P:Colombia:total	
+B18n	place	El Salvador	P:El Salvador:total	
+B18c	count	4	P:El Salvador:total	
+B19n	place	Kosovo	P:Kosovo:total	
+B19c	count	4	P:Kosovo:total	
+B20n	place	Slovakia	P:Slovakia:total	
+B20c	count	4	P:Slovakia:total	
+B21n	place	Syria	P:Syria:total	
+B21c	count	4	P:Syria:total	
+B22n	place	Tunisia	P:Tunisia:total	
+B22c	count	4	P:Tunisia:total	
+B23n	place	Burkina Faso	P:Burkina Faso:total	
+B23c	count	3	P:Burkina Faso:total	
+B24n	place	Ecuador	P:Ecuador:total	
+B24c	count	3	P:Ecuador:total	
+B25n	place	Malawi	P:Malawi:total	
+B25c	count	3	P:Malawi:total	
+B26n	place	Nicaragua	P:Nicaragua:total	
+B26c	count	3	P:Nicaragua:total	
+B27n	place	Uzbekistan	P:Uzbekistan:total	
+B27c	count	3	P:Uzbekistan:total	
+E015	section head	NAMED BY 1 OR 2 ACTIVITIES (29 PLACES)	N:29small ; N:12two ; N:17one	
+E016	list label	2 each:	N:12two	
+E017	place list	Afghanistan, Dominican Republic, Egypt, Kazakhstan, Lebanon, Malaysia, Nigeria, Papua New Guinea, South Africa, West Bank and Gaza, Yemen, Zimbabwe	P:Afghanistan:total ; P:Dominican Republic:total ; P:Egypt:total ; P:Kazakhstan:total ; P:Lebanon:total ; P:Malaysia:total ; P:Nigeria:total ; P:Papua New Guinea:total ; P:South Africa:total ; P:West Bank and Gaza:total ; P:Yemen:total ; P:Zimbabwe:total	
+E018	list label	1 each:	N:17one	
+E019	place list	Benin, Bosnia and Herzegovina, Brazil, Cambodia, Central African Republic, Costa Rica, Haiti, Hungary, Maldives, Mexico, Morocco, Niger, Paraguay, Poland, Tanzania, Togo, Venezuela	P:Benin:total ; P:Bosnia and Herzegovina:total ; P:Brazil:total ; P:Cambodia:total ; P:Central African Republic:total ; P:Costa Rica:total ; P:Haiti:total ; P:Hungary:total ; P:Maldives:total ; P:Mexico:total ; P:Morocco:total ; P:Niger:total ; P:Paraguay:total ; P:Poland:total ; P:Tanzania:total ; P:Togo:total ; P:Venezuela:total	
+E020	section head	NOT COUNTRIES, COUNTED APART AS THE TABLE GIVES THEM	LAYOUT	
+E021	list label	13 regions:	N:13regions	
+E022	region list	Europe and Eurasia 5 · Central Asia 4 · Latin America and the Caribbean 4 · Middle East 3 · Sahel 3 · Southeast Asia 3 · Africa 2 · West Africa 2 · Asia 1 · East Africa 1 · Middle East and North Africa 1 · South America 1 · sub-Saharan Africa 1	P:Europe and Eurasia:total ; P:Central Asia:total ; P:Latin America and the Caribbean:total ; P:Middle East:total ; P:Sahel:total ; P:Southeast Asia:total ; P:Africa:total ; P:West Africa:total ; P:Asia:total ; P:East Africa:total ; P:Middle East and North Africa:total ; P:South America:total ; P:sub-Saharan Africa:total	
+E023	list label	6 groups not named by country, 1 each:	N:6groups ; P:Global South:total ; P:NATO countries:total ; P:SPCPS/GFA countries and regions:total ; P:close to 50 countries:total ; P:low- and middle-income countries:total ; P:partner countries:total	
+E024	group list	Global South · NATO countries · SPCPS/GFA countries and regions · close to 50 countries · low- and middle-income countries · partner countries	P:Global South:total ; P:NATO countries:total ; P:SPCPS/GFA countries and regions:total ; P:close to 50 countries:total ; P:low- and middle-income countries:total ; P:partner countries:total	
+E025	list label	"""global"":"	LAYOUT	
+E026	count	22	P:global:total	
+E027	list label	no place named:	LAYOUT	
+E028	count	236	P:no place named:total	
+E029	foot	"What this does not show. The administration chose which files to post, so nothing here is a share of USAID's work or budget. These are countries named in the quoted passages; an activity that names two counts under each, so the 68 rows add up to 418, not 327. 283 of the 610 activities name no country or territory: 236 name no place at all, 20 only a region, 6 only a group not named by country and 21 only ""global"". 11 of the 610 activities are programs described as a whole whose 45 named parts are also counted. A place counts where an activity's rows print it as where the activity takes place or whom it concerns; a count is of activities documented in the posted files, not of USAID's presence, programs or spending in a country. Parts of a country, such as Crimea and Donbas, are counted under the country. The United States line holds activities whose rows say they concern the United States; it is not the same as the U.S.-audiences test."	S:selection ; S:rows ; N:283 ; N:610 ; N:236 ; N:only_region ; N:only_group ; N:only_global ; S:programs ; S:parts ; S:us ; N:68 ; N:418 ; N:327	
+E030	foot	Paid for: the document shows USAID funding (an award, an amount, a purchase, a named grantee) or presents the work as USAID's own program. Done: staff shown doing it, or reported as done or under way, no funding shown. Proposed: a plan, draft, recommendation or funding request. Discussed: raised or briefed, no USAID action shown.	S:gloss	
+E031	foot	Quoted lines, chosen by a written rule: for each place named by 10 or more activities, a passage that names the place, from its activity with the firmest grade that the readers found a plain fit to a test, skipping passages whose grade is under a follow-up check; a passage naming an amount or a program first; then the catalogue's order. The grade beside a line is that passage's own. Each line is whole sentences as the page prints them, with words broken at a line end joined, except the United States line: the chart of six tests' wording for UkraineNow, two spans of its page with our words between them, not one whole sentence.	N:12lead	
+E032	sources	Sources: USAID Files, batches 1 and 2, usaid.gov; author's table of quoted passages, published version of Dec. 7, 2026, the same as in the chart of six tests (every count resolves to document, page and quotation).	LAYOUT	

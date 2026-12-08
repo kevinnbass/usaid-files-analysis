@@ -1,0 +1,27 @@
+item	lane	kind	uid	planted	expected	given_amount	true_amount	swapped_from	first_reader	doc_id	page	quote2_page	source	release
+fc-1145	a1b_01	attribution	x1_05-122						not_stated	batch-2-095	3	3	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1146	a1b_01	amount	x1_33-068			$5.3 million (this is just the figure for disinfo-related activities, not the total award amount)	$5.3 million (this is just the figure for disinfo-related activities, not the total award amount)			publication-022	108	107	doubt_proposed_corrections	fieldcheck-v1 69a5909c7bc20253
+fc-1147	a1b_01	attribution	r1_05-003						not_stated	batch-2-098	9		third_reading_accepted	fieldcheck-v1 69a5909c7bc20253
+fc-1148	a1b_01	amount	x1_07-171			$5,000	$5,000			batch-2-126	4		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1149	a1b_01	attribution	x1_02-019						not_stated	batch-2-024	11		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1150	a1b_01	attribution	x1_08-058						shown	batch-2-140	8		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1151	a1b_01	attribution	r1_07-005						not_stated	batch-2-117	4		third_reading_accepted	fieldcheck-v1 69a5909c7bc20253
+fc-1152	a1b_01	attribution	x1_09-157						not_stated	batch-2-172	1	2	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1153	a1b_01	amount	x1_05-122			$60,000	$60,000			batch-2-095	3	3	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1154	a1b_01	amount	x1_07-182	amt_unit	no	€83,000	$83,000			batch-2-126	10	10	altered copy of a real amount item	fieldcheck-v1 69a5909c7bc20253
+fc-1155	a1b_01	amount	x1_05-120			$20,000	$20,000			batch-2-095	3	2	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1156	a1b_01	amount	x1_06-122			a couple of hundred thousand dollars for each	a couple of hundred thousand dollars for each			batch-2-109	1	1	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1157	a1b_01	attribution	x1_09-001	att_known	not_stated					batch-2-157	1		doubt waves u1_05:db-0263 u1b_20:db-2417	fieldcheck-v1 69a5909c7bc20253
+fc-1158	a1b_01	amount	x1_08-050			$20,000	$20,000			batch-2-140	2	2	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1159	a1b_01	attribution	x1_02-032						not_stated	batch-2-025	3		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1160	a1b_01	attribution	x2_24-a003	att_known	shown					publication-024	1	3	doubt waves u1_05:db-0262 u1b_06:db-1587	fieldcheck-v1 69a5909c7bc20253
+fc-1161	a1b_01	attribution	x1_02-029						not_stated	batch-2-025	3		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1162	a1b_01	amount	x1_05-100	amt_digit	no	$3.5 million	$1.5 million			batch-2-092	32	30	altered copy of a real amount item	fieldcheck-v1 69a5909c7bc20253
+fc-1163	a1b_01	attribution	x1_07-170						not_stated	batch-2-126	4		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1164	a1b_01	attribution	x1_02-030						not_stated	batch-2-025	3		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1165	a1b_01	attribution	x1_06-036						not_stated	batch-2-103	2	2	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1166	a1b_01	attribution	x2_05-a053						not_stated	batch-2-095	7		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1167	a1b_01	amount	x1_33-061			(SBU) Approximately $14M since February 2022	(SBU) Approximately $14M since February 2022			publication-022	98		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1168	a1b_01	attribution	x1_07-160						not_stated	batch-2-126	1	1	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1169	a1b_01	attribution	r1_02-008						not_stated	batch-2-033	6		third_reading_accepted	fieldcheck-v1 69a5909c7bc20253
+fc-1170	a1b_01	attribution	x1_01-094						not_stated	batch-2-014	4		rows_v2	fieldcheck-v1 69a5909c7bc20253

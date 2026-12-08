@@ -20,11 +20,17 @@ Wave l3 (2026-12-07, docs/waves/INTEGRATION_BRIEF.md step 7; old script make_lab
 the activities with a test whose label no l1b lane judged (the activities wave c3 made and the rows the c4 audit split out), with
 the same brief and checker (release v1.1). Altered copies are made from labels of other activities (judged in l1b), so no copy
 shares a lane with its original even with one lane: at least three per lane and about one item in nine.
+Wave l4 (2026-12-08, docs/waves/README_CORRECTIONS_BRIEF.md part B; old script make_labelcheck_lanes.v2-20261208.py.txt): the real
+items are the activities whose label the compiler reworded after its check (data/rows/label_corrections.tsv), each shown as it
+stands now (the label of data/rows/activities.jsonl, which must equal the label of the frozen catalogue
+out/versions/2026-12-07c/catalogue_activities.tsv and of label_corrections.tsv, or nothing is built); same brief and checker
+(release labelcheck-v1.1). At least four altered copies, made from labels of other activities judged in waves l1b or l3.
 """
 import argparse, csv, glob, hashlib, json, os, random, re, shutil
 
 P = '.'
-BASE = './lanes_work'
+BASE = os.environ.get('USAID_LABEL_LANES', './lanes_work')      # the two variables are for a dry run in a scratch folder (2026-12-08)
+KD = os.environ.get('USAID_LABEL_KEYS', P + '/data/keys')
 OTHER_PLACES = ['Peru', 'Vietnam', 'Poland', 'Jordan', 'Ghana', 'Colombia', 'Morocco', 'Thailand']
 VERBS = [('request', 'removal'), ('proposed', 'completed'), ('proposal', 'launch'), ('plan', 'launch'), ('planned', 'completed'), ('draft', 'final'),
          ('question', 'agreement'), ('recommendation', 'decision'), ('monitoring', 'removal'), ('training', 'payment'), ('discussion', 'agreement'),
@@ -154,9 +160,9 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--per-lane', type=int, default=66)
     ap.add_argument('--confirm', action='store_true')
-    ap.add_argument('--wave', default='', choices=['', 'l3'])
+    ap.add_argument('--wave', default='', choices=['', 'l3', 'l4'])
     a = ap.parse_args()
-    wave = 'l3' if a.wave == 'l3' else 'l2' if a.confirm else 'l1b'
+    wave = a.wave if a.wave in ('l3', 'l4') else 'l2' if a.confirm else 'l1b'
     listing = {r['id']: r for r in csv.DictReader(open(P + '/data/record/official_listing.tsv', newline='', encoding='utf-8'), delimiter='\t')}
     acts = [json.loads(l) for l in open(P + '/data/rows/activities.jsonl', encoding='utf-8')]
     acts = sorted((x for x in acts if x['tests']), key=lambda x: x['id'])
@@ -171,7 +177,7 @@ def main():
                 if r['wave'] == 'l1b' and not r['planted'] and r['verdict'] != 'faithful' and r['better_label'].strip()}
         acts = [x for x in acts if x['id'] in prop]
         label_of = prop
-    for kp in glob.glob(P + '/data/keys/labelcheck_items_*.jsonl'):
+    for kp in glob.glob(P + '/data/keys/labelcheck_items_*.jsonl') + glob.glob(KD + '/labelcheck_items_*.jsonl'):
         for l in open(kp, encoding='utf-8'):
             n_before = max(n_before, int(json.loads(l)['item'].split('-')[1]))
     pool = acts[:]
@@ -180,11 +186,24 @@ def main():
                   if r['wave'] == 'l1b' and not r['planted']}
         pool = [x for x in acts if x['id'] in judged]           # altered copies come from labels judged before, never from a real item
         acts = [x for x in acts if x['id'] not in judged]
+    if wave == 'l4':
+        corr = {r['activity_id']: r['label'] for r in csv.DictReader(open(P + '/data/rows/label_corrections.tsv', newline='', encoding='utf-8'), delimiter='\t')}
+        cat = {r['activity_id']: r['label'] for r in csv.DictReader(open(P + '/out/versions/2026-12-07c/catalogue_activities.tsv', newline='', encoding='utf-8'), delimiter='\t')}
+        now = {x['id']: x['label'] for x in acts}
+        bad = [i for i in corr if not (now.get(i) == cat.get(i) == corr[i])]
+        if bad:
+            raise SystemExit(f'wave l4: the label as it stands now differs between activities.jsonl, the frozen catalogue and label_corrections.tsv for {bad}; nothing built')
+        judged = {r['activity_id'] for r in csv.DictReader(open(P + '/data/rows/labelcheck_results.tsv', newline='', encoding='utf-8'), delimiter='\t')
+                  if r['wave'] in ('l1b', 'l3') and not r['planted']}
+        pool = [x for x in acts if x['id'] in judged and x['id'] not in corr]      # altered copies only from other activities' checked labels
+        acts = [x for x in acts if x['id'] in corr]
     reals = [(x, label_of.get(x['id'], x['label']), None) for x in acts]
     plants = []
     rng.shuffle(pool)
     n_lanes = max(1, -(-(len(reals) + max(3, len(acts) // 9)) // a.per_lane))
-    want = max(3, len(acts) // 9) if wave != 'l3' else max(3 * n_lanes, -(-len(acts) // 9))
+    want = max(3, len(acts) // 9) if wave not in ('l3', 'l4') else max(3 * n_lanes, -(-len(acts) // 9))
+    if wave == 'l4':
+        want = max(4, want)
     for x in pool:
         if len(plants) >= want:
             break
@@ -202,7 +221,9 @@ def main():
     for c in chunks:
         rng.shuffle(c)
     os.makedirs(f'{BASE}/{wave}', exist_ok=True)
-    open(P + '/scripts/check_labelcheck.py', 'w', encoding='utf-8').write(CHECKER)
+    cp = P + '/scripts/check_labelcheck.py'
+    if not os.path.exists(cp) or open(cp, encoding='utf-8').read() != CHECKER:      # written only when it differs (2026-12-08)
+        open(cp, 'w', encoding='utf-8').write(CHECKER)
     made, n_item, n_planted = 0, n_before, 0
     for li, chunk in enumerate(chunks, 1):
         name = f'{wave}_{li:02d}'
@@ -225,7 +246,7 @@ def main():
             f.writelines(json.dumps(i, ensure_ascii=False) + '\n' for i in items)
         shutil.copyfile(P + '/scripts/check_labelcheck.py', F + '/given/check_labelcheck.py')
         open(F + '/BRIEF.md', 'w', encoding='utf-8').write(BRIEF.format(name=name, F=F, n=len(items)))
-        kp = P + f'/data/keys/labelcheck_items_{name}.jsonl'
+        kp = KD + f'/labelcheck_items_{name}.jsonl'
         with open(kp, 'w', encoding='utf-8') as f:
             f.writelines(json.dumps(k, ensure_ascii=False) + '\n' for k in key)
         os.chmod(kp, 0o600)

@@ -20,6 +20,14 @@ ledger pairs, of which only 43 exist: those not used in wave u2 are used here):
   grade_up 2     a `C_proposed` or `D_discussed` row whose page holds no money word, shown as `A_funded`: expected grade_wrong
   grade_down 1   an `A_funded` row of a final document whose quotation prints the amount, shown as `C_proposed`: expected grade_wrong
 A lane folder that exists is left as it is; the draw is seeded, so a rerun builds the same lanes and says whether they equal the key.
+
+Waves u4 and u4b (2026-12-08, docs/waves/README_CORRECTIONS_BRIEF.md part B and the supervisor's addendum; old script
+make_doubt_followup.v1-20261208.py.txt): grade items only, one lane each, every real item in both lanes:
+  grade_kept   the rows of data/rows/doubt_dispositions.tsv with disposition "grade kept until a follow-up by two readers"
+  grade_ad_buy the rows of data/rows/nextver/grade_followup_additions.tsv (three rows in each of three documents quoting one
+               sentence on ad buy campaigns in three countries): each row a separate item, with its page and the neighbouring pages
+Frozen in data/rows/nextver/grade_followup_u4_items.tsv the first time u4 is built. Known items in each lane, none used as a known
+grade item in an earlier wave: grade_true 2, grade_up 2, grade_down 2 (as defined above). Same brief and addenda as u3.
 """
 import argparse, collections, csv, hashlib, json, os, random, re, runpy, shutil, sys
 
@@ -31,8 +39,10 @@ KD = os.environ.get('USAID_DOUBT_KEYS', P + '/data/keys')
 base = runpy.run_path(P + '/scripts/make_doubt_lanes.py', run_name='lib')
 page_text, tsv, KEEP, FIG, SCREEN, GRADES, TESTS = (base[k] for k in ('page_text', 'tsv', 'KEEP', 'FIG', 'SCREEN', 'GRADES', 'TESTS'))
 MONEY = r'\$|award|grant|fund|contract|purchas|\bpaid\b|bought|budget|invest|implement|partner|program|support|financ|procure'
-N_LANES = {'u3': 2, 'u3b': 3}
+N_LANES = {'u3': 2, 'u3b': 3, 'u4': 1, 'u4b': 1}
 POS, NEG_L, NEG_S, G_TRUE, G_UP, G_DOWN = 6, 2, 2, 1, 2, 1
+GRADE_ONLY = {'u4': (2, 2, 2), 'u4b': (2, 2, 2)}      # waves of grade items only: known grade_true, grade_up, grade_down per lane
+NV = os.environ.get('USAID_DOUBT_NEXT', R + '/nextver')
 ADDENDA = (('doubt-v1.1', 'ADDENDUM_doubt_v1_1.md'), ('doubt-v1.2', 'ADDENDUM_doubt_v1_2.md'), ('doubt-v1.2g', 'ADDENDUM_doubt_u3_grade.md'))
 
 
@@ -69,9 +79,25 @@ def followup_items(rows, pairset):
     return tsv(fp)
 
 
+def grade_followup_items(rows):
+    """The real items of waves u4 and u4b, frozen the first time."""
+    fp = NV + '/grade_followup_u4_items.tsv'
+    if not os.path.exists(fp):
+        out = [dict(set='grade_kept', uid=d['uid'], test='grade', source=d['why'][:200]) for d in tsv(DR + '/doubt_dispositions.tsv')
+               if d['disposition'] == 'grade kept until a follow-up by two readers']
+        out += [dict(set='grade_ad_buy', uid=d['uid'], test='grade', source=d['why_follow_up'][:200]) for d in tsv(NV + '/grade_followup_additions.tsv')]
+        missing = [o['uid'] for o in out if o['uid'] not in rows]
+        if missing or len({o['uid'] for o in out}) != len(out):
+            sys.exit(f'grade follow-up items: not rows on the table {missing}, or a row twice')
+        with open(fp, 'w', newline='', encoding='utf-8') as f:
+            w = csv.DictWriter(f, fieldnames=['set', 'uid', 'test', 'source'], delimiter='\t', lineterminator='\n'); w.writeheader(); w.writerows(out)
+        print(f'froze {fp}: {len(out)} rows')
+    return tsv(fp)
+
+
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument('--wave', choices=['u3', 'u3b'], required=True)
+    ap.add_argument('--wave', choices=['u3', 'u3b', 'u4', 'u4b'], required=True)
     a = ap.parse_args()
     wave, WD = a.wave, f'{W}/{a.wave}'
     rows = {}
@@ -79,7 +105,7 @@ def main():
         r = json.loads(l); rows[r['uid']] = r
     titles = {d['id']: d for d in tsv(P + '/data/record/official_listing.tsv')}
     pairset = {(r['uid'], r['test']) for r in tsv(DR + '/doubt_pairs.tsv')}
-    fol = followup_items(rows, pairset)
+    fol = grade_followup_items(rows) if wave in GRADE_ONLY else followup_items(rows, pairset)
     fol_uids = {f['uid'] for f in fol}
     fol_pairs = {(f['uid'], f['test']) for f in fol}
     # ---- pools of known items
@@ -99,7 +125,7 @@ def main():
             for t in sorted(set(d['prior'].get('tests') or []) - set(d['changed']['tests'])):
                 if d['uid'] in rows and t not in rows[d['uid']]['tests'] and (d['uid'], t) not in pairset:
                     nl_by.setdefault((d['uid'], t), d['decision'])
-    order = ['u1', 'u1b', 'u2', 'u3', 'u3b']
+    order = ['u1', 'u1b', 'u2', 'u3', 'u3b', 'u4', 'u4b']
     keys = {w: tsv(f'{KD}/{w}_key.tsv') for w in order}
     earlier = order[:order.index(wave)]
     n_before = max([int(k['item'].split('-')[1]) for w in earlier for k in keys[w]] or [0])
@@ -140,7 +166,7 @@ def main():
         rng.shuffle(p)
     # ---- real items and their lanes
     n_lanes = N_LANES[wave]
-    if wave == 'u3':
+    if wave in ('u3', 'u4', 'u4b'):      # u4 and u4b: one lane each, every real item in both (each wave its own seeded order)
         real = [(f['uid'], f['test'], f['set']) for f in fol]
         rng.shuffle(real)
         chunks = [real[i::n_lanes] for i in range(n_lanes)]
@@ -169,13 +195,18 @@ def main():
                 pool.remove(p); taken.add(p[0]); got += 1
                 lane_items.append(dict(uid=p[0], test=p[1], set='', planted=kind, expected=expected, source=p[2], shown_grade=shown_grade))
             return got
-        got = draw(pos_t3, POS // 2, 'pos', 'shown')
-        draw(pos_other, POS - got, 'pos', 'shown')
-        got = draw(nl_pool, NEG_L, 'neg_ledger', 'not_shown')
-        draw(ns_pool, NEG_S + (NEG_L - got), 'neg_screen', 'not_shown')
-        draw(true_pool, G_TRUE, 'grade_true', 'grade_right')
-        draw(up_pool, G_UP, 'grade_up', 'grade_wrong', 'A_funded')
-        draw(down_pool, G_DOWN, 'grade_down', 'grade_wrong', 'C_proposed')
+        if wave in GRADE_ONLY:
+            g_true, g_up, g_down = GRADE_ONLY[wave]
+        else:
+            g_true, g_up, g_down = G_TRUE, G_UP, G_DOWN
+            got = draw(pos_t3, POS // 2, 'pos', 'shown')
+            draw(pos_other, POS - got, 'pos', 'shown')
+            got = draw(nl_pool, NEG_L, 'neg_ledger', 'not_shown')
+            draw(ns_pool, NEG_S + (NEG_L - got), 'neg_screen', 'not_shown')
+        for pool_, n_, kind_, exp_, sg_ in ((true_pool, g_true, 'grade_true', 'grade_right', ''), (up_pool, g_up, 'grade_up', 'grade_wrong', 'A_funded'),
+                                            (down_pool, g_down, 'grade_down', 'grade_wrong', 'C_proposed')):
+            if draw(pool_, n_, kind_, exp_, sg_) < n_:
+                sys.exit(f'wave {wave}: not enough known items of kind {kind_} left in the pool')
         rng.shuffle(lane_items)
         entries.append(lane_items)
     # ---- write
@@ -246,6 +277,10 @@ def main():
     realk = [(k['uid'], k['test']) for k in key if not k['planted']]
     if len(set(realk)) != len(realk) or set(realk) != fol_pairs:
         sys.exit('the real items of this wave are not exactly the frozen follow-up items')
+    if wave in ('u3b', 'u4b'):
+        both = {(k['uid'], k['test']) for k in keys[wave[:-1]] if k['planted']} & {(k['uid'], k['test']) for k in key if k['planted']}
+        if both:
+            sys.exit(f'known items used in both {wave[:-1]} and {wave}: {sorted(both)}')
     if wave == 'u3b':
         first = {(k['uid'], k['test']): k['lane'] for k in keys['u3'] if not k['planted']}
         mates = collections.defaultdict(set)

@@ -1,0 +1,573 @@
+item	lane	kind	uid	planted	expected	given_amount	true_amount	swapped_from	first_reader	doc_id	page	quote2_page	source	release
+fc-0573	fw1b_01	amount	x1_06-071	amt_swap	no	$4 million	$1 million	x1_06-065		batch-2-104	4	4	altered copy of a real amount item	fieldcheck-v1 69a5909c7bc20253
+fc-0574	fw1b_01	amount	x1_06-091			$20,000	$20,000			batch-2-105	13	14	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0575	fw1b_01	attribution	x1_38-079	att_known	not_stated					publication-233	1	1	doubt waves u1_13:db-0719 u1b_02:db-1331	fieldcheck-v1 69a5909c7bc20253
+fc-0576	fw1b_01	amount	x1_41-019			USD $ 2 million	USD $ 2 million			publication-244	1	1	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0577	fw1b_01	amount	x1_05-126			$83,000 from Washington and $124,000 from the Mission; $3,725	$83,000 from Washington and $124,000 from the Mission; $3,725			batch-2-095	5	5	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0578	fw1b_01	amount	x1_11-059	amt_unit	no	up to €80,000 per country	up to $80,000 per country			batch-2-207	3	1	altered copy of a real amount item	fieldcheck-v1 69a5909c7bc20253
+fc-0579	fw1b_01	attribution	x1_12-015						not_stated	publication-047	4	4	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0580	fw1b_01	attribution	x1_27-037						not_stated	publication-003	18		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0581	fw1b_01	attribution	x1_01-098						not_stated	batch-2-014	4	5	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0582	fw1b_01	attribution	r1_38-002						not_stated	publication-197	4		third_reading_accepted	fieldcheck-v1 69a5909c7bc20253
+fc-0583	fw1b_01	attribution	x1_33-020						not_stated	publication-022	34		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0584	fw1b_01	attribution	x1_01-095						not_stated	batch-2-014	4	4	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0585	fw1b_01	attribution	x1_06-180						not_stated	batch-2-112	2	2	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0586	fw1b_01	attribution	x1_15-026						not_stated	publication-102	1		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0587	fw1b_01	attribution	x1_06-040						not_stated	batch-2-103	1	2	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0588	fw1b_01	attribution	x1_09-019						shown	batch-2-161	3	4	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0589	fw1b_01	attribution	x1_06-057						shown	batch-2-103	7		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0590	fw1b_01	attribution	x1_08-050						shown	batch-2-140	2	2	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0591	fw1b_01	attribution	x1_11-098						not_stated	batch-2-209	6		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0592	fw1b_01	attribution	x1_11-103						not_stated	batch-2-209	11		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0593	fw1b_01	amount	x1_07-069	amt_digit	no	$399,000	$299,000			batch-2-117	9	4	altered copy of a real amount item	fieldcheck-v1 69a5909c7bc20253
+fc-0594	fw1b_01	amount	x1_10-129			$80,000	$80,000			batch-2-190	2	1	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0595	fw1b_01	attribution	x1_05-083	att_known	not_stated					batch-2-092	28	28	doubt waves u1_15:db-0893 u1b_21:db-2485	fieldcheck-v1 69a5909c7bc20253
+fc-0596	fw1b_01	attribution	x1_09-043						shown	batch-2-165	5	6	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0597	fw1b_01	attribution	x1_03-187						not_stated	batch-2-066	18		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0598	fw1b_01	attribution	x1_09-091						not_stated	batch-2-166	11	11	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0599	fw1b_01	attribution	x1_07-164						not_stated	batch-2-126	4	8	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0600	fw1b_01	attribution	x1_03-227						shown	batch-2-067	4		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0601	fw1b_01	attribution	x1_08-147						not_stated	batch-2-153	7		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0602	fw1b_01	attribution	x1_03-137						not_stated	batch-2-063	3	3	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0603	fw1b_01	attribution	x1_08-046						shown	batch-2-139	7	2	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0604	fw1b_01	attribution	x1_09-074						not_stated	batch-2-166	8		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0605	fw1b_01	attribution	x1_02-020						not_stated	batch-2-024	11		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0606	fw1b_01	attribution	x1_20-011	att_known	not_stated					publication-018	72		doubt waves u1_12:db-0696 u1b_21:db-2476	fieldcheck-v1 69a5909c7bc20253
+fc-0607	fw1b_01	attribution	x1_07-197						not_stated	batch-2-127	4		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0608	fw1b_01	attribution	r1_38-001						not_stated	publication-196	5		third_reading_accepted	fieldcheck-v1 69a5909c7bc20253
+fc-0609	fw1b_01	attribution	x1_06-048						not_stated	batch-2-103	4	4	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0610	fw1b_01	attribution	x1_27-039						not_stated	publication-003	18		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0611	fw1b_01	attribution	x1_03-026						not_stated	batch-2-045	1		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0612	fw1b_01	attribution	x1_13-042						not_stated	publication-002	19		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0613	fw1b_01	amount	x1_06-068			$90,000	$90,000			batch-2-104	4	4	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0614	fw1b_01	attribution	x1_10-129						not_stated	batch-2-190	2	1	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0615	fw1b_01	attribution	x1_20-032						not_stated	publication-018	80	81	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0616	fw1b_01	amount	x1_22-029			$2 Million	$2 Million			publication-011	9		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0617	fw1b_01	attribution	x1_07-099	att_known	shown					batch-2-122	4	4	doubt waves u1_19:db-1102 u1b_01:db-1300	fieldcheck-v1 69a5909c7bc20253
+fc-0618	fw1b_01	attribution	x1_04-053						not_stated	batch-2-069	26	26	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0619	fw1b_01	attribution	x1_36-090						not_stated	publication-107	23	23	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0620	fw1b_01	amount	x1_05-115			$299,000	$299,000			batch-2-095	2		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0621	fw1b_01	attribution	x1_02-184						not_stated	batch-2-033	7		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0622	fw1b_01	attribution	x1_33-031						not_stated	publication-022	50		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0623	fw1b_01	attribution	x2_14-a001						not_stated	publication-049	50	50	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0624	fw1b_01	attribution	x1_08-149	att_known	not_stated					batch-2-153	7		doubt waves u1_12:db-0714 u2_03:db-2631	fieldcheck-v1 69a5909c7bc20253
+fc-0625	fw1b_01	amount	x1_06-052			$3,725	$3,725			batch-2-103	5		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0626	fw1b_01	attribution	x1_07-180						not_stated	batch-2-126	9		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0627	fw1b_01	attribution	x1_13-040						not_stated	publication-002	18		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0628	fw1b_01	attribution	x1_07-167						not_stated	batch-2-126	3		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0629	fw1b_01	attribution	x1_06-056						not_stated	batch-2-103	7		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0630	fw1b_02	amount	x1_06-122	amt_unit	no	a couple of hundred million dollars for each	a couple of hundred thousand dollars for each			batch-2-109	1	1	altered copy of a real amount item	fieldcheck-v1 69a5909c7bc20253
+fc-0631	fw1b_02	attribution	x1_11-039						not_stated	batch-2-206	4	7	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0632	fw1b_02	attribution	x1_20-042	att_known	not_stated					publication-018	80		doubt waves u1_08:db-0469 u1b_21:db-2479	fieldcheck-v1 69a5909c7bc20253
+fc-0633	fw1b_02	attribution	x2_03-a004	att_known	not_stated					batch-2-050	8		doubt waves u1_16:db-0896 u1b_19:db-2355	fieldcheck-v1 69a5909c7bc20253
+fc-0634	fw1b_02	attribution	x1_21-081						not_stated	publication-041	45		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0635	fw1b_02	attribution	x1_06-043						not_stated	batch-2-103	4		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0636	fw1b_02	attribution	x1_05-131						not_stated	batch-2-095	8		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0637	fw1b_02	amount	x1_33-021			1,792,898	1,792,898			publication-022	36		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0638	fw1b_02	amount	x1_05-099	amt_digit	no	$8 million	$4 million			batch-2-092	31	32	altered copy of a real amount item	fieldcheck-v1 69a5909c7bc20253
+fc-0639	fw1b_02	attribution	x1_05-120						shown	batch-2-095	3	2	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0640	fw1b_02	attribution	x1_40-071						not_stated	publication-256	1		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0641	fw1b_02	amount	x1_07-179			$83,000; $124,000; $3,725	$83,000; $124,000; $3,725			batch-2-126	9	9	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0642	fw1b_02	amount	x1_05-140			$50,000	$50,000			batch-2-098	3	12	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0643	fw1b_02	attribution	x1_04-050						not_stated	batch-2-069	26	26	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0644	fw1b_02	attribution	x1_06-061						not_stated	batch-2-103	7		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0645	fw1b_02	amount	x1_06-087			1-3% of the total program budget	1-3% of the total program budget			batch-2-105	9		doubt_proposed_corrections	fieldcheck-v1 69a5909c7bc20253
+fc-0646	fw1b_02	attribution	x1_04-084	att_known	not_stated					batch-2-076	3		doubt waves u1_02:db-0071 u1b_13:db-1998	fieldcheck-v1 69a5909c7bc20253
+fc-0647	fw1b_02	attribution	x1_15-044						not_stated	publication-110	1		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0648	fw1b_02	attribution	x1_02-014						not_stated	batch-2-024	7		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0649	fw1b_02	attribution	x1_34-001	att_known	not_stated					publication-013	1	2	doubt waves u1_12:db-0701 u2_03:db-2613	fieldcheck-v1 69a5909c7bc20253
+fc-0650	fw1b_02	attribution	x1_07-069						not_stated	batch-2-117	9	4	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0651	fw1b_02	amount	r1_33-005			$75 million	$75 million			publication-022	97		third_reading_accepted	fieldcheck-v1 69a5909c7bc20253
+fc-0652	fw1b_02	amount	x1_05-100			$1.5 million	$1.5 million			batch-2-092	32	30	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0653	fw1b_02	amount	x1_07-069			$299,000	$299,000			batch-2-117	9	4	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0654	fw1b_02	attribution	x1_09-106						not_stated	batch-2-166	16		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0655	fw1b_02	attribution	x1_33-023						not_stated	publication-022	39		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0656	fw1b_02	attribution	x1_03-188						not_stated	batch-2-066	18		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0657	fw1b_02	amount	x1_06-067			$1.5 million	$1.5 million			batch-2-104	3	1	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0658	fw1b_02	attribution	x1_03-275						not_stated	batch-2-064	1	1	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0659	fw1b_02	attribution	x1_01-094						not_stated	batch-2-014	4		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0660	fw1b_02	attribution	x1_02-013						not_stated	batch-2-024	7		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0661	fw1b_02	attribution	x1_27-035						not_stated	publication-003	18		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0662	fw1b_02	attribution	x1_06-088						not_stated	batch-2-105	9		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0663	fw1b_02	attribution	x1_07-078						not_stated	batch-2-117	13		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0664	fw1b_02	attribution	x1_09-180						not_stated	batch-2-175	2		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0665	fw1b_02	attribution	x1_10-091						not_stated	batch-2-195	2		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0666	fw1b_02	attribution	x1_06-071						not_stated	batch-2-104	4	4	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0667	fw1b_02	attribution	x1_03-014						not_stated	batch-2-044	1		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0668	fw1b_02	attribution	x1_07-192						not_stated	batch-2-126	11	11	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0669	fw1b_02	attribution	x1_07-170						not_stated	batch-2-126	4		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0670	fw1b_02	amount	x1_11-003	amt_swap	no	1-3% of the total program budget	$4 million	x1_11-019		batch-2-204	2	1	altered copy of a real amount item	fieldcheck-v1 69a5909c7bc20253
+fc-0671	fw1b_02	attribution	x1_33-009						not_stated	publication-022	17		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0672	fw1b_02	attribution	x1_06-059						not_stated	batch-2-103	7		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0673	fw1b_02	amount	x1_06-065			$4 million	$4 million			batch-2-104	2	1	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0674	fw1b_02	attribution	x1_08-049						shown	batch-2-139	8	2	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0675	fw1b_02	amount	x1_05-149			$0.450M	$0.450M			batch-2-099	2	1	doubt_proposed_corrections	fieldcheck-v1 69a5909c7bc20253
+fc-0676	fw1b_02	amount	x1_08-039			1-3% of total budget	1-3% of total budget			batch-2-138	11		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0677	fw1b_02	amount	x1_05-015			$6 K a year	$6 K a year			batch-2-089	12		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0678	fw1b_02	attribution	x2_20-a004						not_stated	publication-018	94	95	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0679	fw1b_02	attribution	x1_41-021	att_known	not_stated					publication-244	1		doubt waves u1_10:db-0559 u1b_01:db-1251	fieldcheck-v1 69a5909c7bc20253
+fc-0680	fw1b_02	attribution	x1_19-040						not_stated	publication-018	51		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0681	fw1b_02	amount	x1_11-014			$1 million	$1 million			batch-2-204	4	1	doubt_proposed_corrections	fieldcheck-v1 69a5909c7bc20253
+fc-0682	fw1b_02	attribution	x1_27-070						not_stated	publication-003	28	30	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0683	fw1b_02	attribution	x1_02-030						not_stated	batch-2-025	3		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0684	fw1b_02	amount	x1_33-035			$2.6M	$2.6M			publication-022	54		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0685	fw1b_02	attribution	x1_02-180						not_stated	batch-2-033	7		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0686	fw1b_02	attribution	x1_05-143						not_stated	batch-2-098	17	17	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0687	fw1b_03	amount	x1_33-043			$4,500,000	$4,500,000			publication-022	62		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0688	fw1b_03	attribution	x1_07-189						not_stated	batch-2-126	5	6	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0689	fw1b_03	attribution	x1_37-067						not_stated	publication-239	1	2	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0690	fw1b_03	attribution	x1_33-033						not_stated	publication-022	51	51	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0691	fw1b_03	attribution	x1_11-014	att_known	not_stated					batch-2-204	4	1	doubt waves u1_04:db-0181 u1b_14:db-2066	fieldcheck-v1 69a5909c7bc20253
+fc-0692	fw1b_03	attribution	x1_05-129						not_stated	batch-2-095	7		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0693	fw1b_03	attribution	x1_21-014						not_stated	publication-041	27		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0694	fw1b_03	attribution	x1_05-037						not_stated	batch-2-090	1		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0695	fw1b_03	attribution	x1_33-042	att_known	not_stated					publication-022	60	60	doubt waves u1_02:db-0061 u1b_20:db-2384	fieldcheck-v1 69a5909c7bc20253
+fc-0696	fw1b_03	attribution	x1_02-011						not_stated	batch-2-024	5		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0697	fw1b_03	attribution	x1_27-073						not_stated	publication-003	29		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0698	fw1b_03	amount	x1_06-055	amt_unit	no	€83,000	$83,000			batch-2-103	6	6	altered copy of a real amount item	fieldcheck-v1 69a5909c7bc20253
+fc-0699	fw1b_03	attribution	x1_24-039	att_known	not_stated					publication-009	9		doubt waves u1_12:db-0678 u1b_05:db-1526	fieldcheck-v1 69a5909c7bc20253
+fc-0700	fw1b_03	amount	x1_07-164			$60,000	$60,000			batch-2-126	4	8	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0701	fw1b_03	attribution	x1_07-246						not_stated	batch-2-130	1		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0702	fw1b_03	amount	x1_33-059			$24.7 million	$24.7 million			publication-022	95	95	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0703	fw1b_03	attribution	x1_05-102						not_stated	batch-2-092	33	33	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0704	fw1b_03	attribution	x2_06-a025						not_stated	batch-2-103	7		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0705	fw1b_03	attribution	x1_10-001						not_stated	batch-2-182	2	3	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0706	fw1b_03	attribution	x1_08-128						not_stated	batch-2-153	3		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0707	fw1b_03	attribution	x1_02-028						not_stated	batch-2-025	3		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0708	fw1b_03	attribution	x1_11-056						shown	batch-2-207	1	4	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0709	fw1b_03	attribution	x1_02-027						not_stated	batch-2-025	2		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0710	fw1b_03	attribution	x1_07-066						not_stated	batch-2-117	6	6	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0711	fw1b_03	attribution	x1_11-058						not_stated	batch-2-207	3	1	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0712	fw1b_03	attribution	x1_21-032	att_known	not_stated					publication-041	39		doubt waves u1_05:db-0248 u1b_15:db-2115	fieldcheck-v1 69a5909c7bc20253
+fc-0713	fw1b_03	amount	x1_09-161			$2 million	$2 million			batch-2-172	2	2	doubt_proposed_corrections	fieldcheck-v1 69a5909c7bc20253
+fc-0714	fw1b_03	attribution	x1_33-025						not_stated	publication-022	41		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0715	fw1b_03	attribution	x1_07-171						not_stated	batch-2-126	4		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0716	fw1b_03	attribution	x1_02-214						not_stated	batch-2-037	2		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0717	fw1b_03	attribution	x1_15-022						not_stated	publication-102	1		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0718	fw1b_03	amount	x1_33-060			$75 million	$75 million			publication-022	97		doubt_proposed_corrections	fieldcheck-v1 69a5909c7bc20253
+fc-0719	fw1b_03	attribution	x1_03-225						shown	batch-2-067	4		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0720	fw1b_03	attribution	x1_09-044						shown	batch-2-165	6	5	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0721	fw1b_03	amount	x1_05-145			$4M	$4M			batch-2-099	2		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0722	fw1b_03	amount	x1_05-122			$60,000	$60,000			batch-2-095	3	3	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0723	fw1b_03	attribution	x1_04-093	att_known	shown					batch-2-080	3		doubt waves u1_20:db-1164 u1b_15:db-2116	fieldcheck-v1 69a5909c7bc20253
+fc-0724	fw1b_03	attribution	x1_07-185						shown	batch-2-126	11	11	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0725	fw1b_03	attribution	x1_08-055						shown	batch-2-140	7		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0726	fw1b_03	attribution	x1_07-168						not_stated	batch-2-126	3		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0727	fw1b_03	attribution	x1_01-054						not_stated	batch-2-011	11		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0728	fw1b_03	attribution	x1_06-044						not_stated	batch-2-103	4		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0729	fw1b_03	amount	x1_06-048			$80,000	$80,000			batch-2-103	4	4	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0730	fw1b_03	attribution	r1_09-003						not_stated	batch-2-166	6		third_reading_accepted	fieldcheck-v1 69a5909c7bc20253
+fc-0731	fw1b_03	amount	x1_33-020			$7.5 million	$7.5 million			publication-022	34		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0732	fw1b_03	attribution	x1_05-060						not_stated	batch-2-092	3	3	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0733	fw1b_03	amount	x1_11-097			$83,000	$83,000			batch-2-209	9		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0734	fw1b_03	attribution	x2b_05-a023						not_stated	batch-2-095	1		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0735	fw1b_03	amount	x1_33-009			$2.1M	$2.1M			publication-022	17		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0736	fw1b_03	amount	x1_06-071			$1 million	$1 million			batch-2-104	4	4	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0737	fw1b_03	amount	x1_09-167	amt_swap	no	$50,000	1-3 percent of the OU’s total program budget	x1_09-157		batch-2-172	4	4	altered copy of a real amount item	fieldcheck-v1 69a5909c7bc20253
+fc-0738	fw1b_03	attribution	x1_13-096						not_stated	publication-002	30		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0739	fw1b_03	amount	x1_08-039	amt_digit	no	8-3% of total budget	1-3% of total budget			batch-2-138	11		altered copy of a real amount item	fieldcheck-v1 69a5909c7bc20253
+fc-0740	fw1b_03	attribution	x1_11-048						not_stated	batch-2-206	9		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0741	fw1b_03	attribution	x2_05-a053						not_stated	batch-2-095	7		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0742	fw1b_03	amount	x1_27-029			$60 million	$60 million			publication-003	17		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0743	fw1b_03	amount	x1_20-025			$7,500,000	$7,500,000			publication-018	77	77	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0744	fw1b_04	attribution	x1_08-103						not_stated	batch-2-152	15		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0745	fw1b_04	attribution	x1_09-167						not_stated	batch-2-172	4	4	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0746	fw1b_04	attribution	x1_02-216						not_stated	batch-2-037	2		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0747	fw1b_04	attribution	r1_19-002						not_stated	publication-018	60		third_reading_accepted	fieldcheck-v1 69a5909c7bc20253
+fc-0748	fw1b_04	attribution	x1_07-178	att_known	not_stated					batch-2-126	9		doubt waves u1_02:db-0062 u1b_10:db-1813	fieldcheck-v1 69a5909c7bc20253
+fc-0749	fw1b_04	attribution	x2b_13-a003	att_known	not_stated					publication-002	6		doubt waves u1_14:db-0788 u1b_15:db-2135	fieldcheck-v1 69a5909c7bc20253
+fc-0750	fw1b_04	attribution	x1_38-080	att_known	not_stated					publication-233	1	1	doubt waves u1_11:db-0659 u1b_10:db-1828	fieldcheck-v1 69a5909c7bc20253
+fc-0751	fw1b_04	attribution	x1_06-037						not_stated	batch-2-103	1		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0752	fw1b_04	attribution	x1_06-052						shown	batch-2-103	5		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0753	fw1b_04	attribution	x1_01-096						not_stated	batch-2-014	4		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0754	fw1b_04	amount	x1_06-042			$50,000	$50,000			batch-2-103	3		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0755	fw1b_04	attribution	x1_20-041						not_stated	publication-018	81		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0756	fw1b_04	attribution	x1_06-009						shown	batch-2-114	1	1	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0757	fw1b_04	attribution	x1_03-189						not_stated	batch-2-066	18	18	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0758	fw1b_04	attribution	x1_02-025						not_stated	batch-2-025	2		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0759	fw1b_04	attribution	x1_02-033						not_stated	batch-2-025	4	4	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0760	fw1b_04	attribution	x1_20-029						not_stated	publication-018	79		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0761	fw1b_04	amount	x1_07-164	amt_unit	no	€60,000	$60,000			batch-2-126	4	8	altered copy of a real amount item	fieldcheck-v1 69a5909c7bc20253
+fc-0762	fw1b_04	amount	x1_33-043	amt_swap	no	Approx. $631,350 for disinformation related activities	$4,500,000	x1_33-031		publication-022	62		altered copy of a real amount item	fieldcheck-v1 69a5909c7bc20253
+fc-0763	fw1b_04	attribution	x1_08-036						shown	batch-2-138	3	4	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0764	fw1b_04	amount	x1_11-096			$50,000	$50,000			batch-2-209	7	7	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0765	fw1b_04	amount	x1_07-162			$50,000	$50,000			batch-2-126	7		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0766	fw1b_04	attribution	x1_09-159						not_stated	batch-2-172	1		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0767	fw1b_04	attribution	x1_07-110						shown	batch-2-122	14	15	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0768	fw1b_04	attribution	x2_05-a038						not_stated	batch-2-092	32		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0769	fw1b_04	attribution	x1_07-165						not_stated	batch-2-126	3	3	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0770	fw1b_04	attribution	x1_02-157						not_stated	batch-2-030	19	4	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0771	fw1b_04	attribution	r1_21-001						not_stated	publication-041	45		third_reading_accepted	fieldcheck-v1 69a5909c7bc20253
+fc-0772	fw1b_04	attribution	x1_19-028						not_stated	publication-018	35		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0773	fw1b_04	attribution	x1_08-042						shown	batch-2-139	5	2	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0774	fw1b_04	attribution	x1_16-068						not_stated	publication-247	4		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0775	fw1b_04	attribution	x1_41-019						not_stated	publication-244	1	1	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0776	fw1b_04	attribution	x1_27-092						not_stated	publication-003	32		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0777	fw1b_04	attribution	x1_06-005						not_stated	batch-2-100	1		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0778	fw1b_04	attribution	x1_01-085						not_stated	batch-2-013	1		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0779	fw1b_04	attribution	x1_13-016						not_stated	publication-002	5	6	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0780	fw1b_04	amount	x1_33-006			$15 million	$15 million			publication-022	11		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0781	fw1b_04	attribution	x1_27-065						not_stated	publication-003	26		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0782	fw1b_04	amount	x1_33-042			$1,000,000	$1,000,000			publication-022	60	60	doubt_proposed_corrections	fieldcheck-v1 69a5909c7bc20253
+fc-0783	fw1b_04	attribution	x1_16-025						not_stated	publication-105	5	8	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0784	fw1b_04	amount	x1_33-053			7,000,000	7,000,000			publication-022	75		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0785	fw1b_04	attribution	x1_02-215						not_stated	batch-2-037	2		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0786	fw1b_04	attribution	x1_06-066						not_stated	batch-2-104	3	3	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0787	fw1b_04	attribution	x1_03-112						not_stated	batch-2-055	1	1	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0788	fw1b_04	attribution	x1_11-041	att_known	not_stated					batch-2-206	6	14	doubt waves u1b_06:db-1562 u2_01:db-2527	fieldcheck-v1 69a5909c7bc20253
+fc-0789	fw1b_04	attribution	r1_09-010						not_stated	batch-2-172	2	1	third_reading_accepted	fieldcheck-v1 69a5909c7bc20253
+fc-0790	fw1b_04	attribution	x1_27-038						not_stated	publication-003	18	30	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0791	fw1b_04	attribution	x1_07-071						not_stated	batch-2-117	3	3	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0792	fw1b_04	attribution	x1_10-027						not_stated	batch-2-191	3		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0793	fw1b_04	attribution	x1_08-044						shown	batch-2-139	4	2	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0794	fw1b_04	attribution	x1_07-166						not_stated	batch-2-126	3		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0795	fw1b_04	amount	x1_05-122	amt_digit	no	$40,000	$60,000			batch-2-095	3	3	altered copy of a real amount item	fieldcheck-v1 69a5909c7bc20253
+fc-0796	fw1b_04	attribution	x1_02-183						not_stated	batch-2-033	7		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0797	fw1b_04	attribution	x1_39-024	att_known	not_stated					publication-246	1		doubt waves u1b_11:db-1866 u2_03:db-2620	fieldcheck-v1 69a5909c7bc20253
+fc-0798	fw1b_04	attribution	x1_09-002						not_stated	batch-2-157	1		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0799	fw1b_04	amount	x1_33-023			USD 25,400,000	USD 25,400,000			publication-022	39		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0800	fw1b_04	attribution	x1_19-068						not_stated	publication-018	40		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0801	fw1b_05	attribution	x1_29-010						not_stated	publication-003	133		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0802	fw1b_05	attribution	x1_27-146	att_known	not_stated					publication-003	47		doubt waves u1_15:db-0851 u2_03:db-2619	fieldcheck-v1 69a5909c7bc20253
+fc-0803	fw1b_05	attribution	x1_03-233						not_stated	batch-2-067	10		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0804	fw1b_05	attribution	x1_08-039						not_stated	batch-2-138	11		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0805	fw1b_05	attribution	x1_06-081						shown	batch-2-105	2		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0806	fw1b_05	attribution	x1_21-072						not_stated	publication-041	31	50	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0807	fw1b_05	attribution	x1_03-067						not_stated	batch-2-046	4	3	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0808	fw1b_05	attribution	x1_20-025						not_stated	publication-018	77	77	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0809	fw1b_05	attribution	x1_11-040						not_stated	batch-2-206	8		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0810	fw1b_05	attribution	x1_02-009						not_stated	batch-2-024	5		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0811	fw1b_05	attribution	x1_19-018						not_stated	publication-018	55		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0812	fw1b_05	amount	x1_05-126	amt_digit	no	$63,000 from Washington and $124,000 from the Mission; $3,725	$83,000 from Washington and $124,000 from the Mission; $3,725			batch-2-095	5	5	altered copy of a real amount item	fieldcheck-v1 69a5909c7bc20253
+fc-0813	fw1b_05	attribution	x1_03-096						not_stated	batch-2-050	9		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0814	fw1b_05	attribution	x1_02-032						not_stated	batch-2-025	3		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0815	fw1b_05	attribution	x1_06-122						not_stated	batch-2-109	1	1	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0816	fw1b_05	attribution	x1_24-038						not_stated	publication-009	9		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0817	fw1b_05	attribution	x1_03-068						not_stated	batch-2-046	4	3	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0818	fw1b_05	attribution	x1_01-056						not_stated	batch-2-011	11		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0819	fw1b_05	attribution	x1_39-086	att_known	not_stated					publication-165	1		doubt waves u1_13:db-0770 u1b_17:db-2242	fieldcheck-v1 69a5909c7bc20253
+fc-0820	fw1b_05	attribution	x2_08-a006						not_stated	batch-2-138	9		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0821	fw1b_05	amount	x1_08-052			$80,000	$80,000			batch-2-140	4	4	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0822	fw1b_05	amount	x1_02-019			roughly $5.5K in digital ads monthly	roughly $5.5K in digital ads monthly			batch-2-024	11		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0823	fw1b_05	attribution	x1_36-072	att_known	shown					publication-107	2	25	doubt waves u1_12:db-0718 u2_02:db-2578	fieldcheck-v1 69a5909c7bc20253
+fc-0824	fw1b_05	attribution	x1_07-079						not_stated	batch-2-117	13		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0825	fw1b_05	amount	x1_11-057			up to $80,000 per country	up to $80,000 per country			batch-2-207	2	1	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0826	fw1b_05	attribution	x1_06-085						not_stated	batch-2-105	8		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0827	fw1b_05	attribution	x1_37-057	att_known	not_stated					publication-090	2		doubt waves u1b_10:db-1829 u2_03:db-2629	fieldcheck-v1 69a5909c7bc20253
+fc-0828	fw1b_05	attribution	x1_07-010						not_stated	batch-2-116	11	10	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0829	fw1b_05	attribution	x2_09-a009						not_stated	batch-2-172	4		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0830	fw1b_05	amount	x1_33-061	amt_unit	no	(SBU) Approximately $14B since February 2022	(SBU) Approximately $14M since February 2022			publication-022	98		altered copy of a real amount item	fieldcheck-v1 69a5909c7bc20253
+fc-0831	fw1b_05	amount	x1_05-016			$4 million USD	$4 million USD			batch-2-089	12		doubt_proposed_corrections	fieldcheck-v1 69a5909c7bc20253
+fc-0832	fw1b_05	attribution	r1_02-008						not_stated	batch-2-033	6		third_reading_accepted	fieldcheck-v1 69a5909c7bc20253
+fc-0833	fw1b_05	attribution	x1_09-042						shown	batch-2-165	5		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0834	fw1b_05	amount	x1_05-123			$80,000	$80,000			batch-2-095	4	4	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0835	fw1b_05	amount	x1_07-010			$7.5 million	$7.5 million			batch-2-116	11	10	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0836	fw1b_05	attribution	x1_09-090						not_stated	batch-2-166	11		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0837	fw1b_05	attribution	x1_05-119						not_stated	batch-2-095	2		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0838	fw1b_05	attribution	x1_11-004						not_stated	batch-2-204	3		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0839	fw1b_05	attribution	x1_02-029						not_stated	batch-2-025	3		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0840	fw1b_05	attribution	x1_03-236						not_stated	batch-2-067	11		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0841	fw1b_05	attribution	x1_11-096						shown	batch-2-209	7	7	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0842	fw1b_05	attribution	x1_36-003						not_stated	publication-133	1	1	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0843	fw1b_05	attribution	x1_06-078						not_stated	batch-2-104	5		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0844	fw1b_05	amount	x1_22-028			$20 Million	$20 Million			publication-011	9		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0845	fw1b_05	attribution	x1_11-081	att_known	not_stated					batch-2-208	2		doubt waves u1_14:db-0780 u1b_07:db-1622	fieldcheck-v1 69a5909c7bc20253
+fc-0846	fw1b_05	attribution	x1_07-155						not_stated	batch-2-125	2		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0847	fw1b_05	attribution	x1_11-082						not_stated	batch-2-208	2	3	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0848	fw1b_05	amount	x1_05-038			$30K	$30K			batch-2-090	1		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0849	fw1b_05	attribution	x1_27-066						not_stated	publication-003	27	27	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0850	fw1b_05	attribution	x1_05-062						not_stated	batch-2-092	3	3	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0851	fw1b_05	attribution	x1_02-204						not_stated	batch-2-037	1		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0852	fw1b_05	attribution	x1_08-043						shown	batch-2-139	6	2	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0853	fw1b_05	amount	x1_05-103	amt_swap	no	up to $16 million	$450,000	x1_05-048		batch-2-092	33	34	altered copy of a real amount item	fieldcheck-v1 69a5909c7bc20253
+fc-0854	fw1b_05	attribution	x1_05-140						shown	batch-2-098	3	12	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0855	fw1b_05	attribution	x1_07-067						not_stated	batch-2-117	7	4	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0856	fw1b_05	attribution	x1_36-075						not_stated	publication-107	4		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0857	fw1b_05	attribution	x1_08-048						shown	batch-2-139	4	2	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0858	fw1b_06	attribution	x1_06-055						shown	batch-2-103	6	6	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0859	fw1b_06	attribution	x1_01-099						shown	batch-2-014	5		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0860	fw1b_06	attribution	x1_27-076						not_stated	publication-003	30		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0861	fw1b_06	amount	x1_03-239			$20,000	$20,000			batch-2-067	14	15	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0862	fw1b_06	attribution	x1_07-190						not_stated	batch-2-126	11		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0863	fw1b_06	amount	x1_06-044			$60,000	$60,000			batch-2-103	4		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0864	fw1b_06	attribution	x1_03-013						not_stated	batch-2-044	1		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0865	fw1b_06	attribution	x1_33-007						not_stated	publication-022	13	13	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0866	fw1b_06	amount	x1_05-015	amt_swap	no	$500,000; $600,000	$6 K a year	x1_05-012		batch-2-089	12		altered copy of a real amount item	fieldcheck-v1 69a5909c7bc20253
+fc-0867	fw1b_06	amount	x1_05-149	amt_digit	no	$3.450M	$0.450M			batch-2-099	2	1	altered copy of a real amount item	fieldcheck-v1 69a5909c7bc20253
+fc-0868	fw1b_06	attribution	x1_36-073						not_stated	publication-107	3		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0869	fw1b_06	attribution	x1_16-097						not_stated	publication-247	12	12	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0870	fw1b_06	attribution	x1_07-169						not_stated	batch-2-126	3		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0871	fw1b_06	attribution	x1_03-012						not_stated	batch-2-044	1		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0872	fw1b_06	attribution	x1_08-058						shown	batch-2-140	8		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0873	fw1b_06	attribution	x1_08-059						shown	batch-2-140	9		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0874	fw1b_06	attribution	x1_08-010						not_stated	batch-2-131	9		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0875	fw1b_06	attribution	x1_08-146						not_stated	batch-2-153	6		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0876	fw1b_06	amount	x1_09-091			$2,000	$2,000			batch-2-166	11	11	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0877	fw1b_06	amount	x1_33-002			$464,368	$464,368			publication-022	5	5	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0878	fw1b_06	amount	x1_09-045			$4 million per year for 5 years ($20 million total)	$4 million per year for 5 years ($20 million total)			batch-2-165	6	7	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0879	fw1b_06	attribution	x1_09-191						shown	batch-2-177	2		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0880	fw1b_06	amount	x1_33-041			Approx. $488,160 for disinformation related activities	Approx. $488,160 for disinformation related activities			publication-022	58		doubt_proposed_corrections	fieldcheck-v1 69a5909c7bc20253
+fc-0881	fw1b_06	attribution	x1_08-045						shown	batch-2-139	4	2	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0882	fw1b_06	attribution	x1_11-087						not_stated	batch-2-208	3		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0883	fw1b_06	amount	x1_11-059			up to $80,000 per country	up to $80,000 per country			batch-2-207	3	1	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0884	fw1b_06	attribution	x1_20-127						not_stated	publication-018	98	98	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0885	fw1b_06	attribution	x1_06-053						shown	batch-2-103	5	5	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0886	fw1b_06	amount	x1_11-002			$3 million	$3 million			batch-2-204	1	2	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0887	fw1b_06	attribution	x1_06-041						shown	batch-2-103	3	3	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0888	fw1b_06	attribution	x1_08-137	att_known	not_stated					batch-2-153	4		doubt waves u1_03:db-0128 u1b_16:db-2158	fieldcheck-v1 69a5909c7bc20253
+fc-0889	fw1b_06	amount	x1_09-046			$1 million per year	$1 million per year			batch-2-165	7	7	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0890	fw1b_06	attribution	x1_07-160						not_stated	batch-2-126	1	1	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0891	fw1b_06	attribution	x1_06-051						shown	batch-2-103	5		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0892	fw1b_06	attribution	x1_06-058						shown	batch-2-103	7	7	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0893	fw1b_06	amount	x1_33-068			$5.3 million (this is just the figure for disinfo-related activities, not the total award amount)	$5.3 million (this is just the figure for disinfo-related activities, not the total award amount)			publication-022	108	107	doubt_proposed_corrections	fieldcheck-v1 69a5909c7bc20253
+fc-0894	fw1b_06	attribution	x1_02-210						not_stated	batch-2-037	1	2	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0895	fw1b_06	amount	r1_07-005			$299,000	$299,000			batch-2-117	4		third_reading_accepted	fieldcheck-v1 69a5909c7bc20253
+fc-0896	fw1b_06	attribution	x2_24-a003	att_known	shown					publication-024	1	3	doubt waves u1_05:db-0262 u1b_06:db-1587	fieldcheck-v1 69a5909c7bc20253
+fc-0897	fw1b_06	amount	x1_41-021			USD $ 2 million	USD $ 2 million			publication-244	1		doubt_proposed_corrections	fieldcheck-v1 69a5909c7bc20253
+fc-0898	fw1b_06	attribution	x1_08-066						not_stated	batch-2-142	1		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0899	fw1b_06	attribution	x1_03-274						not_stated	batch-2-064	1	1	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0900	fw1b_06	amount	x1_11-003			$4 million	$4 million			batch-2-204	2	1	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0901	fw1b_06	attribution	x1_13-051						shown	publication-002	21		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0902	fw1b_06	attribution	x1_07-174						not_stated	batch-2-126	8	8	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0903	fw1b_06	attribution	x2_08-a012						not_stated	batch-2-140	7		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0904	fw1b_06	attribution	x1_02-023						not_stated	batch-2-025	2		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0905	fw1b_06	attribution	r1_02-007						not_stated	batch-2-030	7		third_reading_accepted	fieldcheck-v1 69a5909c7bc20253
+fc-0906	fw1b_06	amount	x1_05-128	amt_unit	no	€83,000	$83,000			batch-2-095	6	6	altered copy of a real amount item	fieldcheck-v1 69a5909c7bc20253
+fc-0907	fw1b_06	attribution	x1_33-035						not_stated	publication-022	54		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0908	fw1b_06	attribution	x1_27-036						not_stated	publication-003	18	32	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0909	fw1b_06	attribution	x1_05-099						not_stated	batch-2-092	31	32	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0910	fw1b_06	attribution	x1_06-163						not_stated	batch-2-111	3		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0911	fw1b_06	attribution	x1_05-126						not_stated	batch-2-095	5	5	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0912	fw1b_06	attribution	x1_09-069	att_known	not_stated					batch-2-166	7		doubt waves u1_15:db-0883 u1b_06:db-1568	fieldcheck-v1 69a5909c7bc20253
+fc-0913	fw1b_06	attribution	x1_03-220						not_stated	batch-2-066	22		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0914	fw1b_06	attribution	x1_09-161	att_known	not_stated					batch-2-172	2	2	doubt waves u1_06:db-0330 u2_01:db-2543	fieldcheck-v1 69a5909c7bc20253
+fc-0915	fw1b_06	attribution	x1_10-032	att_known	not_stated					batch-2-193	1		doubt waves u1b_11:db-1875 u2_03:db-2625	fieldcheck-v1 69a5909c7bc20253
+fc-0916	fw1b_07	attribution	x1_33-018						not_stated	publication-022	32		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0917	fw1b_07	amount	x1_05-120			$20,000	$20,000			batch-2-095	3	2	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0918	fw1b_07	attribution	x1_08-054						shown	batch-2-140	6	6	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0919	fw1b_07	attribution	x1_24-017						not_stated	publication-024	3		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0920	fw1b_07	attribution	x1_05-133						not_stated	batch-2-095	8	8	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0921	fw1b_07	attribution	x1_09-046						not_stated	batch-2-165	7	7	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0922	fw1b_07	attribution	r1_05-003						not_stated	batch-2-098	9		third_reading_accepted	fieldcheck-v1 69a5909c7bc20253
+fc-0923	fw1b_07	attribution	x1_11-094	att_known	not_stated					batch-2-209	3		doubt waves u1_06:db-0322 u1b_08:db-1695	fieldcheck-v1 69a5909c7bc20253
+fc-0924	fw1b_07	amount	x1_06-036			$299,000	$299,000			batch-2-103	2	2	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0925	fw1b_07	amount	x1_07-042			$6,000 per year	$6,000 per year			batch-2-116	14		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0926	fw1b_07	attribution	x1_08-134						not_stated	batch-2-153	4		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0927	fw1b_07	amount	x1_08-003			$4.5M	$4.5M			batch-2-131	6		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0928	fw1b_07	amount	x1_11-058			up to $80,000 per country	up to $80,000 per country			batch-2-207	3	1	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0929	fw1b_07	attribution	x1_09-157						not_stated	batch-2-172	1	2	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0930	fw1b_07	attribution	x2_06-a022						not_stated	batch-2-103	1		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0931	fw1b_07	amount	x1_08-054			$207,638	$207,638			batch-2-140	6	6	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0932	fw1b_07	attribution	x1_40-040						shown	publication-209	3		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0933	fw1b_07	attribution	x1_04-052						not_stated	batch-2-069	26	26	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0934	fw1b_07	amount	x1_05-016	amt_digit	no	$1 million USD	$4 million USD			batch-2-089	12		altered copy of a real amount item	fieldcheck-v1 69a5909c7bc20253
+fc-0935	fw1b_07	attribution	x1_15-011						not_stated	publication-049	66		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0936	fw1b_07	attribution	x1_41-038	att_known	not_stated					publication-241	2		doubt waves u1_19:db-1091 u1b_05:db-1487	fieldcheck-v1 69a5909c7bc20253
+fc-0937	fw1b_07	attribution	x1_41-022						not_stated	publication-244	2		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0938	fw1b_07	amount	x1_06-055			$83,000	$83,000			batch-2-103	6	6	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0939	fw1b_07	amount	x1_07-067			$299,000	$299,000			batch-2-117	7	4	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0940	fw1b_07	amount	x1_33-061			(SBU) Approximately $14M since February 2022	(SBU) Approximately $14M since February 2022			publication-022	98		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0941	fw1b_07	amount	x1_03-002			$50,000	$50,000			batch-2-039	1	1	doubt_proposed_corrections	fieldcheck-v1 69a5909c7bc20253
+fc-0942	fw1b_07	attribution	x1_05-059						not_stated	batch-2-092	3	3	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0943	fw1b_07	attribution	x1_03-185						not_stated	batch-2-066	18		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0944	fw1b_07	attribution	x1_22-029						not_stated	publication-011	9		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0945	fw1b_07	attribution	x2_22-a003	att_known	not_stated					publication-011	8		doubt waves u1_01:db-0006 u1b_21:db-2477	fieldcheck-v1 69a5909c7bc20253
+fc-0946	fw1b_07	attribution	x1_01-055						not_stated	batch-2-011	11		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0947	fw1b_07	attribution	x1_02-012						not_stated	batch-2-024	6		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0948	fw1b_07	attribution	x1_08-040	att_known	not_stated					batch-2-138	11		doubt waves u1_06:db-0312 u1b_21:db-2467	fieldcheck-v1 69a5909c7bc20253
+fc-0949	fw1b_07	attribution	x1_10-044						not_stated	batch-2-199	3		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0950	fw1b_07	amount	x1_07-182			$83,000	$83,000			batch-2-126	10	10	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0951	fw1b_07	attribution	x2_08-a013	att_known	not_stated					batch-2-140	5		doubt waves u1b_01:db-1298 u2_03:db-2606	fieldcheck-v1 69a5909c7bc20253
+fc-0952	fw1b_07	attribution	x1_11-090						not_stated	batch-2-208	4		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0953	fw1b_07	attribution	x1_19-016						not_stated	publication-018	25		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0954	fw1b_07	amount	x1_03-054			$250k	$250k			batch-2-045	3	3	doubt_proposed_corrections	fieldcheck-v1 69a5909c7bc20253
+fc-0955	fw1b_07	attribution	x1_05-116						not_stated	batch-2-095	1		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0956	fw1b_07	attribution	x1_07-065						not_stated	batch-2-117	5	4	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0957	fw1b_07	attribution	x1_27-091						not_stated	publication-003	32		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0958	fw1b_07	attribution	x1_33-037						not_stated	publication-022	54	54	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0959	fw1b_07	amount	x1_03-235			1-3% of the total program budget	1-3% of the total program budget			batch-2-067	11		doubt_proposed_corrections	fieldcheck-v1 69a5909c7bc20253
+fc-0960	fw1b_07	amount	x1_07-160	amt_unit	no	€299,000	$299,000			batch-2-126	1	1	altered copy of a real amount item	fieldcheck-v1 69a5909c7bc20253
+fc-0961	fw1b_07	amount	x1_05-123	amt_swap	no	$299,000	$80,000	x1_05-115		batch-2-095	4	4	altered copy of a real amount item	fieldcheck-v1 69a5909c7bc20253
+fc-0962	fw1b_07	attribution	x1_25-018						not_stated	publication-043	4		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0963	fw1b_07	amount	x1_08-036			$50,000	$50,000			batch-2-138	3	4	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0964	fw1b_07	amount	x1_05-102			$1 million	$1 million			batch-2-092	33	33	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0965	fw1b_07	attribution	x1_08-104						not_stated	batch-2-152	15		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0966	fw1b_07	attribution	x1_02-182						not_stated	batch-2-033	7		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0967	fw1b_07	amount	x1_11-019			1-3% of the total program budget	1-3% of the total program budget			batch-2-204	5		doubt_proposed_corrections	fieldcheck-v1 69a5909c7bc20253
+fc-0968	fw1b_07	attribution	x1_05-130						shown	batch-2-095	7	7	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0969	fw1b_07	attribution	x1_27-067						not_stated	publication-003	28		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0970	fw1b_07	amount	r1_33-003			10,650,000	10,650,000			publication-022	44		third_reading_accepted	fieldcheck-v1 69a5909c7bc20253
+fc-0971	fw1b_07	attribution	x1_16-023						not_stated	publication-105	2		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0972	fw1b_07	attribution	x1_03-276						not_stated	batch-2-064	1	1	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0973	fw1b_07	attribution	x1_03-228						not_stated	batch-2-067	4		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0974	fw1b_08	attribution	x1_33-061						not_stated	publication-022	98		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0975	fw1b_08	attribution	x1_10-110						not_stated	batch-2-202	3	3	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0976	fw1b_08	attribution	x2_27-a001	att_known	not_stated					publication-003	32		doubt waves u1_15:db-0866 u1b_16:db-2192	fieldcheck-v1 69a5909c7bc20253
+fc-0977	fw1b_08	attribution	x1_10-024						not_stated	batch-2-191	3		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0978	fw1b_08	attribution	x1_08-135						not_stated	batch-2-153	4		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0979	fw1b_08	attribution	x1_03-102						not_stated	batch-2-051	1		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0980	fw1b_08	attribution	x1_13-067	att_known	shown					publication-002	24		doubt waves u1b_12:db-1931 u2_01:db-2540	fieldcheck-v1 69a5909c7bc20253
+fc-0981	fw1b_08	amount	x1_33-052			$2,346,445.00	$2,346,445.00			publication-022	73		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0982	fw1b_08	attribution	x1_01-057						not_stated	batch-2-011	11		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0983	fw1b_08	attribution	x2_08-a011						not_stated	batch-2-140	5		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0984	fw1b_08	attribution	x1_09-163						shown	batch-2-172	2		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0985	fw1b_08	attribution	x1_03-025						not_stated	batch-2-045	1		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0986	fw1b_08	attribution	x1_21-065						not_stated	publication-041	31	50	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0987	fw1b_08	attribution	x1_20-113	att_known	not_stated					publication-018	95	95	doubt waves u1_17:db-0995 u1b_19:db-2330	fieldcheck-v1 69a5909c7bc20253
+fc-0988	fw1b_08	amount	x1_06-072			$450,000	$450,000			batch-2-104	4	4	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0989	fw1b_08	attribution	x1_11-020						not_stated	batch-2-204	5		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0990	fw1b_08	attribution	x1_02-019						not_stated	batch-2-024	11		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0991	fw1b_08	attribution	x1_07-070						not_stated	batch-2-117	9		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0992	fw1b_08	attribution	x1_33-059						not_stated	publication-022	95	95	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0993	fw1b_08	attribution	x1_02-094						not_stated	batch-2-028	8		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0994	fw1b_08	attribution	x1_08-052						not_stated	batch-2-140	4	4	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0995	fw1b_08	amount	x1_05-128			$83,000	$83,000			batch-2-095	6	6	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0996	fw1b_08	attribution	x1_07-175						not_stated	batch-2-126	8		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0997	fw1b_08	attribution	x1_05-125	att_known	not_stated					batch-2-095	4		doubt waves u1_16:db-0915 u1b_21:db-2492	fieldcheck-v1 69a5909c7bc20253
+fc-0998	fw1b_08	attribution	x1_05-108						not_stated	batch-2-092	34		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-0999	fw1b_08	attribution	x1_02-153						not_stated	batch-2-030	7	7	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1000	fw1b_08	attribution	x1_02-034						not_stated	batch-2-025	4		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1001	fw1b_08	amount	x1_33-041	amt_swap	no	$38,180.00	Approx. $488,160 for disinformation related activities	x1_33-048		publication-022	58		altered copy of a real amount item	fieldcheck-v1 69a5909c7bc20253
+fc-1002	fw1b_08	amount	x1_05-103			$450,000	$450,000			batch-2-092	33	34	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1003	fw1b_08	attribution	x1_24-025						not_stated	publication-024	4		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1004	fw1b_08	attribution	x1_05-122						not_stated	batch-2-095	3	3	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1005	fw1b_08	attribution	x1_02-026						not_stated	batch-2-025	2		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1006	fw1b_08	attribution	x1_03-214						not_stated	batch-2-066	21		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1007	fw1b_08	attribution	x1_20-156						not_stated	publication-018	108		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1008	fw1b_08	amount	x1_20-001			Initially $35 million; extended by $40 million	Initially $35 million; extended by $40 million			publication-018	70		doubt_proposed_corrections	fieldcheck-v1 69a5909c7bc20253
+fc-1009	fw1b_08	attribution	x1_40-023						not_stated	publication-149	1		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1010	fw1b_08	attribution	x1_27-093						not_stated	publication-003	32		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1011	fw1b_08	attribution	x1_05-128						not_stated	batch-2-095	6	6	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1012	fw1b_08	attribution	x2_19-a012						not_stated	publication-018	62		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1013	fw1b_08	attribution	x1_20-033						not_stated	publication-018	80		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1014	fw1b_08	amount	x1_11-005			$1.5 million	$1.5 million			batch-2-204	1	3	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1015	fw1b_08	attribution	x1_36-004						not_stated	publication-133	1	1	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1016	fw1b_08	attribution	x1_09-158						not_stated	batch-2-172	1		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1017	fw1b_08	amount	x1_09-157			$50,000	$50,000			batch-2-172	1	2	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1018	fw1b_08	attribution	x2_21-a003						not_stated	publication-041	23	24	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1019	fw1b_08	attribution	x1_40-030						not_stated	publication-164	2		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1020	fw1b_08	attribution	x1_22-022						not_stated	publication-011	8		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1021	fw1b_08	attribution	x1_20-159						not_stated	publication-018	108		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1022	fw1b_08	attribution	x2_07-a004						not_stated	batch-2-128	20	4	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1023	fw1b_08	amount	x1_01-120			$5-10 million	$5-10 million			batch-2-018	3		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1024	fw1b_08	amount	x1_20-025	amt_unit	no	€7,500,000	$7,500,000			publication-018	77	77	altered copy of a real amount item	fieldcheck-v1 69a5909c7bc20253
+fc-1025	fw1b_08	attribution	x1_30-030	att_known	not_stated					publication-007	13		doubt waves u1b_21:db-2444 u2_02:db-2570	fieldcheck-v1 69a5909c7bc20253
+fc-1026	fw1b_08	attribution	x1_11-057						shown	batch-2-207	2	1	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1027	fw1b_08	attribution	x1_04-067						not_stated	batch-2-070	1		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1028	fw1b_08	amount	x1_11-058	amt_digit	no	up to $60,000 per country	up to $80,000 per country			batch-2-207	3	1	altered copy of a real amount item	fieldcheck-v1 69a5909c7bc20253
+fc-1029	fw1b_08	attribution	x1_27-005						not_stated	publication-003	1		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1030	fw1b_08	attribution	x1_40-066						not_stated	publication-174	2		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1031	fw1b_09	amount	x1_20-005			more than one million dollars	more than one million dollars			publication-018	72		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1032	fw1b_09	attribution	x1_07-242						not_stated	batch-2-129	1	1	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1033	fw1b_09	attribution	x1_02-031						not_stated	batch-2-025	3		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1034	fw1b_09	attribution	x1_07-104						not_stated	batch-2-122	10		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1035	fw1b_09	attribution	x1_06-036						not_stated	batch-2-103	2	2	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1036	fw1b_09	amount	x1_07-110			$20,000	$20,000			batch-2-122	14	15	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1037	fw1b_09	attribution	x1_03-065						not_stated	batch-2-046	4	4	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1038	fw1b_09	attribution	x1_40-107						not_stated	publication-098	1	1	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1039	fw1b_09	attribution	x1_41-018						not_stated	publication-238	1	3	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1040	fw1b_09	attribution	x1_07-161						shown	batch-2-126	7	7	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1041	fw1b_09	amount	x1_03-185			$1,000,000	$1,000,000			batch-2-066	18		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1042	fw1b_09	amount	x1_05-099			$4 million	$4 million			batch-2-092	31	32	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1043	fw1b_09	attribution	x1_02-007						not_stated	batch-2-024	1	1	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1044	fw1b_09	attribution	r1_14-003						not_stated	publication-049	50		third_reading_accepted	fieldcheck-v1 69a5909c7bc20253
+fc-1045	fw1b_09	attribution	x1_15-019						not_stated	publication-102	1		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1046	fw1b_09	attribution	x1_20-039						not_stated	publication-018	80		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1047	fw1b_09	attribution	x1_33-032						not_stated	publication-022	50		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1048	fw1b_09	attribution	x1_05-123						not_stated	batch-2-095	4	4	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1049	fw1b_09	attribution	x1_15-028						not_stated	publication-102	2		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1050	fw1b_09	amount	x1_06-064			$3 million	$3 million			batch-2-104	1	2	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1051	fw1b_09	amount	x1_08-050			$20,000	$20,000			batch-2-140	2	2	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1052	fw1b_09	attribution	x1_22-028						not_stated	publication-011	9		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1053	fw1b_09	amount	x1_03-053			$250k; $450k	$250k; $450k			batch-2-045	3		doubt_proposed_corrections	fieldcheck-v1 69a5909c7bc20253
+fc-1054	fw1b_09	amount	x1_11-096	amt_unit	no	€50,000	$50,000			batch-2-209	7	7	altered copy of a real amount item	fieldcheck-v1 69a5909c7bc20253
+fc-1055	fw1b_09	attribution	x1_10-043						not_stated	batch-2-199	3	1	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1056	fw1b_09	attribution	x1_03-064						not_stated	batch-2-046	3		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1057	fw1b_09	amount	x1_03-085			$4.5M	$4.5M			batch-2-050	6		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1058	fw1b_09	amount	x1_07-171			$5,000	$5,000			batch-2-126	4		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1059	fw1b_09	amount	x1_07-174	amt_swap	no	$299,000	$80,000	x1_07-160		batch-2-126	8	8	altered copy of a real amount item	fieldcheck-v1 69a5909c7bc20253
+fc-1060	fw1b_09	attribution	x1_07-182						not_stated	batch-2-126	10	10	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1061	fw1b_09	attribution	x1_33-036	att_known	not_stated					publication-022	54		doubt waves u1_19:db-1086 u1b_02:db-1345	fieldcheck-v1 69a5909c7bc20253
+fc-1062	fw1b_09	amount	x1_06-066			$4 million	$4 million			batch-2-104	3	3	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1063	fw1b_09	attribution	x1_07-179						not_stated	batch-2-126	9	9	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1064	fw1b_09	amount	x1_05-098			$3 million	$3 million			batch-2-092	30	31	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1065	fw1b_09	attribution	x1_03-031						not_stated	batch-2-045	1		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1066	fw1b_09	attribution	x1_09-001	att_known	not_stated					batch-2-157	1		doubt waves u1_05:db-0263 u1b_20:db-2417	fieldcheck-v1 69a5909c7bc20253
+fc-1067	fw1b_09	amount	x1_06-048	amt_digit	no	$30,000	$80,000			batch-2-103	4	4	altered copy of a real amount item	fieldcheck-v1 69a5909c7bc20253
+fc-1068	fw1b_09	attribution	x1_03-011						not_stated	batch-2-044	1		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1069	fw1b_09	attribution	x1_06-091						shown	batch-2-105	13	14	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1070	fw1b_09	attribution	x1_27-019	att_known	not_stated					publication-003	6		doubt waves u1_19:db-1119 u2_01:db-2508	fieldcheck-v1 69a5909c7bc20253
+fc-1071	fw1b_09	attribution	x2_11-a009						not_stated	batch-2-208	4		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1072	fw1b_09	attribution	x1_11-097						not_stated	batch-2-209	9		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1073	fw1b_09	amount	x1_06-051			$83,000 from Washington and $124,000 from the Mission	$83,000 from Washington and $124,000 from the Mission			batch-2-103	5		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1074	fw1b_09	amount	x1_33-058			$19M ($2M focusing on Combatting Disinformation activities)	$19M ($2M focusing on Combatting Disinformation activities)			publication-022	94	94	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1075	fw1b_09	attribution	x1_06-092						shown	batch-2-105	13	14	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1076	fw1b_09	attribution	x1_02-179						not_stated	batch-2-033	6		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1077	fw1b_09	attribution	x1_07-023						not_stated	batch-2-116	11		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1078	fw1b_09	attribution	x2_11-a003						not_stated	batch-2-204	4		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1079	fw1b_09	amount	x2_11-a001			$450,000	$450,000			batch-2-204	5	4	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1080	fw1b_09	attribution	x1_09-017						shown	batch-2-161	2	3	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1081	fw1b_09	attribution	x1_03-239						shown	batch-2-067	14	15	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1082	fw1b_09	attribution	x2_22-a004	att_known	not_stated					publication-011	9		doubt waves u1_08:db-0474 u1b_16:db-2154	fieldcheck-v1 69a5909c7bc20253
+fc-1083	fw1b_09	attribution	x1_07-107						not_stated	batch-2-122	11		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1084	fw1b_09	attribution	x1_19-017						not_stated	publication-018	35		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1085	fw1b_09	amount	x1_10-004			$200,000	$200,000			batch-2-183	1		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1086	fw1b_09	amount	x1_33-007			$5 million	$5 million			publication-022	13	13	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1087	fw1b_09	attribution	x1_11-104	att_known	not_stated					batch-2-210	3	4	doubt waves u1_20:db-1170 u1b_06:db-1580	fieldcheck-v1 69a5909c7bc20253
+fc-1088	fw1b_10	attribution	x1_07-186						not_stated	batch-2-126	5		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1089	fw1b_10	amount	x1_33-029			10,650,000	10,650,000			publication-022	44		doubt_proposed_corrections	fieldcheck-v1 69a5909c7bc20253
+fc-1090	fw1b_10	attribution	x1_10-014	att_known	shown					batch-2-198	1	2	doubt waves u1_15:db-0849 u1b_06:db-1603	fieldcheck-v1 69a5909c7bc20253
+fc-1091	fw1b_10	attribution	x1_16-096	att_known	not_stated					publication-247	12	12	doubt waves u1_10:db-0592 u1b_14:db-2059	fieldcheck-v1 69a5909c7bc20253
+fc-1092	fw1b_10	amount	x1_09-167			1-3 percent of the OU’s total program budget	1-3 percent of the OU’s total program budget			batch-2-172	4	4	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1093	fw1b_10	amount	x1_07-161			$20,000	$20,000			batch-2-126	7	7	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1094	fw1b_10	amount	x1_06-065	amt_digit	no	$7 million	$4 million			batch-2-104	2	1	altered copy of a real amount item	fieldcheck-v1 69a5909c7bc20253
+fc-1095	fw1b_10	attribution	x1_21-015						not_stated	publication-041	16		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1096	fw1b_10	attribution	x1_11-059						shown	batch-2-207	3	1	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1097	fw1b_10	attribution	x1_27-034	att_known	not_stated					publication-003	18		doubt waves u1_18:db-1029 u1b_09:db-1774	fieldcheck-v1 69a5909c7bc20253
+fc-1098	fw1b_10	attribution	x1_08-041						not_stated	batch-2-138	11		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1099	fw1b_10	attribution	x1_05-127						not_stated	batch-2-095	5	5	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1100	fw1b_10	attribution	x1_10-090						not_stated	batch-2-195	1		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1101	fw1b_10	attribution	x1_03-221						not_stated	batch-2-066	22		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1102	fw1b_10	attribution	x1_07-183						not_stated	batch-2-126	11		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1103	fw1b_10	attribution	x1_09-190						shown	batch-2-177	2		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1104	fw1b_10	attribution	x1_10-026						not_stated	batch-2-191	3		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1105	fw1b_10	amount	x1_20-005	amt_swap	no	5 percent of each program’s budget	more than one million dollars	x1_19-083		publication-018	72		altered copy of a real amount item	fieldcheck-v1 69a5909c7bc20253
+fc-1106	fw1b_10	attribution	x1_10-025						not_stated	batch-2-191	3		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1107	fw1b_10	amount	x1_05-037			$50K budget, with $20K for ad buys	$50K budget, with $20K for ad buys			batch-2-090	1		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1108	fw1b_10	attribution	x1_08-047						shown	batch-2-139	4	2	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1109	fw1b_10	attribution	x1_20-028						not_stated	publication-018	79	79	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1110	fw1b_10	attribution	x1_02-208						not_stated	batch-2-037	1		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1111	fw1b_10	amount	x1_07-160			$299,000	$299,000			batch-2-126	1	1	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1112	fw1b_10	attribution	x1_20-046	att_known	not_stated					publication-018	82		doubt waves u1_01:db-0001 u1b_13:db-1984	fieldcheck-v1 69a5909c7bc20253
+fc-1113	fw1b_10	attribution	x1_03-229						not_stated	batch-2-067	4	4	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1114	fw1b_10	attribution	r1_07-005						not_stated	batch-2-117	4		third_reading_accepted	fieldcheck-v1 69a5909c7bc20253
+fc-1115	fw1b_10	amount	x1_11-016			$450,000	$450,000			batch-2-204	4	1	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1116	fw1b_10	amount	x1_27-036			$24,000,000	$24,000,000			publication-003	18	32	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1117	fw1b_10	attribution	x1_02-181						not_stated	batch-2-033	7	7	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1118	fw1b_10	amount	x1_06-077			1-3% of the total program budget	1-3% of the total program budget			batch-2-104	5		doubt_proposed_corrections	fieldcheck-v1 69a5909c7bc20253
+fc-1119	fw1b_10	amount	x1_06-122			a couple of hundred thousand dollars for each	a couple of hundred thousand dollars for each			batch-2-109	1	1	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1120	fw1b_10	attribution	x1_04-051						not_stated	batch-2-069	26	26	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1121	fw1b_10	attribution	x1_03-066						not_stated	batch-2-046	4	3	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1122	fw1b_10	attribution	x1_20-038						not_stated	publication-018	80		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1123	fw1b_10	attribution	x1_33-002						not_stated	publication-022	5	5	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1124	fw1b_10	amount	x1_05-101			$90,000	$90,000			batch-2-092	33	30	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1125	fw1b_10	amount	x1_07-065			$299,000	$299,000			batch-2-117	5	4	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1126	fw1b_10	attribution	x1_07-048						not_stated	batch-2-116	15		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1127	fw1b_10	attribution	x1_02-212						not_stated	batch-2-037	2	2	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1128	fw1b_10	attribution	x1_27-088						not_stated	publication-003	32		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1129	fw1b_10	amount	x1_33-031			Approx. $631,350 for disinformation related activities	Approx. $631,350 for disinformation related activities			publication-022	50		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1130	fw1b_10	attribution	x1_19-061						not_stated	publication-018	39		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1131	fw1b_10	attribution	x1_09-039						not_stated	batch-2-165	4		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1132	fw1b_10	attribution	x1_13-017						not_stated	publication-002	5	16	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1133	fw1b_10	attribution	r1_11-004						not_stated	batch-2-209	3		third_reading_accepted	fieldcheck-v1 69a5909c7bc20253
+fc-1134	fw1b_10	amount	x1_02-020			roughly $5.5K in digital ads monthly	roughly $5.5K in digital ads monthly			batch-2-024	11		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1135	fw1b_10	attribution	r1_07-012						not_stated	batch-2-126	5		third_reading_accepted	fieldcheck-v1 69a5909c7bc20253
+fc-1136	fw1b_10	attribution	x1_01-097						shown	batch-2-014	4		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1137	fw1b_10	amount	x1_03-185	amt_unit	no	€1,000,000	$1,000,000			batch-2-066	18		altered copy of a real amount item	fieldcheck-v1 69a5909c7bc20253
+fc-1138	fw1b_10	amount	x1_06-041			$20,000	$20,000			batch-2-103	3	3	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1139	fw1b_10	attribution	x1_05-061						not_stated	batch-2-092	3	3	rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1140	fw1b_10	amount	x1_07-078			1-3% of total budget	1-3% of total budget			batch-2-117	13		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1141	fw1b_10	attribution	x1_15-030						not_stated	publication-102	2		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1142	fw1b_10	attribution	x1_03-027						not_stated	batch-2-045	1		rows_v2	fieldcheck-v1 69a5909c7bc20253
+fc-1143	fw1b_10	attribution	x1_19-078	att_known	not_stated					publication-018	62		doubt waves u1_21:db-1236 u1b_09:db-1724	fieldcheck-v1 69a5909c7bc20253
+fc-1144	fw1b_10	amount	x1_07-174			$80,000	$80,000			batch-2-126	8	8	rows_v2	fieldcheck-v1 69a5909c7bc20253

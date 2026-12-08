@@ -1,0 +1,30 @@
+uid	field	text_sha16	doc_id	page	tests	grade	verdict	what_differs	as_printed	lane
+x1_02-035	quote2	0c67222a82b99d1e	batch-2-026	1	T3	A_funded	exact			v3_01
+x1_03-142	quote2	ac369de060211d94	batch-2-066	1	T6	C_proposed	exact			v3_01
+x1_03-239	quote2	308a331ec3a35c60	batch-2-067	15	T3 T5	A_funded	exact			v3_01
+x1_05-093	quote2	883717d9cc55a90a	batch-2-092	18	T2	B_done	exact	(altered item) the lane's own reading of the page equals the true quotation		v3_01
+x2_05-a057	quote2	629bed0d3d2efa73	batch-2-098	15	T5	B_done	exact			v3_01
+x1_07-047	quote2	84d602798fcf516f	batch-2-116	18	T2	C_proposed	exact			v3_01
+x1_07-110	quote2	308a331ec3a35c60	batch-2-122	15	T3 T5	A_funded	exact			v3_01
+x1_07-114	quote2	3e737087b63873a6	batch-2-122	19	T2	A_funded	exact			v3_01
+x1_08-036	quote2	90d9c8edeedd52b9	batch-2-138	4	T3 T5	A_funded	exact			v3_01
+x1_27-066	quote2	eec6b3940d2dffa7	publication-003	27	T3 T4	A_funded	exact			v3_01
+x1_27-147	quote2	08433f8ef1fb8334	publication-003	54	T5	B_done	exact	(altered item) the lane's own reading of the page equals the true quotation		v3_01
+x1_24-042	quote2	22da971b9b912627	publication-009	2	T3	A_funded	exact			v3_01
+x1_34-025	quote2	238149bf8f4f0742	publication-015	6	T6	D_discussed	exact			v3_01
+x1_20-203	quote2	adb9909646e15fa2	publication-018	130	T2	A_funded	exact			v3_01
+x2_21-a001	quote2	f03270e42f1bbebb	publication-041	24	T1	A_funded	exact			v3_01
+x2_21-a002	quote2	197c66b21c582d24	publication-041	24	T2	A_funded	exact			v3_01
+x2_21-a003	quote2	35db9ae938274249	publication-041	24	T3	A_funded	exact			v3_01
+x1_22-061	quote2	c6c124fc65623b80	publication-046	12	T1	C_proposed	exact			v3_01
+x1_38-081	quote2	423d5d64164cd5ef	publication-171	1	T1	B_done	exact			v3_01
+x1_39-077	quote2	f6993a9da59b829e	publication-187	1	T1	C_proposed	exact	(altered item) the lane's own reading of the page equals the true quotation		v3_01
+x1_36-095	quote2	39b9052206bdb52d	publication-194	1	T1	C_proposed	exact			v3_01
+x1_38-033	quote2	1f32073963fae26e	publication-197	4	T2	A_funded	exact			v3_01
+x1_15-031	quote2	087a595c9cd85ce5	publication-200	1	T6	D_discussed	exact			v3_01
+x1_37-017	quote2	adb153fd2c23a866	publication-201	1	T1	B_done	exact			v3_01
+x1_37-018	quote2	7bf1d354231a42ea	publication-201	2	T1	C_proposed	exact			v3_01
+x1_38-087	quote2	b4abd6828c4f32bd	publication-225	1	T1	B_done	exact			v3_01
+x1_40-020	quote2	acca8f05c5fc2f8b	publication-232	1	T1	B_done	exact			v3_01
+x1_38-050	quote2	8bbe4c8a3dde4c92	publication-240	1	T1	B_done	exact			v3_01
+x1_38-051	quote2	ffd8dae7dd3e2de0	publication-240	1	T2 T4	A_funded	exact			v3_01

@@ -1,0 +1,280 @@
+image	element	kind	text	record_id	draft_basis
+figure.png	i1.kicker	own	THE USAID FILES · THE PLATFORMS · IMAGE 1 OF 2	i1.kicker	
+figure.png	i1.title	count	"90 activities in the USAID Files meet ""Asking platforms to remove, restrict or flag content"", counting every fit"	i1.title	
+figure.png	i1.sub1	count	"Of the 610 activities that the published version of the catalogue (2026-12-07c) finds in the 459 files posted on usaid.gov as the ""USAID Files"", the 90 under this test: 15 paid for, 33 done, 37 proposed, 5 discussed."	i1.sub1	
+figure.png	i1.sub2	count	47 of the 90 are a plain fit to the test (10 paid for, 15 done, 19 proposed, 3 discussed), and so among the 363 activities the readers found a plain fit to a test; every card comes from those 47.	i1.sub2	
+figure.png	i1.strip.head	own	Which company their quoted words name	i1.strip.head	
+figure.png	s1.meta.n	count	41	s1.meta.n	
+figure.png	s1.meta.lab	label	Facebook, Instagram or WhatsApp (Meta)	s1.meta.lab	
+figure.png	s1.meta.g	count	7 paid for · 15 done · 19 proposed · 0 discussed	s1.meta.g	
+figure.png	s1.goog.n	count	12	s1.goog.n	
+figure.png	s1.goog.lab	label	Google or YouTube	s1.goog.lab	
+figure.png	s1.goog.g	count	1 paid for · 7 done · 2 proposed · 2 discussed	s1.goog.g	
+figure.png	s1.tw.n	count	5	s1.tw.n	
+figure.png	s1.tw.lab	label	Twitter	s1.tw.lab	
+figure.png	s1.tw.g	count	2 paid for · 3 done · 0 proposed · 0 discussed	s1.tw.g	
+figure.png	s1.none.n	count	38	s1.none.n	
+figure.png	s1.none.lab	label	No company named in the quoted words	s1.none.lab	
+figure.png	s1.none.g	count	8 paid for · 11 done · 16 proposed · 3 discussed	s1.none.g	
+figure.png	i1.strip.note	count	An activity whose quoted words name two companies counts under each, so the four add to more than 90.	i1.strip.note	
+figure.png	i1.sec	count	The 15 drawn whose quoted words name Facebook, Instagram or WhatsApp: 9 paid for or done, then 6 proposals	i1.sec	
+figure.png	i1.rule	own	Drawn: every plain fit graded paid for, done or proposed; of two activities the catalogue keeps apart as possibly one, one only; each under the first company its quoted words name. In the documents' own words.	i1.rule	
+figure.png	i1.lg.paid	grade_def	PAID FOR: the documents show USAID funding, or present the work as USAID's own program.	i1.lg.paid	
+figure.png	i1.lg.done	grade_def	DONE: staff shown doing it, or reported as done or under way; no funding shown.	i1.lg.done	
+figure.png	i1.lg.prop	grade_def	PROPOSED, hollow and dashed: a plan, draft, recommendation or request. A proposal is not an act.	i1.lg.prop	
+figure.png	i1.lg.red	own	Red: the page says accounts, pages or posts were removed, disabled or labeled; the red words are the page's own and say whom it credits.	i1.lg.red	
+figure.png	g1.meta	label	FACEBOOK, INSTAGRAM OR WHATSAPP (META)	g1.meta	
+figure.png	g1.meta.sub	count	15 of the 41 drawn	g1.meta.sub	
+figure.png	c01.place	place	Georgia	c01.place	
+figure.png	c01.badge	badge	PAID FOR	c01.badge	
+figure.png	c01.date	date	"Its pages print no date; usaid.gov lists it as ""Responding to Social Media Targeting 2022 03 30"""	c01.date	
+figure.png	c01.lead	label	A step USAID's Georgia Information Integrity Program described:	c01.lead	
+figure.png	c01.q	quote	"""The partner will share a list of accounts with Facebook/Meta who in turn will dig deeper and ultimately take them down or de-promote content."""	c01.q	
+figure.png	c01.x1	owner	The catalogue has no passage showing such a list handed over in Georgia.	c01.x1	
+figure.png	c01.x2	red	"A briefer (p. 17): a local partner under the program and another USAID-supported group ""have helped uncover several incidents of coordinated inauthentic behavior on Facebook""; ""As a result of their digital forensics efforts, Facebook removed dozens of accounts and pages."""	c01.x2	
+figure.png	c01.doc	doc	Responding to Social Media Targeting, p. 2; Deputies Committee briefer, p. 17	c01.doc	
+figure.png	c02.place	place	Georgia	c02.place	
+figure.png	c02.badge	badge	PAID FOR	c02.badge	
+figure.png	c02.date	date	Reported in a tab of a USAID memo of February 14, 2022; it gives no date for the removal	c02.date	
+figure.png	c02.lead	label	A USAID memo, on removals in Georgia:	c02.lead	
+figure.png	c02.q	quote	"""In Georgia, Facebook credited the USAID-supported International Society for Fair Elections and Democracy for its removal of more than 500 pages, 100 Facebook accounts and 120 groups, and 56 Instagram accounts that were spreading disinformation."""	c02.q	
+figure.png	c02.x1	owner	"A briefer (p. 17): the group ""is supported under another USAID/Georgia program"""	c02.x1	
+figure.png	c02.doc	doc	Disinformation Across Bureaus file, p. 24 (Tab 2 of the memo of February 14, 2022)	c02.doc	
+figure.png	c03.place	place	Libya	c03.place	
+figure.png	c03.badge	badge	PAID FOR	c03.badge	
+figure.png	c03.date	date	Reported in a program review dated August 2023; it gives no date for the removals	c03.date	
+figure.png	c03.lead	label	ABA ROLI and the Tahra team, in a review written for USAID by its contractor:	c03.lead	
+figure.png	c03.q	quote	"""In coordination with human rights organizations, ABA ROLI and the Tahra team have contributed to the removal of numerous posts containing dangerous speech or incitement to violence from Facebook and Twitter."""	c03.q	
+figure.png	c03.also	label	Also names Twitter	c03.also	
+figure.png	c03.doc	doc	Program review, August 2023, p. 108	c03.doc	
+figure.png	c04.place	place	Libya	c04.place	
+figure.png	c04.badge	badge	PAID FOR	c04.badge	
+figure.png	c04.date	date	October 2022 to March 2023, the period the review gives	c04.date	
+figure.png	c04.lead	label	The same review, on KAFA, set up in ABA ROLI's partnership with LOFIM:	c04.lead	
+figure.png	c04.q	quote	"""between October 2022 and March 2023, KAFA worked with Facebook to remove 23 posts and shut down five accounts (and replica accounts) linked to Libyan and proxy threat actors (including the Wagner Group) that violate Meta community standards."""	c04.q	
+figure.png	c04.doc	doc	Program review, August 2023, p. 108	c04.doc	
+figure.png	c05.place	place	Ukraine, Moldova	c05.place	
+figure.png	c05.badge	badge	PAID FOR	c05.badge	
+figure.png	c05.date	date	Reported in a tab of a USAID memo of February 14, 2022; it gives no date for the reports	c05.date	
+figure.png	c05.lead	label	"USAID-supported ""troll-hunting organizations"":"	c05.lead	
+figure.png	c05.q	quote	"""in Ukraine and Moldova, USAID's support has enabled troll-hunting organizations to report more than 200 inauthentic accounts to Facebook, which later disabled these accounts."""	c05.q	
+figure.png	c05.x1	own	The memo does not name the organizations or say how many of the accounts were in Ukraine.	c05.x1	
+figure.png	c05.doc	doc	Disinformation Across Bureaus file, p. 24 (Tab 2 of the memo of February 14, 2022)	c05.doc	
+figure.png	c06.place	place	Guatemala	c06.place	
+figure.png	c06.badge	badge	DONE	c06.badge	
+figure.png	c06.date	date	"Reported in a USAID e-mail of December 7, 2022 (""Last week"")"	c06.date	
+figure.png	c06.lead	label	A USAID e-mail on a request to Meta:	c06.lead	
+figure.png	c06.q	quote	"""Last week, LAC and the NTTF reached out to Meta to raise awareness on the Fundacion contra el Terrorismo's (FCT) threatening posts ..."""	c06.q	
+figure.png	c06.x1	red	"Same page: ""Meta escalated this request and determined that, while FCT's Facebook page as a whole doesn't violate its standards, one of the posts was confirmed as violating its ""Violence & Incitement"" policies and was removed."""	c06.x1	
+figure.png	c06.doc	doc	Fwd: From the WWU (USAID e-mails), p. 2	c06.doc	
+figure.png	c07.place	place	Libya	c07.place	
+figure.png	c07.badge	badge	DONE	c07.badge	
+figure.png	c07.date	date	July 2, 2022: the date of USAID/Libya's e-mail	c07.date	
+figure.png	c07.lead	label	USAID/Libya joins a request by NDI to Facebook:	c07.lead	
+figure.png	c07.q	quote	"""We join NDI in requesting that Facebook take prompt action to remove these posts and suspend the page in question."""	c07.q	
+figure.png	c07.x1	red	"NDI to Facebook staff, July 7, 2022 (p. 1): ""It looks like the page has been taken down, thanks for your assistance."""	c07.x1	
+figure.png	c07.doc	doc	"E-mails ""Urgent Request: Remove Posts Threatening NDI-Libya Partner on Facebook"", pp. 1-2"	c07.doc	
+figure.png	c08.place	place	Sri Lanka	c08.place	
+figure.png	c08.badge	badge	DONE	c08.badge	
+figure.png	c08.date	date	April 30, 2013: the date of the e-mail	c08.date	
+figure.png	c08.lead	label	A USAID e-mail to a Facebook contact:	c08.lead	
+figure.png	c08.q	quote	"""Some folks on this end have compiled the attached list of priority FB pages that are (1) directly attacking or denigrating Islam, ..."""	c08.q	
+figure.png	c08.x1	ctx	"Same e-mail: ""Our partners here believe that all of them violate FB's community standards. Many thanks for facilitating their review."""	c08.x1	
+figure.png	c08.tag	label	A named part of the work the June 2013 e-mail to Facebook (among the proposals) describes as a whole; the catalogue counts both.	c08.tag	
+figure.png	c08.doc	doc	following up - Sri Lanka hate pages (e-mail), p. 1	c08.doc	
+figure.png	c09.place	place	Sudan	c09.place	
+figure.png	c09.badge	badge	DONE	c09.badge	
+figure.png	c09.date	date	August 16, 2022: the date of the e-mail	c09.date	
+figure.png	c09.lead	label	An e-mail from USAID's Office of Transition Initiatives to a Facebook contact:	c09.lead	
+figure.png	c09.q	quote	"""I am wondering if you can help us connect with the relevant folks to report an issue we are having in Sudan. 38 of OTI's Sudan implementer staff were just dangerously doxed on Facebook as working for the ""CIA subsidiary"" Chemonics."""	c09.q	
+figure.png	c09.x1	red	"The same thread, August 19, 2022 (p. 1): ""the facebook post was thankfully taken down! It's unclear who took it down, but we know that it was under review by facebook."""	c09.x1	
+figure.png	c09.doc	doc	Re: Looking for a PoC (USAID e-mails), pp. 1-2	c09.doc	
+figure.png	g1.meta.prop	label	Proposed	g1.meta.prop	
+figure.png	c10.place	place	Global South	c10.place	
+figure.png	c10.badge	badge	PROPOSED	c10.badge	
+figure.png	c10.date	date	A draft; its pages print no date of their own (its notes are of a 9/7/23 meeting)	c10.date	"publication-247: ""DRAFT PREDECISIONAL"" on its pages (pp. 1, 3, 13); reviewers' comments shown in the file (""Commented [1]"", p. 1)"
+figure.png	c10.lead	label	A USAID draft on engaging Meta, its opening:	c10.lead	"publication-247: ""DRAFT PREDECISIONAL"" on its pages (pp. 1, 3, 13); reviewers' comments shown in the file (""Commented [1]"", p. 1)"
+figure.png	c10.q	quote	"""We will have a meeting with Meta (aiming the last week of September) to reset on ways that Meta and Whatsapp can support USAID missions and partners."""	c10.q	
+figure.png	c10.x1	ctx	"Same page, under ""Support to our missions and partners (expedited review)"": ""Improving the response time and overall responsiveness to partner organizations' (civil society, media et al) cases with Meta that involve hacking, blackmailing, hate speech etc. especially in the countries of Global South."""	c10.x1	
+figure.png	c10.doc	doc	USAID Meta engagement (a draft), p. 1	c10.doc	"publication-247: ""DRAFT PREDECISIONAL"" on its pages (pp. 1, 3, 13); reviewers' comments shown in the file (""Commented [1]"", p. 1)"
+figure.png	c11.place	place	Guatemala	c11.place	
+figure.png	c11.badge	badge	PROPOSED	c11.badge	
+figure.png	c11.date	date	April 9, 2024: the date of the meeting the briefer prepares	c11.date	
+figure.png	c11.lead	label	A briefer for a USAID official's meeting with Meta:	c11.lead	
+figure.png	c11.q	quote	"""Additional areas identified by USAID Guatemala for Meta engagement include addressing information manipulation, identifying and removing coyote and other scam accounts, ..."""	c11.q	
+figure.png	c11.doc	doc	Briefer for a meeting with Meta, April 9, 2024, p. 7	c11.doc	
+figure.png	c12.place	place	LAC, Guatemala	c12.place	
+figure.png	c12.badge	badge	PROPOSED	c12.badge	
+figure.png	c12.date	date	December 8, 2022: the date of the e-mail	c12.date	
+figure.png	c12.lead	label	A USAID staffer, before meeting Meta with a colleague:	c12.lead	
+figure.png	c12.q	quote	"""We currently have Mission tech POCs throughout LAC. The main issues to raise is to create streamlined procedures for those POCs to flag inappropriate content to Meta (similar to what we did in the Guatemala case)."""	c12.q	
+figure.png	c12.doc	doc	Fwd: From the WWU (USAID e-mails), p. 1	c12.doc	
+figure.png	c13.place	place	Slovakia	c13.place	
+figure.png	c13.badge	badge	PROPOSED	c13.badge	
+figure.png	c13.date	date	A draft; its pages print no date of their own	c13.date	"publication-247: ""DRAFT PREDECISIONAL"" on its pages (pp. 1, 3, 13); reviewers' comments shown in the file (""Commented [1]"", p. 1)"
+figure.png	c13.lead	label	"The same USAID draft on engaging Meta, under ""Support"":"	c13.lead	"publication-247: ""DRAFT PREDECISIONAL"" on its pages (pp. 1, 3, 13); reviewers' comments shown in the file (""Commented [1]"", p. 1)"
+figure.png	c13.q	quote	"""Confirming points of contact for Slovakia, who ... will have a fast-track channel to large ... platforms"""	c13.q	
+figure.png	c13.x1	own	The row's words run across the page's two columns and take in a reviewer's comment that names Meta and Facebook.	c13.x1	
+figure.png	c13.doc	doc	USAID Meta engagement (a draft), p. 3	c13.doc	"publication-247: ""DRAFT PREDECISIONAL"" on its pages (pp. 1, 3, 13); reviewers' comments shown in the file (""Commented [1]"", p. 1)"
+figure.png	c14.place	place	Sri Lanka, Kenya, Honduras, Tunisia	c14.place	
+figure.png	c14.badge	badge	PROPOSED	c14.badge	
+figure.png	c14.date	date	June 13, 2013: the date of the e-mail	c14.date	
+figure.png	c14.lead	label	"A USAID e-mail to two Facebook staff, the third of the ""three areas"" it lists as the focus so far:"	c14.lead	
+figure.png	c14.q	quote	"""3) Assisting Facebook to identify, in countries where we work, elements utilizing the platform in violation of FB's Terms of Use in order to promote violence and hate speech."""	c14.q	
+figure.png	c14.tag	label	Described as a whole: the catalogue counts its named parts too, among them the Sri Lanka list of April 2013 drawn above.	c14.tag	
+figure.png	c14.doc	doc	Re: Contact Info (e-mail), p. 1	c14.doc	
+figure.png	c15.place	place	No place named	c15.place	
+figure.png	c15.badge	badge	PROPOSED	c15.badge	
+figure.png	c15.date	date	A draft; its pages print no date	c15.date	"publication-102: the posted title ""DRAFT - Partnership Language for Facebook""; ""DRAFT -- Partnership Language for USAID - Facebook"", p. 1"
+figure.png	c15.lead	label	Draft partnership language for USAID and Facebook:	c15.lead	"publication-102: the posted title ""DRAFT - Partnership Language for Facebook""; ""DRAFT -- Partnership Language for USAID - Facebook"", p. 1"
+figure.png	c15.q	quote	"""Process and point of contact by which State/USAID and its partners can raise concerns and get feedback related to the violation of Facebook's community values, policies, and terms of service, including inauthentic behavior on the platform."""	c15.q	
+figure.png	c15.doc	doc	DRAFT - Partnership Language for Facebook, p. 1	c15.doc	"publication-102: the posted title ""DRAFT - Partnership Language for Facebook""; ""DRAFT -- Partnership Language for USAID - Facebook"", p. 1"
+figure.png	f1.sel	required	The administration chose which files to post, so nothing here is a share of USAID's work or budget.	f1.sel	
+figure.png	f1.cuts	required	This shows which company the quoted passage names, not what the company did.	f1.cuts	
+figure.png	f1.red	own	No quoted passage shows USAID itself removing anything.	f1.red	
+figure.png	f1.prog	required	11 of the 610 activities are programs described as a whole whose 45 named parts are also counted (of the 363: 11 programs, 37 parts).	f1.prog	
+figure.png	f1.prog90	count	Of the 90 under this test, 1 is a program described as a whole and 7 are named parts of programs; the Sri Lanka list of April 2013 is a named part of the work the June 2013 e-mail to Facebook describes as a whole, and both are drawn.	f1.prog90	
+figure.png	f1.aud	count	"None of the 90 meets the catalogue's sixth test, ""Reaching or concerning audiences in the United States"", none names the United States as its place, and no card is about users in the United States. The audience table (was the audience told) counts messaging activities only; for the 2 of the 90 among them it gives ""not stated"" (the page does not say)."	f1.aud	
+figure.png	f1.drawn	count	In all, 32 of the 90 are drawn on the two images; the other 58 (43 not a plain fit, 3 plain fits only discussed, 12 kept apart from a drawn activity as possibly the same one) are listed in the published catalogue.	f1.drawn	
+figure.png	f1.ver	own	Version 2026-12-07c is the published version of the catalogue. At least two independent readers, all of them AI models, judged every activity under every test against its pages; a plain fit is one every reader who judged the fit found plain.	f1.ver	
+figure.png	f1.src	own	"Sources: the USAID Files as posted on usaid.gov (each card names its document and page; quotations exact, curly marks straightened, ""..."" where words are left out); the catalogue and its tables, github.com/kevinnbass/usaid-files-analysis."	f1.src	
+figure_2.png	i2.kicker	own	THE USAID FILES · THE PLATFORMS · IMAGE 2 OF 2	i2.kicker	
+figure_2.png	i2.title	count	The same 90 activities, continued: the quoted words of 12 name Google or YouTube, 5 Twitter, and 38 no company	i2.title	
+figure_2.png	i2.sub1	count	"Of the 610 activities that the published version of the catalogue (2026-12-07c) finds in the 459 files posted on usaid.gov as the ""USAID Files"", the 90 under this test: 15 paid for, 33 done, 37 proposed, 5 discussed."	i2.sub1	
+figure_2.png	i2.sub2	count	47 of the 90 are a plain fit to the test (10 paid for, 15 done, 19 proposed, 3 discussed), and so among the 363 activities the readers found a plain fit to a test; every card comes from those 47.	i2.sub2	
+figure_2.png	i2.strip.line	count	Which company their quoted words name, of all 90: Facebook, Instagram or WhatsApp (Meta) 41 (image 1), Google or YouTube 12, Twitter 5, no company 38. An activity whose quoted words name two companies counts under each, so the four add to more than 90.	i2.strip.line	
+figure_2.png	i2.sec	count	The 17 drawn under the other three heads: 11 paid for or done, 6 proposals	i2.sec	
+figure_2.png	i2.rule	own	Drawn: every plain fit graded paid for, done or proposed; of two activities the catalogue keeps apart as possibly one, one only; each under the first company its quoted words name. In the documents' own words.	i2.rule	
+figure_2.png	i2.lg.paid	grade_def	PAID FOR: the documents show USAID funding, or present the work as USAID's own program.	i2.lg.paid	
+figure_2.png	i2.lg.done	grade_def	DONE: staff shown doing it, or reported as done or under way; no funding shown.	i2.lg.done	
+figure_2.png	i2.lg.prop	grade_def	PROPOSED, hollow and dashed: a plan, draft, recommendation or request. A proposal is not an act.	i2.lg.prop	
+figure_2.png	i2.lg.red	own	Red: the page says accounts, pages or posts were removed, disabled or labeled; the red words are the page's own and say whom it credits.	i2.lg.red	
+figure_2.png	g2.goog	label	GOOGLE OR YOUTUBE	g2.goog	
+figure_2.png	g2.goog.sub	count	3 of the 12 drawn	g2.goog.sub	
+figure_2.png	c16.place	place	No place named	c16.place	
+figure_2.png	c16.badge	badge	DONE	c16.badge	
+figure_2.png	c16.date	date	"May 11, 2022, the date in the heading of the questions (""5/11/22"")"	c16.date	
+figure_2.png	c16.lead	label	USAID's follow-up questions for Google:	c16.lead	
+figure_2.png	c16.q	quote	"""Who is the best point of contact at Google to: ... (2) Escalate the review of content that undermines human rights and safety"""	c16.q	
+figure_2.png	c16.doc	doc	USAID Follow-up Questions for Google, p. 1	c16.doc	
+figure_2.png	c17.place	place	No place named	c17.place	
+figure_2.png	c17.badge	badge	DONE	c17.badge	
+figure_2.png	c17.date	date	"Reported in a USAID e-mail of July 5, 2022 (""Last week"")"	c17.date	
+figure_2.png	c17.lead	label	USAID staff met a YouTube contact:	c17.lead	
+figure_2.png	c17.q	quote	"""... to see how we can partner with YouTube on a number of initiatives. This was a follow up meeting that the Administrator had ..."""	c17.q	
+figure_2.png	c17.x1	ctx	"Same e-mail: the contact ""will be our primary POC there for all things related to removing content to proactive engagement."""	c17.x1	
+figure_2.png	c17.x2	own	The June 29 notes on the Ukraine card name the same YouTube contact; the two cards may show one meeting.	c17.x2	
+figure_2.png	c17.doc	doc	Re: out brief and next steps from our meeting with YT (USAID e-mails), p. 2	c17.doc	
+figure_2.png	g2.goog.prop	label	Proposed	g2.goog.prop	
+figure_2.png	c18.place	place	Russia	c18.place	
+figure_2.png	c18.badge	badge	PROPOSED	c18.badge	
+figure_2.png	c18.date	date	Its pages print no date of their own	c18.date	
+figure_2.png	c18.lead	label	"A USAID ""Big Tech Engagement Action Plan"", on Google Discover:"	c18.lead	
+figure_2.png	c18.q	quote	"""Recommendation: Implement an exclusion list that Google Discover can use to avoid recommending domains that are sources of propaganda."""	c18.q	
+figure_2.png	c18.doc	doc	Big Tech Engagement Plan, p. 6	c18.doc	
+figure_2.png	g2.tw	label	TWITTER	g2.tw	
+figure_2.png	g2.tw.sub	count	1 of the 5 drawn here; 1 more on image 1 also names it	g2.tw.sub	
+figure_2.png	c19.place	place	Nepal	c19.place	
+figure_2.png	c19.badge	badge	DONE	c19.badge	
+figure_2.png	c19.date	date	Reported in a USAID/Nepal e-mail of September 26, 2022	c19.date	
+figure_2.png	c19.lead	label	USAID/Nepal, on a forged report on NDI's letterhead with the USAID logo:	c19.lead	
+figure_2.png	c19.q	quote	"""NDI Headquarters in the U.S. also reached out to Twitter to report the tweet and the tweet has now been labeled under Twitter's synthetic and manipulated media policy, which also de-amplifies it in addition to the label"""	c19.q	
+figure_2.png	c19.doc	doc	DEPP Guidance and Support for Field Missions on Disinformation Campaigns (e-mails), p. 3	c19.doc	
+figure_2.png	g2.none	label	NO COMPANY NAMED IN THE QUOTED WORDS	g2.none	
+figure_2.png	g2.none.sub	count	13 of the 38 drawn; the page around a passage may name one	g2.none.sub	
+figure_2.png	c20.place	place	Kyrgyz Republic	c20.place	
+figure_2.png	c20.badge	badge	PAID FOR	c20.badge	
+figure_2.png	c20.date	date	Reported in a USAID memo on Central Asia dated February 7, 2022; it gives no date for the deactivations	c20.date	
+figure_2.png	c20.lead	label	USAID's Media-K activity, in a memo to the Administrator:	c20.lead	
+figure_2.png	c20.q	quote	"""USAID has trained a cohort of cyber activists composed of journalists from multiple newsrooms to monitor social media for unauthentic and/or coordinated behavior, compile lists of suspicious accounts, and report them to social networks. Hundreds of troll accounts have been deactivated because of their diligent efforts."""	c20.q	
+figure_2.png	c20.doc	doc	Disinformation Across Bureaus file, p. 44 (memo on Central Asia)	c20.doc	
+figure_2.png	c21.place	place	No place named	c21.place	
+figure_2.png	c21.badge	badge	PAID FOR	c21.badge	
+figure_2.png	c21.date	date	May 2021: USAID's feedback, attached to a briefer for a March 1, 2022 meeting	c21.date	
+figure_2.png	c21.lead	label	USAID on its own capacity:	c21.lead	
+figure_2.png	c21.q	quote	"""USAID currently does not maintain the cyber capacity to directly disrupt/deter disinformation, hate speech and propaganda in real time, but does support local partner efforts to engage with social media platforms to identify and remove hate speech and other harmful disinformation or misinformation."""	c21.q	
+figure_2.png	c21.doc	doc	Deputies Committee briefer, p. 14 (Tab 4)	c21.doc	
+figure_2.png	c22.place	place	Moldova	c22.place	
+figure_2.png	c22.badge	badge	DONE	c22.badge	
+figure_2.png	c22.date	date	"December 17, 2022: a USAID e-mail headed ""Call with meta on Monday"""	c22.date	
+figure_2.png	c22.lead	label	A USAID official's questions for a call with Meta:	c22.lead	
+figure_2.png	c22.q	quote	"""Moldova: Now that our vetted organizations are in your trusted partner program, what does this mean? Is there a POC for them? Do they get priority escalation?"""	c22.q	
+figure_2.png	c22.doc	doc	Call with meta on Monday (e-mail), p. 1	c22.doc	
+figure_2.png	c23.place	place	Ukraine	c23.place	
+figure_2.png	c23.badge	badge	DONE	c23.badge	
+figure_2.png	c23.date	date	June 29, 2022: USAID's notes of a meeting with YouTube that day	c23.date	
+figure_2.png	c23.lead	label	"YouTube seeks ""trusted flaggers"", groups that ""can identify problematic content"". The notes:"	c23.lead	
+figure_2.png	c23.q	quote	"""we provided him list of Ukraine media observation groups"""	c23.q	
+figure_2.png	c23.x1	own	"The July 5 e-mail on the ""No place named"" card names the same YouTube contact; the two cards may show one meeting."	c23.x1	
+figure_2.png	c23.doc	doc	Re: YouTube (USAID e-mails, June and July 2022), pp. 1-2	c23.doc	
+figure_2.png	c24.place	place	Ukraine, Europe/Eurasia	c24.place	
+figure_2.png	c24.badge	badge	DONE	c24.badge	
+figure_2.png	c24.date	date	Draft talking points for a meeting with Google; their pages print no date of their own	c24.date	"publication-241: reviewers' comments shown in the file, pp. 3 and 4; ""DRAFT FOLLOW-UP EMAIL"", p. 8"
+figure_2.png	c24.lead	label	"Agenda item one: ""Discussing MDM and a Rapid Escalation Process for Content Moderation Concerns"". USAID's points:"	c24.lead	
+figure_2.png	c24.q	quote	"""when they surface bad MDM actors, we want to raise awareness through the appropriate channels to get tech platforms to respond."""	c24.q	
+figure_2.png	c24.x1	ctx	"Google's answer, as the notes give it (p. 3): ""if anyone sees something, Google wants to know and take action if it violates their process"""	c24.x1	
+figure_2.png	c24.doc	doc	Talking Points and Asks for Google and YouTube (a draft), pp. 1-3	c24.doc	"publication-241: reviewers' comments shown in the file, pp. 3 and 4; ""DRAFT FOLLOW-UP EMAIL"", p. 8"
+figure_2.png	c25.place	place	No place named	c25.place	
+figure_2.png	c25.badge	badge	DONE	c25.badge	
+figure_2.png	c25.date	date	April 10, 2024: the date of the action memo that carries the guidance	c25.date	
+figure_2.png	c25.lead	label	"USAID's agency guidance, under ""Permissible forms of engagement"":"	c25.lead	
+figure_2.png	c25.q	quote	"""Requesting the removal of content that poses a physical risk to USAID staff or recipients. USAID may request that social media companies remove threatening content that could lead to real-world violence against USAID staff, facilities, or recipients of USAID funds."""	c25.q	
+figure_2.png	c25.x1	ctx	"Same page, under ""Non-permissible"": ""USAID cannot ask a company to put up or take down content if doing so would be inconsistent with the company's terms of service."""	c25.x1	
+figure_2.png	c25.x2	own	The page sets out what staff may do; it does not record a request.	c25.x2	
+figure_2.png	c25.doc	doc	Agency Guidance on Information Integrity and Resilience (action memo, approved), p. 7	c25.doc	
+figure_2.png	c26.place	place	No place named	c26.place	
+figure_2.png	c26.badge	badge	DONE	c26.badge	
+figure_2.png	c26.date	date	August 3, 2023: the date of the e-mail	c26.date	
+figure_2.png	c26.lead	label	A USAID official, commenting on the contractor's slides for its program review:	c26.lead	
+figure_2.png	c26.q	quote	"""on platform accountability - our work is more about flagging stuff and working with partners to expedite / improve response / building resilience."""	c26.q	
+figure_2.png	c26.x1	ctx	"Forwarded to the contractor, August 8, 2023: ""Need to soften the language on platform accountability -- not sure about how we do that."""	c26.x1	
+figure_2.png	c26.doc	doc	Re: DRG LER II N088 IIR Program Review: FINAL DRAFT (USAID e-mails), p. 3	c26.doc	"batch-2-097: the posted title ""DRG LER II N088 IIR Program Review: FINAL DRAFT""; the same words in the subject line, p. 1"
+figure_2.png	c27.place	place	No place named	c27.place	
+figure_2.png	c27.badge	badge	DONE	c27.badge	
+figure_2.png	c27.date	date	9/7/23, the date the notes print; the draft has no date of its own	c27.date	"publication-247: ""DRAFT PREDECISIONAL"" on its pages (pp. 1, 3, 13); reviewers' comments shown in the file (""Commented [1]"", p. 1)"
+figure_2.png	c27.lead	label	A USAID draft on engaging Meta, its notes of a group meeting:	c27.lead	"publication-247: ""DRAFT PREDECISIONAL"" on its pages (pp. 1, 3, 13); reviewers' comments shown in the file (""Commented [1]"", p. 1)"
+figure_2.png	c27.q	quote	"""Independent reporting - We use reports about disinfo/etc. to inform platforms, but we're not involved in what they do with those. Is that clear with GC?"""	c27.q	
+figure_2.png	c27.doc	doc	USAID Meta engagement (a draft), p. 13	c27.doc	"publication-247: ""DRAFT PREDECISIONAL"" on its pages (pp. 1, 3, 13); reviewers' comments shown in the file (""Commented [1]"", p. 1)"
+figure_2.png	g2.none.prop	label	Proposed	g2.none.prop	
+figure_2.png	c28.place	place	Belarus	c28.place	
+figure_2.png	c28.badge	badge	PROPOSED	c28.badge	
+figure_2.png	c28.date	date	September 8, 2023: the date of the round table the briefer prepares	c28.date	
+figure_2.png	c28.lead	label	"A briefer on Belarusian media and American tech companies, under ""Potential Response by USAID"":"	c28.lead	
+figure_2.png	c28.q	quote	"""Once USAID/DC has access to more credible reporting on coordinated inauthentic behavior, we can ask platforms to review those reports and the related accounts against their Terms of Service. However, USAID cannot ask for specific content or account takedowns."""	c28.q	
+figure_2.png	c28.doc	doc	2023.09.08. AtA Belarusian orgs and American tech companies, p. 6	c28.doc	
+figure_2.png	c29.place	place	Moldova, Zambia, Armenia	c29.place	
+figure_2.png	c29.badge	badge	PROPOSED	c29.badge	
+figure_2.png	c29.date	date	"August 2022: ""Concept note prepared for USAID"""	c29.date	
+figure_2.png	c29.lead	label	"GDI, a non-profit, proposes a ""USAID / Platform Intervention Pilot"":"	c29.lead	
+figure_2.png	c29.q	quote	"""Defund: Work with platforms to defund high disinformation risk media in these countries, ..."""	c29.q	
+figure_2.png	c29.q2	quote	"""Downrank: Work with platforms to downrank this content ..."""	c29.q2	
+figure_2.png	c29.q3	quote	"""Deplatform: Work with platforms to block or eliminate the most egregious disinformation peddlers in these countries that violate existing platform policies ..."""	c29.q3	
+figure_2.png	c29.doc	doc	GDI Concept Note for USAID, pp. 3-4	c29.doc	
+figure_2.png	c30.place	place	Ukraine	c30.place	
+figure_2.png	c30.badge	badge	PROPOSED	c30.badge	
+figure_2.png	c30.date	date	March 16, 2022: the date of USAID's reply	c30.date	
+figure_2.png	c30.lead	label	"Facebook writes of ""how we might involve USAID in its expansion""; USAID replies:"	c30.lead	
+figure_2.png	c30.q	quote	"""it would be amazing if we could set up a larger system that worked for you."""	c30.q	
+figure_2.png	c30.x1	ctx	"Facebook's one-pager, p. 6: its channel is ""an expedited way of reporting this content to Facebook"""	c30.x1	
+figure_2.png	c30.doc	doc	Re: Trusted Partners (e-mails with Facebook, March 2022), pp. 4-6	c30.doc	
+figure_2.png	c31.place	place	No place named	c31.place	
+figure_2.png	c31.badge	badge	PROPOSED	c31.badge	
+figure_2.png	c31.date	date	August 26, 2022: the date of the draft memo	c31.date	"batch-2-020: ""PREDECISIONAL"", p. 1"
+figure_2.png	c31.lead	label	"A draft memo to set up USAID's Information Resilience Council, an ""Illustrative activity"":"	c31.lead	"batch-2-020: ""PREDECISIONAL"", p. 1"
+figure_2.png	c31.q	quote	"""Develop an outreach plan for engagement with digital and traditional media platforms. This could include a focus on strengthening linkages between these platforms and trusted local USAID partners engaged in efforts to flag irregular or unlawful online activity with social media companies."""	c31.q	
+figure_2.png	c31.doc	doc	Action Memo: Information Resilience Council (a draft), p. 3	c31.doc	"batch-2-020: ""PREDECISIONAL"", p. 1"
+figure_2.png	c32.place	place	No place named	c32.place	
+figure_2.png	c32.badge	badge	PROPOSED	c32.badge	
+figure_2.png	c32.date	date	July 11, 2022: the date of the memo	c32.date	
+figure_2.png	c32.lead	label	A memo to the Administrator after a USAID workshop on disinformation:	c32.lead	
+figure_2.png	c32.q	quote	"""USAID should coordinate and expand partnerships with both established digital platforms and emerging technology firms, ... ways for local media, civil society, democratic host-government counterparts, our missions, and implementing partners to track, report and elevate MDM-related concerns"""	c32.q	
+figure_2.png	c32.doc	doc	Information Memo: USAID Initial Response to Disinformation and Related Issues, p. 3	c32.doc	
+figure_2.png	f2.sel	required	The administration chose which files to post, so nothing here is a share of USAID's work or budget.	f2.sel	
+figure_2.png	f2.cuts	required	This shows which company the quoted passage names, not what the company did.	f2.cuts	
+figure_2.png	f2.red	own	No quoted passage shows USAID itself removing anything.	f2.red	
+figure_2.png	f2.prog	required	11 of the 610 activities are programs described as a whole whose 45 named parts are also counted (of the 363: 11 programs, 37 parts).	f2.prog	
+figure_2.png	f2.prog90	count	Of the 90 under this test, 1 is a program described as a whole and 7 are named parts of programs; the Sri Lanka list of April 2013 is a named part of the work the June 2013 e-mail to Facebook describes as a whole, and both are drawn.	f2.prog90	
+figure_2.png	f2.aud	count	"None of the 90 meets the catalogue's sixth test, ""Reaching or concerning audiences in the United States"", none names the United States as its place, and no card is about users in the United States. The audience table (was the audience told) counts messaging activities only; for the 2 of the 90 among them it gives ""not stated"" (the page does not say)."	f2.aud	
+figure_2.png	f2.drawn	count	In all, 32 of the 90 are drawn on the two images; the other 58 (43 not a plain fit, 3 plain fits only discussed, 12 kept apart from a drawn activity as possibly the same one) are listed in the published catalogue.	f2.drawn	
+figure_2.png	f2.ver	own	Version 2026-12-07c is the published version of the catalogue. At least two independent readers, all of them AI models, judged every activity under every test against its pages; a plain fit is one every reader who judged the fit found plain.	f2.ver	
+figure_2.png	f2.src	own	"Sources: the USAID Files as posted on usaid.gov (each card names its document and page; quotations exact, curly marks straightened, ""..."" where words are left out); the catalogue and its tables, github.com/kevinnbass/usaid-files-analysis."	f2.src	

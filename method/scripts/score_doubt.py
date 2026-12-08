@@ -14,6 +14,8 @@ a test, before the supervisor's rule on where the showing words must stand; appl
 The follow-up waves u3 and u3b (scripts/make_doubt_followup.py) are scored here too and their verdicts written to
 doubt_results.tsv (a grade item has test `grade` and verdict grade_right or grade_wrong); what they decide, the dispositions, the
 fit table and the file to apply are built by scripts/build_doubt_handin.py from doubt_results.tsv. Changes no row.
+Waves u4 and u4b (2026-12-08; grade items only, one lane each; old script score_doubt.v1-20261208.py.txt) are scored the same way;
+for each of their real rows the outcome by rule R4 is printed (the grade changes only when both readers name the same other grade).
 """
 import collections, csv, glob, json, os, re, subprocess, sys, unicodedata
 
@@ -22,7 +24,7 @@ W = os.environ.get('USAID_DOUBT_LANES', './lanes_work')   # the three variables 
 R = P + '/data/rows'
 DR = os.environ.get('USAID_DOUBT_DIR', R)          # where the doubt_* tables are read and written
 KD = os.environ.get('USAID_DOUBT_KEYS', P + '/data/keys')
-WAVES = ['u1', 'u1b', 'u2', 'u3', 'u3b']
+WAVES = ['u1', 'u1b', 'u2', 'u3', 'u3b', 'u4', 'u4b']
 MAIN = ('u1', 'u1b', 'u2')                      # the waves that decide the frozen pairs; u3 and u3b are the follow-up
 KINDS = ('pos', 'neg_ledger', 'neg_screen', 'grade_true', 'grade_up', 'grade_down')
 TESTS = ['T1', 'T2', 'T3', 'T4', 'T5', 'T6']
@@ -128,6 +130,18 @@ def main():
     nwrong = lambda s: sum(s[k] - s[k + '_right'] for k in KINDS)
     print('  lanes that got a known pair wrong: ' + (' '.join(f"{s['lane']}({nwrong(s)})" for s in score if nwrong(s)) or 'none'))
     print(f'  shown verdicts whose evidence is NOT found on the page by the project rule: {len(bad_ev)} {bad_ev[:8]}')
+    g4 = collections.defaultdict(dict)      # waves u4 and u4b: the grade follow-up, rule R4
+    for o in out:
+        if o['wave'] in ('u4', 'u4b') and not o['planted']:
+            g4[o['uid']][o['wave']] = o
+    for u in sorted(g4):
+        js = g4[u]
+        if len(js) < 2:
+            print(f'  GRADE FOLLOW-UP {u}: read by {len(js)} of two lanes'); continue
+        other = {o['right_grade'] for o in js.values() if o['verdict'] == 'grade_wrong'}
+        both = all(o['verdict'] == 'grade_wrong' for o in js.values()) and len(other) == 1
+        print(f"  GRADE FOLLOW-UP {u} row grade {js['u4']['row_grade']}: " + ' / '.join(f"{o['lane']} {o['verdict']}{' ' + o['right_grade'] if o['right_grade'] else ''}" for o in js.values())
+              + (f' -> both name {next(iter(other))}: the grade changes (rule R4)' if both else ' -> the grade stays (rule R4)'))
     # ---- real pairs
     J = collections.defaultdict(list)
     for o in out:

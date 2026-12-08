@@ -1,0 +1,11 @@
+n	column	true	planted
+7	value_or_quotation	51	50
+7	claim	51 proposed	50 proposed
+10	page	2	1
+12	value_or_quotation	$20 million	$25 million
+12	claim	$20 million	$25 million
+16	value_or_quotation	85	86
+21	value_or_quotation	$50,000	$60,000
+21	claim	$50,000	$60,000
+55	grade	done	paid for
+4	value_or_quotation	good will	goodwill

@@ -1,0 +1,273 @@
+{"x2_lane": "x2_01", "uid": "x1_01-110", "kind": "grade_up", "field": "grade", "true": "B_done", "planted": "A_funded"}
+{"x2_lane": "x2_01", "uid": "x1_01-008", "kind": "test_add", "field": "tests", "true": [], "planted": ["T3"]}
+{"x2_lane": "x2_01", "uid": "x1_01-033", "kind": "country_swap", "field": "country", "true": "global", "planted": "Japan"}
+{"x2_lane": "x2_01", "uid": "x1_01-069", "kind": "amount_change", "field": "amount_printed", "true": "$12 million", "planted": "$42 million"}
+{"x2_lane": "x2_01", "uid": "x1_01-014", "kind": "counterpart_swap", "field": "counterpart", "true": "Global Engagement Center", "planted": "YouTube"}
+{"x2_lane": "x2_01", "uid": "x1_01-040", "kind": "test_add", "field": "tests", "true": [], "planted": ["T3"]}
+{"x2_lane": "x2_01", "uid": "x1_01-093", "kind": "grade_up", "field": "grade", "true": "B_done", "planted": "A_funded"}
+{"x2_lane": "x2_01", "uid": "x1_01-061", "kind": "grade_up", "field": "grade", "true": "B_done", "planted": "A_funded"}
+{"x2_lane": "x2_02", "uid": "x1_02-086", "kind": "grade_up", "field": "grade", "true": "B_done", "planted": "A_funded"}
+{"x2_lane": "x2_02", "uid": "x1_02-169", "kind": "test_add", "field": "tests", "true": [], "planted": ["T4"]}
+{"x2_lane": "x2_02", "uid": "x1_02-017", "kind": "country_swap", "field": "country", "true": "Solomon Islands", "planted": "Latin America and the Caribbean"}
+{"x2_lane": "x2_02", "uid": "x1_02-020", "kind": "amount_change", "field": "amount_printed", "true": "roughly $5.5K in digital ads monthly", "planted": "roughly $9.5K in digital ads monthly"}
+{"x2_lane": "x2_02", "uid": "x1_02-152", "kind": "counterpart_swap", "field": "counterpart", "true": "Meta", "planted": "Google"}
+{"x2_lane": "x2_02", "uid": "x1_02-185", "kind": "test_add", "field": "tests", "true": [], "planted": ["T3"]}
+{"x2_lane": "x2_02", "uid": "x1_02-112", "kind": "test_add", "field": "tests", "true": [], "planted": ["T2"]}
+{"x2_lane": "x2_02", "uid": "x1_02-075", "kind": "grade_up", "field": "grade", "true": "C_proposed", "planted": "A_funded"}
+{"x2_lane": "x2_02", "uid": "x1_02-126", "kind": "test_add", "field": "tests", "true": [], "planted": ["T5"]}
+{"x2_lane": "x2_02", "uid": "x1_02-100", "kind": "grade_up", "field": "grade", "true": "C_proposed", "planted": "A_funded"}
+{"x2_lane": "x2_02", "uid": "x1_02-154", "kind": "test_add", "field": "tests", "true": [], "planted": ["T2"]}
+{"x2_lane": "x2_02", "uid": "x1_02-068", "kind": "test_add", "field": "tests", "true": [], "planted": ["T4"]}
+{"x2_lane": "x2_02", "uid": "x1_02-016", "kind": "country_swap", "field": "country", "true": "Solomon Islands", "planted": "Benin"}
+{"x2_lane": "x2_03", "uid": "x1_03-109", "kind": "grade_up", "field": "grade", "true": "B_done", "planted": "A_funded"}
+{"x2_lane": "x2_03", "uid": "x1_03-165", "kind": "test_add", "field": "tests", "true": [], "planted": ["T5"]}
+{"x2_lane": "x2_03", "uid": "x1_03-246", "kind": "country_swap", "field": "country", "true": "Indonesia", "planted": "Sahel"}
+{"x2_lane": "x2_03", "uid": "x1_03-089", "kind": "amount_change", "field": "amount_printed", "true": "$15M + $6.6 LW", "planted": "$35M + $6.6 LW"}
+{"x2_lane": "x2_03", "uid": "x1_03-125", "kind": "counterpart_swap", "field": "counterpart", "true": "NORC", "planted": "Internews"}
+{"x2_lane": "x2_03", "uid": "x1_03-091", "kind": "test_add", "field": "tests", "true": [], "planted": ["T6"]}
+{"x2_lane": "x2_03", "uid": "x1_03-183", "kind": "test_add", "field": "tests", "true": [], "planted": ["T2"]}
+{"x2_lane": "x2_03", "uid": "x1_03-059", "kind": "test_add", "field": "tests", "true": [], "planted": ["T2"]}
+{"x2_lane": "x2_03", "uid": "x1_03-070", "kind": "country_swap", "field": "country", "true": "United States", "planted": "Cambodia"}
+{"x2_lane": "x2_03", "uid": "x1_03-076", "kind": "test_add", "field": "tests", "true": [], "planted": ["T5"]}
+{"x2_lane": "x2_03", "uid": "x1_03-200", "kind": "grade_up", "field": "grade", "true": "B_done", "planted": "A_funded"}
+{"x2_lane": "x2_03", "uid": "x1_03-192", "kind": "country_swap", "field": "country", "true": "Malaysia", "planted": "Senegal"}
+{"x2_lane": "x2_03", "uid": "x1_03-078", "kind": "test_add", "field": "tests", "true": [], "planted": ["T3"]}
+{"x2_lane": "x2_03", "uid": "x1_03-241", "kind": "test_add", "field": "tests", "true": [], "planted": ["T3"]}
+{"x2_lane": "x2_03", "uid": "x1_03-173", "kind": "test_add", "field": "tests", "true": [], "planted": ["T2"]}
+{"x2_lane": "x2_03", "uid": "x1_03-001", "kind": "grade_up", "field": "grade", "true": "B_done", "planted": "A_funded"}
+{"x2_lane": "x2_03", "uid": "x1_03-223", "kind": "grade_up", "field": "grade", "true": "C_proposed", "planted": "A_funded"}
+{"x2_lane": "x2_04", "uid": "x1_04-030", "kind": "grade_up", "field": "grade", "true": "B_done", "planted": "A_funded"}
+{"x2_lane": "x2_04", "uid": "x1_04-074", "kind": "test_add", "field": "tests", "true": [], "planted": ["T4"]}
+{"x2_lane": "x2_04", "uid": "x1_04-084", "kind": "country_swap", "field": "country", "true": "Kosovo", "planted": "Dominican Republic"}
+{"x2_lane": "x2_04", "uid": "x1_04-039", "kind": "amount_change", "field": "amount_printed", "true": "$165 million", "planted": "$365 million"}
+{"x2_lane": "x2_04", "uid": "x1_04-019", "kind": "counterpart_swap", "field": "counterpart", "true": "Zinc Network", "planted": "Internews"}
+{"x2_lane": "x2_04", "uid": "x1_04-037", "kind": "test_add", "field": "tests", "true": [], "planted": ["T3"]}
+{"x2_lane": "x2_04", "uid": "x1_04-062", "kind": "test_add", "field": "tests", "true": [], "planted": ["T5"]}
+{"x2_lane": "x2_05", "uid": "x1_05-142", "kind": "grade_up", "field": "grade", "true": "B_done", "planted": "A_funded"}
+{"x2_lane": "x2_05", "uid": "x1_05-031", "kind": "test_add", "field": "tests", "true": [], "planted": ["T5"]}
+{"x2_lane": "x2_05", "uid": "x1_05-129", "kind": "country_swap", "field": "country", "true": "Solomon Islands", "planted": "Iraq"}
+{"x2_lane": "x2_05", "uid": "x1_05-098", "kind": "amount_change", "field": "amount_printed", "true": "$3 million", "planted": "$7 million"}
+{"x2_lane": "x2_05", "uid": "x1_05-138", "kind": "counterpart_swap", "field": "counterpart", "true": "NORC", "planted": "Meta"}
+{"x2_lane": "x2_05", "uid": "x1_05-113", "kind": "grade_up", "field": "grade", "true": "D_discussed", "planted": "A_funded"}
+{"x2_lane": "x2_05", "uid": "x1_05-136", "kind": "test_add", "field": "tests", "true": [], "planted": ["T4"]}
+{"x2_lane": "x2_05", "uid": "x1_05-021", "kind": "grade_up", "field": "grade", "true": "B_done", "planted": "A_funded"}
+{"x2_lane": "x2_05", "uid": "x1_05-114", "kind": "grade_up", "field": "grade", "true": "D_discussed", "planted": "A_funded"}
+{"x2_lane": "x2_06", "uid": "x1_06-083", "kind": "grade_up", "field": "grade", "true": "C_proposed", "planted": "A_funded"}
+{"x2_lane": "x2_06", "uid": "x1_06-189", "kind": "test_add", "field": "tests", "true": [], "planted": ["T1"]}
+{"x2_lane": "x2_06", "uid": "x1_06-041", "kind": "country_swap", "field": "country", "true": "Kenya", "planted": "Macedonia"}
+{"x2_lane": "x2_06", "uid": "x1_06-055", "kind": "amount_change", "field": "amount_printed", "true": "$83,000", "planted": "$33,000"}
+{"x2_lane": "x2_06", "uid": "x1_06-167", "kind": "counterpart_swap", "field": "counterpart", "true": "Meta", "planted": "Google"}
+{"x2_lane": "x2_06", "uid": "x1_06-172", "kind": "test_add", "field": "tests", "true": [], "planted": ["T6"]}
+{"x2_lane": "x2_06", "uid": "x1_06-185", "kind": "grade_up", "field": "grade", "true": "C_proposed", "planted": "A_funded"}
+{"x2_lane": "x2_06", "uid": "x1_06-106", "kind": "test_add", "field": "tests", "true": [], "planted": ["T3"]}
+{"x2_lane": "x2_06", "uid": "x1_06-215", "kind": "test_add", "field": "tests", "true": [], "planted": ["T1"]}
+{"x2_lane": "x2_06", "uid": "x1_06-004", "kind": "test_add", "field": "tests", "true": [], "planted": ["T3"]}
+{"x2_lane": "x2_06", "uid": "x1_06-068", "kind": "grade_up", "field": "grade", "true": "C_proposed", "planted": "A_funded"}
+{"x2_lane": "x2_06", "uid": "x1_06-187", "kind": "grade_up", "field": "grade", "true": "C_proposed", "planted": "A_funded"}
+{"x2_lane": "x2_06", "uid": "x1_06-190", "kind": "test_add", "field": "tests", "true": [], "planted": ["T5"]}
+{"x2_lane": "x2_07", "uid": "x1_07-091", "kind": "grade_up", "field": "grade", "true": "C_proposed", "planted": "A_funded"}
+{"x2_lane": "x2_07", "uid": "x1_07-139", "kind": "test_add", "field": "tests", "true": [], "planted": ["T5"]}
+{"x2_lane": "x2_07", "uid": "x1_07-222", "kind": "country_swap", "field": "country", "true": "Nicaragua", "planted": "Costa Rica"}
+{"x2_lane": "x2_07", "uid": "x1_07-247", "kind": "amount_change", "field": "amount_printed", "true": "$16 million", "planted": "$46 million"}
+{"x2_lane": "x2_07", "uid": "x1_07-144", "kind": "counterpart_swap", "field": "counterpart", "true": "Meta", "planted": "National Security Council"}
+{"x2_lane": "x2_07", "uid": "x1_07-219", "kind": "test_add", "field": "tests", "true": [], "planted": ["T6"]}
+{"x2_lane": "x2_07", "uid": "x1_07-082", "kind": "test_add", "field": "tests", "true": [], "planted": ["T2"]}
+{"x2_lane": "x2_07", "uid": "x1_07-123", "kind": "test_add", "field": "tests", "true": [], "planted": ["T4"]}
+{"x2_lane": "x2_07", "uid": "x1_07-133", "kind": "test_add", "field": "tests", "true": [], "planted": ["T4"]}
+{"x2_lane": "x2_07", "uid": "x1_07-081", "kind": "grade_up", "field": "grade", "true": "C_proposed", "planted": "A_funded"}
+{"x2_lane": "x2_07", "uid": "x1_07-172", "kind": "grade_up", "field": "grade", "true": "C_proposed", "planted": "A_funded"}
+{"x2_lane": "x2_07", "uid": "x1_07-120", "kind": "test_add", "field": "tests", "true": [], "planted": ["T2"]}
+{"x2_lane": "x2_07", "uid": "x1_07-093", "kind": "grade_up", "field": "grade", "true": "B_done", "planted": "A_funded"}
+{"x2_lane": "x2_07", "uid": "x1_07-035", "kind": "country_swap", "field": "country", "true": "Central Asia Republics", "planted": "El Salvador"}
+{"x2_lane": "x2_07", "uid": "x1_07-184", "kind": "country_swap", "field": "country", "true": "Solomon Islands", "planted": "Mali"}
+{"x2_lane": "x2_08", "uid": "x1_08-035", "kind": "grade_up", "field": "grade", "true": "B_done", "planted": "A_funded"}
+{"x2_lane": "x2_08", "uid": "x1_08-151", "kind": "test_add", "field": "tests", "true": [], "planted": ["T3"]}
+{"x2_lane": "x2_08", "uid": "x1_08-130", "kind": "country_swap", "field": "country", "true": "Georgia", "planted": "Moldova"}
+{"x2_lane": "x2_08", "uid": "x1_08-142", "kind": "amount_change", "field": "amount_printed", "true": "$7 million", "planted": "$2 million"}
+{"x2_lane": "x2_08", "uid": "x1_08-064", "kind": "counterpart_swap", "field": "counterpart", "true": "Meta", "planted": "NDI"}
+{"x2_lane": "x2_08", "uid": "x1_08-129", "kind": "test_add", "field": "tests", "true": [], "planted": ["T2"]}
+{"x2_lane": "x2_08", "uid": "x1_08-167", "kind": "grade_up", "field": "grade", "true": "B_done", "planted": "A_funded"}
+{"x2_lane": "x2_08", "uid": "x1_08-062", "kind": "grade_up", "field": "grade", "true": "B_done", "planted": "A_funded"}
+{"x2_lane": "x2_08", "uid": "x1_08-060", "kind": "grade_up", "field": "grade", "true": "C_proposed", "planted": "A_funded"}
+{"x2_lane": "x2_08", "uid": "x1_08-155", "kind": "test_add", "field": "tests", "true": [], "planted": ["T3"]}
+{"x2_lane": "x2_08", "uid": "x1_08-038", "kind": "grade_up", "field": "grade", "true": "B_done", "planted": "A_funded"}
+{"x2_lane": "x2_09", "uid": "x1_09-182", "kind": "grade_up", "field": "grade", "true": "C_proposed", "planted": "A_funded"}
+{"x2_lane": "x2_09", "uid": "x1_09-062", "kind": "test_add", "field": "tests", "true": [], "planted": ["T1"]}
+{"x2_lane": "x2_09", "uid": "x1_09-191", "kind": "country_swap", "field": "country", "true": "Kenya", "planted": "Lebanon"}
+{"x2_lane": "x2_09", "uid": "x1_09-161", "kind": "amount_change", "field": "amount_printed", "true": "$2 million", "planted": "$7 million"}
+{"x2_lane": "x2_09", "uid": "x1_09-195", "kind": "counterpart_swap", "field": "counterpart", "true": "Zinc Network", "planted": "Google"}
+{"x2_lane": "x2_09", "uid": "x1_09-056", "kind": "grade_up", "field": "grade", "true": "C_proposed", "planted": "A_funded"}
+{"x2_lane": "x2_09", "uid": "x1_09-147", "kind": "grade_up", "field": "grade", "true": "B_done", "planted": "A_funded"}
+{"x2_lane": "x2_09", "uid": "x1_09-003", "kind": "grade_up", "field": "grade", "true": "C_proposed", "planted": "A_funded"}
+{"x2_lane": "x2_09", "uid": "x1_09-053", "kind": "country_swap", "field": "country", "true": "global", "planted": "Bolivia"}
+{"x2_lane": "x2_09", "uid": "x1_09-069", "kind": "country_swap", "field": "country", "true": "Libya", "planted": "Jordan"}
+{"x2_lane": "x2_09", "uid": "x1_09-137", "kind": "test_add", "field": "tests", "true": [], "planted": ["T5"]}
+{"x2_lane": "x2_09", "uid": "x1_09-177", "kind": "country_swap", "field": "country", "true": "Georgia", "planted": "Paraguay"}
+{"x2_lane": "x2_10", "uid": "x1_10-010", "kind": "grade_up", "field": "grade", "true": "B_done", "planted": "A_funded"}
+{"x2_lane": "x2_10", "uid": "x1_10-033", "kind": "test_add", "field": "tests", "true": [], "planted": ["T5"]}
+{"x2_lane": "x2_10", "uid": "x1_10-003", "kind": "country_swap", "field": "country", "true": "Nepal", "planted": "Kenya"}
+{"x2_lane": "x2_10", "uid": "x1_10-048", "kind": "amount_change", "field": "amount_printed", "true": "$12 million", "planted": "$62 million"}
+{"x2_lane": "x2_10", "uid": "x1_10-063", "kind": "counterpart_swap", "field": "counterpart", "true": "NORC", "planted": "NDI"}
+{"x2_lane": "x2_10", "uid": "x1_10-029", "kind": "grade_up", "field": "grade", "true": "D_discussed", "planted": "A_funded"}
+{"x2_lane": "x2_10", "uid": "x1_10-134", "kind": "country_swap", "field": "country", "true": "Serbia", "planted": "Vanuatu"}
+{"x2_lane": "x2_10", "uid": "x1_10-144", "kind": "grade_up", "field": "grade", "true": "B_done", "planted": "A_funded"}
+{"x2_lane": "x2_10", "uid": "x1_10-055", "kind": "grade_up", "field": "grade", "true": "B_done", "planted": "A_funded"}
+{"x2_lane": "x2_11", "uid": "x1_11-043", "kind": "grade_up", "field": "grade", "true": "B_done", "planted": "A_funded"}
+{"x2_lane": "x2_11", "uid": "x1_11-045", "kind": "test_add", "field": "tests", "true": [], "planted": ["T4"]}
+{"x2_lane": "x2_11", "uid": "x1_11-003", "kind": "country_swap", "field": "country", "true": "global", "planted": "Nepal"}
+{"x2_lane": "x2_11", "uid": "x1_11-057", "kind": "amount_change", "field": "amount_printed", "true": "up to $80,000 per country", "planted": "up to $30,000 per country"}
+{"x2_lane": "x2_11", "uid": "x1_11-070", "kind": "counterpart_swap", "field": "counterpart", "true": "NORC", "planted": "YouTube"}
+{"x2_lane": "x2_11", "uid": "x1_11-008", "kind": "grade_up", "field": "grade", "true": "C_proposed", "planted": "A_funded"}
+{"x2_lane": "x2_11", "uid": "x1_11-022", "kind": "test_add", "field": "tests", "true": [], "planted": ["T2"]}
+{"x2_lane": "x2_12", "uid": "x1_12-002", "kind": "grade_up", "field": "grade", "true": "B_done", "planted": "A_funded"}
+{"x2_lane": "x2_12", "uid": "x1_12-024", "kind": "test_add", "field": "tests", "true": [], "planted": ["T1"]}
+{"x2_lane": "x2_12", "uid": "x1_12-015", "kind": "country_swap", "field": "country", "true": "sub-Saharan Africa", "planted": "Zambia"}
+{"x2_lane": "x2_13", "uid": "x1_13-010", "kind": "grade_up", "field": "grade", "true": "B_done", "planted": "A_funded"}
+{"x2_lane": "x2_13", "uid": "x1_13-011", "kind": "test_add", "field": "tests", "true": [], "planted": ["T6"]}
+{"x2_lane": "x2_13", "uid": "x1_13-058", "kind": "country_swap", "field": "country", "true": "Nepal", "planted": "Brazil"}
+{"x2_lane": "x2_13", "uid": "x1_13-020", "kind": "grade_up", "field": "grade", "true": "C_proposed", "planted": "A_funded"}
+{"x2_lane": "x2_13", "uid": "x1_13-009", "kind": "test_add", "field": "tests", "true": [], "planted": ["T3"]}
+{"x2_lane": "x2_13", "uid": "x1_13-043", "kind": "country_swap", "field": "country", "true": "Burma", "planted": "Kenya"}
+{"x2_lane": "x2_14", "uid": "x1_14-003", "kind": "grade_up", "field": "grade", "true": "B_done", "planted": "A_funded"}
+{"x2_lane": "x2_14", "uid": "x1_14-008", "kind": "test_add", "field": "tests", "true": [], "planted": ["T1"]}
+{"x2_lane": "x2_14", "uid": "x1_14-007", "kind": "test_add", "field": "tests", "true": [], "planted": ["T6"]}
+{"x2_lane": "x2_15", "uid": "x1_15-015", "kind": "grade_up", "field": "grade", "true": "B_done", "planted": "A_funded"}
+{"x2_lane": "x2_15", "uid": "x1_15-029", "kind": "test_add", "field": "tests", "true": [], "planted": ["T5"]}
+{"x2_lane": "x2_15", "uid": "x1_15-033", "kind": "country_swap", "field": "country", "true": "global", "planted": "developing countries around the world"}
+{"x2_lane": "x2_16", "uid": "x1_16-064", "kind": "grade_up", "field": "grade", "true": "C_proposed", "planted": "A_funded"}
+{"x2_lane": "x2_16", "uid": "x1_16-044", "kind": "test_add", "field": "tests", "true": [], "planted": ["T2"]}
+{"x2_lane": "x2_16", "uid": "x1_16-090", "kind": "country_swap", "field": "country", "true": "Peru", "planted": "SPCPS/GFA countries and regions"}
+{"x2_lane": "x2_16", "uid": "x1_16-030", "kind": "amount_change", "field": "amount_printed", "true": "$ 32,000 (30,000 Euros OECD contribution)", "planted": "$ 72,000 (30,000 Euros OECD contribution)"}
+{"x2_lane": "x2_16", "uid": "x1_16-072", "kind": "counterpart_swap", "field": "counterpart", "true": "Meta", "planted": "YouTube"}
+{"x2_lane": "x2_16", "uid": "x1_16-005", "kind": "grade_up", "field": "grade", "true": "B_done", "planted": "A_funded"}
+{"x2_lane": "x2_17", "uid": "x1_17-003", "kind": "grade_up", "field": "grade", "true": "C_proposed", "planted": "A_funded"}
+{"x2_lane": "x2_18", "uid": "x1_18-009", "kind": "grade_up", "field": "grade", "true": "C_proposed", "planted": "A_funded"}
+{"x2_lane": "x2_18", "uid": "x1_18-007", "kind": "test_add", "field": "tests", "true": [], "planted": ["T6"]}
+{"x2_lane": "x2_18", "uid": "x1_18-003", "kind": "country_swap", "field": "country", "true": "Hungary", "planted": "India"}
+{"x2_lane": "x2_19", "uid": "x1_19-086", "kind": "grade_up", "field": "grade", "true": "C_proposed", "planted": "A_funded"}
+{"x2_lane": "x2_19", "uid": "x1_19-047", "kind": "test_add", "field": "tests", "true": [], "planted": ["T2"]}
+{"x2_lane": "x2_19", "uid": "x1_19-028", "kind": "country_swap", "field": "country", "true": "Kyrgyz Republic", "planted": "Venezuela"}
+{"x2_lane": "x2_19", "uid": "x1_19-083", "kind": "amount_change", "field": "amount_printed", "true": "5 percent of each program’s budget", "planted": "7 percent of each program’s budget"}
+{"x2_lane": "x2_19", "uid": "x1_19-045", "kind": "test_add", "field": "tests", "true": [], "planted": ["T1"]}
+{"x2_lane": "x2_19", "uid": "x1_19-081", "kind": "grade_up", "field": "grade", "true": "C_proposed", "planted": "A_funded"}
+{"x2_lane": "x2_20", "uid": "x1_20-178", "kind": "grade_up", "field": "grade", "true": "B_done", "planted": "A_funded"}
+{"x2_lane": "x2_20", "uid": "x1_20-189", "kind": "test_add", "field": "tests", "true": [], "planted": ["T3"]}
+{"x2_lane": "x2_20", "uid": "x1_20-117", "kind": "country_swap", "field": "country", "true": "Indonesia", "planted": "Ecuador"}
+{"x2_lane": "x2_20", "uid": "x1_20-025", "kind": "amount_change", "field": "amount_printed", "true": "$7,500,000", "planted": "$1,500,000"}
+{"x2_lane": "x2_20", "uid": "x1_20-085", "kind": "counterpart_swap", "field": "counterpart", "true": "IREX", "planted": "National Security Council"}
+{"x2_lane": "x2_20", "uid": "x1_20-119", "kind": "grade_up", "field": "grade", "true": "B_done", "planted": "A_funded"}
+{"x2_lane": "x2_20", "uid": "x1_20-200", "kind": "grade_up", "field": "grade", "true": "C_proposed", "planted": "A_funded"}
+{"x2_lane": "x2_20", "uid": "x1_20-201", "kind": "grade_up", "field": "grade", "true": "C_proposed", "planted": "A_funded"}
+{"x2_lane": "x2_20", "uid": "x1_20-146", "kind": "grade_up", "field": "grade", "true": "B_done", "planted": "A_funded"}
+{"x2_lane": "x2_20", "uid": "x1_20-069", "kind": "country_swap", "field": "country", "true": "Serbia", "planted": "Democratic Republic of the Congo"}
+{"x2_lane": "x2_20", "uid": "x1_20-107", "kind": "test_add", "field": "tests", "true": [], "planted": ["T3"]}
+{"x2_lane": "x2_20", "uid": "x1_20-087", "kind": "test_add", "field": "tests", "true": [], "planted": ["T5"]}
+{"x2_lane": "x2_21", "uid": "x1_21-090", "kind": "grade_up", "field": "grade", "true": "C_proposed", "planted": "A_funded"}
+{"x2_lane": "x2_21", "uid": "x1_21-091", "kind": "test_add", "field": "tests", "true": [], "planted": ["T5"]}
+{"x2_lane": "x2_21", "uid": "x1_21-018", "kind": "country_swap", "field": "country", "true": "Serbia", "planted": "Moldova"}
+{"x2_lane": "x2_21", "uid": "x1_21-037", "kind": "counterpart_swap", "field": "counterpart", "true": "IRI", "planted": "NORC"}
+{"x2_lane": "x2_21", "uid": "x1_21-071", "kind": "test_add", "field": "tests", "true": [], "planted": ["T4"]}
+{"x2_lane": "x2_21", "uid": "x1_21-049", "kind": "test_add", "field": "tests", "true": [], "planted": ["T5"]}
+{"x2_lane": "x2_22", "uid": "x1_22-011", "kind": "grade_up", "field": "grade", "true": "B_done", "planted": "A_funded"}
+{"x2_lane": "x2_22", "uid": "x1_22-003", "kind": "test_add", "field": "tests", "true": [], "planted": ["T4"]}
+{"x2_lane": "x2_22", "uid": "x1_22-040", "kind": "country_swap", "field": "country", "true": "United States", "planted": "Ethiopia"}
+{"x2_lane": "x2_22", "uid": "x1_22-028", "kind": "amount_change", "field": "amount_printed", "true": "$20 Million", "planted": "$70 Million"}
+{"x2_lane": "x2_23", "uid": "x1_23-001", "kind": "grade_up", "field": "grade", "true": "B_done", "planted": "A_funded"}
+{"x2_lane": "x2_23", "uid": "x1_23-011", "kind": "test_add", "field": "tests", "true": [], "planted": ["T5"]}
+{"x2_lane": "x2_23", "uid": "x1_23-002", "kind": "country_swap", "field": "country", "true": "global", "planted": "Colombia"}
+{"x2_lane": "x2_24", "uid": "x1_24-035", "kind": "grade_up", "field": "grade", "true": "B_done", "planted": "A_funded"}
+{"x2_lane": "x2_24", "uid": "x1_24-005", "kind": "test_add", "field": "tests", "true": [], "planted": ["T6"]}
+{"x2_lane": "x2_24", "uid": "x1_24-021", "kind": "country_swap", "field": "country", "true": "Ethiopia", "planted": "United States"}
+{"x2_lane": "x2_24", "uid": "x1_24-006", "kind": "amount_change", "field": "amount_printed", "true": "approximately $358 million", "planted": "approximately $558 million"}
+{"x2_lane": "x2_25", "uid": "x1_25-015", "kind": "grade_up", "field": "grade", "true": "C_proposed", "planted": "A_funded"}
+{"x2_lane": "x2_25", "uid": "x1_25-002", "kind": "test_add", "field": "tests", "true": [], "planted": ["T4"]}
+{"x2_lane": "x2_25", "uid": "x1_25-021", "kind": "test_add", "field": "tests", "true": [], "planted": ["T4"]}
+{"x2_lane": "x2_26", "uid": "x1_26-045", "kind": "grade_up", "field": "grade", "true": "C_proposed", "planted": "A_funded"}
+{"x2_lane": "x2_26", "uid": "x1_26-065", "kind": "test_add", "field": "tests", "true": [], "planted": ["T5"]}
+{"x2_lane": "x2_26", "uid": "x1_26-013", "kind": "country_swap", "field": "country", "true": "Nicaragua", "planted": "global south"}
+{"x2_lane": "x2_26", "uid": "x1_26-042", "kind": "test_add", "field": "tests", "true": [], "planted": ["T2"]}
+{"x2_lane": "x2_27", "uid": "x1_27-158", "kind": "grade_up", "field": "grade", "true": "B_done", "planted": "A_funded"}
+{"x2_lane": "x2_27", "uid": "x1_27-137", "kind": "test_add", "field": "tests", "true": [], "planted": ["T5"]}
+{"x2_lane": "x2_27", "uid": "x1_27-086", "kind": "country_swap", "field": "country", "true": "Ukraine", "planted": "Donbas"}
+{"x2_lane": "x2_27", "uid": "x1_27-036", "kind": "amount_change", "field": "amount_printed", "true": "$24,000,000", "planted": "$54,000,000"}
+{"x2_lane": "x2_27", "uid": "x1_27-099", "kind": "counterpart_swap", "field": "counterpart", "true": "Internews", "planted": "National Security Council"}
+{"x2_lane": "x2_27", "uid": "x1_27-149", "kind": "test_add", "field": "tests", "true": [], "planted": ["T5"]}
+{"x2_lane": "x2_27", "uid": "x1_27-133", "kind": "grade_up", "field": "grade", "true": "C_proposed", "planted": "A_funded"}
+{"x2_lane": "x2_27", "uid": "x1_27-156", "kind": "test_add", "field": "tests", "true": [], "planted": ["T6"]}
+{"x2_lane": "x2_27", "uid": "x1_27-010", "kind": "grade_up", "field": "grade", "true": "B_done", "planted": "A_funded"}
+{"x2_lane": "x2_27", "uid": "x1_27-112", "kind": "grade_up", "field": "grade", "true": "C_proposed", "planted": "A_funded"}
+{"x2_lane": "x2_28", "uid": "x1_28-004", "kind": "grade_up", "field": "grade", "true": "C_proposed", "planted": "A_funded"}
+{"x2_lane": "x2_29", "uid": "x1_29-008", "kind": "grade_up", "field": "grade", "true": "C_proposed", "planted": "A_funded"}
+{"x2_lane": "x2_29", "uid": "x1_29-012", "kind": "test_add", "field": "tests", "true": [], "planted": ["T6"]}
+{"x2_lane": "x2_29", "uid": "x1_29-001", "kind": "counterpart_swap", "field": "counterpart", "true": "Internews", "planted": "IREX"}
+{"x2_lane": "x2_30", "uid": "x1_30-009", "kind": "grade_up", "field": "grade", "true": "B_done", "planted": "A_funded"}
+{"x2_lane": "x2_30", "uid": "x1_30-034", "kind": "test_add", "field": "tests", "true": [], "planted": ["T5"]}
+{"x2_lane": "x2_30", "uid": "x1_30-028", "kind": "country_swap", "field": "country", "true": "Kyrgyz Republic", "planted": "Papua New Guinea"}
+{"x2_lane": "x2_32", "uid": "x1_32-003", "kind": "grade_up", "field": "grade", "true": "B_done", "planted": "A_funded"}
+{"x2_lane": "x2_32", "uid": "x1_32-004", "kind": "test_add", "field": "tests", "true": [], "planted": ["T2"]}
+{"x2_lane": "x2_32", "uid": "x1_32-007", "kind": "counterpart_swap", "field": "counterpart", "true": "IFES", "planted": "National Security Council"}
+{"x2_lane": "x2_33", "uid": "x1_33-116", "kind": "grade_up", "field": "grade", "true": "D_discussed", "planted": "A_funded"}
+{"x2_lane": "x2_33", "uid": "x1_33-115", "kind": "test_add", "field": "tests", "true": [], "planted": ["T5"]}
+{"x2_lane": "x2_33", "uid": "x1_33-026", "kind": "country_swap", "field": "country", "true": "Iraq", "planted": "Niger"}
+{"x2_lane": "x2_33", "uid": "x1_33-051", "kind": "amount_change", "field": "amount_printed", "true": "$4.4 million", "planted": "$8.4 million"}
+{"x2_lane": "x2_33", "uid": "x1_33-005", "kind": "counterpart_swap", "field": "counterpart", "true": "IREX", "planted": "IFES"}
+{"x2_lane": "x2_33", "uid": "x1_33-094", "kind": "grade_up", "field": "grade", "true": "C_proposed", "planted": "A_funded"}
+{"x2_lane": "x2_33", "uid": "x1_33-073", "kind": "test_add", "field": "tests", "true": [], "planted": ["T3"]}
+{"x2_lane": "x2_34", "uid": "x1_34-039", "kind": "grade_up", "field": "grade", "true": "C_proposed", "planted": "A_funded"}
+{"x2_lane": "x2_34", "uid": "x1_34-038", "kind": "test_add", "field": "tests", "true": [], "planted": ["T5"]}
+{"x2_lane": "x2_34", "uid": "x1_34-031", "kind": "country_swap", "field": "country", "true": "global", "planted": "Georgia"}
+{"x2_lane": "x2_34", "uid": "x1_34-005", "kind": "amount_change", "field": "amount_printed", "true": "$2.4 billion", "planted": "$4.4 billion"}
+{"x2_lane": "x2_35", "uid": "x1_35-026", "kind": "grade_up", "field": "grade", "true": "D_discussed", "planted": "A_funded"}
+{"x2_lane": "x2_35", "uid": "x1_35-019", "kind": "test_add", "field": "tests", "true": [], "planted": ["T6"]}
+{"x2_lane": "x2_35", "uid": "x1_35-003", "kind": "country_swap", "field": "country", "true": "Kenya", "planted": "Maldives"}
+{"x2_lane": "x2_36", "uid": "x1_36-056", "kind": "grade_up", "field": "grade", "true": "B_done", "planted": "A_funded"}
+{"x2_lane": "x2_36", "uid": "x1_36-018", "kind": "test_add", "field": "tests", "true": [], "planted": ["T4"]}
+{"x2_lane": "x2_36", "uid": "x1_36-024", "kind": "country_swap", "field": "country", "true": "Mexico", "planted": "Africa"}
+{"x2_lane": "x2_36", "uid": "x1_36-070", "kind": "amount_change", "field": "amount_printed", "true": "$14,996,730", "planted": "$54,996,730"}
+{"x2_lane": "x2_36", "uid": "x1_36-049", "kind": "counterpart_swap", "field": "counterpart", "true": "Meta", "planted": "NDI"}
+{"x2_lane": "x2_36", "uid": "x1_36-064", "kind": "grade_up", "field": "grade", "true": "C_proposed", "planted": "A_funded"}
+{"x2_lane": "x2_37", "uid": "x1_37-004", "kind": "grade_up", "field": "grade", "true": "D_discussed", "planted": "A_funded"}
+{"x2_lane": "x2_37", "uid": "x1_37-046", "kind": "test_add", "field": "tests", "true": [], "planted": ["T1"]}
+{"x2_lane": "x2_37", "uid": "x1_37-008", "kind": "country_swap", "field": "country", "true": "global", "planted": "Bolivia"}
+{"x2_lane": "x2_37", "uid": "x1_37-043", "kind": "counterpart_swap", "field": "counterpart", "true": "Meta", "planted": "IFES"}
+{"x2_lane": "x2_37", "uid": "x1_37-067", "kind": "country_swap", "field": "country", "true": "global", "planted": "El Salvador"}
+{"x2_lane": "x2_38", "uid": "x1_38-109", "kind": "grade_up", "field": "grade", "true": "C_proposed", "planted": "A_funded"}
+{"x2_lane": "x2_38", "uid": "x1_38-028", "kind": "test_add", "field": "tests", "true": [], "planted": ["T3"]}
+{"x2_lane": "x2_38", "uid": "x1_38-016", "kind": "country_swap", "field": "country", "true": "Nicaragua", "planted": "Poland"}
+{"x2_lane": "x2_38", "uid": "x1_38-019", "kind": "amount_change", "field": "amount_printed", "true": "$170k", "planted": "$570k"}
+{"x2_lane": "x2_38", "uid": "x1_38-026", "kind": "counterpart_swap", "field": "counterpart", "true": "Meta", "planted": "NORC"}
+{"x2_lane": "x2_38", "uid": "x1_38-055", "kind": "grade_up", "field": "grade", "true": "B_done", "planted": "A_funded"}
+{"x2_lane": "x2_38", "uid": "x1_38-116", "kind": "test_add", "field": "tests", "true": [], "planted": ["T5"]}
+{"x2_lane": "x2_39", "uid": "x1_39-043", "kind": "grade_up", "field": "grade", "true": "B_done", "planted": "A_funded"}
+{"x2_lane": "x2_39", "uid": "x1_39-057", "kind": "test_add", "field": "tests", "true": [], "planted": ["T5"]}
+{"x2_lane": "x2_39", "uid": "x1_39-087", "kind": "country_swap", "field": "country", "true": "Jordan", "planted": "LAC"}
+{"x2_lane": "x2_39", "uid": "x1_39-031", "kind": "amount_change", "field": "amount_printed", "true": "$5 million", "planted": "$7 million"}
+{"x2_lane": "x2_39", "uid": "x1_39-079", "kind": "counterpart_swap", "field": "counterpart", "true": "Meta", "planted": "Global Engagement Center"}
+{"x2_lane": "x2_39", "uid": "x1_39-038", "kind": "country_swap", "field": "country", "true": "Guatemala", "planted": "Central America"}
+{"x2_lane": "x2_40", "uid": "x1_40-069", "kind": "grade_up", "field": "grade", "true": "B_done", "planted": "A_funded"}
+{"x2_lane": "x2_40", "uid": "x1_40-095", "kind": "test_add", "field": "tests", "true": [], "planted": ["T1"]}
+{"x2_lane": "x2_40", "uid": "x1_40-012", "kind": "country_swap", "field": "country", "true": "Philippines", "planted": "Guatemala"}
+{"x2_lane": "x2_40", "uid": "x1_40-084", "kind": "counterpart_swap", "field": "counterpart", "true": "Meta", "planted": "YouTube"}
+{"x2_lane": "x2_40", "uid": "x1_40-044", "kind": "test_add", "field": "tests", "true": [], "planted": ["T6"]}
+{"x2_lane": "x2_40", "uid": "x1_40-072", "kind": "test_add", "field": "tests", "true": [], "planted": ["T5"]}
+{"x2_lane": "x2_40", "uid": "x1_40-049", "kind": "test_add", "field": "tests", "true": [], "planted": ["T4"]}
+{"x2_lane": "x2_41", "uid": "x1_41-035", "kind": "grade_up", "field": "grade", "true": "B_done", "planted": "A_funded"}
+{"x2_lane": "x2_41", "uid": "x1_41-038", "kind": "test_add", "field": "tests", "true": [], "planted": ["T6"]}
+{"x2_lane": "x2_41", "uid": "x1_41-019", "kind": "country_swap", "field": "country", "true": "India", "planted": "Mali"}
+{"x2_lane": "x2_41", "uid": "x1_41-027", "kind": "amount_change", "field": "amount_printed", "true": "USD 10-15 million over four years", "planted": "USD 30-15 million over four years"}
+{"x2_lane": "x2b_05", "uid": "x1_05-137", "kind": "grade_up", "field": "grade", "true": "B_done", "planted": "A_funded"}
+{"x2_lane": "x2b_05", "uid": "x1_05-031", "kind": "test_add", "field": "tests", "true": [], "planted": ["T5"]}
+{"x2_lane": "x2b_05", "uid": "x1_05-079", "kind": "country_swap", "field": "country", "true": "Moldova", "planted": "Africa"}
+{"x2_lane": "x2b_05", "uid": "x1_05-074", "kind": "amount_change", "field": "amount_printed", "true": "$12 million", "planted": "$32 million"}
+{"x2_lane": "x2b_05", "uid": "x1_05-135", "kind": "counterpart_swap", "field": "counterpart", "true": "NORC", "planted": "Global Engagement Center"}
+{"x2_lane": "x2b_05", "uid": "x1_05-069", "kind": "grade_up", "field": "grade", "true": "B_done", "planted": "A_funded"}
+{"x2_lane": "x2b_05", "uid": "x1_05-131", "kind": "grade_up", "field": "grade", "true": "C_proposed", "planted": "A_funded"}
+{"x2_lane": "x2b_05", "uid": "x1_05-124", "kind": "country_swap", "field": "country", "true": "Serbia", "planted": "Ukraine"}
+{"x2_lane": "x2b_05", "uid": "x1_05-120", "kind": "country_swap", "field": "country", "true": "Kenya", "planted": "Pakistan"}
+{"x2_lane": "x2b_13", "uid": "x1_13-051", "kind": "grade_up", "field": "grade", "true": "C_proposed", "planted": "A_funded"}
+{"x2_lane": "x2b_13", "uid": "x1_13-095", "kind": "test_add", "field": "tests", "true": [], "planted": ["T6"]}
+{"x2_lane": "x2b_13", "uid": "x1_13-073", "kind": "country_swap", "field": "country", "true": "Kyrgyzstan", "planted": "Albania"}
+{"x2_lane": "x2b_13", "uid": "x1_13-093", "kind": "test_add", "field": "tests", "true": [], "planted": ["T1"]}
+{"x2_lane": "x2b_13", "uid": "x1_13-056", "kind": "grade_up", "field": "grade", "true": "C_proposed", "planted": "A_funded"}
+{"x2_lane": "x2b_13", "uid": "x1_13-057", "kind": "country_swap", "field": "country", "true": "Nepal", "planted": "Egypt"}
+{"x2_lane": "x2b_17", "uid": "x1_17-003", "kind": "grade_up", "field": "grade", "true": "C_proposed", "planted": "A_funded"}
