@@ -1,0 +1,310 @@
+{
+ "person": "Samantha Power",
+ "slug": "power",
+ "role_line": "Administrator, U.S. Agency for International Development",
+ "term": {
+  "from": "2021-05-03",
+  "to": "2025-01-20",
+  "source": "the readers' contract gives her term as 3 May 2021 to 20 January 2025 from the compiler's own knowledge; the day of her oath and her last day are NOT on a saved page (data/record/power/OFFICE_DATES.md), and no card prints a day from this field",
+  "used_for": "the lane contract tells readers her term so that a role mention on a page dated outside it can be answered other_administrator; the audit maker draws its other-administrator plants from pages dated outside it"
+ },
+ "note": "Patterns are Python regular expressions, matched on each page part (text layer, OCR of page image, transcript segment, spreadsheet sheet) after NFKC, soft hyphens and zero-width characters dropped and white space collapsed. `case` true = case-sensitive. `not_after_word`: a hit is not counted when the word just before it is one of these (it is then listed as excluded, with its context). A capitalised token Power/POWER/Powers/POWERS that stands inside no name-form hit is explained only by a stop phrase that covers it; otherwise it is a lead (bare_power).",
+ "name_forms": [
+  {
+   "id": "samantha_power",
+   "re": "\\bSamantha\\s+Power\\b(?!s)",
+   "case": false
+  },
+  {
+   "id": "title_power",
+   "re": "\\b(?:Administrator|Administator|Adminstrator|Ambassador|Amb\\.|Ms\\.|Mrs\\.|Dr\\.)\\s*Power\\b(?!s)",
+   "case": false
+  },
+  {
+   "id": "power_comma_samantha",
+   "re": "\\bPower,\\s+Samantha\\b",
+   "case": false
+  },
+  {
+   "id": "her_email",
+   "re": "\\bpowersj@",
+   "case": false
+  }
+ ],
+ "role_forms": [
+  {
+   "id": "the_administrator",
+   "re": "\\b(?:the|The|THE)\\s+(?:Administrator|ADMINISTRATOR)\\b(?!(?:’|')s)",
+   "case": true
+  },
+  {
+   "id": "administrators_possessive",
+   "re": "\\b(?:Administrator|ADMINISTRATOR)(?:’|')[sS]\\b",
+   "case": true,
+   "not_after_word": [
+    "Assistant",
+    "ASSISTANT",
+    "Deputy",
+    "DEPUTY",
+    "Associate",
+    "ASSOCIATE"
+   ]
+  },
+  {
+   "id": "usaid_administrator",
+   "re": "\\bUSAID\\s+(?:Administrator|ADMINISTRATOR)\\b(?!(?:’|')s)",
+   "case": true
+  },
+  {
+   "id": "administrator_before_verb",
+   "re": "\\bAdministrator\\s+(?:will|would|is|was|has|had|said|says|met|meets|asked|asks|wants|wanted|noted|announced|announces|launched|launches|approved|approves|signed|signs|thanked|thanks|delivered|delivers|spoke|speaks|called|calls|requested|requests|agreed|agrees|may|might|should|could|can|stood|visited|visits|travel(?:s|led|ed)?|hosted|hosts|joined|joins|introduced|introduces|outlined|outlines|states|stated|dedicated|highlighted|highlights|emphasized|emphasizes|underscored|underscores|reached)\\b",
+   "case": true,
+   "not_after_word": [
+    "Assistant",
+    "Deputy",
+    "Associate",
+    "the",
+    "The",
+    "THE",
+    "USAID"
+   ]
+  },
+  {
+   "id": "for_administrator",
+   "re": "\\b(?:FOR|For|for)\\s+(?:ADMINISTRATOR|Administrator)\\b(?!(?:’|')s)",
+   "case": true
+  },
+  {
+   "id": "acting_administrator",
+   "re": "\\bActing\\s+Administrator\\b",
+   "case": false
+  },
+  {
+   "id": "a_aid",
+   "re": "\\bA/AID\\b",
+   "case": true
+  },
+  {
+   "id": "aid_a",
+   "re": "\\bAID/A\\b",
+   "case": true
+  },
+  {
+   "id": "office_of_the_administrator",
+   "re": "\\bOffice\\s+of\\s+the\\s+Administrator\\b",
+   "case": false
+  },
+  {
+   "id": "front_office_agency",
+   "re": "\\b(?:the|The|THE|Agency|AGENCY|Agency(?:’|')s|USAID(?:’|')s|USAID)\\s+(?:Front\\s+Office|FRONT\\s+OFFICE)\\b",
+   "case": true
+  }
+ ],
+ "lead_forms": [
+  {
+   "id": "sp_initials",
+   "re": "\\bSP\\b",
+   "case": true
+  },
+  {
+   "id": "samantha_alone",
+   "re": "\\bSamantha\\b(?!\\s+Powers?\\b)",
+   "case": false
+  },
+  {
+   "id": "ocr_variant",
+   "re": "\\b(?:Samatha|Samanta|Samantah|Smantha)\\b|\\bSamantha\\s+Powers\\b|\\bS\\.\\s?Power\\b",
+   "case": false
+  }
+ ],
+ "power_token": "\\b(?:Power|POWER|Powers|POWERS)\\b",
+ "stop_phrases": [
+  {
+   "id": "Power Africa",
+   "re": "\\bPower\\s+Africa\\b",
+   "case": false
+  },
+  {
+   "id": "soft/sharp/great/cyber power",
+   "re": "\\b(?:soft|sharp|great|cyber)\\s+powers?\\b",
+   "case": false
+  },
+  {
+   "id": "Great Cyber Power",
+   "re": "\\bgreat\\s+cyber\\s+power\\b",
+   "case": false
+  },
+  {
+   "id": "Authoritarian Powers",
+   "re": "\\bauthoritarian\\s+powers\\b",
+   "case": false
+  },
+  {
+   "id": "Media/People/Civic/Communication Power",
+   "re": "\\b(?:media|people|civic|communication)\\s+power\\b",
+   "case": false
+  },
+  {
+   "id": "PowerPoint",
+   "re": "\\bpower\\s?point\\b",
+   "case": false
+  },
+  {
+   "id": "Power Grid",
+   "re": "\\bpower\\s+grid\\b",
+   "case": false
+  },
+  {
+   "id": "Power 3.0 (NED)",
+   "re": "\\bpower\\s+3\\.0\\b",
+   "case": false
+  },
+  {
+   "id": "Power Vertical (podcast)",
+   "re": "\\bpower\\s+vertical\\b",
+   "case": false
+  },
+  {
+   "id": "Power Sharing",
+   "re": "\\bpower\\s+sharing\\b",
+   "case": false
+  },
+  {
+   "id": "Power crisis",
+   "re": "\\bpower\\s+crisis\\b",
+   "case": false
+  },
+  {
+   "id": "China Power Podcast",
+   "re": "\\bchina\\s+power\\s+podcast\\b",
+   "case": false
+  },
+  {
+   "id": "Global Power Plays",
+   "re": "\\bglobal\\s+power\\s+plays\\b",
+   "case": false
+  },
+  {
+   "id": "Automating/Reshaping Power (titles)",
+   "re": "\\b(?:automating|reshaping)\\s+power\\b",
+   "case": false
+  },
+  {
+   "id": "Between Power (title)",
+   "re": "\\bbetween\\s+power\\b",
+   "case": false
+  },
+  {
+   "id": "Abuse of Power",
+   "re": "\\babuse\\s+of\\s+power\\b",
+   "case": false
+  },
+  {
+   "id": "Its Power and Purpose (title)",
+   "re": "\\bits\\s+power\\s+and\\s+purpose\\b",
+   "case": false
+  },
+  {
+   "id": "The Power and Fragility (title)",
+   "re": "\\bthe\\s+power\\s+and\\s+fragility\\b",
+   "case": false
+  },
+  {
+   "id": "The Can Do Power (article title)",
+   "re": "\\bcan[\\s-]+do\\s+power\\b",
+   "case": false
+  },
+  {
+   "id": "word list: FORM POWER TREND",
+   "re": "\\bFORM\\s+POWER\\s+TREND\\b",
+   "case": true
+  }
+ ],
+ "lead_stop": [
+  {
+   "id": "SP = Security and Privacy (citation)",
+   "applies_to": "sp_initials",
+   "re": "Security\\s+and\\s+Privacy\\s+\\(SP\\)",
+   "case": false
+  },
+  {
+   "id": "SP = NIST Special Publication",
+   "applies_to": "sp_initials",
+   "re": "Special\\s+Publication\\s+\\(SP\\)|\\bNIST[\\s.]SP\\b|\\bSP\\s?800-",
+   "case": false
+  },
+  {
+   "id": "Samantha Bradshaw (researcher)",
+   "applies_to": "samantha_alone",
+   "re": "\\bSamantha\\s+Bradshaw\\b",
+   "case": false
+  },
+  {
+   "id": "Samantha Turner (staff list)",
+   "applies_to": "samantha_alone",
+   "re": "\\bSamantha\\s+Turner\\b",
+   "case": false
+  }
+ ],
+ "drafted_words": "\\b(?:talking\\s+points?|TPs|points\\s+to\\s+make|suggested\\s+remarks|draft\\s+remarks|remarks\\s+as\\s+prepared|remarks\\s+for|opening\\s+remarks|closing\\s+remarks|toplines?|key\\s+messages|run\\s+of\\s+show|briefer|briefing\\s+memo|speech|script)\\b",
+ "drafted_note": "A page is classed `drafted` (drafted remarks or talking points) when these words stand on it or in its document's posted title. Over-inclusion is deliberate: on such a page a `said` row needs `attributed_by` words; nothing else changes.",
+ "made_up_control": {
+  "first": "Samantha",
+  "last": "Bower",
+  "expected_named_pages": 0
+ },
+ "name": "Samantha Power",
+ "office": {
+  "from": "2021-04-28",
+  "to": "2024-12-02",
+  "label": "confirmed by the Senate April 28, 2021",
+  "source": "data/record/power/OFFICE_DATES.md: the Senate confirmed her on 2021-04-28 (congress.gov, nomination PN114 of the 117th Congress, https://api.congress.gov/v3/nomination/117/114); the saved copy of her official page of 2024-12-02 names her the 19th Administrator of USAID. The day of her oath and her last day are not on a saved page and are not printed."
+ },
+ "allowed_names": [
+  "Brad Smith",
+  "James Rubin",
+  "Neal Mohan",
+  "Nick Clegg",
+  "Stacey Abrams",
+  "Stacey Abrhams",
+  "Susan Wojcicki",
+  "Yassmin Barrios"
+ ],
+ "not_names": [
+  "Guatemalan",
+  "Judge",
+  "Supreme",
+  "Court",
+  "Davos"
+ ],
+ "masthead": "The USAID Files · The Administrator",
+ "foot": "Source: the 459 files usaid.gov posted as the USAID Files. Quotations are word for word; each boxed quotation carries its file and page.",
+ "counterpart_aliases": {
+  "YT": "YouTube",
+  "Facebook": "Meta",
+  "FB": "Meta",
+  "Susan": "Susan Wojcicki",
+  "Nick": "Nick Clegg",
+  "Global Engagement Center (GEC)": "Global Engagement Center",
+  "GEC": "Global Engagement Center",
+  "State/GEC": "Global Engagement Center"
+ },
+ "limits": [
+  "selection",
+  "prepared",
+  "request",
+  "plan"
+ ],
+ "allowed_names_basis": {
+  "Susan Wojcicki": "YouTube's CEO; named in a posted title (\"Fwd: Request for Meeting between YouTube CEO Susan Wojcicki and Administrator Power\")",
+  "Neal Mohan": "head, then CEO, of YouTube; named in posted titles (\"Re: Invite for Administrator Power Dinner with Neal Mohan, Head of YouTube, March 29\")",
+  "Nick Clegg": "Meta's president of global affairs; named in a posted title (\"Re: Meeting Request USAID Administrator Samantha Power Nick Clegg\")",
+  "James Rubin": "the State Department's special envoy for the Global Engagement Center; posted titles name him as \"SE Rubin\" and \"Jaime Rubin\"",
+  "Brad Smith": "Microsoft's president and vice chair; no posted title names him; the readout of December 16, 2021 (publication-235, p. 1) names him in that office",
+  "Stacey Abrams": "a public figure; no posted title names her; the briefing notes of February 2, 2021 (publication-045) record Power naming her",
+  "Stacey Abrhams": "the same name as the notes spell it",
+  "Yassmin Barrios": "a Guatemalan judge and a 2014 International Women of Courage awardee, as the page says (publication-201, p. 2); no posted title names her",
+  "Coleman": "USAID's Deputy Administrator, a Senate-confirmed office; the name stands only inside a quotation (\"at your and DA Coleman's request\") that cannot be cut without losing its point"
+ },
+ "names_rule": "Samantha Power by name. A person outside USAID is named only in a public office or role and as a page names them, with the basis above; so is USAID's Deputy Administrator, inside a quotation. Other USAID staff and partners' staff appear by role; a quotation is cut to a piece without a staff name where that changes nothing it says; where a cut would, another passage is quoted."
+}

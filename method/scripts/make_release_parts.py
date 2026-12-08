@@ -34,6 +34,10 @@ method/checks/doc_status_recheck.tsv and the fourth README check's tables go to 
 2026-12-08 (builder repofigs2, docs/waves/REPO_INTEGRATE2_BRIEF.md; old copy make_release_parts.before-repofigs2-20261208T075157Z.py.txt):
 scripts/owner_message_names.py, which writes the names of the compiler's messages in the packs and the staged tables, names another
 project and is part `none`.
+2026-12-08 (builder repofigs3, docs/waves/REPO_INTEGRATE3_BRIEF.md; old copy make_release_parts.before-repofigs3-20261208T081915Z.py.txt):
+`posted/power_cards` joins the places of the figure packs (the Samantha Power cards, posted 2026-12-08; staged whole by
+scripts/stage_posted.py); the assembler and the trial of that pack (make_power_cards_pack.py, trial_power_cards_pack.py) are pack tools,
+part `none`; so is scripts/list_changed_statements_rc5.py (data/rows/readme_changed_since_rc5.tsv), a README-check tool.
 """
 import argparse, csv, json, os, re, sys, time
 
@@ -62,7 +66,7 @@ README_CHECK_TABLES = ['readme_check_findings.tsv', 'readme_check_dispositions.t
                        'readme_check3_findings.tsv', 'readme_check3_dispositions.tsv', 'readme_check4_findings.tsv', 'readme_check4_dispositions.tsv']
 # The places of the figure packs in the analysis part (release v1.4; scripts/stage_figure_packs_v14.py stages them)
 PACK_PLACES = ['figure', 'cuts'] + [f'figures/{n}' for n in ('map', 'overlaps', 'platforms', 'georgia_timeline', 'own_image', 'ukraine_timeline', 'amounts')] \
-    + [f'posted/{n}' for n in ('platforms_90', 'places_68', 'quote_card_facebook')]
+    + [f'posted/{n}' for n in ('platforms_90', 'places_68', 'quote_card_facebook', 'power_cards')]      # power_cards: repofigs3
 SET_ASIDE = ('.before-', '.rescored-', '.superseded-', '.partial-')
 LATER_TABLES = ['actcheck_results.tsv', 'actcheck_dispositions.tsv', 'labelcheck_results.tsv', 'labelcheck_dispositions.tsv', 'label_corrections.tsv',
                 'figcheck_findings.tsv', 'figcheck_dispositions.tsv', 'activity_fit_supervisor.tsv', 'addition_pairs_for_supervisor.tsv']
@@ -89,9 +93,13 @@ NOT_RELEASED = {'check_post_claims.py', 'make_postcheck_given.py', 'make_storych
                 # scripts enter under PACK_PLACES), and the script of doc_status_recheck.tsv (it reads the next version's working tables)
                 'make_figure_packs.py', 'trial_figure_pack.py', 'stage_figure_packs_b.py', 'figpack_c_inputs.py', 'stage_figure_packs_v14.py',
                 'make_doc_status_recheck.py', 'run_agents_commands.py',
+                # repofigs3: the assembler and the trial of the Power cards' pack (they name the project's and the builders' folders)
+                'make_power_cards_pack.py', 'trial_power_cards_pack.py',
+                'list_changed_statements_rc5.py',      # repofigs3: a README-check tool (it reads lane rc5_02's given texts)
                 # repofigs2: the names of the compiler's messages in the packs and staged tables (it names another project)
                 'owner_message_names.py'}
-PACK_TOOLS = {'make_figure_packs.py', 'trial_figure_pack.py', 'stage_figure_packs_b.py', 'figpack_c_inputs.py', 'stage_figure_packs_v14.py', 'run_agents_commands.py'}
+PACK_TOOLS = {'make_figure_packs.py', 'trial_figure_pack.py', 'stage_figure_packs_b.py', 'figpack_c_inputs.py', 'stage_figure_packs_v14.py', 'run_agents_commands.py',
+              'make_power_cards_pack.py', 'trial_power_cards_pack.py'}
 # Scripts and contracts written for the NEXT version's readings (docs/waves/nextver.md; waves k1, k1b, n1a, n1b ...): not steps of a
 # release built from version 2026-12-07c, so part `none` until the version they belong to is released (README-corrections builder,
 # 2026-12-08, for the supervisor's correction: without this the erratum releases analysis v1.3 / data v1.2 would carry them).

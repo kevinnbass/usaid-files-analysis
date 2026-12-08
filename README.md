@@ -7,7 +7,7 @@ structured rows of the data repository (https://github.com/kevinnbass/usaid-file
 its quoted words show any of six stated tests (`TESTS.md`), groups the rows that do into distinct activities, and checks every step.
 Frozen outputs: version 2026-12-07c (built 2026-12-07T19:00:19Z, with the additions of two further readings, the struck-text check, and programs and their parts marked); the earlier version 2026-12-07a is kept as it was in `versions/2026-12-07a/` (with a note on its figures beside it, `versions/2026-12-07a/ERRATA.md`).
 
-Version v1.4. Compiled by Kevin Bass (@kevinnbass). Corrections are welcome as issues: name the row (`uid`) or activity and the page.
+Version v1.5. Compiled by Kevin Bass (@kevinnbass). Corrections are welcome as issues: name the row (`uid`) or activity and the page.
 
 **For agents.** `AGENTS.md` gives the route from the data repository's rows to every table and picture here: for each step the files it reads and writes, the command that rebuilds or checks it and the line that command ends with, the software each needs, what not to conclude, and how to cite a row.
 
@@ -31,12 +31,14 @@ Every text, bar, cell and number of both is listed in `figure/` (`figure_element
 | `AGENTS.md` | for an agent with only the two repositories: the route from the rows to every table and picture, each command and the line it ends with | |
 | `figure/` | both figures, their tables and a table of the elements of each (every text, bar, cell and number; not the axis ticks and axis title); the pack that rebuilds and checks them (`figure/REPRODUCE.md`, `figure/build/`, `figure/check_figure.py`) | |
 | `figures/` | closer views on single questions, each with a table of its elements, for 5 of them a claim table, and the pack that rebuilds and checks it (`figures/README.md`) | 7 figures, 8 pictures |
-| `posted/`, `POSTED.md` | the pictures the author posted that are not among the topic figures (by the author's record, the platforms figure's second image was not attached to its post), each with a table of its elements, a claim table and the pack that rebuilds it; `posted/served/` the 12 pictures as X served them for the posts `POSTED.md` lists, `posted/match.tsv` their match with every PNG here; `POSTED.md` lists those posts with the file each shows (that they are all of his posts of 2026-12-06 and 2026-12-07 showing a file here rests on the author's own record) | 3 folders, 4 pictures; 12 served pictures |
+| `posted/`, `POSTED.md` | the pictures the author posted that are not among the topic figures (by the author's record, the platforms figure's second image was not attached to its post), each with a table of its elements, a claim table and the pack that rebuilds it; among them the ten Samantha Power cards with their long image (`posted/power_cards/`, with the audits of the cards in `checks/` and card 10 corrected in `corrected/`); `posted/served/` the 22 pictures as X served them for the posts `POSTED.md` lists, `posted/match.tsv` their match with every PNG here; `POSTED.md` lists those posts with the file each shows (that they are all of his posts of 2026-12-06 and 2026-12-07 showing a file here, and that his post of 2026-12-08 attached the ten Power cards, rest on the author's own record) | 4 folders, 15 pictures (and 2 corrected); 22 served pictures |
 | `cuts/` | big-picture tables of this version (`cuts/CUTS.md` gives each counting rule; `cuts/ERRATA.md` that of `amounts.v2.tsv`; `cuts/REPRODUCE.md` and `cuts/build/` rebuild them) | |
 | `baseline/polls.tsv` | what polls ask Americans about foreign aid | 178 lines |
 | `versions/` | the frozen outputs of versions 2026-12-07a and 2026-12-07c, byte for byte, with notes and corrected tables added beside them; no file of a version is changed | 51 files: 45 frozen outputs, 6 notes and corrected tables |
 | `method/` | the contracts, check tables, dispositions and scripts of every step after the rows (the contracts of the final, label, figure and page-image checks stand in their maker scripts; the brief of the two amount-scope readers is not included) | |
 | `method/keys/` | the keys and scores of the checks whose planted faults or hidden passages these texts count; no line of them is a finding about the documents: a planted value is false on purpose, a line of the third reading's key names a row hidden on purpose (`method/keys/README.md`, with the command that recounts each count) | 16 files and the README |
+
+The Samantha Power cards (`posted/power_cards/`) are a reading of the pages that name one person or her office: they read no catalogue version, and the limits of the catalogue hold for them too (the administration chose the files).
 
 ## The six tests
 | code | test | activities | paid for | done | proposed | discussed |

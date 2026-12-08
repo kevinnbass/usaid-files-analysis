@@ -1,0 +1,366 @@
+row_id	episode	episode_label	role
+P-0001	ep-irc-establishment-2022	Setting up the Information Resilience Council and its coordinator (2022)	held
+P-0002	ep-irc-establishment-2022	Setting up the Information Resilience Council and its coordinator (2022)	planned
+P-0005	ep-irc-establishment-2022	Setting up the Information Resilience Council and its coordinator (2022)	held
+P-0006	ep-memo-2023-06-08-progress	Info memo: Digital Democracy and Information Resilience Progress Report, June 8, 2023	prepared
+P-0007	ep-memo-2023-06-08-progress	Info memo: Digital Democracy and Information Resilience Progress Report, June 8, 2023	prepared
+P-0008	ep-memo-2023-06-08-progress	Info memo: Digital Democracy and Information Resilience Progress Report, June 8, 2023	asked
+P-0009	ep-memo-2023-06-08-progress	Info memo: Digital Democracy and Information Resilience Progress Report, June 8, 2023	planned
+P-0010	ep-irc-session-2024-07-23	Senior-level Information Resilience Council meeting with the Administrator, July 23, 2024	prepared
+P-0011	ep-irc-session-2024-07-23	Senior-level Information Resilience Council meeting with the Administrator, July 23, 2024	asked
+P-0013	ep-irc-session-2024-07-23	Senior-level Information Resilience Council meeting with the Administrator, July 23, 2024	arranged
+P-0014	ep-irc-session-2024-07-23	Senior-level Information Resilience Council meeting with the Administrator, July 23, 2024	arranged
+P-0015	ep-irc-session-2024-07-23	Senior-level Information Resilience Council meeting with the Administrator, July 23, 2024	prepared
+P-0016	ep-irc-session-2024-07-23	Senior-level Information Resilience Council meeting with the Administrator, July 23, 2024	prepared
+P-0017	ep-irc-establishment-2022	Setting up the Information Resilience Council and its coordinator (2022)	held
+P-0018	ep-irc-session-2024-07-23	Senior-level Information Resilience Council meeting with the Administrator, July 23, 2024	prepared
+P-0019	ep-irc-session-2024-07-23	Senior-level Information Resilience Council meeting with the Administrator, July 23, 2024	prepared
+P-0020	ep-irc-session-2024-07-23	Senior-level Information Resilience Council meeting with the Administrator, July 23, 2024	prepared
+P-0021	ep-irc-session-2024-07-23	Senior-level Information Resilience Council meeting with the Administrator, July 23, 2024	prepared
+P-0022	ep-irc-session-2024-07-23	Senior-level Information Resilience Council meeting with the Administrator, July 23, 2024	prepared
+P-0023	ep-irc-session-2024-07-23	Senior-level Information Resilience Council meeting with the Administrator, July 23, 2024	prepared
+P-0024	ep-gec-rubin-2023-06-14	Meeting with GEC Special Envoy James Rubin, June 14, 2023, and the memo on her request	prepared
+P-0025	ep-gec-rubin-2023-06-14	Meeting with GEC Special Envoy James Rubin, June 14, 2023, and the memo on her request	follow_up
+P-0026	ep-gec-rubin-2023-06-14	Meeting with GEC Special Envoy James Rubin, June 14, 2023, and the memo on her request	held
+P-0027	ep-gec-rubin-2023-06-14	Meeting with GEC Special Envoy James Rubin, June 14, 2023, and the memo on her request	asked
+P-0028	ep-gec-rubin-2023-06-14	Meeting with GEC Special Envoy James Rubin, June 14, 2023, and the memo on her request	asked
+P-0029	ep-gec-rubin-2023-06-14	Meeting with GEC Special Envoy James Rubin, June 14, 2023, and the memo on her request	follow_up
+P-0030	ep-irc-establishment-2022	Setting up the Information Resilience Council and its coordinator (2022)	asked
+P-0031	ep-irc-establishment-2022	Setting up the Information Resilience Council and its coordinator (2022)	asked
+P-0034	ep-irc-establishment-2022	Setting up the Information Resilience Council and its coordinator (2022)	planned
+P-0035	ep-irc-establishment-2022	Setting up the Information Resilience Council and its coordinator (2022)	mention
+P-0036	ep-irc-establishment-2022	Setting up the Information Resilience Council and its coordinator (2022)	asked
+P-0037	ep-irc-establishment-2022	Setting up the Information Resilience Council and its coordinator (2022)	asked
+P-0039	ep-irc-establishment-2022	Setting up the Information Resilience Council and its coordinator (2022)	asked
+P-0040	ep-irc-establishment-2022	Setting up the Information Resilience Council and its coordinator (2022)	prepared
+P-0041	ep-irc-establishment-2022	Setting up the Information Resilience Council and its coordinator (2022)	mention
+P-0042	ep-irc-establishment-2022	Setting up the Information Resilience Council and its coordinator (2022)	held
+P-0043	ep-irc-session-2024-07-23	Senior-level Information Resilience Council meeting with the Administrator, July 23, 2024	prepared
+P-0044	ep-irc-session-2024-07-23	Senior-level Information Resilience Council meeting with the Administrator, July 23, 2024	asked
+P-0045	ep-irc-session-2024-07-23	Senior-level Information Resilience Council meeting with the Administrator, July 23, 2024	arranged
+P-0046	ep-irc-session-2024-07-23	Senior-level Information Resilience Council meeting with the Administrator, July 23, 2024	mention
+P-0047	ep-irc-session-2024-07-23	Senior-level Information Resilience Council meeting with the Administrator, July 23, 2024	arranged
+P-0048	ep-irc-session-2024-07-23	Senior-level Information Resilience Council meeting with the Administrator, July 23, 2024	prepared
+P-0049	ep-irc-session-2024-07-23	Senior-level Information Resilience Council meeting with the Administrator, July 23, 2024	prepared
+P-0050	ep-irc-session-2024-07-23	Senior-level Information Resilience Council meeting with the Administrator, July 23, 2024	prepared
+P-0051	ep-irc-session-2024-07-23	Senior-level Information Resilience Council meeting with the Administrator, July 23, 2024	prepared
+P-0052	ep-irc-session-2024-07-23	Senior-level Information Resilience Council meeting with the Administrator, July 23, 2024	prepared
+P-0053	ep-irc-session-2024-07-23	Senior-level Information Resilience Council meeting with the Administrator, July 23, 2024	prepared
+P-0054	ep-irc-session-2024-07-23	Senior-level Information Resilience Council meeting with the Administrator, July 23, 2024	prepared
+P-0055	ep-irc-session-2024-07-23	Senior-level Information Resilience Council meeting with the Administrator, July 23, 2024	prepared
+P-0056	ep-irc-session-2024-07-23	Senior-level Information Resilience Council meeting with the Administrator, July 23, 2024	prepared
+P-0057	ep-irc-session-2024-07-23	Senior-level Information Resilience Council meeting with the Administrator, July 23, 2024	prepared
+P-0059	ep-irc-session-2024-07-23	Senior-level Information Resilience Council meeting with the Administrator, July 23, 2024	prepared
+P-0060	ep-irc-session-2024-07-23	Senior-level Information Resilience Council meeting with the Administrator, July 23, 2024	prepared
+P-0061	ep-irc-session-2024-07-23	Senior-level Information Resilience Council meeting with the Administrator, July 23, 2024	prepared
+P-0062	ep-irc-session-2024-07-23	Senior-level Information Resilience Council meeting with the Administrator, July 23, 2024	prepared
+P-0063	ep-irc-session-2024-07-23	Senior-level Information Resilience Council meeting with the Administrator, July 23, 2024	prepared
+P-0064	ep-irc-session-2024-07-23	Senior-level Information Resilience Council meeting with the Administrator, July 23, 2024	prepared
+P-0065	ep-irc-session-2024-07-23	Senior-level Information Resilience Council meeting with the Administrator, July 23, 2024	asked
+P-0066	ep-irc-session-2024-07-23	Senior-level Information Resilience Council meeting with the Administrator, July 23, 2024	asked
+P-0067	ep-irc-session-2024-07-23	Senior-level Information Resilience Council meeting with the Administrator, July 23, 2024	asked
+P-0068	ep-irc-establishment-2022	Setting up the Information Resilience Council and its coordinator (2022)	held
+P-0069	ep-irc-session-2024-07-23	Senior-level Information Resilience Council meeting with the Administrator, July 23, 2024	asked
+P-0070	ep-irc-session-2024-07-23	Senior-level Information Resilience Council meeting with the Administrator, July 23, 2024	asked
+P-0071	ep-doc-batch-2-042	Staff Chat Log	mention
+P-0072	ep-gec-rubin-2023-06-14	Meeting with GEC Special Envoy James Rubin, June 14, 2023, and the memo on her request	held
+P-0073	ep-gec-rubin-2023-06-14	Meeting with GEC Special Envoy James Rubin, June 14, 2023, and the memo on her request	held
+P-0074	ep-irc-session-2024-07-23	Senior-level Information Resilience Council meeting with the Administrator, July 23, 2024	held
+P-0075	ep-irc-session-2024-07-23	Senior-level Information Resilience Council meeting with the Administrator, July 23, 2024	held
+P-0076	ep-youtube-mohan-davos-2024-01	Meeting of Administrator Power with YouTube CEO Neal Mohan at Davos 2024	planned
+P-0077	ep-youtube-mohan-davos-2024-01	Meeting of Administrator Power with YouTube CEO Neal Mohan at Davos 2024	planned
+P-0078	ep-youtube-mohan-davos-2024-01	Meeting of Administrator Power with YouTube CEO Neal Mohan at Davos 2024	prepared
+P-0079	ep-irc-session-2024-07-23	Senior-level Information Resilience Council meeting with the Administrator, July 23, 2024	prepared
+P-0080	ep-irc-session-2024-07-23	Senior-level Information Resilience Council meeting with the Administrator, July 23, 2024	prepared
+P-0081	ep-irc-session-2024-07-23	Senior-level Information Resilience Council meeting with the Administrator, July 23, 2024	prepared
+P-0082	ep-irc-session-2024-07-23	Senior-level Information Resilience Council meeting with the Administrator, July 23, 2024	prepared
+P-0083	ep-irc-session-2024-07-23	Senior-level Information Resilience Council meeting with the Administrator, July 23, 2024	prepared
+P-0084	ep-irc-session-2024-07-23	Senior-level Information Resilience Council meeting with the Administrator, July 23, 2024	prepared
+P-0085	ep-irc-session-2024-07-23	Senior-level Information Resilience Council meeting with the Administrator, July 23, 2024	prepared
+P-0086	ep-dd-md-engagement-2023-06-12	Her participation in a Digital Democracy Mission Director Engagement, June 12, 2023	prepared
+P-0087	ep-dd-md-engagement-2023-06-12	Her participation in a Digital Democracy Mission Director Engagement, June 12, 2023	planned
+P-0088	ep-dd-md-engagement-2023-06-12	Her participation in a Digital Democracy Mission Director Engagement, June 12, 2023	arranged
+P-0090	ep-dd-md-engagement-2023-06-12	Her participation in a Digital Democracy Mission Director Engagement, June 12, 2023	arranged
+P-0091	ep-dd-md-engagement-2023-06-12	Her participation in a Digital Democracy Mission Director Engagement, June 12, 2023	arranged
+P-0092	ep-dd-md-engagement-2023-06-12	Her participation in a Digital Democracy Mission Director Engagement, June 12, 2023	prepared
+P-0093	ep-dd-md-engagement-2023-06-12	Her participation in a Digital Democracy Mission Director Engagement, June 12, 2023	prepared
+P-0094	ep-dd-md-engagement-2023-06-12	Her participation in a Digital Democracy Mission Director Engagement, June 12, 2023	prepared
+P-0095	ep-dd-md-engagement-2023-06-12	Her participation in a Digital Democracy Mission Director Engagement, June 12, 2023	prepared
+P-0096	ep-dd-md-engagement-2023-06-12	Her participation in a Digital Democracy Mission Director Engagement, June 12, 2023	prepared
+P-0097	ep-dd-md-engagement-2023-06-12	Her participation in a Digital Democracy Mission Director Engagement, June 12, 2023	prepared
+P-0098	ep-dd-md-engagement-2023-06-12	Her participation in a Digital Democracy Mission Director Engagement, June 12, 2023	prepared
+P-0099	ep-dd-md-engagement-2023-06-12	Her participation in a Digital Democracy Mission Director Engagement, June 12, 2023	prepared
+P-0100	ep-dd-md-engagement-2023-06-12	Her participation in a Digital Democracy Mission Director Engagement, June 12, 2023	prepared
+P-0101	ep-memo-2023-06-08-progress	Info memo: Digital Democracy and Information Resilience Progress Report, June 8, 2023	prepared
+P-0102	ep-memo-2023-06-08-progress	Info memo: Digital Democracy and Information Resilience Progress Report, June 8, 2023	planned
+P-0103	ep-memo-2023-06-08-progress	Info memo: Digital Democracy and Information Resilience Progress Report, June 8, 2023	prepared
+P-0104	ep-memo-2023-06-08-progress	Info memo: Digital Democracy and Information Resilience Progress Report, June 8, 2023	prepared
+P-0105	ep-memo-2023-06-08-progress	Info memo: Digital Democracy and Information Resilience Progress Report, June 8, 2023	asked
+P-0106	ep-memo-2023-06-08-progress	Info memo: Digital Democracy and Information Resilience Progress Report, June 8, 2023	planned
+P-0107	ep-irc-establishment-2022	Setting up the Information Resilience Council and its coordinator (2022)	planned
+P-0108	ep-irc-establishment-2022	Setting up the Information Resilience Council and its coordinator (2022)	arranged
+P-0110	ep-irc-establishment-2022	Setting up the Information Resilience Council and its coordinator (2022)	prepared
+P-0112	ep-irc-establishment-2022	Setting up the Information Resilience Council and its coordinator (2022)	prepared
+P-0113	ep-irc-establishment-2022	Setting up the Information Resilience Council and its coordinator (2022)	prepared
+P-0114	ep-irc-establishment-2022	Setting up the Information Resilience Council and its coordinator (2022)	prepared
+P-0116	ep-comms-im2-feedback-2023-10	A/AID feedback on the IRC communications campaign info memo #2, October 2023	prepared
+P-0117	ep-comms-im2-feedback-2023-10	A/AID feedback on the IRC communications campaign info memo #2, October 2023	held
+P-0118	ep-comms-im2-feedback-2023-10	A/AID feedback on the IRC communications campaign info memo #2, October 2023	held
+P-0119	ep-comms-im2-feedback-2023-10	A/AID feedback on the IRC communications campaign info memo #2, October 2023	follow_up
+P-0120	ep-memo-2023-06-08-progress	Info memo: Digital Democracy and Information Resilience Progress Report, June 8, 2023	prepared
+P-0121	ep-memo-2023-06-08-progress	Info memo: Digital Democracy and Information Resilience Progress Report, June 8, 2023	planned
+P-0122	ep-memo-2023-06-08-progress	Info memo: Digital Democracy and Information Resilience Progress Report, June 8, 2023	prepared
+P-0123	ep-memo-2023-06-08-progress	Info memo: Digital Democracy and Information Resilience Progress Report, June 8, 2023	asked
+P-0124	ep-memo-2023-06-08-progress	Info memo: Digital Democracy and Information Resilience Progress Report, June 8, 2023	planned
+P-0126	ep-irc-campaigns-report-2024-10	IRC strategic communications campaigns summary report, October 1, 2024	mention
+P-0127	ep-norc-review-wwu-2023-08	A WWU to SP on the NORC program review, proposed in August 2023	planned
+P-0128	ep-doc-batch-2-099	Information Resilience Council - LPA Budget Request	planned
+P-0130	ep-irc-campaigns-report-2024-10	IRC strategic communications campaigns summary report, October 1, 2024	mention
+P-0131	ep-norc-review-wwu-2023-08	A WWU to SP on the NORC program review, proposed in August 2023	planned
+P-0132	ep-ir-pilot-request-2023-02	The Administrator's request to pilot Information Resilience programs in three missions	held
+P-0134	ep-memo-2023-06-08-progress	Info memo: Digital Democracy and Information Resilience Progress Report, June 8, 2023	prepared
+P-0135	ep-memo-2023-06-08-progress	Info memo: Digital Democracy and Information Resilience Progress Report, June 8, 2023	planned
+P-0136	ep-memo-2023-06-08-progress	Info memo: Digital Democracy and Information Resilience Progress Report, June 8, 2023	asked
+P-0137	ep-memo-2023-06-08-progress	Info memo: Digital Democracy and Information Resilience Progress Report, June 8, 2023	planned
+P-0139	ep-irc-campaigns-report-2024-10	IRC strategic communications campaigns summary report, October 1, 2024	mention
+P-0140	ep-doc-batch-2-129	Urgent - MDM in Syria?	mention
+P-0143	ep-irc-establishment-2022	Setting up the Information Resilience Council and its coordinator (2022)	mention
+P-0144	ep-irc-establishment-2022	Setting up the Information Resilience Council and its coordinator (2022)	mention
+P-0146	ep-iir-guidance-launch-2024-10-23	Launch of the Agency Guidance on Information Integrity and Resilience, October 23, 2024	mention
+P-0147	ep-iir-guidance-launch-2024-10-23	Launch of the Agency Guidance on Information Integrity and Resilience, October 23, 2024	mention
+P-0148	ep-irc-session-2024-07-23	Senior-level Information Resilience Council meeting with the Administrator, July 23, 2024	planned
+P-0149	ep-kenya-whitman-2022-08	Kenya: disinformation came up with the acting Mission Director; meeting with Amb Whitman	held
+P-0150	ep-kenya-whitman-2022-08	Kenya: disinformation came up with the acting Mission Director; meeting with Amb Whitman	planned
+P-0151	ep-kenya-whitman-2022-08	Kenya: disinformation came up with the acting Mission Director; meeting with Amb Whitman	planned
+P-0152	ep-kenya-whitman-2022-08	Kenya: disinformation came up with the acting Mission Director; meeting with Amb Whitman	held
+P-0153	ep-doc-batch-2-157	IRC Memos for Your Clearance Next	planned
+P-0154	ep-doc-batch-2-157	IRC Memos for Your Clearance Next	mention
+P-0155	ep-irc-establishment-2022	Setting up the Information Resilience Council and its coordinator (2022)	asked
+P-0156	ep-irc-establishment-2022	Setting up the Information Resilience Council and its coordinator (2022)	held
+P-0157	ep-gec-rubin-request-2023-01	Proposed meeting of SP with GEC Special Envoy Jamie Rubin, January 2023	planned
+P-0158	ep-gec-rubin-request-2023-01	Proposed meeting of SP with GEC Special Envoy Jamie Rubin, January 2023	asked
+P-0159	ep-gec-rubin-request-2023-01	Proposed meeting of SP with GEC Special Envoy Jamie Rubin, January 2023	planned
+P-0160	ep-gec-rubin-request-2023-01	Proposed meeting of SP with GEC Special Envoy Jamie Rubin, January 2023	planned
+P-0161	ep-nsc-iir-ipc-2023-01	The interagency IIR IPC process: a forward to her and her comment, January 2023	planned
+P-0162	ep-nsc-iir-ipc-2023-01	The interagency IIR IPC process: a forward to her and her comment, January 2023	mention
+P-0163	ep-nsc-iir-ipc-2023-01	The interagency IIR IPC process: a forward to her and her comment, January 2023	held
+P-0165	ep-nsc-iir-ipc-2023-01	The interagency IIR IPC process: a forward to her and her comment, January 2023	prepared
+P-0166	ep-md-call-2024-12	Talking points on the comms campaigns for her Mission Director call (November 2024)	mention
+P-0167	ep-md-call-2024-12	Talking points on the comms campaigns for her Mission Director call (November 2024)	mention
+P-0168	ep-md-call-2024-12	Talking points on the comms campaigns for her Mission Director call (November 2024)	planned
+P-0169	ep-md-call-2024-12	Talking points on the comms campaigns for her Mission Director call (November 2024)	mention
+P-0170	ep-md-call-2024-12	Talking points on the comms campaigns for her Mission Director call (November 2024)	planned
+P-0171	ep-md-call-2024-12	Talking points on the comms campaigns for her Mission Director call (November 2024)	declined
+P-0172	ep-doc-batch-2-190	CDDRO Balkans Trip Report	prepared
+P-0173	ep-birn-kosovo-ask-2024	Would she share her story with BIRN's campaign on journalists who covered Kosovo?	asked
+P-0174	ep-doc-batch-2-191	Talking Points: PAC Presentation	mention
+P-0177	ep-memo-2023-05-08-campaigns	Information memo: Next Phase of Reputational Communications Campaigns, May 8, 2023	prepared
+P-0178	ep-memo-2023-05-08-campaigns	Information memo: Next Phase of Reputational Communications Campaigns, May 8, 2023	held
+P-0180	ep-doc-batch-2-211	Terms of Reference: USAID Information Resilience Council	planned
+P-0181	ep-irc-establishment-2022	Setting up the Information Resilience Council and its coordinator (2022)	prepared
+P-0183	ep-memo-2022-07-11-disinfo	Information memo of July 11, 2022 on disinformation, and her feedback on it	prepared
+P-0184	ep-memo-2022-07-11-disinfo	Information memo of July 11, 2022 on disinformation, and her feedback on it	prepared
+P-0185	ep-memo-2022-02-22-disinfo	Information memo: USAID's Response to Disinformation Across Bureaus, February 22, 2022	prepared
+P-0186	ep-memo-2022-02-22-disinfo	Information memo: USAID's Response to Disinformation Across Bureaus, February 22, 2022	held
+P-0187	ep-memo-2022-02-22-disinfo	Information memo: USAID's Response to Disinformation Across Bureaus, February 22, 2022	asked
+P-0188	ep-memo-2022-02-17-ethiopia	Information memo: Ethiopia Mis/Disinformation, February 17, 2022	prepared
+P-0189	ep-memo-2022-02-17-ethiopia	Information memo: Ethiopia Mis/Disinformation, February 17, 2022	mention
+P-0190	ep-memo-2022-02-17-ethiopia	Information memo: Ethiopia Mis/Disinformation, February 17, 2022	mention
+P-0191	ep-memo-2022-02-17-ethiopia	Information memo: Ethiopia Mis/Disinformation, February 17, 2022	mention
+P-0192	ep-memo-2022-02-17-ethiopia	Information memo: Ethiopia Mis/Disinformation, February 17, 2022	mention
+P-0193	ep-memo-2022-02-17-ethiopia	Information memo: Ethiopia Mis/Disinformation, February 17, 2022	mention
+P-0194	ep-memo-2022-02-14-ukraine	Information memo: Kremlin Information Manipulation Efforts in Ukraine, February 14, 2022	prepared
+P-0195	ep-memo-2022-02-07-central-asia	Information memo: Information Manipulation in Central Asia, February 7, 2022	prepared
+P-0197	ep-memo-2022-02-04-nepal	Information memo: Information Manipulation in Nepal, February 4, 2022	prepared
+P-0199	ep-memo-2021-12-17-nepal-mcc	Information memo: MCC Compact in Nepal, December 17, 2021	prepared
+P-0200	ep-memo-2021-12-17-nepal-mcc	Information memo: MCC Compact in Nepal, December 17, 2021	prepared
+P-0201	ep-memo-2021-12-17-nepal-mcc	Information memo: MCC Compact in Nepal, December 17, 2021	prepared
+P-0202	ep-memo-2022-07-11-disinfo	Information memo of July 11, 2022 on disinformation, and her feedback on it	prepared
+P-0203	ep-memo-2022-07-11-disinfo	Information memo of July 11, 2022 on disinformation, and her feedback on it	planned
+P-0204	ep-memo-2022-06-02-mdm	Information memo: USAID Initial Response to Address Mis/Dis/Mal-Information, June 2, 2022	prepared
+P-0205	ep-acvfa-2022-12	ACVFA: her note on presenting the IRC (October 2022) and a private breakfast with members	held
+P-0206	ep-acvfa-2022-12	ACVFA: her note on presenting the IRC (October 2022) and a private breakfast with members	held
+P-0207	ep-memo-2022-07-11-disinfo	Information memo of July 11, 2022 on disinformation, and her feedback on it	held
+P-0209	ep-memo-2022-07-11-disinfo	Information memo of July 11, 2022 on disinformation, and her feedback on it	held
+P-0211	ep-memo-2022-07-11-disinfo	Information memo of July 11, 2022 on disinformation, and her feedback on it	follow_up
+P-0212	ep-feb-memo-comments-2022-10	Her questions (October 30, 2022) and comments on the response to the Feb Disinfo IM	held
+P-0213	ep-feb-memo-comments-2022-10	Her questions (October 30, 2022) and comments on the response to the Feb Disinfo IM	planned
+P-0214	ep-feb-memo-comments-2022-10	Her questions (October 30, 2022) and comments on the response to the Feb Disinfo IM	follow_up
+P-0215	ep-feb-memo-comments-2022-10	Her questions (October 30, 2022) and comments on the response to the Feb Disinfo IM	follow_up
+P-0216	ep-feb-memo-comments-2022-10	Her questions (October 30, 2022) and comments on the response to the Feb Disinfo IM	follow_up
+P-0217	ep-feb-memo-comments-2022-10	Her questions (October 30, 2022) and comments on the response to the Feb Disinfo IM	follow_up
+P-0218	ep-feb-memo-comments-2022-10	Her questions (October 30, 2022) and comments on the response to the Feb Disinfo IM	follow_up
+P-0219	ep-feb-memo-comments-2022-10	Her questions (October 30, 2022) and comments on the response to the Feb Disinfo IM	held
+P-0220	ep-feb-memo-comments-2022-10	Her questions (October 30, 2022) and comments on the response to the Feb Disinfo IM	follow_up
+P-0221	ep-feb-memo-comments-2022-10	Her questions (October 30, 2022) and comments on the response to the Feb Disinfo IM	held
+P-0222	ep-feb-memo-comments-2022-10	Her questions (October 30, 2022) and comments on the response to the Feb Disinfo IM	prepared
+P-0224	ep-feb-memo-comments-2022-10	Her questions (October 30, 2022) and comments on the response to the Feb Disinfo IM	prepared
+P-0225	ep-memo-2022-07-11-disinfo	Information memo of July 11, 2022 on disinformation, and her feedback on it	prepared
+P-0226	ep-memo-2022-07-11-disinfo	Information memo of July 11, 2022 on disinformation, and her feedback on it	planned
+P-0227	ep-senate-statement-2021-03	Her statement to the Senate (March 2021), as a reading list sums it up	held
+P-0228	ep-foreign-affairs-article-2021	"Her Foreign Affairs article ""The Can Do Power"" (Jan/Feb 2021), as a reading list sums it"	held
+P-0229	ep-confirmation-qa	Consolidated Q&A drafted for the nominee ('If confirmed, I will')	prepared
+P-0230	ep-confirmation-qa	Consolidated Q&A drafted for the nominee ('If confirmed, I will')	mention
+P-0231	ep-confirmation-qa	Consolidated Q&A drafted for the nominee ('If confirmed, I will')	prepared
+P-0232	ep-confirmation-qa	Consolidated Q&A drafted for the nominee ('If confirmed, I will')	prepared
+P-0233	ep-confirmation-qa	Consolidated Q&A drafted for the nominee ('If confirmed, I will')	mention
+P-0234	ep-drg-briefing-2021-02-02	DRG Briefing for Ambassador Power in advance of Confirmation Hearings, February 2, 2021	prepared
+P-0235	ep-drg-briefing-2021-02-02	DRG Briefing for Ambassador Power in advance of Confirmation Hearings, February 2, 2021	prepared
+P-0236	ep-drg-briefing-2021-02-02	DRG Briefing for Ambassador Power in advance of Confirmation Hearings, February 2, 2021	planned
+P-0237	ep-drg-priorities-paper-2021-04	DRG strategic priorities paper, April 2021, posted as a chapeau for a Power meeting	prepared
+P-0238	ep-feb-memo-comments-2022-10	Her questions (October 30, 2022) and comments on the response to the Feb Disinfo IM	prepared
+P-0239	ep-feb-memo-comments-2022-10	Her questions (October 30, 2022) and comments on the response to the Feb Disinfo IM	held
+P-0240	ep-feb-memo-comments-2022-10	Her questions (October 30, 2022) and comments on the response to the Feb Disinfo IM	held
+P-0241	ep-acvfa-2022-12	ACVFA: her note on presenting the IRC (October 2022) and a private breakfast with members	planned
+P-0242	ep-irc-establishment-2022	Setting up the Information Resilience Council and its coordinator (2022)	prepared
+P-0243	ep-drg-briefing-2021-02-02	DRG Briefing for Ambassador Power in advance of Confirmation Hearings, February 2, 2021	held
+P-0244	ep-drg-briefing-2021-02-02	DRG Briefing for Ambassador Power in advance of Confirmation Hearings, February 2, 2021	held
+P-0245	ep-drg-briefing-2021-02-02	DRG Briefing for Ambassador Power in advance of Confirmation Hearings, February 2, 2021	held
+P-0246	ep-drg-briefing-2021-02-02	DRG Briefing for Ambassador Power in advance of Confirmation Hearings, February 2, 2021	held
+P-0247	ep-drg-briefing-2021-02-02	DRG Briefing for Ambassador Power in advance of Confirmation Hearings, February 2, 2021	held
+P-0248	ep-drg-briefing-2021-02-02	DRG Briefing for Ambassador Power in advance of Confirmation Hearings, February 2, 2021	prepared
+P-0249	ep-drg-briefing-2021-02-02	DRG Briefing for Ambassador Power in advance of Confirmation Hearings, February 2, 2021	planned
+P-0250	ep-drg-briefing-2021-02-02	DRG Briefing for Ambassador Power in advance of Confirmation Hearings, February 2, 2021	held
+P-0251	ep-drg-briefing-2021-02-02	DRG Briefing for Ambassador Power in advance of Confirmation Hearings, February 2, 2021	held
+P-0252	ep-drg-briefing-2021-02-02	DRG Briefing for Ambassador Power in advance of Confirmation Hearings, February 2, 2021	held
+P-0253	ep-drg-briefing-2021-02-02	DRG Briefing for Ambassador Power in advance of Confirmation Hearings, February 2, 2021	held
+P-0254	ep-drg-briefing-2021-02-02	DRG Briefing for Ambassador Power in advance of Confirmation Hearings, February 2, 2021	held
+P-0255	ep-drg-briefing-2021-02-02	DRG Briefing for Ambassador Power in advance of Confirmation Hearings, February 2, 2021	held
+P-0256	ep-drg-briefing-2021-02-02	DRG Briefing for Ambassador Power in advance of Confirmation Hearings, February 2, 2021	held
+P-0257	ep-drg-briefing-2021-02-02	DRG Briefing for Ambassador Power in advance of Confirmation Hearings, February 2, 2021	held
+P-0258	ep-drg-briefing-2021-02-02	DRG Briefing for Ambassador Power in advance of Confirmation Hearings, February 2, 2021	mention
+P-0259	ep-drg-briefing-2021-02-02	DRG Briefing for Ambassador Power in advance of Confirmation Hearings, February 2, 2021	held
+P-0260	ep-drg-briefing-2021-02-02	DRG Briefing for Ambassador Power in advance of Confirmation Hearings, February 2, 2021	held
+P-0261	ep-drg-briefing-2021-02-02	DRG Briefing for Ambassador Power in advance of Confirmation Hearings, February 2, 2021	held
+P-0262	ep-drg-briefing-2021-02-02	DRG Briefing for Ambassador Power in advance of Confirmation Hearings, February 2, 2021	held
+P-0263	ep-npc-remarks-2022-06-07	"Remarks at the National Press Club, ""A Global Revolution of Dignity"", June 7, 2022"	held
+P-0265	ep-socom-2021-12	"A planned visit to SOCOM ""in Feb/March"" and a memo on mis/dis/mal info work (Dec 17, 2021)"	planned
+P-0266	ep-socom-2021-12	"A planned visit to SOCOM ""in Feb/March"" and a memo on mis/dis/mal info work (Dec 17, 2021)"	mention
+P-0267	ep-socom-2021-12	"A planned visit to SOCOM ""in Feb/March"" and a memo on mis/dis/mal info work (Dec 17, 2021)"	planned
+P-0268	ep-socom-2021-12	"A planned visit to SOCOM ""in Feb/March"" and a memo on mis/dis/mal info work (Dec 17, 2021)"	planned
+P-0269	ep-doc-publication-057	Staff Chat Log	planned
+P-0270	ep-doc-publication-057	Staff Chat Log	arranged
+P-0271	ep-doc-publication-057	Staff Chat Log	arranged
+P-0272	ep-disinfo-push-2022-01	SP pushing for an interagency process on disinformation (e-mails of January 18, 2022)	held
+P-0273	ep-disinfo-push-2022-01	SP pushing for an interagency process on disinformation (e-mails of January 18, 2022)	held
+P-0274	ep-disinfo-push-2022-01	SP pushing for an interagency process on disinformation (e-mails of January 18, 2022)	held
+P-0275	ep-disinfo-push-2022-01	SP pushing for an interagency process on disinformation (e-mails of January 18, 2022)	planned
+P-0277	ep-disinfo-push-2022-01	SP pushing for an interagency process on disinformation (e-mails of January 18, 2022)	planned
+P-0278	ep-disinfo-push-2022-01	SP pushing for an interagency process on disinformation (e-mails of January 18, 2022)	planned
+P-0279	ep-irc-establishment-2022	Setting up the Information Resilience Council and its coordinator (2022)	held
+P-0280	ep-russia-advocates-2023-05-30	Administrator Power's Meeting with Russian Democracy Advocates, May 30, 2023	follow_up
+P-0281	ep-russia-advocates-2023-05-30	Administrator Power's Meeting with Russian Democracy Advocates, May 30, 2023	held
+P-0282	ep-russia-advocates-2023-05-30	Administrator Power's Meeting with Russian Democracy Advocates, May 30, 2023	held
+P-0283	ep-russia-advocates-2023-05-30	Administrator Power's Meeting with Russian Democracy Advocates, May 30, 2023	held
+P-0284	ep-russia-advocates-2023-05-30	Administrator Power's Meeting with Russian Democracy Advocates, May 30, 2023	held
+P-0285	ep-russia-advocates-2023-05-30	Administrator Power's Meeting with Russian Democracy Advocates, May 30, 2023	held
+P-0286	ep-russia-advocates-2023-05-30	Administrator Power's Meeting with Russian Democracy Advocates, May 30, 2023	held
+P-0287	ep-youtube-mohan-davos-2024-01	Meeting of Administrator Power with YouTube CEO Neal Mohan at Davos 2024	planned
+P-0288	ep-youtube-mohan-davos-2024-01	Meeting of Administrator Power with YouTube CEO Neal Mohan at Davos 2024	planned
+P-0289	ep-youtube-mohan-davos-2024-01	Meeting of Administrator Power with YouTube CEO Neal Mohan at Davos 2024	prepared
+P-0291	ep-meta-clegg-prior-exchange	A previous exchange of Administrator Power and Nick Clegg, cited December 17, 2022	held
+P-0292	ep-fmi-oped-proposal	A public event or op-ed by A/AID on information manipulation, weighed in an FMI paper	planned
+P-0293	ep-youtube-wojcicki-request-2022-04	Request from YouTube CEO Susan Wojcicki to meet Administrator Power on April 28 and 29	asked
+P-0294	ep-youtube-wojcicki-request-2022-04	Request from YouTube CEO Susan Wojcicki to meet Administrator Power on April 28 and 29	asked
+P-0295	ep-youtube-wojcicki-request-2022-04	Request from YouTube CEO Susan Wojcicki to meet Administrator Power on April 28 and 29	asked
+P-0298	ep-youtube-russia-2022-12	Her discussion with a YouTube official on Russia demonetization, cited December 22, 2022	held
+P-0299	ep-youtube-wojcicki-meeting	Meeting of Administrator Power and YouTube CEO Susan Wojcicki, and the work after it	held
+P-0300	ep-doc-publication-123	Injunction and Content Moderation Talking points for the committee folks	prepared
+P-0301	ep-youtube-mohan-davos-2024-01	Meeting of Administrator Power with YouTube CEO Neal Mohan at Davos 2024	follow_up
+P-0302	ep-youtube-mohan-davos-2024-01	Meeting of Administrator Power with YouTube CEO Neal Mohan at Davos 2024	held
+P-0303	ep-youtube-mohan-davos-2024-01	Meeting of Administrator Power with YouTube CEO Neal Mohan at Davos 2024	held
+P-0304	ep-nsc-slovakia-2022-04	Her e-mails with an NSC official on Slovakia, Moldova and her call with Clegg, April 2022	held
+P-0305	ep-nsc-slovakia-2022-04	Her e-mails with an NSC official on Slovakia, Moldova and her call with Clegg, April 2022	held
+P-0306	ep-nsc-slovakia-2022-04	Her e-mails with an NSC official on Slovakia, Moldova and her call with Clegg, April 2022	prepared
+P-0307	ep-nsc-slovakia-2022-04	Her e-mails with an NSC official on Slovakia, Moldova and her call with Clegg, April 2022	prepared
+P-0308	ep-nsc-slovakia-2022-04	Her e-mails with an NSC official on Slovakia, Moldova and her call with Clegg, April 2022	held
+P-0309	ep-nsc-slovakia-2022-04	Her e-mails with an NSC official on Slovakia, Moldova and her call with Clegg, April 2022	held
+P-0311	ep-nsc-slovakia-2022-04	Her e-mails with an NSC official on Slovakia, Moldova and her call with Clegg, April 2022	asked
+P-0312	ep-nsc-slovakia-2022-04	Her e-mails with an NSC official on Slovakia, Moldova and her call with Clegg, April 2022	prepared
+P-0313	ep-meta-gac-meeting-2024-06	The Administrator's meeting with Meta's President of Global Affairs; no readout, June 2024	follow_up
+P-0314	ep-meta-gac-meeting-2024-06	The Administrator's meeting with Meta's President of Global Affairs; no readout, June 2024	follow_up
+P-0315	ep-meta-gac-meeting-2024-06	The Administrator's meeting with Meta's President of Global Affairs; no readout, June 2024	follow_up
+P-0316	ep-meta-gac-meeting-2024-06	The Administrator's meeting with Meta's President of Global Affairs; no readout, June 2024	follow_up
+P-0317	ep-voices-initiative-2022-06	Launch of the Voices Initiative at the Summit of the Americas, cited July 26, 2022	held
+P-0318	ep-youtube-wojcicki-meeting	Meeting of Administrator Power and YouTube CEO Susan Wojcicki, and the work after it	held
+P-0319	ep-meta-misinfo-concerns-2022-07	Misinformation concerns she raised with Meta, cited by Meta to an Assistant Administrator	held
+P-0321	ep-microsoft-smith-2021-12-16	Press readout of a meeting with Microsoft President Brad Smith, dated December 16, 2021, and its drafting	arranged
+P-0322	ep-microsoft-smith-2021-12-16	Press readout of a meeting with Microsoft President Brad Smith, dated December 16, 2021, and its drafting	arranged
+P-0323	ep-microsoft-smith-2021-12-16	Press readout of a meeting with Microsoft President Brad Smith, dated December 16, 2021, and its drafting	planned
+P-0324	ep-youtube-mohan-dinner-2023-03	Invitation to a private dinner with YouTube head Neal Mohan, March 29, 2023	declined
+P-0325	ep-youtube-mohan-dinner-2023-03	Invitation to a private dinner with YouTube head Neal Mohan, March 29, 2023	arranged
+P-0326	ep-youtube-mohan-dinner-2023-03	Invitation to a private dinner with YouTube head Neal Mohan, March 29, 2023	follow_up
+P-0327	ep-youtube-mohan-dinner-2023-03	Invitation to a private dinner with YouTube head Neal Mohan, March 29, 2023	asked
+P-0328	ep-youtube-wojcicki-meeting	Meeting of Administrator Power and YouTube CEO Susan Wojcicki, and the work after it	held
+P-0329	ep-youtube-wojcicki-meeting	Meeting of Administrator Power and YouTube CEO Susan Wojcicki, and the work after it	follow_up
+P-0330	ep-youtube-mohan-dinner-2023-03	Invitation to a private dinner with YouTube head Neal Mohan, March 29, 2023	arranged
+P-0331	ep-youtube-mohan-davos-2024-01	Meeting of Administrator Power with YouTube CEO Neal Mohan at Davos 2024	asked
+P-0332	ep-youtube-mohan-davos-2024-01	Meeting of Administrator Power with YouTube CEO Neal Mohan at Davos 2024	asked
+P-0333	ep-meta-clegg-2022-04-27	Meeting of Administrator Power and Meta's Nick Clegg, April 27, 2022	arranged
+P-0334	ep-meta-clegg-2022-04-27	Meeting of Administrator Power and Meta's Nick Clegg, April 27, 2022	arranged
+P-0335	ep-meta-clegg-2022-04-27	Meeting of Administrator Power and Meta's Nick Clegg, April 27, 2022	arranged
+P-0336	ep-meta-clegg-2022-04-27	Meeting of Administrator Power and Meta's Nick Clegg, April 27, 2022	arranged
+P-0337	ep-meta-clegg-2022-04-27	Meeting of Administrator Power and Meta's Nick Clegg, April 27, 2022	arranged
+P-0338	ep-meta-clegg-2022-04-27	Meeting of Administrator Power and Meta's Nick Clegg, April 27, 2022	arranged
+P-0339	ep-meta-clegg-2022-04-27	Meeting of Administrator Power and Meta's Nick Clegg, April 27, 2022	arranged
+P-0340	ep-meta-clegg-2022-04-27	Meeting of Administrator Power and Meta's Nick Clegg, April 27, 2022	arranged
+P-0341	ep-meta-clegg-2022-04-27	Meeting of Administrator Power and Meta's Nick Clegg, April 27, 2022	arranged
+P-0342	ep-meta-clegg-2022-04-27	Meeting of Administrator Power and Meta's Nick Clegg, April 27, 2022	arranged
+P-0343	ep-meta-clegg-2022-04-27	Meeting of Administrator Power and Meta's Nick Clegg, April 27, 2022	asked
+P-0345	ep-youtube-wojcicki-meeting	Meeting of Administrator Power and YouTube CEO Susan Wojcicki, and the work after it	held
+P-0346	ep-youtube-wojcicki-meeting	Meeting of Administrator Power and YouTube CEO Susan Wojcicki, and the work after it	follow_up
+P-0347	ep-youtube-wojcicki-meeting	Meeting of Administrator Power and YouTube CEO Susan Wojcicki, and the work after it	held
+P-0348	ep-youtube-wojcicki-meeting	Meeting of Administrator Power and YouTube CEO Susan Wojcicki, and the work after it	follow_up
+P-0349	ep-youtube-execs-request-2022-11	"YouTube senior executives would love to see her ""in early December"" (November 18, 2022)"	asked
+P-0350	ep-guatemala-barrios-2022-11	Judge Yassmin Barrios: her concern cited in a USAID e-mail to Facebook, November 2022	held
+P-0351	ep-meta-summit-americas-2022-06	Meta's request for Nick Clegg to see her at the Summit of the Americas, June 2022	declined
+P-0352	ep-meta-summit-americas-2022-06	Meta's request for Nick Clegg to see her at the Summit of the Americas, June 2022	arranged
+P-0353	ep-meta-summit-americas-2022-06	Meta's request for Nick Clegg to see her at the Summit of the Americas, June 2022	arranged
+P-0354	ep-meta-summit-americas-2022-06	Meta's request for Nick Clegg to see her at the Summit of the Americas, June 2022	asked
+P-0355	ep-meta-summit-americas-2022-06	Meta's request for Nick Clegg to see her at the Summit of the Americas, June 2022	arranged
+P-0356	ep-meta-summit-americas-2022-06	Meta's request for Nick Clegg to see her at the Summit of the Americas, June 2022	asked
+P-0357	ep-meta-clegg-2022-04-27	Meeting of Administrator Power and Meta's Nick Clegg, April 27, 2022	held
+P-0358	ep-meta-summit-americas-2022-06	Meta's request for Nick Clegg to see her at the Summit of the Americas, June 2022	arranged
+P-0359	ep-meta-clegg-2022-04-27	Meeting of Administrator Power and Meta's Nick Clegg, April 27, 2022	follow_up
+P-0360	ep-meta-clegg-2022-04-27	Meeting of Administrator Power and Meta's Nick Clegg, April 27, 2022	follow_up
+P-0361	ep-meta-summit-americas-2022-06	Meta's request for Nick Clegg to see her at the Summit of the Americas, June 2022	asked
+P-0362	ep-meta-clegg-2022-04-27	Meeting of Administrator Power and Meta's Nick Clegg, April 27, 2022	held
+P-0363	ep-tigray-weeknd-2021-06	Proposed Instagram Live event of Ambassador Power and The Weeknd on Tigray, June 2021	planned
+P-0364	ep-tigray-weeknd-2021-06	Proposed Instagram Live event of Ambassador Power and The Weeknd on Tigray, June 2021	planned
+P-0365	ep-tigray-weeknd-2021-06	Proposed Instagram Live event of Ambassador Power and The Weeknd on Tigray, June 2021	planned
+P-0366	ep-tigray-weeknd-2021-06	Proposed Instagram Live event of Ambassador Power and The Weeknd on Tigray, June 2021	planned
+P-0367	ep-poland-trip-2022-03	The Administrator landed in Poland (Mar 25, 2022), cited in rescheduling with Facebook	held
+P-0368	ep-poland-trip-2022-03	The Administrator landed in Poland (Mar 25, 2022), cited in rescheduling with Facebook	mention
+P-0369	ep-twitter-spaces-2022-05-03	Twitter Spaces conversation with Ukrainian journalists on World Press Freedom Day, May 3	arranged
+P-0370	ep-twitter-spaces-2022-05-03	Twitter Spaces conversation with Ukrainian journalists on World Press Freedom Day, May 3	arranged
+P-0371	ep-twitter-spaces-2022-05-03	Twitter Spaces conversation with Ukrainian journalists on World Press Freedom Day, May 3	arranged
+P-0372	ep-twitter-spaces-2022-05-03	Twitter Spaces conversation with Ukrainian journalists on World Press Freedom Day, May 3	planned
+P-0373	ep-meta-summit-americas-2022-06	Meta's request for Nick Clegg to see her at the Summit of the Americas, June 2022	planned
+P-0374	ep-meta-clegg-2022-04-27	Meeting of Administrator Power and Meta's Nick Clegg, April 27, 2022	planned
+P-0375	ep-youtube-wojcicki-meeting	Meeting of Administrator Power and YouTube CEO Susan Wojcicki, and the work after it	planned
+P-0376	ep-youtube-wojcicki-meeting	Meeting of Administrator Power and YouTube CEO Susan Wojcicki, and the work after it	held
+P-0377	ep-colombia-trip-2022-08	The Administrator's trip to Colombia (Bogota), mentioned August 9, 2022	held
+P-0378	ep-colombia-trip-2022-08	The Administrator's trip to Colombia (Bogota), mentioned August 9, 2022	mention
+P-0379	ep-youtube-wojcicki-meeting	Meeting of Administrator Power and YouTube CEO Susan Wojcicki, and the work after it	follow_up
+P-0380	ep-youtube-wojcicki-meeting	Meeting of Administrator Power and YouTube CEO Susan Wojcicki, and the work after it	follow_up
+P-0381	ep-youtube-wojcicki-meeting	Meeting of Administrator Power and YouTube CEO Susan Wojcicki, and the work after it	held
+P-0382	ep-youtube-wojcicki-meeting	Meeting of Administrator Power and YouTube CEO Susan Wojcicki, and the work after it	follow_up
+P-0383	ep-youtube-wojcicki-meeting	Meeting of Administrator Power and YouTube CEO Susan Wojcicki, and the work after it	held
+P-0384	ep-youtube-wojcicki-meeting	Meeting of Administrator Power and YouTube CEO Susan Wojcicki, and the work after it	follow_up
+P-0385	ep-youtube-wojcicki-meeting	Meeting of Administrator Power and YouTube CEO Susan Wojcicki, and the work after it	asked
+P-0386	ep-microsoft-smith-2021-12-16	Press readout of a meeting with Microsoft President Brad Smith, dated December 16, 2021, and its drafting	prepared
+P-0387	ep-microsoft-smith-2021-12-16	Press readout of a meeting with Microsoft President Brad Smith, dated December 16, 2021, and its drafting	prepared
+P-0388	ep-microsoft-smith-2021-12-16	Press readout of a meeting with Microsoft President Brad Smith, dated December 16, 2021, and its drafting	prepared
+P-0389	ep-google-meeting-undated	A meeting with SP that a Google government affairs manager attended (undated)	held
+P-0390	ep-add-announcement-s4d	Announcement of Advancing Digital Democracy during the Summit for Democracy	held
+P-0391	ep-youtube-wojcicki-meeting	Meeting of Administrator Power and YouTube CEO Susan Wojcicki, and the work after it	held
+P-0392	ep-youtube-wojcicki-meeting	Meeting of Administrator Power and YouTube CEO Susan Wojcicki, and the work after it	planned
+P-0393	ep-staff-chat-2021-01-24	Two DRG staff chat about talking points for her and about her book, January 24, 2021	prepared
+P-0394	ep-staff-chat-2021-01-24	Two DRG staff chat about talking points for her and about her book, January 24, 2021	mention
+P-0395	ep-staff-chat-2021-01-24	Two DRG staff chat about talking points for her and about her book, January 24, 2021	mention
+P-0396	ep-staff-chat-2021-01-24	Two DRG staff chat about talking points for her and about her book, January 24, 2021	mention
+P-0397	ep-staff-chat-2021-01-24	Two DRG staff chat about talking points for her and about her book, January 24, 2021	mention
+P-0398	ep-staff-chat-2021-01-24	Two DRG staff chat about talking points for her and about her book, January 24, 2021	mention
+P-0399	ep-staff-chat-2021-01-24	Two DRG staff chat about talking points for her and about her book, January 24, 2021	mention
+P-0400	ep-staff-chat-2021-01-24	Two DRG staff chat about talking points for her and about her book, January 24, 2021	mention
+P-0401	ep-irc-establishment-2022	Setting up the Information Resilience Council and its coordinator (2022)	planned

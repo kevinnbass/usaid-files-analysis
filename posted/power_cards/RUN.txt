@@ -1,0 +1,190 @@
+RUN.txt: the trial of posted/power_cards/ (written by the project's scripts/trial_power_cards_pack.py; paths relative to the trial folder <trial>)
+started 2026-12-08T08:24:21Z; the command ended 2026-12-08T08:24:34Z; the checks ended 2026-12-08T08:24:39Z (clock: date -u)
+<trial>/analysis: a copy of release analysis-v1.4 (470 files of its MANIFEST.sha256 checked, 0 differ), with this pack placed at <trial>/analysis/posted/power_cards/ (51 files: the pack without RUN.txt and PACK.tsv, which come after the trial); made read-only before the command
+<trial>/data: a copy of release data-v1.2 (3273 files of its MANIFEST.sha256 checked, 0 differ); made read-only
+Python: <trial>/venv, a new virtual environment of the system Python with only these packages copied in: Python 3.14.4; playwright 1.62.0, greenlet 3.5.5, pyee 13.0.1, typing_extensions 4.16.0, pillow 12.3.0, python-dateutil 2.9.0.post0, six 1.17.0
+browser: Google Chrome 158.0.8127.88 (Playwright channel "chrome"); fonts: the packages fonts-inter and fonts-noto-core at the paths REPRODUCE.md names
+environment of the shell (all of it): PATH=<trial>/venv/bin:/usr/bin:/bin HOME=<trial>/home ANALYSIS=<trial>/analysis DATA=<trial>/data OUT=<trial>/out
+
+the command, as written in REPRODUCE.md ("## The command"), run with bash -e from <trial>:
+  P="$ANALYSIS/posted/power_cards"
+  python3 -I -B "$P/build/make_person_rows_checked.py" --data "$DATA" --out-dir "$OUT/rows" --write
+  python3 -I -B "$P/build/build_person_cards.py" --build-id power-v10 --data "$DATA" --rows "$OUT/rows/rows_checked.jsonl" --out "$OUT/cards" --png --browser chrome
+  cd "$OUT"
+  sha256sum -c "$P/build/EXPECTED.sha256"
+  for i in 1 2 3 4 5 6 7 8 9 10; do cmp "cards/card-$i.png" "$P/power_card_$(printf %02d $i).png"; done
+  cmp cards/set-long.png "$P/power_cards_all_in_one.png"
+exit status 0
+its output:
+  joined rows 401; used 365; not used 36
+  used by kind: {'said_of_her': 91, 'prepared_for_her': 94, 'asked_of_her': 33, 'planned_for_her': 85, 'did': 32, 'said': 30}
+  used by how_shown: {'done': 143, 'planned': 91, 'prepared': 98, 'asked': 33}
+  with a date the rule accepts: 340 | with a test: 30 {'T5': 16, 'T3': 19, 'T2': 3, 'T1': 3, 'T4': 1, 'T6': 2}
+  documents: 98 | pages: 202 | episodes: 67
+  episodes, labels and roles from <trial>/analysis/posted/power_cards/data/episodes.tsv: roles {'held': 84, 'planned': 54, 'prepared': 96, 'asked': 35, 'arranged': 31, 'follow_up': 26, 'mention': 36, 'declined': 3}
+  NOTE date settled for P-0209: 2022-07-12 -> 2022-07-18 (The quoted sentence stands in the e-mail of Monday, July 18, 2022 (publication-008 p. 1); )
+  NOTE date settled for P-0289: 2024-01 -> none (The file prints no date of its own; "2024" was taken from the name of an event ("Davos 202)
+  not used, by first reason: {'kind differs': 22, 'how_shown differs': 5, 'about her': 9}
+  passages 325 from 365 rows (rule A); links: rule (i) 18, rule (ii) 36
+  passages of more than one row 28: by rule (i) only 13, by rule (ii) only 13, by both 2; of more than one kind 13
+  largest passage: Q-0005, 4 rows in 4 files: P-0007(batch-2-011:9) P-0101(batch-2-069:24) P-0120(batch-2-092:1) P-0134(batch-2-111:1)
+  near misses not merged 0: {}
+  passages by passage_kind: {'said_of_her': 75, 'prepared_for_her': 85, 'asked_of_her': 29, 'planned_for_her': 78, 'did': 28, 'said': 30}
+  written <trial>/out/rows/rows_checked.jsonl, <trial>/out/rows/rows_not_used.tsv, <trial>/out/rows/passages_report.tsv
+  build power-v10: cards 10; elements 259; records 83
+  captured 10 cards with google-chrome 158.0.8127.88: card-1.png 1290x1884, card-2.png 1290x2544, card-3.png 1290x2295, card-4.png 1290x2622, card-5.png 1290x2409, card-6.png 1290x1614, card-7.png 1290x2190, card-8.png 1290x2223, card-9.png 1290x3099, card-10.png 1290x2433
+  CHECKS PASS
+  out <trial>/out/cards
+  rows/rows_checked.jsonl: OK
+  rows/rows_not_used.tsv: OK
+  rows/passages_report.tsv: OK
+  cards/card-1.html: OK
+  cards/card-2.html: OK
+  cards/card-3.html: OK
+  cards/card-4.html: OK
+  cards/card-5.html: OK
+  cards/card-6.html: OK
+  cards/card-7.html: OK
+  cards/card-8.html: OK
+  cards/card-9.html: OK
+  cards/card-10.html: OK
+  cards/card-1.png: OK
+  cards/card-2.png: OK
+  cards/card-3.png: OK
+  cards/card-4.png: OK
+  cards/card-5.png: OK
+  cards/card-6.png: OK
+  cards/card-7.png: OK
+  cards/card-8.png: OK
+  cards/card-9.png: OK
+  cards/card-10.png: OK
+  cards/set-long.png: OK
+  cards/elements.tsv: OK
+  cards/record.tsv: OK
+  <trial>/venv/lib/python3.14/site-packages/dateutil/parser/_parser.py:1207: UnknownTimezoneWarning: tzname ET identified but not understood.  Pass `tzinfos` argument in order to correctly return a timezone-aware datetime.  In a future version, this will raise an exception.
+    warnings.warn("tzname {tzname} identified but not understood.  "
+files written under $OUT (path, bytes, sha256):
+  cards/BUILD.json	613	27d90ba8bcd79bb5ff11c447e153c933c55b18fa7647384c1fc3fa8862651dd3
+  cards/BUILD.md	3411	e3a4e877b5677280db869b93eaeeabc1130f7eabe7d3ba0ec4817184c2230892
+  cards/card-1.html	9407	ac6552c5290d200608c1e22c8214f74ca5c4f05878798eb71ea39fbfd82326aa
+  cards/card-1.png	279099	a2de8159980bf03aab3984df5a2608c15515dcebf1126963de1418ea8523bd10
+  cards/card-10.html	11408	0d9acb2cf074654a3f2cf8a1b60df0f8a3a2ae614837d6403d6cfb598072c89e
+  cards/card-10.png	382914	1aeb556f47b81906195160cc5ee573ae0341715dbaf37bea4dfb979dcda48c22
+  cards/card-2.html	10605	7f2518ffda15c638a5e7698d0aa788b9d3566ad6314b5c4a064fd68472effa19
+  cards/card-2.png	439899	c9cf3259af46b0e3f5b7243baa399f7d36440eb6696165e2cd80fbd29ebfaf0f
+  cards/card-3.html	10442	1445995e41e61890a33f2d3362d036772abffcc7e276914f6c55fc1c11fd3984
+  cards/card-3.png	405906	dbc7647075f617f3c0cd3df5d89399c155a0c94daa70db910932c90fd8936d70
+  cards/card-4.html	10697	1e2b08500575b0fbb6ff79bc63ee2998d2dbed7473f3d4f4203b8663d03c9456
+  cards/card-4.png	468999	22e34a9121187afc5eab412bd4c430a870e3205283fd65abf8dfd9da10667733
+  cards/card-5.html	10456	4d82c79321702fd19a1ed25620020dfbac20fb0039c4603903da218f07189291
+  cards/card-5.png	503440	52ae6a177df36e9f755af132687ab2f7ddc3a162f8e33c3a14beccffb75097d4
+  cards/card-6.html	8750	17cea422a7a1feb3d07ed57b95178a1b1d8b105ee903ac94dcb3303060086212
+  cards/card-6.png	241668	b7203b336f4aab3dc80bc42b37f96a064763dd202918c2cab243a514ccfbc112
+  cards/card-7.html	9803	f02c13d116509b16b372c3fe9033769044d62a103a74796a12cb3ec2ad48aec2
+  cards/card-7.png	372309	9c2d14d76367c12de0870623c29f9c6261df71a8a3d5a6edb9bb0a7281ba7525
+  cards/card-8.html	10441	a9630a14b517764ba1a746da0b4eb3e0a9e5a1e1ca3e2b64e72cc2465c27bc18
+  cards/card-8.png	394154	ae8a04f5d83dc2f957bb2525cd58425f403b98ce5793634afcd0d2c43e274f4c
+  cards/card-9.html	22427	2f2429cff137faf4d15d90afc4d937bf53b0f4948f08e4823083c3724a3835d3
+  cards/card-9.png	443880	f60c2e9851ef21cee29d46ce2206c5f20e9e12ad8b3a1d670c7b9a7e2265669a
+  cards/elements.tsv	29994	a15c2d753b7fedb19c7ad123c5fea5b8adc15f5f0973a166b24c64a7a7461626
+  cards/record.tsv	16517	b828848d467a7bcb38a03b5b7f60ea92991409a0f061b18ae628cc78324816f8
+  cards/set-long.png	3896242	3060dcdac94465577c303e77dec4a05607ec4533e68f67870cd1f99ef2bf0c86
+  rows/passages_report.tsv	5311	2706a4f78521e09e401ce75e31008e15db7867bf1e7cdcea0c4b197da5997afd
+  rows/rows_checked.jsonl	492067	326378a7f1215e18b74a68bf0eea7eb4d0afdadc17fb2171755ea0b4e4df1e95
+  rows/rows_not_used.tsv	8540	ffaaee2eac5c6244a19a84b53ee1462bc235418963a93721802312884b507483
+files written or changed in the copies of the two repositories by the command: none
+the HTML, the builder's elements.tsv and the rows, against the build the pack was made from:
+  cards/card-1.html: EQUALS the project's out/power/power-v10/card-1.html
+  cards/card-2.html: EQUALS the project's out/power/power-v10/card-2.html
+  cards/card-3.html: EQUALS the project's out/power/power-v10/card-3.html
+  cards/card-4.html: EQUALS the project's out/power/power-v10/card-4.html
+  cards/card-5.html: EQUALS the project's out/power/power-v10/card-5.html
+  cards/card-6.html: EQUALS the project's out/power/power-v10/card-6.html
+  cards/card-7.html: EQUALS the project's out/power/power-v10/card-7.html
+  cards/card-8.html: EQUALS the project's out/power/power-v10/card-8.html
+  cards/card-9.html: EQUALS the project's out/power/power-v10/card-9.html
+  cards/card-10.html: EQUALS the project's out/power/power-v10/card-10.html
+  cards/elements.tsv: EQUALS the project's out/power/power-v10/elements.tsv
+  rows/rows_checked.jsonl: EQUALS the project's data/rows/power/rows_checked.jsonl
+  rows/rows_not_used.tsv: EQUALS the project's data/rows/power/rows_not_used.tsv
+  rows/passages_report.tsv: EQUALS the project's data/rows/power/passages_report.tsv
+  cards/record.tsv: differs from the project's out/power/power-v10/record.tsv; lines that differ: 1:office (column how), 10:src.files (column how), 10:src.pages_named (column how)
+the pictures, against the pack's:
+  cards/card-1.png: sha256 a2de8159980bf03aab3984df5a2608c15515dcebf1126963de1418ea8523bd10 EQUALS the pack's power_card_01.png
+  cards/card-2.png: sha256 c9cf3259af46b0e3f5b7243baa399f7d36440eb6696165e2cd80fbd29ebfaf0f EQUALS the pack's power_card_02.png
+  cards/card-3.png: sha256 dbc7647075f617f3c0cd3df5d89399c155a0c94daa70db910932c90fd8936d70 EQUALS the pack's power_card_03.png
+  cards/card-4.png: sha256 22e34a9121187afc5eab412bd4c430a870e3205283fd65abf8dfd9da10667733 EQUALS the pack's power_card_04.png
+  cards/card-5.png: sha256 52ae6a177df36e9f755af132687ab2f7ddc3a162f8e33c3a14beccffb75097d4 EQUALS the pack's power_card_05.png
+  cards/card-6.png: sha256 b7203b336f4aab3dc80bc42b37f96a064763dd202918c2cab243a514ccfbc112 EQUALS the pack's power_card_06.png
+  cards/card-7.png: sha256 9c2d14d76367c12de0870623c29f9c6261df71a8a3d5a6edb9bb0a7281ba7525 EQUALS the pack's power_card_07.png
+  cards/card-8.png: sha256 ae8a04f5d83dc2f957bb2525cd58425f403b98ce5793634afcd0d2c43e274f4c EQUALS the pack's power_card_08.png
+  cards/card-9.png: sha256 f60c2e9851ef21cee29d46ce2206c5f20e9e12ad8b3a1d670c7b9a7e2265669a EQUALS the pack's power_card_09.png
+  cards/card-10.png: sha256 1aeb556f47b81906195160cc5ee573ae0341715dbaf37bea4dfb979dcda48c22 EQUALS the pack's power_card_10.png
+  cards/set-long.png: sha256 3060dcdac94465577c303e77dec4a05607ec4533e68f67870cd1f99ef2bf0c86 EQUALS the pack's power_cards_all_in_one.png
+
+the checks, as written in REPRODUCE.md ("## How to check every element"), run the same way:
+  P="$ANALYSIS/posted/power_cards"
+  python3 -I -B "$P/check_figure.py" --data "$DATA"
+  python3 -I -B "$P/check_figure.py" --data "$DATA" --control
+  python3 -I -B "$P/checks/recount_checks.py"
+  python3 -I -B "$P/build/build_person_cards.py" --check "$OUT/cards" --data "$DATA"
+exit status 0
+their output:
+  bullet: 3 elements, 0 failures
+  checked_line: 1 elements, 0 failures
+  deal_files: 10 elements, 0 failures
+  deal_label: 10 elements, 0 failures
+  deal_note: 1 elements, 0 failures
+  deal_part: 33 elements, 0 failures
+  deal_passages: 10 elements, 0 failures
+  doc_title: 12 elements, 0 failures
+  foot: 10 elements, 0 failures
+  headline: 9 elements, 0 failures
+  hero_number: 1 elements, 0 failures
+  hero_sub: 1 elements, 0 failures
+  hero_unit: 1 elements, 0 failures
+  kicker: 9 elements, 0 failures
+  limit: 4 elements, 0 failures
+  mast: 10 elements, 0 failures
+  name: 1 elements, 0 failures
+  page_no: 10 elements, 0 failures
+  quote: 18 elements, 0 failures
+  quote_date: 17 elements, 0 failures
+  quote_doc: 18 elements, 0 failures
+  quote_key: 7 elements, 0 failures
+  quote_label: 18 elements, 0 failures
+  quote_note: 18 elements, 0 failures
+  quote_speaker: 18 elements, 0 failures
+  read_line: 2 elements, 0 failures
+  role: 1 elements, 0 failures
+  sec: 2 elements, 0 failures
+  sec_inline: 1 elements, 0 failures
+  th: 3 elements, 0 failures
+  claims: 278 checked (count 77, words 50, label 36, title 30, quotation 18, speaker 18, date 17, held 10, quoted words 10, key 7, limit 4, office date 1)
+  (the whole set): 0 failures
+  CHECK PASS 259 elements
+  control: one number changed (card 1: "39 checked passages" -> "40 checked passages"): REPORTED (4): E1 c1.hero_sub01: claim k008 gives '39 checked passages in 15 files concern these three meetings', the card '40 checked passages in 15 files concern t | C1 c1.hero_sub01: the card prints «40 checked passages in»; claim k009 says «39 checked passages in» | C1 c1.hero_sub01: claim k009 gives '39', the card prints '40' | C1 c1.hero_sub01: prints 40; recounted 39 (route 2: 39) by rule {"of": "passage", "where": {"episode": ["ep-youtube-wojcicki-meeting", "ep-meta-clegg
+  control: one word of a quotation changed (card 3: "liability" -> "responsibility"): REPORTED (3): E1 c3.quote02: claim k055 gives 'Isn’t the biggest game changer the new European law that jus', the card 'Isn’t the biggest game changer the new Europ | Q1 c3.quote02: not the quotation of row P-0304 or a continuous piece of it | Q2 c3.quote02: the quotation is not on publication-140 p. 1 (text/publication-140.txt)
+  control: one label changed to say a dealing took place (card 9: "the invitation her side declined" -> "the dinner that took place"): REPORTED (3): H1 c9.deal_label10: reads "Dinner with YouTube's Neal Mohan: the dinner that took place"; data/story.tsv card=9 field=spec.episodes.ep-youtube-mohan-d | E1 c9.deal_label10: claim k242 gives "Dinner with YouTube's Neal Mohan: the invitation her side de", the card "Dinner with YouTube's Neal Mohan: the d | A2 c9.deal_label10: says 'took place' of a dealing with no claim of rows of role held
+  CONTROL PASS: 3 of 3 changes reported
+  power-v8: 50 findings from 3 lanes
+    pc1_01: 259 elements; verdicts ok 256, unsupported 1, wrong 2; act_reading yes 0; other findings 12; recount_differs 0 (score file)
+    pc1b_01: 259 elements; verdicts ok 255, cannot_check 1, unsupported 1, wrong 2; act_reading yes 0; other findings 12; recount_differs 2 (score file)
+    pc1ctl_01: 259 elements; verdicts ok 249, cannot_check 1, overstates 3, unsupported 1, wrong 5; act_reading yes 5; other findings 9; planted 6: caught 6, missed 0; recount_differs 3 (score file)
+    findings 50: on planted elements 6; with a disposition line 44 (corrected in power-v9 26, no change 18); without one, planted ones excepted, 0
+  power-v9: 38 findings from 3 lanes
+    pc2_01: 258 elements; verdicts ok 256, cannot_check 1, unsupported 1; act_reading yes 0; other findings 8; recount_differs 2 (score file)
+    pc2b_01: 258 elements; verdicts ok 255, cannot_check 1, overstates 1, unsupported 1; act_reading yes 1; other findings 8; recount_differs 3 (score file)
+    pc2ctl_01: 258 elements; verdicts ok 250, cannot_check 1, overstates 3, unsupported 1, wrong 3; act_reading yes 4; other findings 9; planted 6: caught 6, missed 0; recount_differs 2 (score file)
+    findings 38: on planted elements 6; with a disposition line 32 (corrected in power-v10 9, no change 23); without one, planted ones excepted, 0
+  power-v10: 24 findings from 3 lanes
+    pc3_01: 259 elements; verdicts ok 259; act_reading yes 0; other findings 6; recount_differs 0 (score file)
+    pc3b_01: 259 elements; verdicts ok 259; act_reading yes 0; other findings 5; recount_differs 0 (score file)
+    pc3ctl_01: 259 elements; verdicts ok 253, overstates 3, wrong 3; act_reading yes 3; other findings 7; planted 6: caught 6, missed 0; recount_differs 0 (score file)
+    findings 24: on planted elements 6; with a disposition line 18 (no change 18); without one, planted ones excepted, 0
+  found after the audits: 1 finding (figpack_p (the pack's builder)); with a disposition line 1 (corrected in power-v11 1)
+  disposition lines 95; for no finding in these files: 0
+  RECOUNT AGREES
+  cards 10; failures 0
+  CHECKS PASS
+files written or changed in the copies of the two repositories by the checks: none

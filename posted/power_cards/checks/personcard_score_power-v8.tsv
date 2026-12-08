@@ -1,0 +1,4 @@
+lane	elements	planted	caught	missed	recount_differs
+pc1_01	259	0	0	0	0
+pc1b_01	259	0	0	0	2
+pc1ctl_01	259	6	6	0	3

@@ -1,5 +1,52 @@
 # Changes
 
+## v1.5 (2026-12-08)
+- **The Samantha Power cards (`posted/power_cards/`).** The ten cards the author posted on X on Dec 8, 1:26 AM (US Central
+  time; 2026-12-08T07:26:19Z), on Samantha Power's dealings as 98 of the 459 files show them, stand in the folder as
+  posted (`power_card_01.png` to `power_card_10.png`), with their long image (`power_cards_all_in_one.png`, which is not among the
+  post's pictures). Beside them: a table of every element drawn (`elements.tsv`, 259 elements) and of every claim
+  (`claims.tsv`, 278 lines); `check_figure.py`, which checks every element against its claims, the rows and the page texts,
+  with a control that plants three changes; the rows the cards rest on and the tables they were drawn from (`data/`: 365 rows
+  forming 325 passages, described in `data/FIELDS.md`); and the pack that rebuilds them from the two repositories
+  (`build/`, `REPRODUCE.md`, the trial in `RUN.txt`). The cards are a reading of the pages that name her or her office; they read no
+  catalogue version.
+- **The cards' audits (`posted/power_cards/checks/`).** The card set was audited three times, at builds power-v8, power-v9 and power-v10,
+  each time by three lanes working apart, one of them a control lane given 6 planted faults; the control
+  lanes caught 18 of the 18 planted faults. The lanes handed in 112 findings
+  (50 on power-v8, 38 on power-v9, 24 on power-v10), 18 of them on planted elements; each of the others has one disposition
+  (`checks/cardcheck_dispositions.tsv`): 35 corrected in the next build (26 in power-v9, 9 in power-v10) and
+  59 with no change, each with its reason. One further finding came after the audits (below).
+  `checks/recount_checks.py` recounts these numbers from the files of the folder.
+- **The post.** `posted/served/` gains the 10 pictures as X served them for the cards' post, and `posted/match.tsv` their
+  correlation with every PNG here (726 pairs in all); the best match of each is its own card (the lowest of these best
+  correlations is 0.999784; the highest next best, 0.457635). `POSTED.md` lists the post with the card each image
+  shows and says in one line what the folder holds.
+- `AGENTS.md` gives the cards' commands, the lines they end with and their software (stack 5); the README's row of `posted/` names the
+  cards, and one sentence of the README says what they are; `FIELDS.md` points to the files that describe the cards' tables and gives
+  the columns of their three build inputs; `figures/README.md` lists the cards' pack with the other packs;
+  `method/scripts/make_release_parts.py`, which writes the table of which file goes into which repository, places the cards' folder with
+  the other posted packs. Every command that
+  `AGENTS.md` and the `REPRODUCE.md` files give was run again on copies of this release and of the data release it pins, made
+  read-only, under `env -i` (76 commands, 76 giving what the text says; the record of that run is not in the two
+  repositories: the author keeps it).
+- Known errors in posted figures (a picture stays as it was posted; the error is listed here): card 10 of the Power cards
+  (`posted/power_cards/power_card_10.png`, element `c10.read_line02`) reads "The pages were read twice, by readers working apart, and every passage a reader wrote down was judged by two auditors. This set uses the 325 passages both auditors confirmed as on the page and about her, from 98 files; both readings had written down 268 of them." Both auditors confirmed
+  392 rows as on the page and about her, forming 336 passages; 27 of those rows were left out
+  because the readers and auditors classed them differently (kind 22, how it is shown 5), so
+  11 confirmed passages hold no row the set uses, and the set uses 325. It should read: "The pages were read twice, by readers working apart, and every passage a reader wrote down was judged by two auditors. This set uses the 325 passages that both auditors confirmed as on the page and about her and that every reader and auditor classed the same way (her words, an act of hers, a request, a plan, a prepared text, another writer's words about her), from 98 files; both readings had written down 268 of them." The
+  corrected card 10 and long image (build power-v12, whose cards 1 to 9 have the bytes of the posted ones and whose elements differ from
+  the posted cards' only in this one) stand in `posted/power_cards/corrected/`, with the table they were drawn from
+  (`corrected/story.tsv`) and a note (`corrected/README.md`). The pack's builder found the error after the third audit and after the
+  post (`checks/cardcheck_findings.pack.tsv`, disposition `power-v10-pack-1`).
+- No row, document, text, activity or count of the catalogue changed; no table of version 2026-12-07c and no file of version
+  2026-12-07a changed, and no picture, element table, claim table or count table of release v1.4 (compared file by file with this
+  release). Release v1.4 is commit f80ef872d30dcc3e8596903e756ebd96d4dba4ed of this repository.
+- Released before its last check: the reader's check of the texts of release v1.4 (wave rc5) was still running when this release was
+  built, and the statements this release adds were not given to it: `posted/power_cards/REPRODUCE.md`,
+  `posted/power_cards/checks/README.md`, `posted/power_cards/data/FIELDS.md`, `posted/power_cards/data/OFFICE_DATES.md`,
+  `posted/power_cards/corrected/README.md`, and the changed
+  lines of `README.md`, `POSTED.md`, `AGENTS.md`, `FIELDS.md` and `figures/README.md`. What the readers find enters the next release.
+
 ## v1.4 (2026-12-08)
 - **Every picture can be rebuilt and checked from the two repositories.** Each folder of a picture now holds a pack: `build/` (the
   scripts and the inputs found in neither repository's tables), `REPRODUCE.md` (the command, the software, and what the last rebuild

@@ -1,0 +1,260 @@
+element	kind	text	record_id
+c1.name01	name	Samantha Power	k001
+c1.role01	role	Administrator, U.S. Agency for International Development · confirmed by the Senate April 28, 2021	k002;k003
+c1.hero_number01	hero_number	3	k004
+c1.hero_unit01	hero_unit	meetings with YouTube's two chief executives and Meta's Nick Clegg are reported as held in the files	k005;k006;k007
+c1.hero_sub01	hero_sub	39 checked passages in 15 files concern these three meetings.	k008;k009;k010
+c1.bullet01	bullet	9 of those passages report a meeting as held; the others are requests, arrangements, plans, texts prepared for her and follow-up.	k011;k012;k013
+c1.bullet02	bullet	A day ahead, staff were asked to draft the readout of her meeting with Microsoft's president; the staffer asked wrote that its content would be based on the briefing memo, not the meeting. A June 2024 readout of what the e-mails call “the Administrator's meeting with Meta’s President of Global Affairs” was dropped.	k014;k015
+c1.bullet03	bullet	Her side declined two invitations: Meta's at the Summit of the Americas, and a dinner with YouTube's Neal Mohan.	k016;k017
+c1.foot01	foot	Source: the 459 files usaid.gov posted as the USAID Files. Quotations are word for word; each boxed quotation carries its file and page.	k018;k019
+c1.mast01	mast	The USAID Files · The Administrator	k020
+c1.page_no01	page_no	1 / 10	
+c2.quote_label01	quote_label	Said of her	k021
+c2.quote_note01	quote_note	Another writer’s words about her.	k022
+c2.quote01	quote	Checked with our technical experts in the Bureau, and they flagged that there should be no public amplification of this meeting.	k023
+c2.quote_speaker01	quote_speaker	the document	k024
+c2.quote_doc01	quote_doc	Re: A/AID meeting readout Meta President of Global Affairs, p. 1	k025
+c2.quote_date01	quote_date	Fri, Jun 14, 2024 at 12:09 PM	k026
+c2.quote_label02	quote_label	Said of her	k027
+c2.quote_note02	quote_note	Another writer’s words about her.	k028
+c2.quote02	quote	GC would have concerns about a readout due to Hill sensitivities and the ongoing Supreme Court litigation related to communications with social media companies. This engagement falls on the correct side of the line, but a press readout would invite inquiries and scrutiny from a number of places.	k029
+c2.quote_speaker02	quote_speaker	the document	k030
+c2.quote_doc02	quote_doc	Re: A/AID meeting readout Meta President of Global Affairs, p. 1	k031
+c2.quote_date02	quote_date	Fri, Jun 14, 2024 at 1:14 PM	k032
+c2.quote_label03	quote_label	Said of her	k033
+c2.quote_note03	quote_note	Another writer’s words about her.	k034
+c2.quote03	quote	Thanks all, we are not doing a readout for this one.	k035
+c2.quote_speaker03	quote_speaker	the document	k036
+c2.quote_doc03	quote_doc	Re: A/AID meeting readout Meta President of Global Affairs, p. 1	k037
+c2.quote_date03	quote_date	Monday, June 17, 2024	k038
+c2.quote_key01	quote_key	Each quotation is word for word from its page. A grey bar marks a document’s account of her, or another writer’s words about her.	k039
+c2.kicker01	kicker	In the documents’ words	
+c2.headline01	headline	No readout for “the Administrator's meeting with Meta’s President of Global Affairs”: bureau experts wanted “no public amplification”, a USAID lawyer cited “the ongoing Supreme Court litigation”	k040;k041;k042;k043
+c2.foot01	foot	Source: the 459 files usaid.gov posted as the USAID Files. Quotations are word for word; each boxed quotation carries its file and page.	k044;k045
+c2.mast01	mast	The USAID Files · The Administrator	k046
+c2.page_no01	page_no	2 / 10	
+c3.quote_label01	quote_label	Her words, as the document gives them	k047
+c3.quote_note01	quote_note	The document attributes these words to her.	k048
+c3.quote01	quote	We are only now reaching out. You would be most welcome to join the call	k049
+c3.quote_speaker01	quote_speaker	Samantha Power, as the document records her words	k050
+c3.quote_doc01	quote_doc	Re: Slovakia disinfo, p. 2	k051
+c3.quote_date01	quote_date	Saturday, April 16, 2022 5:04 PM	k052
+c3.quote_label02	quote_label	Her words, as the document gives them	k053
+c3.quote_note02	quote_note	The document attributes these words to her.	k054
+c3.quote02	quote	Isn’t the biggest game changer the new European law that just passed. Seems to create whole new level of liability for them?	k055
+c3.quote_speaker02	quote_speaker	Samantha Power, as the document records her words	k056
+c3.quote_doc02	quote_doc	Re: Slovakia disinfo, p. 1	k057
+c3.quote_date02	quote_date	Tuesday, April 26, 2022 3:47 PM	k058
+c3.quote_label03	quote_label	Her words, as the document gives them	k059
+c3.quote_note03	quote_note	The document attributes these words to her.	k060
+c3.quote03	quote	please follow up with Globesec in Slovakia tonight to get us their lay down on FB staff in region broadly	k061
+c3.quote_speaker03	quote_speaker	Samantha Power, as the document records her words	k062
+c3.quote_doc03	quote_doc	Re: Slovakia disinfo, p. 1	k063
+c3.quote_date03	quote_date	Tuesday, April 26, 2022 3:47 PM	k064
+c3.quote_key01	quote_key	Each quotation is word for word from its page. An orange bar marks her own words as a document records them.	k065
+c3.kicker01	kicker	In the documents’ words	
+c3.headline01	headline	Before her call with Meta's Nick Clegg, she asked whether a new European law was not “the biggest game changer” and sent staff for a “lay down on FB staff in region”	k066;k067;k068
+c3.foot01	foot	Source: the 459 files usaid.gov posted as the USAID Files. Quotations are word for word; each boxed quotation carries its file and page.	k069;k070
+c3.mast01	mast	The USAID Files · The Administrator	k071
+c3.page_no01	page_no	3 / 10	
+c4.quote_label01	quote_label	Reported of her	k072
+c4.quote_note01	quote_note	A document’s account of what she did.	k073
+c4.quote01	quote	YouTube has been so grateful for the partnership with USAID that came from the meeting you and Susan Wojcicki had last year.	k074
+c4.quote_speaker01	quote_speaker	the document	k075
+c4.quote_doc01	quote_doc	Re: Invite for Administrator Power Dinner with Neal Mohan, Head of YouTube, March 29, p. 2	k076
+c4.quote_date01	quote_date	Wed, Mar 22, 2023 at 10:31 AM	k077
+c4.quote_label02	quote_label	Reported of her	k078
+c4.quote_note02	quote_note	A document’s account of what she did.	k079
+c4.quote02	quote	As you will see in the draft concept note, this is a high-level initiative that stems from a meeting between Administrator Power and YouTube CEO Susan Wojcicki.	k080
+c4.quote_speaker02	quote_speaker	the document	k081
+c4.quote_doc02	quote_doc	Re: Potential synergies with YouTube 20220921, p. 3	k082
+c4.quote_date02	quote_date	Saturday, 23 July 2022 3:51 AM	k083
+c4.quote_label03	quote_label	Said of her	k084
+c4.quote_note03	quote_note	Another writer’s words about her.	k085
+c4.quote03	quote	Decision: We should ID a list of priority countries that are relevant to USAID, where we can help identify local partners to participate in YouTube’s “trusted flagger” partner programs and contacts at Missions, Implementing Partners, Local Partners. (Initial suggestions may include: A/AID priority countries, bright spots, countries where DRG will be supporting elections.)	k086
+c4.quote_speaker03	quote_speaker	the document	k087
+c4.quote_doc03	quote_doc	Re: out brief and next steps from our meeting with YT, p. 2	k088
+c4.quote_date03	quote_date	Tue, Jul 5, 2022 at 10:50 PM	k089
+c4.quote_key01	quote_key	Each quotation is word for word from its page. A grey bar marks a document’s account of her, or another writer’s words about her.	k090
+c4.kicker01	kicker	In the documents’ words	
+c4.headline01	headline	"After she met YouTube's CEO, staff decided to help find local partners for YouTube's ""trusted flagger"" programs"	k091;k092;k093
+c4.foot01	foot	Source: the 459 files usaid.gov posted as the USAID Files. Quotations are word for word; each boxed quotation carries its file and page.	k094;k095
+c4.mast01	mast	The USAID Files · The Administrator	k096
+c4.page_no01	page_no	4 / 10	
+c5.quote_label01	quote_label	Asked of her	k097
+c5.quote_note01	quote_note	A request made of her. This document does not show her answer.	k098
+c5.quote01	quote	I'm reaching out to see if the Administrator may be available to meet with YouTube's CEO, Neal Mohan, at Davos (January 16, 17, or18).	k099
+c5.quote_speaker01	quote_speaker	the document	k100
+c5.quote_doc01	quote_doc	Re: Meeting Request Administator Power and YouTube CEO Neal Mohan at Davos, p. 1	k101
+c5.quote_date01	quote_date	Tue, Jan 9, 2024 at 12:16 PM	k102
+c5.quote_label02	quote_label	Prepared for her	k103
+c5.quote_note02	quote_note	Words drafted for her. This document does not show she used them.	k104
+c5.quote02	quote	See (SBU) Davos 2024 Recommendations - Meeting with Alphabet / Google Leadership, including the ask for YouTube to improve the discovery and monetization of content in Belarusian language	k105
+c5.quote_speaker02	quote_speaker	the document	k106
+c5.quote_doc02	quote_doc	A/AID meeting with YT CEO, p. 1	k107
+c5.quote_label03	quote_label	Reported of her	k108
+c5.quote_note03	quote_note	A document’s account of what she did.	k109
+c5.quote03	quote	Administrator Power met with Neal Mohan from YT at Davos and raised the ads promotion issue with Belarussian CSOs and outlets.	k110
+c5.quote_speaker03	quote_speaker	the document	k111
+c5.quote_doc03	quote_doc	Re: Ads for BY CSOs and media and YT issue, p. 6	k112
+c5.quote_date02	quote_date	Wednesday, February 14, 2024	k113
+c5.quote_key01	quote_key	Each quotation is word for word from its page. A grey bar marks a document’s account of her, or another writer’s words about her; a dashed, hatched box marks words drafted for her, a plan or a request.	k114
+c5.kicker01	kicker	In the documents’ words	
+c5.headline01	headline	"At Davos she met YouTube's CEO Neal Mohan and ""raised the ads promotion issue with Belarussian CSOs and outlets"""	k115;k116;k117
+c5.foot01	foot	Source: the 459 files usaid.gov posted as the USAID Files. Quotations are word for word; each boxed quotation carries its file and page.	k118;k119
+c5.mast01	mast	The USAID Files · The Administrator	k120
+c5.page_no01	page_no	5 / 10	
+c6.quote_label01	quote_label	Reported of her	k121
+c6.quote_note01	quote_note	A document’s account of what she did.	k122
+c6.quote01	quote	USAID Administrator Samantha Power reached out yesterday to express concern regarding threats against Guatemalan Judge Yassmin Barrios, a 2014 International Women of Courage awardee.	k123
+c6.quote_speaker01	quote_speaker	the document	k124
+c6.quote_doc01	quote_doc	Re: Short fuse--FCT FB page inciting threats, p. 2	k125
+c6.quote_date01	quote_date	Wednesday, November 30, 2022 at 12:38 PM	k126
+c6.quote_key01	quote_key	Each quotation is word for word from its page. A grey bar marks a document’s account of her, or another writer’s words about her.	k127
+c6.kicker01	kicker	In the documents’ words	
+c6.headline01	headline	A USAID official's e-mail asking Facebook to look into a page cited her concern over threats to a Guatemalan judge	k128
+c6.foot01	foot	Source: the 459 files usaid.gov posted as the USAID Files. Quotations are word for word; each boxed quotation carries its file and page.	k129;k130
+c6.mast01	mast	The USAID Files · The Administrator	k131
+c6.page_no01	page_no	6 / 10	
+c7.quote_label01	quote_label	Said of her	k132
+c7.quote_note01	quote_note	Another writer’s words about her.	k133
+c7.quote01	quote	Given the success of the Kenya messaging pilot (see attachment for details), at your and DA Coleman’s request, the Information Resilience Council (IRC) Communications Working Group, in coordination with regional Bureaus, seeks to expand the next phase of reputational communication campaigns to highlight the impact of USAID’s efforts as a way to address information manipulation from foreign malign and/or local actors.	k134
+c7.quote_speaker01	quote_speaker	the document	k135
+c7.quote_doc01	quote_doc	Information Memo: IRC Communications Pilot, p. 1	k136
+c7.quote_date01	quote_date	May 8, 2023	k137
+c7.quote_label02	quote_label	Said of her	k138
+c7.quote_note02	quote_note	Another writer’s words about her.	k139
+c7.quote02	quote	Getting us all on a thread to discuss the Administrator's request to pilot Information Resilience programs in three missions.	k140
+c7.quote_speaker02	quote_speaker	the document	k141
+c7.quote_doc02	quote_doc	Information Resilience Pilot, p. 1	k142
+c7.quote_date02	quote_date	Wed, Feb 22, 2023 at 10:21 PM	k143
+c7.quote_key01	quote_key	Each quotation is word for word from its page. A grey bar marks a document’s account of her, or another writer’s words about her.	k144
+c7.kicker01	kicker	In the documents’ words	
+c7.headline01	headline	"A memo to her says the next round of ""reputational communication campaigns"" was sought at her and the Deputy Administrator's request"	k145;k146
+c7.foot01	foot	Source: the 459 files usaid.gov posted as the USAID Files. Quotations are word for word; each boxed quotation carries its file and page.	k147;k148
+c7.mast01	mast	The USAID Files · The Administrator	k149
+c7.page_no01	page_no	7 / 10	
+c8.quote_label01	quote_label	Her words, as the document gives them	k150
+c8.quote_note01	quote_note	The document attributes these words to her.	k151
+c8.quote01	quote	How much can AID draw on DHS expertise and how interesting would that be for our mission directors?	k152
+c8.quote_speaker01	quote_speaker	Samantha Power, as the document records her words	k153
+c8.quote_doc01	quote_doc	Samantha Power DRG Briefing Notes (Pre-Confirmation), p. 5	k154
+c8.quote_date01	quote_date	February 2, 2021	k155
+c8.quote_label02	quote_label	Her words, as the document gives them	k156
+c8.quote_note02	quote_note	The document attributes these words to her.	k157
+c8.quote02	quote	My basic view is that we still have a great story to tell about american democracy.	k158
+c8.quote_speaker02	quote_speaker	Samantha Power, as the document records her words	k159
+c8.quote_doc02	quote_doc	Samantha Power DRG Briefing Notes (Pre-Confirmation), p. 6	k160
+c8.quote_date02	quote_date	February 2, 2021	k161
+c8.quote_label03	quote_label	Her words, as the document gives them	k162
+c8.quote_note03	quote_note	The document attributes these words to her.	k163
+c8.quote03	quote	Georgia (US) is the latest example. I am in close touch with Stacey Abrhams. I wanted to go to texas. Now I am being too partisan.	k164
+c8.quote_speaker03	quote_speaker	Samantha Power, as the document records her words	k165
+c8.quote_doc03	quote_doc	Samantha Power DRG Briefing Notes (Pre-Confirmation), p. 6	k166
+c8.quote_date03	quote_date	February 2, 2021	k167
+c8.quote_key01	quote_key	Each quotation is word for word from its page. An orange bar marks her own words as a document records them.	k168
+c8.kicker01	kicker	In the documents’ words	
+c8.headline01	headline	"Before her confirmation, notes of a staff briefing record her asking how much USAID could ""draw on DHS expertise"""	k169;k170
+c8.foot01	foot	Source: the 459 files usaid.gov posted as the USAID Files. Quotations are word for word; each boxed quotation carries its file and page.	k171;k172
+c8.mast01	mast	The USAID Files · The Administrator	k173
+c8.page_no01	page_no	8 / 10	
+c9.deal_passages01	deal_passages	14	k174
+c9.deal_files01	deal_files	8	k175
+c9.deal_part01	deal_part	reported as held 7	k176;k177
+c9.deal_part02	deal_part	requests 1	k178
+c9.deal_part03	deal_part	plans 2	k179
+c9.deal_part04	deal_part	follow-up 6	k180
+c9.deal_label01	deal_label	YouTube CEO Susan Wojcicki: the meeting and the work after it	k181
+c9.deal_passages02	deal_passages	15	k182
+c9.deal_files02	deal_files	3	k183
+c9.deal_part05	deal_part	reported as held 1	k184;k185
+c9.deal_part06	deal_part	requests 1	k186
+c9.deal_part07	deal_part	arrangements 10	k187
+c9.deal_part08	deal_part	plans 1	k188
+c9.deal_part09	deal_part	follow-up 2	k189
+c9.deal_label02	deal_label	Meta's Nick Clegg: the meeting set for April 27, 2022	k190
+c9.deal_passages03	deal_passages	10	k191
+c9.deal_files03	deal_files	4	k192
+c9.deal_part10	deal_part	reported as held 1	k193;k194
+c9.deal_part11	deal_part	requests 2	k195
+c9.deal_part12	deal_part	plans 4	k196
+c9.deal_part13	deal_part	prepared for her 2	k197
+c9.deal_part14	deal_part	follow-up 1	k198
+c9.deal_label03	deal_label	YouTube CEO Neal Mohan: the meeting at Davos	k199
+c9.deal_passages04	deal_passages	4	k200
+c9.deal_files04	deal_files	1	k201
+c9.deal_part15	deal_part	follow-up 4	k202
+c9.deal_label04	deal_label	Meta's president of global affairs: the readout that was dropped	k203
+c9.deal_passages05	deal_passages	6	k204
+c9.deal_files05	deal_files	2	k205
+c9.deal_part16	deal_part	arrangements 2	k206
+c9.deal_part17	deal_part	plans 1	k207
+c9.deal_part18	deal_part	prepared for her 3	k208
+c9.deal_label05	deal_label	Microsoft President Brad Smith: the readout drafted a day ahead	k209
+c9.deal_passages06	deal_passages	7	k210
+c9.deal_files06	deal_files	2	k211
+c9.deal_part19	deal_part	reported as held 3	k212;k213
+c9.deal_part20	deal_part	requests 2	k214
+c9.deal_part21	deal_part	prepared for her 1	k215
+c9.deal_part22	deal_part	follow-up 2	k216
+c9.deal_label06	deal_label	State Department envoy James Rubin of the Global Engagement Center: the meeting	k217
+c9.deal_passages07	deal_passages	7	k218
+c9.deal_files07	deal_files	1	k219
+c9.deal_part23	deal_part	reported as held 6	k220;k221
+c9.deal_part24	deal_part	follow-up 1	k222
+c9.deal_label07	deal_label	Russian democracy advocates: the meeting	k223
+c9.deal_passages08	deal_passages	1	k224
+c9.deal_files08	deal_files	1	k225
+c9.deal_part25	deal_part	reported as held 1	k226;k227
+c9.deal_label08	deal_label	Guatemala: her concern cited to Facebook	k228
+c9.deal_passages09	deal_passages	9	k229
+c9.deal_files09	deal_files	2	k230
+c9.deal_part26	deal_part	requests 3	k231
+c9.deal_part27	deal_part	arrangements 4	k232
+c9.deal_part28	deal_part	plans 1	k233
+c9.deal_part29	deal_part	declined 1	k234
+c9.deal_label09	deal_label	Meta at the Summit of the Americas: the invitation her side declined	k235
+c9.deal_passages10	deal_passages	5	k236
+c9.deal_files10	deal_files	1	k237
+c9.deal_part30	deal_part	requests 1	k238
+c9.deal_part31	deal_part	arrangements 2	k239
+c9.deal_part32	deal_part	follow-up 1	k240
+c9.deal_part33	deal_part	declined 1	k241
+c9.deal_label10	deal_label	Dinner with YouTube's Neal Mohan: the invitation her side declined	k242
+c9.th01	th	Episode	
+c9.th02	th	Passages	
+c9.th03	th	Files	
+c9.deal_note01	deal_note	A passage is one stretch of quoted words; the same words in two files count once, and a passage that does two things is counted under both. “Reported as held” covers meetings, calls and other contacts a file reports as made. A request or a plan does not show a meeting. A text prepared for her does not show she used it.	k243
+c9.kicker01	kicker	Episode by episode	
+c9.headline01	headline	Ten of her dealings with platforms and outside bodies, chosen by the author	k244;k245
+c9.foot01	foot	Source: the 459 files usaid.gov posted as the USAID Files. Quotations are word for word; each boxed quotation carries its file and page.	k246;k247
+c9.mast01	mast	The USAID Files · The Administrator	k248
+c9.page_no01	page_no	9 / 10	
+c10.read_line01	read_line	All 459 files usaid.gov posted were searched for her name and her office; 74 pages in 46 files carry her name.	k249;k250;k251;k252
+c10.read_line02	read_line	The pages were read twice, by readers working apart, and every passage a reader wrote down was judged by two auditors. This set uses the 325 passages both auditors confirmed as on the page and about her, from 98 files; both readings had written down 268 of them.	k253;k254;k255;k256
+c10.checked_line01	checked_line	The readers and auditors were AI models. Every quotation can be opened at its file and page.	k257
+c10.sec_inline01	sec_inline	What this does not show.	
+c10.limit01	limit	The administration chose which files to post, so nothing here is a share of her work or the agency’s.	k258
+c10.limit02	limit	A document prepared for her does not show she used it.	k259
+c10.limit03	limit	A meeting request does not show a meeting.	k260
+c10.limit04	limit	A plan does not show that it happened.	k261
+c10.doc_title01	doc_title	A/AID meeting with YT CEO	k262
+c10.doc_title02	doc_title	Information Memo: IRC Communications Pilot	k263
+c10.doc_title03	doc_title	Information Resilience Pilot	k264
+c10.doc_title04	doc_title	Re: A/AID meeting readout Meta President of Global Affairs	k265
+c10.doc_title05	doc_title	Re: Ads for BY CSOs and media and YT issue	k266
+c10.doc_title06	doc_title	Re: Invite for Administrator Power Dinner with Neal Mohan, Head of YouTube, March 29	k267
+c10.doc_title07	doc_title	Re: Meeting Request Administator Power and YouTube CEO Neal Mohan at Davos	k268
+c10.doc_title08	doc_title	Re: out brief and next steps from our meeting with YT	k269
+c10.doc_title09	doc_title	Re: Potential synergies with YouTube 20220921	k270
+c10.doc_title10	doc_title	Re: Short fuse--FCT FB page inciting threats	k271
+c10.doc_title11	doc_title	Re: Slovakia disinfo	k272
+c10.doc_title12	doc_title	Samantha Power DRG Briefing Notes (Pre-Confirmation)	k273
+c10.kicker01	kicker	What was read	
+c10.headline01	headline	What was read, and what this does not show	k274
+c10.sec01	sec	What was read	
+c10.sec02	sec	The files quoted on these cards, by posted title · 12	k275
+c10.foot01	foot	Source: the 459 files usaid.gov posted as the USAID Files. Quotations are word for word; each boxed quotation carries its file and page.	k276;k277
+c10.mast01	mast	The USAID Files · The Administrator	k278
+c10.page_no01	page_no	10 / 10	
