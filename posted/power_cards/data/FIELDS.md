@@ -27,7 +27,7 @@ A search of the text of all 459 posted files for her name and her office listed 
 (`../build/inputs/INVENTORY_pages.tsv`: 281 pages in 122 files; `class` `named` on the 74 pages that carry her name). Two readings,
 working apart, read the pages about her and wrote down rows (reader ids `p1_…` and `p1b_…`); 310 of the 365 rows below stand on
 pages of that list, and 97 of their 98 files are files of that list. Every row a reader wrote down was judged by two auditors
-working apart (`p2_…` and `p2b_…`). The readers and auditors were AI models (which model ran each is the author's record; `method/models.tsv` lists the models of the catalogue's waves, not these). The two readings' rows were put into one list of 401
+working apart (`p2_…` and `p2b_…`). By the author's record, the readers and auditors were AI models (which model ran each is also the author's record; `method/models.tsv` lists the models of the catalogue's waves, not these). The two readings' rows were put into one list of 401
 joined rows (`../build/inputs/person_rows_joined.frozen.jsonl`: 294 hold a row of each reading, 55 of the first only, 52 of the
 second only; the auditors' answers are in `../build/inputs/RESULTS_rows.tsv`). `../build/make_person_rows_checked.py` keeps a
 joined row only when both auditors found its quotation on the page and both judged it to be about her, every opinion (readers and

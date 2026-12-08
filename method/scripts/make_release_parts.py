@@ -52,6 +52,10 @@ data/release/authors_record_sources.tsv; design note A1 c) and the tables of sta
 (data/rows/readme_changed_since_rc5.tsv, readme_changed_since_rc6.tsv: the counts the CHANGES entries give of statements not yet checked)
 are released; fix_pack_texts_rc6.py (pack tool), list_run_statements.py, changes_entry_tools.py and readme_round_ladder.py (README-check tools) are not;
 method/scripts/check_posted_lines.py (design note A4 i: the lines generated from the list of posted packs, checked by machine) is.
+Builder readmefix7, 2026-12-08 (old copy make_release_parts.before-readmefix7-20261208T180756Z.py.txt): the seventh README check's findings
+and dispositions join README_CHECK_TABLES, data/rows/readme_changed_since_rc7.tsv joins CHANGED_TABLES; pin_method_script.py (it lists a
+script of method/scripts/ whose release copy is pinned, data/release/method_scripts_pinned.tsv) and fix_pack_texts_rc7.py (pack tool) are
+not released.
 """
 import argparse, csv, json, os, re, sys, time
 
@@ -80,8 +84,10 @@ KEYS = ['x2_plants.jsonl', 'x2_seed.txt', 'x2_score.tsv', 'x3_plants.jsonl', 'x3
 README_CHECK_TABLES = ['readme_check_findings.tsv', 'readme_check_dispositions.tsv', 'readme_check2_findings.tsv', 'readme_check2_dispositions.tsv',
                        'readme_check3_findings.tsv', 'readme_check3_dispositions.tsv', 'readme_check4_findings.tsv', 'readme_check4_dispositions.tsv',
                        'readme_check5_findings.tsv', 'readme_check5_dispositions.tsv',      # readmefix5: the fifth check (wave rc5)
-                       'readme_check6_findings.tsv', 'readme_check6_dispositions.tsv']      # readmefix6: the sixth check (wave rc6)
-CHANGED_TABLES = ['readme_changed_since_rc5.tsv', 'readme_changed_since_rc6.tsv']      # readmefix6: statements not yet given to a check
+                       'readme_check6_findings.tsv', 'readme_check6_dispositions.tsv',      # readmefix6: the sixth check (wave rc6)
+                       'readme_check7_findings.tsv', 'readme_check7_dispositions.tsv']      # readmefix7: the seventh check (wave rc7)
+CHANGED_TABLES = ['readme_changed_since_rc5.tsv', 'readme_changed_since_rc6.tsv',      # readmefix6: statements not yet given to a check
+                  'readme_changed_since_rc7.tsv']      # readmefix7: those changed since the seventh check
 # The places of the figure packs in the analysis part (release v1.4; scripts/stage_figure_packs_v14.py stages them)
 PACK_PLACES = ['figure', 'cuts'] + [f'figures/{n}' for n in ('map', 'overlaps', 'platforms', 'georgia_timeline', 'own_image', 'ukraine_timeline', 'amounts')] \
     + [f'posted/{n}' for n in ('platforms_90', 'places_68', 'quote_card_facebook', 'power_cards')]      # power_cards: repofigs3
@@ -132,10 +138,11 @@ NOT_RELEASED = {'check_post_claims.py', 'make_postcheck_given.py', 'make_storych
                 'fix_pack_texts_rc5.py',
                 'count_readme_check_statements.py',      # readmefix5: a README-check tool (it reads the lane folders)
                 'fix_pack_texts_rc6.py', 'list_run_statements.py', 'changes_entry_tools.py',
-                'readme_round_ladder.py'}      # readmefix6: a pack tool, three README-check tools
+                'readme_round_ladder.py',      # readmefix6: a pack tool, three README-check tools
+                'pin_method_script.py', 'fix_pack_texts_rc7.py'}      # readmefix7: the pins of method/scripts/ (a release tool), a pack tool
 PACK_TOOLS = {'make_figure_packs.py', 'trial_figure_pack.py', 'stage_figure_packs_b.py', 'figpack_c_inputs.py', 'stage_figure_packs_v14.py', 'run_agents_commands.py',
               'make_power_cards_pack.py', 'trial_power_cards_pack.py', 'add_posted_pack.py', 'trial_posted_pack.py', 'test_add_posted_pack.py',
-              'fix_pack_texts_rc5.py', 'fix_pack_texts_rc6.py'}
+              'fix_pack_texts_rc5.py', 'fix_pack_texts_rc6.py', 'fix_pack_texts_rc7.py'}
 # Scripts and contracts written for the NEXT version's readings (docs/waves/nextver.md; waves k1, k1b, n1a, n1b ...): not steps of a
 # release built from version 2026-12-07c, so part `none` until the version they belong to is released (README-corrections builder,
 # 2026-12-08, for the supervisor's correction: without this the erratum releases analysis v1.3 / data v1.2 would carry them).

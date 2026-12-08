@@ -48,6 +48,7 @@ lane wave rc3	claude-opus-5-5	1	first assistant message of each lane session tra
 lane wave rc4	claude-opus-5-5	1	first assistant message of each lane session transcript
 lane wave rc5	claude-opus-5-5	1	first assistant message of each lane session transcript
 lane wave rc6	claude-opus-5-5	1	first assistant message of each lane session transcript
+lane wave rc7	claude-opus-5-5	1	first assistant message of each lane session transcript
 lane wave u1	claude-opus-5-5	21	first assistant message of each lane session transcript
 lane wave u1b	claude-opus-5-5	21	first assistant message of each lane session transcript
 lane wave u2	claude-opus-5-5	3	first assistant message of each lane session transcript

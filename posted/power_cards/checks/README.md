@@ -17,7 +17,7 @@ exact quotation and page, and that it was the check by someone who did not build
 altered elements on purpose (a number, a label, a date, a word of a headline), not whether, which or how many, and that the cards'
 own tables are claims, not sources. Its main task: a card must never let a reader take words drafted for her, a plan or a request
 made of her for something she said or did, and may say "took place", "held" or "met" only where rows of role `held` and their pages
-show it. It was given the cards (PNG, and tall cards cut into pieces), every string on them with the rows it is said to rest on,
+show it. By the same record, it was given the cards (PNG, and tall cards cut into pieces), every string on them with the rows it is said to rest on,
 every number with the filter the builder says produced it, the rows (`rows_checked.jsonl`), rule A (what a passage is) as a script,
 the posted titles and the full text of each file behind the rows, the list of pages of all 459 files that carry her name or her office and the saved record of her dates of office (these two only in the third audit, of power-v10: the packs of power-v8 and power-v9 held neither, and of the files only the 98 with a row; `cardcheck_dispositions.tsv`, power-v8-F001 and -F019, power-v9-F001 and -F002), and the six tests as the readers' contract defines them.
 It handed in: a recount of every number, made by a script of its own; one verdict per element (`ok`; `wrong`, a file it was given
