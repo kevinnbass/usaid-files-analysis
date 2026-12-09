@@ -13,7 +13,9 @@ What is checked, for each such pack:
   POSTED.md   the pictures (the PNG files at the top of the folder, in order), the counts of elements and claim lines (the lines of
               `elements.tsv` and `claims.tsv` without the header), the catalogue version (as the pack's `REPRODUCE.md` names it, "version
               **<v>**"), that every number of its description stands in the text of an element of `elements.tsv`, and whether it was posted
-              (the lines of POSTED.md's table that name its pictures: none for "It had not been posted", the same times for "Posted: ...");
+              (the lines of POSTED.md's table that name its pictures: none for "It had not been posted", the same times for "Posted: ...")
+              and which pictures were posted (every picture of the folder named in the table, or, when the line says "<k> of its <n>
+              pictures were posted, ...", exactly the pictures it names);
   AGENTS.md   its row of the pictures' table: the label, the catalogue version, the rebuild commands and the check commands (the `python3`
               lines of the pack's `REPRODUCE.md`, blocks "The command" and "How to check every element", in order), the "not posted" note,
               each "ends with" line of a check command standing in the pack's `REPRODUCE.md` or `RUN.txt`, and the stack whose row names the
@@ -28,7 +30,8 @@ NUM = {'one': 1, 'two': 2, 'three': 3, 'four': 4, 'five': 5, 'six': 6, 'seven': 
 LINE = re.compile(r"^- `posted/([a-z0-9_]+)/`: (.*?)\. ((?:`[^`]+\.png`(?:, )?)+); (\d+) elements, (\d+) claim lines\. "
                   r"(It reads catalogue version (\S+) \(`versions/\S+/`\)\. |It reads no catalogue version\. )"
                   r"Its folder holds the same tables and the same kind of pack as the others, with `RUN\.txt` \(its trial at this place\) and "
-                  r"`RUN\.pack-trial\.txt` \(the trial its builder ran\)\. (Posted: (.*) \(US Central time; the table above\)\.|"
+                  r"`RUN\.pack-trial\.txt` \(the trial its builder ran\)\. (Posted: (.*?) \(US Central time; the table above\)"
+                  r"(?:; (\w+) of its (\w+) pictures (?:was|were) posted, ((?:`[^`]+\.png`(?:, )?)+))?\.|"
                   r"It had not been posted when this release was built\.)$")
 
 
@@ -85,6 +88,14 @@ def check(texts):
             said = set(t.strip() for t in m.group(9).split(';'))
             got = {c.strip() for l in times for c in l.strip('|').split('|')[:1]}
             need(said <= got and bool(times), f'POSTED.md {name}: posted {sorted(said)}; the table gives {sorted(got)}')
+            # postedmark: the pictures the posts showed (the table's file column, from the match): all of them, or those the line names
+            shown = sorted({f for l in times for f in re.findall(r'`' + re.escape(d) + r'/([^`/]+\.png)`', l)})
+            if m.group(10) is None:
+                need(shown == pics, f'POSTED.md {name}: the line names no picture as posted; the table shows {shown} of {pics}')
+            else:
+                named = re.findall(r'`([^`]+\.png)`', m.group(12))
+                need(named == shown and NUM.get(m.group(10)) == len(shown) and NUM.get(m.group(11)) == len(pics) and len(shown) < len(pics),
+                     f'POSTED.md {name}: "{m.group(10)} of its {m.group(11)} pictures", {named}; the table shows {shown} of {pics}')
         # AGENTS.md: the row of the pictures' table
         ag = [l for l in texts['AGENTS.md'].split('\n') if l.startswith('| ') and f'(`{d}/`' in l.split('|')[1]]
         need(len(ag) == 1, f'AGENTS.md {name}: {len(ag)} rows of the pictures\' table')

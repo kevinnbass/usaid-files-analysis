@@ -3,7 +3,8 @@
 entry again from this release's own tables (builder readmefix8, round 12, 2026-12-08; docs/waves/README_FIX8_BRIEF.md, Part 2, and the
 design note docs/waves/readme_corrections_DESIGN.md, attack A4 i as extended by the supervisor).
 
-An entry about a check of the texts, or about a figure pack added by itself, is not written by hand: the build fills fixed sentences (the
+An entry about a check of the texts, about a figure pack added by itself, or about a pack already in the repository that has since
+been posted (template `posted`, builder postedmark), is not written by hand: the build fills fixed sentences (the
 templates below) with fields, each counted by a rule from a table of the release, and writes every field to
 `method/checks/changes_entry_fields.tsv` (version, field, value, table, rule). Words given to a template by hand (a pack's label, what it
 is, its software stack) are fields too, with the rule `given by hand`: they are not counted, and the next reader's check of the texts
@@ -53,6 +54,17 @@ PACK = [
     '`figures/README.md`; the texts of the pack ({pack_texts}) and these lines were not given to a reader\'s check before this release '
     'was built.',
 ]
+POSTED = [      # postedmark (brief docs/waves/POSTED_MARK_BRIEF.md): a pack already in the repository, posted since
+    '- **{label} (`posted/{name}/`) was posted** on X: {post}, {central} US Central time ({utc}; the time read from the post\'s id). X '
+    'served {served_word} for it ({served_files}), matched to every picture of this repository by the measure of '
+    '`method/scripts/match_posted.py` (both reduced to 128 x 128 grey and correlated; 1.000 is the same picture). Best match: {matches}. '
+    '{on_post}',
+    '- New against release {previous}, for this post: pictures in `posted/served/` (and lines of `posted/served/SERVED.tsv`) {served_new}; '
+    'pairs in `posted/match.tsv` {pairs}; lines of the table of `POSTED.md` {rows_new}. The lines the build writes from its list of '
+    'posted packs say that the pack was posted: its line in `POSTED.md`, its row in `AGENTS.md` and the README\'s row of `posted/`. Files '
+    'of `posted/{name}/` changed against release {previous}: {pack_changed}.',
+]
+SCRIPTS = '- Scripts of `method/scripts/` changed or added against release {previous}: {scripts_changed}.'      # postedmark: once per entry with a `posted` template
 COMMON = [
     '- Against release {previous}: of the files of the catalogue, its frozen versions and its pictures (pictures, element tables, claim '
     'tables, record and count tables), {protected_changed} changed or removed.',
@@ -252,6 +264,77 @@ def recount_pack(root, name, prev, hand):
     return out
 
 
+def recount_posted(root, name, prev, hand):
+    """postedmark: the fields of the template `posted`: the rows of POSTED.md's table whose file is in the pack's folder, their served
+    pictures (SERVED.tsv), the best match of each in posted/match.tsv, and what changed against the previous release."""
+    out = [('label', hand['label'], '-', HAND)]
+    add = lambda f, v, t, r: out.append((f, str(v), t, r))
+    if not prev.ok():
+        raise ValueError(prev.why)
+    pd = os.path.join(root, 'posted', name)
+    add('name', name, f'posted/{name}/', 'the folder of the pack')
+    with open(os.path.join(root, 'POSTED.md'), encoding='utf-8') as fh:
+        rows = posted_rows(fh.read())
+    mine = [r for r in rows if any(x.startswith(f'posted/{name}/') for x in re.findall(r'`([^`]+)`', r.get('file in this repository', '')))]
+    if not mine:
+        raise ValueError(f'POSTED.md: no row of its table names a file of posted/{name}/')
+    posts = list(dict.fromkeys(r['post'] for r in mine))
+    add('post', ' and '.join(posts), 'POSTED.md', 'the column `post` of the rows of its table whose file is in the pack\'s folder')
+    add('central', ' and '.join(dict.fromkeys(r['posted (US Central time)'] for r in mine)), 'POSTED.md',
+        'the column `posted (US Central time)` of those rows')
+    add('utc', ' and '.join(dict.fromkeys(r['UTC'] for r in mine)), 'POSTED.md', 'the column `UTC` of those rows')
+    sv = {(r['post'], r['image']): r['file'] for r in tsv(os.path.join(root, 'posted/served/SERVED.tsv'))}
+    files = []
+    for r in mine:
+        if (r['post'], r['image']) not in sv:
+            raise ValueError(f'posted/served/SERVED.tsv: no line for {r["post"]} image {r["image"]}')
+        files.append(sv[(r['post'], r['image'])])
+    words = {1: 'one picture', 2: 'two pictures', 3: 'three pictures'}
+    add('served_word', words.get(len(files), f'{len(files)} pictures'), 'posted/served/SERVED.tsv',
+        'how many of its lines are those rows\' post and image, in words up to three')
+    add('served_files', ticks(f'posted/served/{f}' for f in files), 'posted/served/SERVED.tsv', 'the column `file` of those lines')
+    best = {}
+    with open(os.path.join(root, 'posted/match.tsv'), newline='', encoding='utf-8') as fh:
+        mt = [r for r in csv.DictReader(fh, delimiter='\t') if r['served_file'] in files]
+    for r in mt:
+        c = float(r['correlation'])
+        if r['served_file'] not in best or (c, r['repository_file']) > best[r['served_file']]:
+            best[r['served_file']] = (c, r['repository_file'])
+    if set(best) != set(files):
+        raise ValueError('posted/match.tsv: no pair for ' + ', '.join(sorted(set(files) - set(best))))
+    add('matches', '; '.join(f'image {r["image"]}, `{best[f][1]}` at {best[f][0]:.3f}'
+                             + (' (under 0.99: the nearest picture, not claimed to be the same)' if best[f][0] < 0.99 else '')
+                             for r, f in zip(mine, files)), 'posted/match.tsv',
+        'for each served picture, the repository file of its line with the highest `correlation`, and that correlation to three places')
+    pics = sorted(f for f in os.listdir(pd) if f.endswith('.png'))
+    shown = [p for p in pics if any(best[f][1] == f'posted/{name}/{p}' and best[f][0] >= 0.99 for f in files)]
+    n_w = {1: 'one', 2: 'two', 3: 'three'}
+    add('on_post', ('The post showed the pack\'s one picture.' if len(shown) == len(pics) == 1 else
+                    f'The post showed {"both" if len(pics) == 2 else "all"} of the pack\'s {n_w.get(len(pics), len(pics))} pictures.'
+                    if len(shown) == len(pics) else
+                    f'The post showed {n_w.get(len(shown), len(shown))} of the pack\'s {n_w.get(len(pics), len(pics))} pictures, '
+                    f'{ticks(shown)}; {ticks(p for p in pics if p not in shown)} {"was" if len(pics) - len(shown) == 1 else "were"} not posted.'),
+        f'posted/{name}/', 'its PNG files at the top of its folder that are the best match of a served picture at 0.99 or more, against all')
+    now, was = files_now(root), manifest_text(prev.read('MANIFEST.sha256'))
+    add('served_new', sum(1 for f in files if f'posted/served/{f}' not in was), 'MANIFEST.sha256',
+        f'the served pictures of those lines that release {prev.version} does not list')
+    add('pairs', len(mt), 'posted/match.tsv', 'its lines whose `served_file` is one of those pictures')
+    old_rows = {(r['post'], r['image']) for r in posted_rows(prev.read('POSTED.md'))}
+    add('rows_new', sum(1 for r in mine if (r['post'], r['image']) not in old_rows), 'POSTED.md',
+        f'those rows whose post and image release {prev.version}\'s table does not have')
+    ch = []
+    for rel in sorted(f for f in now if f.startswith(f'posted/{name}/')):      # from MANIFEST.sha256 (the files themselves while the build writes)
+        h = now[rel]
+        if not h:
+            with open(os.path.join(root, rel), 'rb') as fh:
+                h = hashlib.sha256(fh.read()).hexdigest()
+        if h != was.get(rel):
+            ch.append(rel)
+    add('pack_changed', ticks(sorted(ch)), f'posted/{name}/', f'its files whose sha256 differs from release {prev.version}\'s MANIFEST.sha256 '
+        'or that it does not list')
+    return out
+
+
 def recount_common(root, version, prev, all_entries, n_hand):
     out = []
     add = lambda f, v, t, r: out.append((f, str(v), t, r))
@@ -302,7 +385,8 @@ def render(lines, vals):
 
 def templated_items(root, version, specs, prev, changes_text, n_hand, corrections=None):
     """(the templated items of the entry `version`, [(field, value, table, rule)] with a prefix per template). specs: [(kind, arg, hand)]
-    with kind `texts_check` (arg: the wave) or `pack` (arg: the pack's name; hand: its label, what, reads, stack). corrections:
+    with kind `texts_check` (arg: the wave), `pack` (arg: the pack's name; hand: its label, what, reads, stack) or `posted` (arg: the
+    name of a pack posted since an earlier release; hand: its label). corrections:
     [(version, before, after)] given by the build; when None they are found against the previous release (the check)."""
     all_e = entries(changes_text)
     common = recount_common(root, version, prev, all_e, n_hand)
@@ -317,9 +401,27 @@ def templated_items(root, version, specs, prev, changes_text, n_hand, correction
             rc = recount_pack(root, arg, prev, hand)
             vals = dict({f: v for f, v, _, _ in rc}, previous=cv['previous'])
             items += render(PACK, vals)
+        elif kind == 'posted':      # postedmark
+            rc = recount_posted(root, arg, prev, hand)
+            vals = dict({f: v for f, v, _, _ in rc}, previous=cv['previous'])
+            items += render(POSTED, vals)
         else:
             raise ValueError(f'unknown template {kind}')
         fields += [(f'template.{k}', f'{kind} {arg}', '-', 'the template and what it is about')] + [(f'{kind}.{arg}.{f}', v, t, r) for f, v, t, r in rc]
+    if any(kind == 'posted' for kind, _a, _h in specs):      # postedmark: which released scripts changed, once for the entry
+        now, was = files_now(root), manifest_text(prev.read('MANIFEST.sha256'))
+        sc = []
+        for f in sorted(now):
+            if f.startswith('method/scripts/') and f.endswith('.py'):
+                h = now[f]
+                if not h:      # while the build writes (no MANIFEST.sha256 yet): the file itself
+                    with open(os.path.join(root, f), 'rb') as fh:
+                        h = hashlib.sha256(fh.read()).hexdigest()
+                if h != was.get(f):
+                    sc.append(f)
+        items.append(SCRIPTS.format(previous=cv['previous'], scripts_changed=ticks(sc)))
+        fields.append(('scripts_changed', ticks(sc), 'MANIFEST.sha256', f'the files of method/scripts/ whose sha256 differs from release '
+                       f'{prev.version}\'s MANIFEST.sha256 or that it does not list'))
     if corrections is None:
         if not prev.ok():
             raise ValueError(prev.why)
@@ -397,10 +499,10 @@ def control(root, previous_folder):
     tmp = tempfile.mkdtemp(prefix='check_changes_entry_')
     try:
         need = {'CHANGES.md', 'POSTED.md', 'MANIFEST.sha256', FIELDS_TABLE, 'method/models.tsv', 'method/checks/readme_check_statements.tsv',
-                'posted/match.tsv'}
+                'posted/match.tsv', 'posted/served/SERVED.tsv'}
         need |= {r['table'] for r in rows if r['table'] not in ('-',) and not r['table'].endswith('/')}
         for r in rows:
-            if r['field'].startswith('pack.') and r['field'].endswith('.name'):
+            if r['field'].startswith(('pack.', 'posted.')) and r['field'].endswith('.name'):
                 need.add(f'posted/{r["value"]}/')
         prevf = previous_folder
         if not prevf:      # the previous release from the history, copied so the copy has no history
@@ -434,7 +536,7 @@ def control(root, previous_folder):
         if b0:
             print('CONTROL FAIL: the unchanged copy does not pass: ' + '; '.join(b0[:3])); return 1
         # 1. a line added to a table a field counts the lines of (its last line repeated)
-        tr = next(r for r in rows if r['rule'] == 'its lines' and r['table'] not in ('CHANGES.md', 'MANIFEST.sha256'))
+        tr = next(r for r in rows if r['rule'].startswith('its lines') and r['table'] not in ('CHANGES.md', 'MANIFEST.sha256'))      # postedmark: or 'its lines whose ...'
         tp = os.path.join(c, tr['table'])
         t = open(tp, encoding='utf-8').read().rstrip('\n').split('\n')
         open(tp, 'w', encoding='utf-8').write('\n'.join(t + [t[-1]]) + '\n')

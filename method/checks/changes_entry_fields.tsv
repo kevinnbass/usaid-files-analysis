@@ -1,26 +1,34 @@
 version	field	value	table	rule
-v1.10	template.1	texts_check rc8	-	the template and what it is about
-v1.10	texts_check.rc8.check	eighth	method/checks/readme_check_statements.tsv	the column `check` of its line for the wave rc8
-v1.10	texts_check.rc8.statements	33	method/checks/readme_check_statements.tsv	the column `statements_read` of its line for the wave rc8
-v1.10	texts_check.rc8.holds	20	method/checks/readme_check_statements.tsv	the column `holds` of its line for the wave rc8
-v1.10	texts_check.rc8.not_hold	8	method/checks/readme_check_statements.tsv	the column `does_not_hold` of its line for the wave rc8
-v1.10	texts_check.rc8.more	1	method/checks/readme_check_statements.tsv	the column `says_more_than_the_records` of its line for the wave rc8
-v1.10	texts_check.rc8.cannot	2	method/checks/readme_check_statements.tsv	the column `cannot_be_checked_from_the_records` of its line for the wave rc8
-v1.10	texts_check.rc8.listed	2	method/checks/readme_check_statements.tsv	the column `rests_on_the_authors_record_listed` of its line for the wave rc8
-v1.10	texts_check.rc8.planted	8	method/checks/readme_check_statements.tsv	the column `planted_figures` of its line for the wave rc8
-v1.10	texts_check.rc8.caught	8	method/checks/readme_check_statements.tsv	the column `planted_caught` of its line for the wave rc8
-v1.10	texts_check.rc8.findings_table	method/checks/readme_check8_findings.tsv	method/checks/readme_check_statements.tsv	the column `findings_table` of its line for the wave rc8
-v1.10	texts_check.rc8.dispositions_table	method/checks/readme_check8_dispositions.tsv	method/checks/readme_check_statements.tsv	the column `dispositions_table` of its line for the wave rc8
-v1.10	texts_check.rc8.findings	3	method/checks/readme_check8_findings.tsv	its lines
-v1.10	texts_check.rc8.verdicts	cannot be checked from the records 2, says more than the records 1	method/checks/readme_check8_findings.tsv	its lines by the column `verdict`, most first
-v1.10	texts_check.rc8.dispositions	"""corrected"" 1, ""holds; the author's record, listed in method/checks/authors_record_statements.tsv"" 1, ""reworded"" 1"	method/checks/readme_check8_dispositions.tsv	its lines by the column `disposition`, most first
-v1.10	texts_check.rc8.changed_texts	`AGENTS.md` and `CHANGES.md`	method/checks/readme_check8_dispositions.tsv	the texts (column `file`, without the repository) of its lines disposed `corrected` or `reworded`
-v1.10	texts_check.rc8.model	claude-opus-5-5	method/models.tsv	the column `model` of its line `lane wave rc8`
-v1.10	texts_check.rc8.unchecked_table	method/checks/readme_changed_since_rc8.tsv	method/checks/readme_changed_since_rc8.tsv	the table of statements changed since the wave rc8
-v1.10	texts_check.rc8.unchecked_n	18	method/checks/readme_changed_since_rc8.tsv	its lines
-v1.10	texts_check.rc8.unchecked_outside	13	method/checks/readme_changed_since_rc8.tsv	its lines whose `file` is not analysis/CHANGES.md
-v1.10	corrections_n	1	CHANGES.md	the statements of the entries that differ from release v1.9's, found statement by statement
-v1.10	correction.1	"v1.9: ""not every change followed a recount or a run, and no disposition names the releases:"" -> ""not every change followed a recount or a run, and no disposition names release v1.7 (2 name data-v1.2, as the copies of a pack's trial):"""	CHANGES.md	a statement of entry v1.9 as release v1.9 printed it and as this release prints it
-v1.10	previous	v1.9	CHANGES.md	the newest entry below this one whose release the history holds (or --previous)
-v1.10	protected_changed	0	MANIFEST.sha256	the files PROTECTED names in release v1.9's MANIFEST.sha256 whose sha256 differs here or that are missing
-v1.10	hand_n	3	CHANGES.md	the items of the entry after its templated items
+v1.11	template.1	posted messaging_61	-	the template and what it is about
+v1.11	posted.messaging_61.label	The messaging figure, 61 activities, two images	-	given by hand (not counted; the next reader's check of the texts reads it)
+v1.11	posted.messaging_61.name	messaging_61	posted/messaging_61/	the folder of the pack
+v1.11	posted.messaging_61.post	https://x.com/kevinnbass/status/2130388928469578025	POSTED.md	the column `post` of the rows of its table whose file is in the pack's folder
+v1.11	posted.messaging_61.central	Dec 8, 1:47 PM	POSTED.md	the column `posted (US Central time)` of those rows
+v1.11	posted.messaging_61.utc	2026-12-08T19:47:55Z	POSTED.md	the column `UTC` of those rows
+v1.11	posted.messaging_61.served_word	two pictures	posted/served/SERVED.tsv	how many of its lines are those rows' post and image, in words up to three
+v1.11	posted.messaging_61.served_files	`posted/served/2130388928469578025_1.jpg` and `posted/served/2130388928469578025_2.jpg`	posted/served/SERVED.tsv	the column `file` of those lines
+v1.11	posted.messaging_61.matches	image 1, `posted/messaging_61/messaging_61_1.png` at 1.000; image 2, `posted/messaging_61/messaging_61_2.png` at 1.000	posted/match.tsv	for each served picture, the repository file of its line with the highest `correlation`, and that correlation to three places
+v1.11	posted.messaging_61.on_post	The post showed both of the pack's two pictures.	posted/messaging_61/	its PNG files at the top of its folder that are the best match of a served picture at 0.99 or more, against all
+v1.11	posted.messaging_61.served_new	2	MANIFEST.sha256	the served pictures of those lines that release v1.10 does not list
+v1.11	posted.messaging_61.pairs	74	posted/match.tsv	its lines whose `served_file` is one of those pictures
+v1.11	posted.messaging_61.rows_new	2	POSTED.md	those rows whose post and image release v1.10's table does not have
+v1.11	posted.messaging_61.pack_changed	none	posted/messaging_61/	its files whose sha256 differs from release v1.10's MANIFEST.sha256 or that it does not list
+v1.11	template.2	posted monitoring_67	-	the template and what it is about
+v1.11	posted.monitoring_67.label	The monitoring figure, 67 activities, two images	-	given by hand (not counted; the next reader's check of the texts reads it)
+v1.11	posted.monitoring_67.name	monitoring_67	posted/monitoring_67/	the folder of the pack
+v1.11	posted.monitoring_67.post	https://x.com/kevinnbass/status/2130394352476201122	POSTED.md	the column `post` of the rows of its table whose file is in the pack's folder
+v1.11	posted.monitoring_67.central	Dec 8, 2:09 PM	POSTED.md	the column `posted (US Central time)` of those rows
+v1.11	posted.monitoring_67.utc	2026-12-08T20:09:29Z	POSTED.md	the column `UTC` of those rows
+v1.11	posted.monitoring_67.served_word	one picture	posted/served/SERVED.tsv	how many of its lines are those rows' post and image, in words up to three
+v1.11	posted.monitoring_67.served_files	`posted/served/2130394352476201122_1.jpg`	posted/served/SERVED.tsv	the column `file` of those lines
+v1.11	posted.monitoring_67.matches	image 1, `posted/monitoring_67/monitoring_67_1.png` at 1.000	posted/match.tsv	for each served picture, the repository file of its line with the highest `correlation`, and that correlation to three places
+v1.11	posted.monitoring_67.on_post	The post showed one of the pack's two pictures, `monitoring_67_1.png`; `monitoring_67_2.png` was not posted.	posted/monitoring_67/	its PNG files at the top of its folder that are the best match of a served picture at 0.99 or more, against all
+v1.11	posted.monitoring_67.served_new	1	MANIFEST.sha256	the served pictures of those lines that release v1.10 does not list
+v1.11	posted.monitoring_67.pairs	37	posted/match.tsv	its lines whose `served_file` is one of those pictures
+v1.11	posted.monitoring_67.rows_new	1	POSTED.md	those rows whose post and image release v1.10's table does not have
+v1.11	posted.monitoring_67.pack_changed	none	posted/monitoring_67/	its files whose sha256 differs from release v1.10's MANIFEST.sha256 or that it does not list
+v1.11	scripts_changed	`method/scripts/check_changes_entry.py` and `method/scripts/check_posted_lines.py`	MANIFEST.sha256	the files of method/scripts/ whose sha256 differs from release v1.10's MANIFEST.sha256 or that it does not list
+v1.11	corrections_n	0	CHANGES.md	the statements of the entries that differ from release v1.10's, found statement by statement
+v1.11	previous	v1.10	CHANGES.md	the newest entry below this one whose release the history holds (or --previous)
+v1.11	protected_changed	0	MANIFEST.sha256	the files PROTECTED names in release v1.10's MANIFEST.sha256 whose sha256 differs here or that are missing
+v1.11	hand_n	0	CHANGES.md	the items of the entry after its templated items
