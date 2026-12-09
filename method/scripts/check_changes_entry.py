@@ -4,7 +4,9 @@ entry again from this release's own tables (builder readmefix8, round 12, 2026-1
 design note docs/waves/readme_corrections_DESIGN.md, attack A4 i as extended by the supervisor).
 
 An entry about a check of the texts, about a figure pack added by itself, or about a pack already in the repository that has since
-been posted (template `posted`, builder postedmark), is not written by hand: the build fills fixed sentences (the
+been posted (template `posted`, builder postedmark), or about a further post of a pack already posted (template `further`, builder
+postedadd: its post, its served pictures and the best match of each among all pictures, a picture of the pack's `corrected/` named so),
+is not written by hand: the build fills fixed sentences (the
 templates below) with fields, each counted by a rule from a table of the release, and writes every field to
 `method/checks/changes_entry_fields.tsv` (version, field, value, table, rule). Words given to a template by hand (a pack's label, what it
 is, its software stack) are fields too, with the rule `given by hand`: they are not counted, and the next reader's check of the texts
@@ -63,6 +65,16 @@ POSTED = [      # postedmark (brief docs/waves/POSTED_MARK_BRIEF.md): a pack alr
     'pairs in `posted/match.tsv` {pairs}; lines of the table of `POSTED.md` {rows_new}. The lines the build writes from its list of '
     'posted packs say that the pack was posted: its line in `POSTED.md`, its row in `AGENTS.md` and the README\'s row of `posted/`. Files '
     'of `posted/{name}/` changed against release {previous}: {pack_changed}.',
+]
+FURTHER = [      # postedadd (brief docs/waves/POSTED_ADD_POST_BRIEF.md): a further post of a pack already posted; its first post stays in the list
+    '- **Posted again: {label} (`posted/{name}/`),** on X: {post}, {central} US Central time ({utc}; the time read from the post\'s id). '
+    'X served {served_word} for it ({served_files}), matched to every picture of this repository by the measure of '
+    '`method/scripts/match_posted.py` (both reduced to 128 x 128 grey and correlated; 1.000 is the same picture). Best match: {matches}. '
+    '{on_post}',
+    '- New against release {previous}, for this post: pictures in `posted/served/` (and lines of `posted/served/SERVED.tsv`) {served_new}; '
+    'pairs in `posted/match.tsv` {pairs}; lines of the table of `POSTED.md` {rows_new}. Posts of the table that show pictures of the '
+    'pack: {pack_posts}; the line of `posted/{name}/` in `POSTED.md` says so. Files of `posted/{name}/` changed against release '
+    '{previous}: {pack_changed}.',
 ]
 SCRIPTS = '- Scripts of `method/scripts/` changed or added against release {previous}: {scripts_changed}.'      # postedmark: once per entry with a `posted` template
 COMMON = [
@@ -335,6 +347,80 @@ def recount_posted(root, name, prev, hand):
     return out
 
 
+def recount_further(root, arg, prev, hand):
+    """postedadd: the fields of the template `further` (arg `<pack>:<post id>`): the rows of POSTED.md's table of that post, whose files
+    must all be in the pack's folder; their served pictures; the best match of each among ALL pictures of this repository (a file under
+    the pack's `corrected/` among them, named so in plain words when it is the best); what changed against the previous release."""
+    name, pid = arg.split(':', 1)
+    out = [('label', hand['label'], '-', HAND)]
+    add = lambda f, v, t, r: out.append((f, str(v), t, r))
+    if not prev.ok():
+        raise ValueError(prev.why)
+    pd = os.path.join(root, 'posted', name)
+    add('name', name, f'posted/{name}/', 'the folder of the pack')
+    with open(os.path.join(root, 'POSTED.md'), encoding='utf-8') as fh:
+        rows = posted_rows(fh.read())
+    mine = [r for r in rows if r['post'].rstrip('/').endswith('/' + pid)]
+    if not mine or any(not all(x.startswith(f'posted/{name}/') for x in re.findall(r'`([^`]+)`', r.get('file in this repository', ''))) for r in mine):
+        raise ValueError(f'POSTED.md: no row of post {pid}, or a row of it names a file outside posted/{name}/')
+    add('post', mine[0]['post'], 'POSTED.md', 'the column `post` of the rows of its table of this post')
+    add('central', mine[0]['posted (US Central time)'], 'POSTED.md', 'the column `posted (US Central time)` of those rows')
+    add('utc', mine[0]['UTC'], 'POSTED.md', 'the column `UTC` of those rows')
+    sv = {(r['post'], r['image']): r['file'] for r in tsv(os.path.join(root, 'posted/served/SERVED.tsv'))}
+    files = []
+    for r in mine:
+        if (r['post'], r['image']) not in sv:
+            raise ValueError(f'posted/served/SERVED.tsv: no line for {r["post"]} image {r["image"]}')
+        files.append(sv[(r['post'], r['image'])])
+    words = {1: 'one picture', 2: 'two pictures', 3: 'three pictures', 4: 'four pictures', 5: 'five pictures'}
+    add('served_word', words.get(len(files), f'{len(files)} pictures'), 'posted/served/SERVED.tsv',
+        'how many of its lines are those rows\' post and image, in words up to five')
+    add('served_files', ticks(f'posted/served/{f}' for f in files), 'posted/served/SERVED.tsv', 'the column `file` of those lines')
+    best = {}
+    with open(os.path.join(root, 'posted/match.tsv'), newline='', encoding='utf-8') as fh:
+        mt = [r for r in csv.DictReader(fh, delimiter='\t') if r['served_file'] in files]
+    for r in mt:
+        c = float(r['correlation'])
+        if r['served_file'] not in best or (c, r['repository_file']) > best[r['served_file']]:
+            best[r['served_file']] = (c, r['repository_file'])
+    if set(best) != set(files):
+        raise ValueError('posted/match.tsv: no pair for ' + ', '.join(sorted(set(files) - set(best))))
+    corr = f'posted/{name}/corrected/'
+    add('matches', '; '.join(f'image {r["image"]}, `{best[f][1]}` at {best[f][0]:.3f}'
+                             + (' (under 0.99: the nearest picture, not claimed to be the same)' if best[f][0] < 0.99 else '')
+                             + (' (a corrected picture of `corrected/`, not the one first posted)' if best[f][1].startswith(corr) else '')
+                             for r, f in zip(mine, files)), 'posted/match.tsv',
+        'for each served picture, the repository file of its line with the highest `correlation`, and that correlation to three places')
+    shown = sorted({best[f][1].split('/', 2)[2] for f in files if best[f][0] >= 0.99})
+    now, was = files_now(root), manifest_text(prev.read('MANIFEST.sha256'))
+    has_corr = any(f.startswith(corr) for f in now)      # by MANIFEST.sha256 (the control's copy leaves `corrected/` out)
+    n_w = {1: 'one', 2: 'two', 3: 'three', 4: 'four', 5: 'five', 6: 'six', 7: 'seven', 8: 'eight', 9: 'nine', 10: 'ten', 11: 'eleven'}
+    n_corr = sum(1 for p in shown if p.startswith('corrected/'))
+    add('on_post', f'It showed {n_w.get(len(shown), len(shown))} of the pack\'s pictures: {ticks(shown)}' + (
+        f'; {n_w.get(n_corr, n_corr)} of them from `corrected/`.' if n_corr else ('; none from `corrected/` (the files corrected after the '
+                                                                                 'first post).' if has_corr else '.')),
+        f'posted/{name}/', 'the files of the folder that are the best match of a served picture at 0.99 or more, against all pictures')
+    add('served_new', sum(1 for f in files if f'posted/served/{f}' not in was), 'MANIFEST.sha256',
+        f'the served pictures of those lines that release {prev.version} does not list')
+    add('pairs', len(mt), 'posted/match.tsv', 'its lines whose `served_file` is one of those pictures')
+    old_rows = {(r['post'], r['image']) for r in posted_rows(prev.read('POSTED.md'))}
+    add('rows_new', sum(1 for r in mine if (r['post'], r['image']) not in old_rows), 'POSTED.md',
+        f'those rows whose post and image release {prev.version}\'s table does not have')
+    allp = [r['post'] for r in rows if any(x.startswith(f'posted/{name}/') for x in re.findall(r'`([^`]+)`', r.get('file in this repository', '')))]
+    add('pack_posts', len(dict.fromkeys(allp)), 'POSTED.md', 'the posts of the rows of its table that name a file of the pack\'s folder')
+    ch = []
+    for rel in sorted(f for f in now if f.startswith(f'posted/{name}/')):
+        h = now[rel]
+        if not h:
+            with open(os.path.join(root, rel), 'rb') as fh:
+                h = hashlib.sha256(fh.read()).hexdigest()
+        if h != was.get(rel):
+            ch.append(rel)
+    add('pack_changed', ticks(sorted(ch)), f'posted/{name}/', f'its files whose sha256 differs from release {prev.version}\'s MANIFEST.sha256 '
+        'or that it does not list')
+    return out
+
+
 def recount_common(root, version, prev, all_entries, n_hand):
     out = []
     add = lambda f, v, t, r: out.append((f, str(v), t, r))
@@ -405,10 +491,14 @@ def templated_items(root, version, specs, prev, changes_text, n_hand, correction
             rc = recount_posted(root, arg, prev, hand)
             vals = dict({f: v for f, v, _, _ in rc}, previous=cv['previous'])
             items += render(POSTED, vals)
+        elif kind == 'further':      # postedadd
+            rc = recount_further(root, arg, prev, hand)
+            vals = dict({f: v for f, v, _, _ in rc}, previous=cv['previous'])
+            items += render(FURTHER, vals)
         else:
             raise ValueError(f'unknown template {kind}')
         fields += [(f'template.{k}', f'{kind} {arg}', '-', 'the template and what it is about')] + [(f'{kind}.{arg}.{f}', v, t, r) for f, v, t, r in rc]
-    if any(kind == 'posted' for kind, _a, _h in specs):      # postedmark: which released scripts changed, once for the entry
+    if any(kind in ('posted', 'further') for kind, _a, _h in specs):      # postedmark: which released scripts changed, once for the entry
         now, was = files_now(root), manifest_text(prev.read('MANIFEST.sha256'))
         sc = []
         for f in sorted(now):
@@ -502,7 +592,7 @@ def control(root, previous_folder):
                 'posted/match.tsv', 'posted/served/SERVED.tsv'}
         need |= {r['table'] for r in rows if r['table'] not in ('-',) and not r['table'].endswith('/')}
         for r in rows:
-            if r['field'].startswith(('pack.', 'posted.')) and r['field'].endswith('.name'):
+            if r['field'].startswith(('pack.', 'posted.', 'further.')) and r['field'].endswith('.name'):
                 need.add(f'posted/{r["value"]}/')
         prevf = previous_folder
         if not prevf:      # the previous release from the history, copied so the copy has no history

@@ -1,34 +1,36 @@
 version	field	value	table	rule
-v1.11	template.1	posted messaging_61	-	the template and what it is about
-v1.11	posted.messaging_61.label	The messaging figure, 61 activities, two images	-	given by hand (not counted; the next reader's check of the texts reads it)
-v1.11	posted.messaging_61.name	messaging_61	posted/messaging_61/	the folder of the pack
-v1.11	posted.messaging_61.post	https://x.com/kevinnbass/status/2130388928469578025	POSTED.md	the column `post` of the rows of its table whose file is in the pack's folder
-v1.11	posted.messaging_61.central	Dec 8, 1:47 PM	POSTED.md	the column `posted (US Central time)` of those rows
-v1.11	posted.messaging_61.utc	2026-12-08T19:47:55Z	POSTED.md	the column `UTC` of those rows
-v1.11	posted.messaging_61.served_word	two pictures	posted/served/SERVED.tsv	how many of its lines are those rows' post and image, in words up to three
-v1.11	posted.messaging_61.served_files	`posted/served/2130388928469578025_1.jpg` and `posted/served/2130388928469578025_2.jpg`	posted/served/SERVED.tsv	the column `file` of those lines
-v1.11	posted.messaging_61.matches	image 1, `posted/messaging_61/messaging_61_1.png` at 1.000; image 2, `posted/messaging_61/messaging_61_2.png` at 1.000	posted/match.tsv	for each served picture, the repository file of its line with the highest `correlation`, and that correlation to three places
-v1.11	posted.messaging_61.on_post	The post showed both of the pack's two pictures.	posted/messaging_61/	its PNG files at the top of its folder that are the best match of a served picture at 0.99 or more, against all
-v1.11	posted.messaging_61.served_new	2	MANIFEST.sha256	the served pictures of those lines that release v1.10 does not list
-v1.11	posted.messaging_61.pairs	74	posted/match.tsv	its lines whose `served_file` is one of those pictures
-v1.11	posted.messaging_61.rows_new	2	POSTED.md	those rows whose post and image release v1.10's table does not have
-v1.11	posted.messaging_61.pack_changed	none	posted/messaging_61/	its files whose sha256 differs from release v1.10's MANIFEST.sha256 or that it does not list
-v1.11	template.2	posted monitoring_67	-	the template and what it is about
-v1.11	posted.monitoring_67.label	The monitoring figure, 67 activities, two images	-	given by hand (not counted; the next reader's check of the texts reads it)
-v1.11	posted.monitoring_67.name	monitoring_67	posted/monitoring_67/	the folder of the pack
-v1.11	posted.monitoring_67.post	https://x.com/kevinnbass/status/2130394352476201122	POSTED.md	the column `post` of the rows of its table whose file is in the pack's folder
-v1.11	posted.monitoring_67.central	Dec 8, 2:09 PM	POSTED.md	the column `posted (US Central time)` of those rows
-v1.11	posted.monitoring_67.utc	2026-12-08T20:09:29Z	POSTED.md	the column `UTC` of those rows
-v1.11	posted.monitoring_67.served_word	one picture	posted/served/SERVED.tsv	how many of its lines are those rows' post and image, in words up to three
-v1.11	posted.monitoring_67.served_files	`posted/served/2130394352476201122_1.jpg`	posted/served/SERVED.tsv	the column `file` of those lines
-v1.11	posted.monitoring_67.matches	image 1, `posted/monitoring_67/monitoring_67_1.png` at 1.000	posted/match.tsv	for each served picture, the repository file of its line with the highest `correlation`, and that correlation to three places
-v1.11	posted.monitoring_67.on_post	The post showed one of the pack's two pictures, `monitoring_67_1.png`; `monitoring_67_2.png` was not posted.	posted/monitoring_67/	its PNG files at the top of its folder that are the best match of a served picture at 0.99 or more, against all
-v1.11	posted.monitoring_67.served_new	1	MANIFEST.sha256	the served pictures of those lines that release v1.10 does not list
-v1.11	posted.monitoring_67.pairs	37	posted/match.tsv	its lines whose `served_file` is one of those pictures
-v1.11	posted.monitoring_67.rows_new	1	POSTED.md	those rows whose post and image release v1.10's table does not have
-v1.11	posted.monitoring_67.pack_changed	none	posted/monitoring_67/	its files whose sha256 differs from release v1.10's MANIFEST.sha256 or that it does not list
-v1.11	scripts_changed	`method/scripts/check_changes_entry.py` and `method/scripts/check_posted_lines.py`	MANIFEST.sha256	the files of method/scripts/ whose sha256 differs from release v1.10's MANIFEST.sha256 or that it does not list
-v1.11	corrections_n	0	CHANGES.md	the statements of the entries that differ from release v1.10's, found statement by statement
-v1.11	previous	v1.10	CHANGES.md	the newest entry below this one whose release the history holds (or --previous)
-v1.11	protected_changed	0	MANIFEST.sha256	the files PROTECTED names in release v1.10's MANIFEST.sha256 whose sha256 differs here or that are missing
-v1.11	hand_n	0	CHANGES.md	the items of the entry after its templated items
+v1.12	template.1	further power_cards:2130402239332118660	-	the template and what it is about
+v1.12	further.power_cards:2130402239332118660.label	The Samantha Power cards, ten cards and their long image	-	given by hand (not counted; the next reader's check of the texts reads it)
+v1.12	further.power_cards:2130402239332118660.name	power_cards	posted/power_cards/	the folder of the pack
+v1.12	further.power_cards:2130402239332118660.post	https://x.com/kevinnbass/status/2130402239332118660	POSTED.md	the column `post` of the rows of its table of this post
+v1.12	further.power_cards:2130402239332118660.central	Dec 8, 2:40 PM	POSTED.md	the column `posted (US Central time)` of those rows
+v1.12	further.power_cards:2130402239332118660.utc	2026-12-08T20:40:49Z	POSTED.md	the column `UTC` of those rows
+v1.12	further.power_cards:2130402239332118660.served_word	four pictures	posted/served/SERVED.tsv	how many of its lines are those rows' post and image, in words up to five
+v1.12	further.power_cards:2130402239332118660.served_files	`posted/served/2130402239332118660_1.jpg`, `posted/served/2130402239332118660_2.jpg`, `posted/served/2130402239332118660_3.jpg` and `posted/served/2130402239332118660_4.jpg`	posted/served/SERVED.tsv	the column `file` of those lines
+v1.12	further.power_cards:2130402239332118660.matches	image 1, `posted/power_cards/power_card_01.png` at 1.000; image 2, `posted/power_cards/power_card_02.png` at 1.000; image 3, `posted/power_cards/power_card_04.png` at 1.000; image 4, `posted/power_cards/power_card_03.png` at 1.000	posted/match.tsv	for each served picture, the repository file of its line with the highest `correlation`, and that correlation to three places
+v1.12	further.power_cards:2130402239332118660.on_post	It showed four of the pack's pictures: `power_card_01.png`, `power_card_02.png`, `power_card_03.png` and `power_card_04.png`; none from `corrected/` (the files corrected after the first post).	posted/power_cards/	the files of the folder that are the best match of a served picture at 0.99 or more, against all pictures
+v1.12	further.power_cards:2130402239332118660.served_new	4	MANIFEST.sha256	the served pictures of those lines that release v1.11 does not list
+v1.12	further.power_cards:2130402239332118660.pairs	148	posted/match.tsv	its lines whose `served_file` is one of those pictures
+v1.12	further.power_cards:2130402239332118660.rows_new	4	POSTED.md	those rows whose post and image release v1.11's table does not have
+v1.12	further.power_cards:2130402239332118660.pack_posts	3	POSTED.md	the posts of the rows of its table that name a file of the pack's folder
+v1.12	further.power_cards:2130402239332118660.pack_changed	none	posted/power_cards/	its files whose sha256 differs from release v1.11's MANIFEST.sha256 or that it does not list
+v1.12	template.2	further power_cards:2130433970894447003	-	the template and what it is about
+v1.12	further.power_cards:2130433970894447003.label	The Samantha Power cards, ten cards and their long image	-	given by hand (not counted; the next reader's check of the texts reads it)
+v1.12	further.power_cards:2130433970894447003.name	power_cards	posted/power_cards/	the folder of the pack
+v1.12	further.power_cards:2130433970894447003.post	https://x.com/kevinnbass/status/2130433970894447003	POSTED.md	the column `post` of the rows of its table of this post
+v1.12	further.power_cards:2130433970894447003.central	Dec 8, 4:46 PM	POSTED.md	the column `posted (US Central time)` of those rows
+v1.12	further.power_cards:2130433970894447003.utc	2026-12-08T22:46:54Z	POSTED.md	the column `UTC` of those rows
+v1.12	further.power_cards:2130433970894447003.served_word	four pictures	posted/served/SERVED.tsv	how many of its lines are those rows' post and image, in words up to five
+v1.12	further.power_cards:2130433970894447003.served_files	`posted/served/2130433970894447003_1.jpg`, `posted/served/2130433970894447003_2.jpg`, `posted/served/2130433970894447003_3.jpg` and `posted/served/2130433970894447003_4.jpg`	posted/served/SERVED.tsv	the column `file` of those lines
+v1.12	further.power_cards:2130433970894447003.matches	image 1, `posted/power_cards/power_card_08.png` at 1.000; image 2, `posted/power_cards/power_card_07.png` at 1.000; image 3, `posted/power_cards/power_card_05.png` at 1.000; image 4, `posted/power_cards/power_card_09.png` at 1.000	posted/match.tsv	for each served picture, the repository file of its line with the highest `correlation`, and that correlation to three places
+v1.12	further.power_cards:2130433970894447003.on_post	It showed four of the pack's pictures: `power_card_05.png`, `power_card_07.png`, `power_card_08.png` and `power_card_09.png`; none from `corrected/` (the files corrected after the first post).	posted/power_cards/	the files of the folder that are the best match of a served picture at 0.99 or more, against all pictures
+v1.12	further.power_cards:2130433970894447003.served_new	4	MANIFEST.sha256	the served pictures of those lines that release v1.11 does not list
+v1.12	further.power_cards:2130433970894447003.pairs	148	posted/match.tsv	its lines whose `served_file` is one of those pictures
+v1.12	further.power_cards:2130433970894447003.rows_new	4	POSTED.md	those rows whose post and image release v1.11's table does not have
+v1.12	further.power_cards:2130433970894447003.pack_posts	3	POSTED.md	the posts of the rows of its table that name a file of the pack's folder
+v1.12	further.power_cards:2130433970894447003.pack_changed	none	posted/power_cards/	its files whose sha256 differs from release v1.11's MANIFEST.sha256 or that it does not list
+v1.12	scripts_changed	`method/scripts/check_changes_entry.py` and `method/scripts/check_posted_lines.py`	MANIFEST.sha256	the files of method/scripts/ whose sha256 differs from release v1.11's MANIFEST.sha256 or that it does not list
+v1.12	corrections_n	0	CHANGES.md	the statements of the entries that differ from release v1.11's, found statement by statement
+v1.12	previous	v1.11	CHANGES.md	the newest entry below this one whose release the history holds (or --previous)
+v1.12	protected_changed	0	MANIFEST.sha256	the files PROTECTED names in release v1.11's MANIFEST.sha256 whose sha256 differs here or that are missing
+v1.12	hand_n	1	CHANGES.md	the items of the entry after its templated items

@@ -4,9 +4,10 @@ field against the pack's own files (design note A4 i of the README rounds: such 
 
 Run from the root of this repository (Python 3, standard library only):
     python3 -I -B method/scripts/check_posted_lines.py              last line `POSTED LINES PASS <n> fields of <k> packs` (exit 0)
-    python3 -I -B method/scripts/check_posted_lines.py --control    changes three fields in memory (an element count in POSTED.md, a
-                                                                    command in AGENTS.md, a column in FIELDS.md); each must be reported;
-                                                                    last line `CONTROL PASS: 3 of 3 changes reported`
+    python3 -I -B method/scripts/check_posted_lines.py --control    changes four fields in memory (an element count in POSTED.md, a
+                                                                    command in AGENTS.md, a column in FIELDS.md, the count of the
+                                                                    pictures in POSTED.md's first paragraph); each must be reported;
+                                                                    last line `CONTROL PASS: 4 of 4 changes reported`
 Which packs: those of `posted/` whose line in `POSTED.md` has the form the build writes for a listed pack ("- `posted/<name>/`: <what>.
 <pictures>; <n> elements, <n> claim lines. It reads catalogue version ... Its folder holds the same tables ... `RUN.pack-trial.txt` ...").
 What is checked, for each such pack:
@@ -22,8 +23,16 @@ What is checked, for each such pack:
               folder; the route's step 6 naming the folder;
   FIELDS.md   its section: for every table of the folder (`.tsv`, `.jsonl`), its line count and its columns in order, and no table left out;
   README.md   the row of `posted/` naming the folder.
+Builder postedadd (2026-12-09; brief docs/waves/POSTED_ADD_POST_BRIEF.md): also, in POSTED.md, (a) the first paragraph's figures and days:
+"<n> pictures in <k> posts on X by the author" (the lines of the table and their posts) and "all of his posts of <first day> and <last
+day> (US Central time)" (the first and last day of the table's posts, UTC - 6 hours); (b) for every folder of `posted/` whose pictures
+(`corrected/` included) more than one post of the table shows, its line ends "<Word> posts show pictures of the pack: <times> (US Central
+time; the table above)." with those posts' times in order, and no other line says so; (c) a line ending "A known error of `<file>` is
+listed in `CHANGES.md` (<version>, ...)" names a picture of its folder, and the entry <version> of CHANGES.md names that picture under
+"Known errors in posted figures". The control makes a fourth change (the count of the pictures in the first paragraph) and ends
+`CONTROL PASS: 4 of 4 changes reported`.
 """
-import csv, glob, json, os, re, sys
+import csv, datetime, glob, json, os, re, sys
 
 csv.field_size_limit(1 << 30)
 NUM = {'one': 1, 'two': 2, 'three': 3, 'four': 4, 'five': 5, 'six': 6, 'seven': 7, 'eight': 8, 'nine': 9, 'ten': 10}
@@ -32,7 +41,11 @@ LINE = re.compile(r"^- `posted/([a-z0-9_]+)/`: (.*?)\. ((?:`[^`]+\.png`(?:, )?)+
                   r"Its folder holds the same tables and the same kind of pack as the others, with `RUN\.txt` \(its trial at this place\) and "
                   r"`RUN\.pack-trial\.txt` \(the trial its builder ran\)\. (Posted: (.*?) \(US Central time; the table above\)"
                   r"(?:; (\w+) of its (\w+) pictures (?:was|were) posted, ((?:`[^`]+\.png`(?:, )?)+))?\.|"
-                  r"It had not been posted when this release was built\.)$")
+                  r"It had not been posted when this release was built\.)((?: [A-Z][^\n]*)?)$")      # postedadd: the sentences of FURTHER and KNOWN
+FURTHER = re.compile(r' (\w+) posts show pictures of the pack: (.*?) \(US Central time; the table above\)\.')
+KNOWN = re.compile(r' A known error of `([^`]+)` is listed in `CHANGES\.md` \((v\d+\.\d+), "Known errors in posted figures"\); the picture '
+                   r'stays as it was posted\.')
+ROW = re.compile(r'^\| ([^|]+) \| ([^|]+) \| https://x\.com/kevinnbass/status/(\d+) \| (\d+) \| ([^|]+) \|')
 
 
 def rows(path):
@@ -137,6 +150,37 @@ def check(texts):
                 need(cols == head, f'FIELDS.md {name}/{rel}: columns {cols[:6]}...; the table has {head[:6]}...')
         rd = [l for l in texts['README.md'].split('\n') if l.startswith('| `posted/`')]
         need(len(rd) == 1 and f'`{d}/`' in rd[0], f'README.md {name}: the row of `posted/` does not name the folder')
+    # postedadd: (a) the first paragraph, (b) the posts of each folder, (c) the known errors
+    pm = texts['POSTED.md']
+    tab = [(m.group(1).strip(), m.group(2).strip(), m.group(3), re.findall(r'`([^`]+)`', m.group(5)))
+           for m in (ROW.match(l.strip()) for l in pm.split('\n')) if m]
+    if tab:
+        days = sorted({(datetime.datetime.strptime(u, '%Y-%m-%dT%H:%M:%SZ') - datetime.timedelta(hours=6)).strftime('%Y-%m-%d') for _c, u, _p, _f in tab})
+        m1 = re.search(r'^(\d+) pictures in (\d+) posts on X by the author', pm, re.M)
+        need(bool(m1) and (int(m1.group(1)), int(m1.group(2))) == (len(tab), len({t[2] for t in tab})),
+             f'POSTED.md first paragraph: {m1.groups() if m1 else None} pictures and posts; the table has {len(tab)} lines of {len({t[2] for t in tab})} posts')
+        m2 = re.search(r'all of his posts of (\d{4}-\d{2}-\d{2})(?: (?:and|to) (\d{4}-\d{2}-\d{2}))? \(US Central time\)', pm)
+        need(bool(m2) and (m2.group(1), m2.group(2) or m2.group(1)) == (days[0], days[-1]),
+             f'POSTED.md first paragraph: the days {m2.groups() if m2 else None}; the table\'s posts run from {days[0]} to {days[-1]} (US Central time)')
+        for l in pm.split('\n'):
+            mf = re.match(r'^- `posted/([a-z0-9_]+)/`: ', l)
+            if not mf:
+                continue
+            d = f'posted/{mf.group(1)}/'
+            mine = sorted((t for t in tab if any(f.startswith(d) for f in t[3])), key=lambda t: (t[1], t[2]))
+            posts = list(dict.fromkeys(t[2] for t in mine))
+            fu = FURTHER.findall(l)
+            if len(posts) > 1:
+                times = [next(t[0] for t in mine if t[2] == p_) for p_ in posts]
+                need(len(fu) == 1 and NUM.get(fu[0][0].lower()) == len(posts) and fu[0][1].split('; ') == times,
+                     f'POSTED.md {d}: {fu} on its posts; the table shows its pictures in {len(posts)} posts, {times}')
+            else:
+                need(not fu, f'POSTED.md {d}: says {fu[0][0] if fu else ""} posts show its pictures; the table shows them in {len(posts)}')
+            for f_, v_ in KNOWN.findall(l):
+                ent = re.search(r'(?ms)^## ' + re.escape(v_) + r' .*?(?=^## |\Z)', texts.get('CHANGES.md', ''))
+                ke = ent.group(0).split('- Known errors in posted figures', 1)[1].split('\n- ', 1)[0] if ent and '- Known errors in posted figures' in ent.group(0) else ''
+                need(os.path.isfile(d + f_) and f'`{d}{f_}`' in ke,
+                     f'POSTED.md {d}: a known error of {f_} in CHANGES.md {v_}; the picture stands: {os.path.isfile(d + f_)}, the entry names it: {f"`{d}{f_}`" in ke}')
     return packs, n, faults
 
 
@@ -144,7 +188,7 @@ def main():
     a = sys.argv[1:]
     if a not in ([], ['--control']):
         sys.exit(__doc__)
-    texts = {f: open(f, encoding='utf-8').read() for f in ('POSTED.md', 'AGENTS.md', 'FIELDS.md', 'README.md')}
+    texts = {f: open(f, encoding='utf-8').read() for f in ('POSTED.md', 'AGENTS.md', 'FIELDS.md', 'README.md', 'CHANGES.md')}
     packs, n, faults = check(texts)
     if not packs:
         print('POSTED LINES FAIL: no line of POSTED.md has the form of a listed pack'); sys.exit(1)
@@ -158,15 +202,17 @@ def main():
                     f'; {packs[0].group(4)} elements,', f'; {int(packs[0].group(4)) + 1} elements,'), 1)),
                 ('a command in AGENTS.md', 'AGENTS.md', lambda t: t.replace(f'posted/{name}/check_figure.py', f'posted/{name}/check_figures.py', 1)),
                 ('a column in FIELDS.md', 'FIELDS.md', lambda t: re.sub(r'^(- `posted/' + name + r'/elements\.tsv` .*?)`text`: ', r'\1`words`: ',
-                                                                         t, count=1, flags=re.M))):
+                                                                         t, count=1, flags=re.M)),
+                ('the count of the pictures in the first paragraph of POSTED.md', 'POSTED.md',      # postedadd
+                 lambda t: re.sub(r'^(\d+) pictures in ', lambda m: f'{int(m.group(1)) + 1} pictures in ', t, count=1, flags=re.M))):
             t2 = dict(texts); t2[f] = change(texts[f])
             if t2[f] == texts[f]:
                 print(f'control: {what}: the change could not be made'); continue
             _, _, fl = check(t2)
             caught += bool(fl)
             print(f'control: {what}: ' + (f'reported ({fl[0][:120]})' if fl else 'NOT reported'))
-        print(f'CONTROL PASS: {caught} of 3 changes reported' if caught == 3 else f'CONTROL FAIL: {caught} of 3 changes reported')
-        sys.exit(0 if caught == 3 else 1)
+        print(f'CONTROL PASS: {caught} of 4 changes reported' if caught == 4 else f'CONTROL FAIL: {caught} of 4 changes reported')
+        sys.exit(0 if caught == 4 else 1)
     for f in faults:
         print('FAULT', f)
     print(f'POSTED LINES FAIL {len(faults)} of {n} fields' if faults else f'POSTED LINES PASS {n} fields of {len(packs)} packs')
