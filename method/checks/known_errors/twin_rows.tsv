@@ -1,0 +1,19 @@
+uid	twin_uid	field	twin_field	page	equal	relation	in_whole_page	tests	twin_tests	grade	twin_grade	activity	twin_activity	removed
+x1_26-001	x1_26-002	quote	quote	1	yes	equal	yes			B_done	B_done			tuvwxyzƔ​’●
+x1_26-003	x1_26-004	quote	quote	1	yes	equal	yes			B_done	B_done			tuvwxyzƔ​’●
+r1_26-001	r1_26-002	quote	quote	2	yes	equal	yes	T2	T2	C_proposed	C_proposed	c3_09-a001	c3_10-a001	tuvwxyz​—’“”●
+x1_26-005	x1_26-006	quote	quote	2	yes	equal	yes			A_funded	A_funded			tuvwxyz​—’“”●
+x1_26-007	x1_26-008	quote	quote	2	yes	equal	yes			C_proposed	C_proposed			tuvwxyz​—’“”●
+x1_26-009	x1_26-010	quote	quote	3	yes	equal	yes			A_funded	A_funded			tuvwxyz​’“”●
+x1_26-011	x1_26-012	quote	quote	3	yes	equal	yes	T1 T2	T1	C_proposed	C_proposed	c3_09-a002	c3_10-a002	tuvwxyz​’“”●
+x1_26-013	x1_26-014	quote	quote	3	no	twin_in_broken	yes			A_funded	A_funded			tuvwxyz​’“”●
+x1_26-015	x1_26-016	quote	quote	3	yes	equal	yes			C_proposed	C_proposed			tuvwxyz​’“”●
+x1_26-017	x1_26-018	quote	quote	3	no	broken_in_twin	yes			C_proposed	C_proposed			tuvwxyz​’“”●
+x1_26-019	x1_26-020	quote	quote	4	yes	equal	yes			C_proposed	C_proposed			Xtuvwxyz​’“”
+x1_26-021	x1_26-022	quote	quote	4	yes	equal	yes			C_proposed	C_proposed			Xtuvwxyz​’“”
+x1_26-023	x1_26-024	quote	quote	4	yes	equal	yes			C_proposed	C_proposed			Xtuvwxyz​’“”
+x1_26-025	x1_26-026	quote	quote	4	yes	equal	yes			C_proposed	C_proposed			Xtuvwxyz​’“”
+x1_26-027	x1_26-028	quote	quote	4	yes	equal	yes			C_proposed	C_proposed			Xtuvwxyz​’“”
+x1_26-029	x1_26-030	quote	quote	4	yes	equal	yes			C_proposed	C_proposed			Xtuvwxyz​’“”
+x1_26-031	x1_26-032	quote	quote	4	yes	equal	yes			B_done	B_done			Xtuvwxyz​’“”
+x1_26-031	x1_26-032	quote2	quote2	5	yes	equal	yes			B_done	B_done			Ztuvwxyz​’●

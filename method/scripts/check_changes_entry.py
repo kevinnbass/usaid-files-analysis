@@ -469,6 +469,394 @@ def render(lines, vals):
     return [l.format(**vals) for l in lines]
 
 
+# ---- readmefix9 (round 15; brief docs/waves/README_FIX9_BRIEF.md): the known errors of version 2026-12-07c ----
+KE = 'method/checks/known_errors'
+KE_PAGE = 'KNOWN_ERRORS.md'
+KNOWN = [
+    '- **Known errors of version 2026-12-07c: `KNOWN_ERRORS.md` (new).** Found after the version was published (a second pass over the '
+    'catalogue for its next version, and an audit of the catalogue\'s checks): {ke_lines} lines of `{ke_dir}/known_errors.tsv`, by '
+    'kind {ke_kinds}. The page states what is known of each kind and what is not, every figure on it counted from the {ke_tables} tables of '
+    '`{ke_dir}/` (`SOURCES.tsv` names the table each is made from). No file of the frozen version, of `figure/` or of a pack\'s pictures and '
+    'tables changed for them: the joins and corrections enter the next version of the catalogue.',
+    '- Statements of the texts that did not hold, corrected in this release ({tc_n}; each with its reason in `{ke_dir}/text_corrections.tsv`), '
+    'before and after:',
+]
+KNOWN_RULE = [      # readmefix10 (round 16; brief docs/waves/README_FIX10_BRIEF.md, Part 1): the list of joined quotations made from its claim
+    '- **The list of joined quotations is made from its claim.** Its first maker took a quotation field when both looks at it answered that it '
+    'ran two cells together, on the words the looks were given; {rule_added} fields had been corrected before the looks, so the looks read '
+    'the corrected words and the fields never entered the list. It is now made by a rule over every field of the next version\'s column '
+    'decisions and quotation-layout table, whatever the looks were given: a field belongs to it when its published quotation is not the '
+    'quotation as it stands now and the change corrects a join. Added ({rule_added}; `looks_from` "{rule_tag}" in `{ke_dir}/joined_quotations.tsv`): '
+    '{rule_added_list}. The rule also gives {cut_list}, whose quotation ran no two cells together; it is listed under its own kind, '
+    '`cut_quotation`. Figures of `KNOWN_ERRORS.md` that changed, before and after: known errors {ke_lines_before} -> {ke_lines}; joined '
+    'quotation fields {joined_before} -> {joined} (`quote` {jq_quote_before} -> {jq_quote}, on rows with a test {jq_tests_before} -> '
+    '{jq_tests}, in {jq_docs_before} -> {jq_docs} documents, corrected words read exact on the page image {jq_exact_before} -> {jq_exact}).',
+]
+RULE_TAG = 'round 1, corrected before the looks (rule of 2026-12-09)'
+POSTED_KE = ('- **Known errors in posted figures** (a picture stays as it was posted; `{ke_dir}/posted_figures.tsv`, {pf_lines} lines, each with '
+             'the rule that found it): {pf_pics} pictures of {pf_folders} folders, {pf_posted} of them posted; the others are pictures of the '
+             'same packs that were not posted.')
+RULE_WORDS = {'final': 'says that readers judged every activity against its pages; the final check gave a reader at most the first rows of an entry',
+              'draft': 'calls a row of its part a draft; the page prints "For Discussion Purposes" or "DISCUSSION PAPER"',
+              'test_off': 'draws the activity under the own-image test, which its row loses in the next version'}
+
+
+def _num_words(xs):
+    xs = list(xs)
+    return ', '.join(xs[:-1]) + (' and ' if len(xs) > 1 else '') + (xs[-1] if xs else '')
+
+
+def ke_posted_days(root):
+    """The first and last day (US Central time: UTC less 6 hours) of the posts of POSTED.md's table: 'A and B' for two days running, 'A'
+    for one, 'A to B' for more (as the build writes the first paragraph of POSTED.md)."""
+    import datetime
+    with open(os.path.join(root, 'POSTED.md'), encoding='utf-8') as fh:
+        rows = posted_rows(fh.read())
+    days = sorted({(datetime.datetime.strptime(r['UTC'], '%Y-%m-%dT%H:%M:%SZ') - datetime.timedelta(hours=6)).strftime('%Y-%m-%d')
+                   for r in rows if re.match(r'\d{4}-\d\d-\d\dT', r.get('UTC', ''))})
+    if not days:
+        raise ValueError('POSTED.md: no row of its table has a UTC time')
+    if days[0] == days[-1]:
+        return days[0]
+    gap = (datetime.date.fromisoformat(days[-1]) - datetime.date.fromisoformat(days[0])).days
+    return f'{days[0]} and {days[-1]}' if gap == 1 else f'{days[0]} to {days[-1]}'
+
+
+def recount_known_errors(root):
+    """The fields of KNOWN_ERRORS.md and of the template `known_errors`: [(field, value, table, rule)], each counted from a table of
+    method/checks/known_errors/ (or a released script, or POSTED.md)."""
+    out = []
+    add = lambda f, v, t, r: out.append((f, str(v), t, r))
+    d = lambda n: f'{KE}/{n}'
+    rd = lambda n: tsv(os.path.join(root, d(n)))
+    add('ke_dir', KE, KE + '/', 'the folder of the tables')
+    ke = rd('known_errors.tsv')
+    add('ke_lines', len(ke), d('known_errors.tsv'), 'its lines')
+    add('ke_kinds', by_count(collections.Counter(f'`{r["kind"]}`' for r in ke)), d('known_errors.tsv'), 'its lines by the column `kind`, most first')
+    add('ke_tables', sum(1 for f in os.listdir(os.path.join(root, KE)) if f.endswith('.tsv')), KE + '/', 'the .tsv files of the folder')
+    kind = lambda k: [r for r in ke if r['kind'] == k]
+    jq = rd('joined_quotations.tsv')
+    add('joined', len(kind('joined_quotation')), d('known_errors.tsv'), 'its lines of kind `joined_quotation`')
+    if {f'{r["uid"]} {r["field"]}' for r in jq} != {r['subject'] for r in kind('joined_quotation')}:
+        raise ValueError(f'{d("joined_quotations.tsv")}: its uid and field are not the subjects of kind joined_quotation of known_errors.tsv')
+    add('jq_quote', sum(1 for r in jq if r['field'] == 'quote'), d('joined_quotations.tsv'), 'its lines whose `field` is quote')
+    add('jq_quote2', sum(1 for r in jq if r['field'] == 'quote2'), d('joined_quotations.tsv'), 'its lines whose `field` is quote2')
+    add('jq_tests', sum(1 for r in jq if r['tests'].strip()), d('joined_quotations.tsv'), 'its lines whose `tests` is not empty')
+    add('jq_exact', sum(1 for r in jq if r['v4_exact'] == 'yes'), d('joined_quotations.tsv'), 'its lines whose `v4_exact` is yes (the corrected words read exact on the page image)')
+    add('jq_docs', len({r['doc_id'] for r in jq}), d('joined_quotations.tsv'), 'its distinct `doc_id`')
+    # readmefix10 (round 16): rc9 KNOWN_ERRORS #11, and the lines the rule of 2026-12-09 added (before: the list without them)
+    wd = lambda t: set(re.findall(r'\w+', t.lower()))
+    add('jq_more', sum(1 for r in jq if wd(r['corrected_words']) - wd(r['quote_published'])), d('joined_quotations.tsv'),
+        'its lines whose `corrected_words`, folded to lower-case words, hold a word that is not among the words of `quote_published`')
+    if any(not r['source'].strip() for r in ke):
+        raise ValueError(f'{d("known_errors.tsv")}: a line without a `source` (the page says the table names the source of each line)')
+    add('rule_tag', RULE_TAG, d('joined_quotations.tsv'), 'the `looks_from` of the lines the rule of 2026-12-09 added')
+    ad = [r for r in jq if r.get('looks_from') == RULE_TAG]
+    bf = [r for r in jq if r.get('looks_from') != RULE_TAG]
+    add('rule_added', len(ad), d('joined_quotations.tsv'), 'its lines whose `looks_from` is that tag')
+    add('rule_added_list', _num_words(f'`{r["uid"]}` {r["field"]} ({r["doc_id"]} p. {r["page"]})' for r in ad), d('joined_quotations.tsv'),
+        'those lines: uid, field, document and page, in order')
+    add('joined_before', len(bf), d('joined_quotations.tsv'), 'its lines whose `looks_from` is not that tag')
+    add('jq_quote_before', sum(1 for r in bf if r['field'] == 'quote'), d('joined_quotations.tsv'), 'of those, the lines whose `field` is quote')
+    add('jq_tests_before', sum(1 for r in bf if r['tests'].strip()), d('joined_quotations.tsv'), 'of those, the lines whose `tests` is not empty')
+    add('jq_docs_before', len({r['doc_id'] for r in bf}), d('joined_quotations.tsv'), 'of those, the distinct `doc_id`')
+    add('jq_exact_before', sum(1 for r in bf if r['v4_exact'] == 'yes'), d('joined_quotations.tsv'), 'of those, the lines whose `v4_exact` is yes')
+    cq = kind('cut_quotation')
+    add('cut_n', len(cq), d('known_errors.tsv'), 'its lines of kind `cut_quotation`')
+    add('cut_list', _num_words(f'`{r["subject"].split()[0]}` {r["subject"].split()[1]} ({r["detail"].split(";")[0]})' for r in cq),
+        d('known_errors.tsv'), 'those lines: the uid and field of `subject`, and the document and page that begin `detail`')
+    add('cut_exact', sum(1 for r in cq if '(read exact on the page image)' in r['detail']), d('known_errors.tsv'),
+        'those of them whose `detail` says "(read exact on the page image)"')
+    add('ke_lines_before', len(ke) - len(ad) - len(cq), d('known_errors.tsv') + ' and ' + d('joined_quotations.tsv'),
+        'ke_lines less rule_added and cut_n')
+    add('tr_lines', len(rd('table_row_quotes.tsv')), d('table_row_quotes.tsv'), 'its lines')
+    dl = kind('dropped_letters')
+    add('dropped', len(dl), d('known_errors.tsv'), 'its lines of kind `dropped_letters`')
+    add('dl_rows', len({r['subject'].split()[0] for r in dl}), d('known_errors.tsv'), 'the distinct rows (first word of `subject`) of kind `dropped_letters`')
+    add('dl_tests', sum(1 for r in dl if 'tests none' not in r['detail']), d('known_errors.tsv'), 'its lines of kind `dropped_letters` whose `detail` does not say "tests none"')
+    add('dl_corrected', sum(1 for r in dl if '; corrected' in r['detail']), d('known_errors.tsv'), 'its lines of kind `dropped_letters` whose `detail` says "corrected"')
+    add('dl_open', sum(1 for r in dl if '; open' in r['detail']), d('known_errors.tsv'), 'its lines of kind `dropped_letters` whose `detail` says "open"')
+    add('dl_pages', _num_words(str(p) for p in sorted({int(m) for r in dl for m in re.findall(r'^p\. (\d+);', r['detail'])})), d('known_errors.tsv'),
+        'the pages (`detail`, "p. N;") of its lines of kind `dropped_letters`, in order')
+    add('layer_lines', len(rd('layer_corrections.tsv')), d('layer_corrections.tsv'), 'its lines')
+    p1, p6 = rd('pairs_n1.tsv'), rd('pairs_r6.tsv')
+    n1 = sum(1 for r in p1 if r['agree'] == 'yes' and r['n1a'] == 'same' and r['n1b'] == 'same')
+    n6 = sum(1 for r in p6 if r['outcome'] == 'same by both')
+    add('n1_same', n1, d('pairs_n1.tsv'), 'its lines with `n1a` and `n1b` both `same` (`agree` yes)')
+    add('r6_same', n6, d('pairs_r6.tsv'), 'its lines whose `outcome` is "same by both"')
+    add('pairs_same', n1 + n6, d('pairs_n1.tsv') + ' and ' + d('pairs_r6.tsv'), 'n1_same + r6_same')
+    c7 = rd('merge_audit_c7.tsv')
+    add('c7_n', len(c7), d('merge_audit_c7.tsv'), 'its lines')
+    add('c7_upheld', sum(1 for r in c7 if r['verdict'] == 'upheld'), d('merge_audit_c7.tsv'), 'its lines whose `verdict` is upheld')
+    add('twin_lines', len(rd('twin_rows.tsv')), d('twin_rows.tsv'), 'its lines')
+    add('groups', len(kind('double_count')), d('known_errors.tsv'), 'its lines of kind `double_count` (each a group of activities joined)')
+    add('groups_3', sum(1 for r in kind('double_count') if len(re.findall(r'c\d_\d\d-a\d{3}', r['subject'])) > 2), d('known_errors.tsv'),
+        'its lines of kind `double_count` that join three activities')
+    jc = rd('joins_effect_on_c.tsv')
+    for v, k in (('2026-12-07c', 'c'), ('2026-12-07a', 'a')):
+        x = [r for r in jc if r['version'] == v and r['join'] == 'all joins' and r['count'] == 'activities']
+        if len(x) != 1:
+            raise ValueError(f'{d("joins_effect_on_c.tsv")}: {len(x)} lines for version {v}, all joins, activities')
+        add(f'acts_{k}', x[0]['printed'], d('joins_effect_on_c.tsv'), f'the column `printed` of its line {v}, all joins, activities')
+        add(f'acts_{k}_after', x[0]['after'], d('joins_effect_on_c.tsv'), f'the column `after` of that line')
+    en = kind('entry_part_of_rows')
+    add('entries', len(en), d('known_errors.tsv'), 'its lines of kind `entry_part_of_rows`')
+    add('entries_rows', sum(int(re.match(r'(\d+) rows', r['detail']).group(1)) for r in en), d('known_errors.tsv'),
+        'the sum of "N rows" of the `detail` of those lines')
+    why = collections.Counter()
+    for r in en:
+        for w, n in re.findall(r'(row moved in by a merge|test added later|new row) (\d+)', r['detail']):
+            why[w] += int(n)
+    add('entries_why', ', '.join(f'{w} {why[w]}' for w in ('row moved in by a merge', 'test added later', 'new row')), d('known_errors.tsv'),
+        'the sums of the reasons in brackets of the `detail` of those lines')
+    with open(os.path.join(root, 'method/scripts/make_actcheck_lanes.py'), encoding='utf-8') as fh:
+        m = re.search(r'given = us\[:(\d+)\]', fh.read())
+    add('first_rows', m.group(1), 'method/scripts/make_actcheck_lanes.py', 'the slice `given = us[:N]` of its lanes')
+    fw = rd('final_check_fw2e.tsv')
+    add('fw2e_items', len(fw), d('final_check_fw2e.tsv'), 'its lines')
+    add('fw2e_entries', len({(r['activity_id'], r['test']) for r in fw}), d('final_check_fw2e.tsv'), 'its distinct activity and test')
+    add('fw2e_verdicts', by_count(collections.Counter(r['verdict'] for r in fw)), d('final_check_fw2e.tsv'), 'its lines by `verdict`, most first')
+    lb = kind('label_on_8')
+    add('labels', len(lb), d('known_errors.tsv'), 'its lines of kind `label_on_8`')
+    with open(os.path.join(root, 'method/scripts/make_labelcheck_lanes.py'), encoding='utf-8') as fh:
+        m = re.search(r"x\['members'\]\[:(\d+)\]", fh.read())
+    add('label_members', m.group(1), 'method/scripts/make_labelcheck_lanes.py', "the slice `x['members'][:N]` of its lanes")
+    dr = kind('draft_without_word')
+    add('draft_parts', len(dr), d('known_errors.tsv'), 'its lines of kind `draft_without_word`')
+    add('draft_rows', sum(int(re.search(r'(\d+) rows marked draft', r['detail']).group(1)) for r in dr), d('known_errors.tsv'),
+        'the sum of "N rows marked draft" of their `detail`')
+    add('draft_tests', sum(int(re.search(r'\((\d+) with a test\)', r['detail']).group(1)) for r in dr), d('known_errors.tsv'),
+        'the sum of "(N with a test)" of their `detail`')
+    sd = rd('status_draft_drawn.tsv')
+    add('drawn_lines', len(sd), d('status_draft_drawn.tsv'), 'its lines')
+    add('drawn_files', len({r['file'] for r in sd}), d('status_draft_drawn.tsv'), 'its distinct `file`')
+    add('readme_n', len(kind('readme_statement')), d('known_errors.tsv'), 'its lines of kind `readme_statement`')
+    fk = rd('figcheck_dispositions_keyed.tsv')
+    add('fk_lines', len(fk), d('figcheck_dispositions_keyed.tsv'), 'its lines')
+    pf = rd('posted_figures.tsv')
+    add('pf_lines', len(pf), d('posted_figures.tsv'), 'its lines')
+    add('pf_pics', len({r['picture'] for r in pf}), d('posted_figures.tsv'), 'its distinct `picture`')
+    add('pf_posted', len({r['picture'] for r in pf if r['posted'].startswith('yes')}), d('posted_figures.tsv'), 'its distinct `picture` whose `posted` begins yes')
+    add('pf_folders', len({os.path.dirname(r['picture']) for r in pf}), d('posted_figures.tsv'), 'the distinct folders of its `picture`')
+    add('pf_rules', by_count(collections.Counter(r['rule'] for r in pf)), d('posted_figures.tsv'), 'its lines by `rule`, most first')
+    tc = rd('text_corrections.tsv')
+    add('tc_n', len(tc), d('text_corrections.tsv'), 'its lines')
+    add('posted_days', ke_posted_days(root), 'POSTED.md', 'the first and last day (US Central time) of the posts of its table')
+    rv = rd('ocr_reading_v4p.tsv')
+    add('v4p_read', len(rv), d('ocr_reading_v4p.tsv'), 'its lines')
+    add('v4p_exact', sum(1 for r in rv if r['verdict'] == 'exact'), d('ocr_reading_v4p.tsv'), 'its lines whose `verdict` is exact')
+    add('v4p_differ', sum(1 for r in rv if r['verdict'] != 'exact'), d('ocr_reading_v4p.tsv'), 'its lines whose `verdict` is not exact')
+    ks = rd('ocr_reading_v4p_key_score.tsv')
+    add('v4p_planted', sum(int(r['planted']) for r in ks), d('ocr_reading_v4p_key_score.tsv'), 'the sum of its `planted`')
+    add('v4p_caught', sum(int(r['caught']) for r in ks), d('ocr_reading_v4p_key_score.tsv'), 'the sum of its `caught`')
+    dv = rd('ocr_reading_v4p_dispositions.tsv')
+    add('v4p_disp', len(dv), d('ocr_reading_v4p_dispositions.tsv'), 'its lines')
+    add('v4p_disp_v4q', sum(1 for r in dv if 'when wave v4q' in r['disposition']), d('ocr_reading_v4p_dispositions.tsv'),
+        'its lines whose `disposition` holds "when wave v4q"')
+    add('v4p_disp_same', sum(1 for r in dv if r['disposition'].startswith('read exact, no change')), d('ocr_reading_v4p_dispositions.tsv'),
+        'its lines whose `disposition` begins "read exact, no change"')
+    su = rd('ocr_still_unread.tsv')
+    add('ocr_unread', len(su), d('ocr_still_unread.tsv'), 'its lines')
+    return out
+
+
+def ke_page(vals):
+    """KNOWN_ERRORS.md, the template filled with the fields of recount_known_errors()."""
+    v = vals
+    return f'''# Known errors of version 2026-12-07c
+
+Version 2026-12-07c of the catalogue was published on 2026-12-07. The errors below were found after that: by a second pass over the
+catalogue for its next version, and by an audit of the catalogue's checks (its report is not in the repositories;
+`method/checks/known_errors/known_errors.tsv` names the source of each line). The frozen version's files stay byte for byte
+(`versions/2026-12-07c/`, `activities/`, `figure/`, and every pack's pictures and tables); the joins and corrections enter the next
+version of the catalogue. Every figure on this page is counted from the tables of `{v['ke_dir']}/` by
+`method/scripts/check_changes_entry.py` (`method/checks/changes_entry_fields.tsv` gives each figure with its table and rule). Numbers
+"as they would be" are a script's count over the pair tables, not a new count of the catalogue. Nothing here is a share of USAID's work
+or budget.
+
+`known_errors.tsv` lists {v['ke_lines']} known errors, by kind: {v['ke_kinds']}. `SOURCES.tsv` names the table each file of the folder
+is made from.
+
+## Quotations that run two table cells or columns together (`joined_quotation`)
+{v['joined']} quotation fields ({v['jq_quote']} `quote`, {v['jq_quote2']} `quote2`; {v['jq_tests']} of them on rows with a test, in {v['jq_docs']}
+documents) run words of two cells or columns of a table or slide together, as the page's text layer or OCR reads them. Each stands in
+`joined_quotations.tsv` with its corrected words; all {v['jq_exact']} corrected words were read exact on the page image. The words are
+those of the page; what is wrong is the order and the run of two cells as one sentence. In {v['jq_more']} of them the corrected quotation
+also holds words that the published quotation did not. `table_row_quotes.tsv` ({v['tr_lines']} lines) lists the quotations of rows taken
+from table rows, as published and as a table row.
+
+## A quotation cut where a label of the table stands on its lines (`cut_quotation`)
+{v['cut_n']} quotation field ({v['cut_list']}) began with the last word of the sentence before it and stopped where the text layer sets a
+label of the table's other column on the sentence's lines; the rest of the sentence stood in its `quote2`, which stopped short of the
+sentence's end. No word of another cell stood in it, so it is not among the joined quotations. Its corrected words, the whole sentence,
+were read exact on the page image ({v['cut_exact']} of {v['cut_n']}; `known_errors.tsv`, its `detail`).
+
+## Letters dropped by a text layer (`dropped_letters`)
+The text layer of publication-004 drops letters (`text_layer_pages.tsv`, `text_layer_quotes.tsv`). {v['dropped']} quotation fields of
+{v['dl_rows']} rows ({v['dl_tests']} with a test), on pp. {v['dl_pages']}, stand in version 2026-12-07c with letters missing. The same memo
+stands whole in publication-010 (`twin_rows.tsv`, {v['twin_lines']} lines). For the next version, {v['dl_corrected']} are corrected from the
+OCR of the page and {v['dl_open']} are open: not found in the OCR of their page (`layer_corrections.tsv`).
+
+## Activities counted twice (`double_count`)
+Two pair readers each judged {v['n1_same']} pairs (`pairs_n1.tsv`) and {v['r6_same']} more (`pairs_r6.tsv`) to be one activity; none was
+joined, and none is among the pairs `activities/pairs_kept_apart_or_merged.tsv` lists. With the supervisor's joins of the same memo
+standing in two files (`twin_rows.tsv`), the merge audit was given {v['c7_n']} joins and upheld {v['c7_upheld']} (`merge_audit_c7.tsv`). In
+version 2026-12-07c they form {v['groups']} groups ({v['groups_3']} of them join three activities): its {v['acts_c']} activities would be
+{v['acts_c_after']}; version 2026-12-07a's {v['acts_a']} would be {v['acts_a_after']} (`joins_effect_on_c.tsv`, every count of each version
+that a join changes; `joins_effect_on_posted.tsv`, every claim line of a published pack whose number changes).
+
+## Entries the final check judged on part of their rows (`entry_part_of_rows`)
+The maker of the final check (`method/scripts/make_actcheck_lanes.py`) gave a final reader at most the first {v['first_rows']} rows of an
+activity-and-test entry. {v['entries']} entries held {v['entries_rows']} rows carrying the test that no final reader was given (by reason:
+{v['entries_why']}). For the next version, wave fw2e read every such entry with all its rows: {v['fw2e_items']} items on
+{v['fw2e_entries']} entries, verdicts {v['fw2e_verdicts']} (`final_check_fw2e.tsv`).
+
+## Labels judged on the first members (`label_on_8`)
+The maker of the label check (`method/scripts/make_labelcheck_lanes.py`) gave a reader at most the first {v['label_members']} rows of
+an activity: the labels of {v['labels']} activities with more rows were judged on part of them.
+
+## Parts marked draft whose page does not say draft (`draft_without_word`)
+{v['draft_parts']} parts of documents were marked `draft` in version 2026-12-07c ({v['draft_rows']} rows, {v['draft_tests']} with a test) on
+words that say "DISCUSSION PAPER" or "For Discussion Purposes", not draft (`status_rulings.tsv`). `status_draft_drawn.tsv` lists the
+{v['drawn_lines']} places, in {v['drawn_files']} files of the two repositories and the project, that call a row of theirs a draft.
+
+## Statements of the READMEs that did not hold (`readme_statement`)
+{v['readme_n']} lines. This release corrects the statements of its own texts: `text_corrections.tsv` gives each of the {v['tc_n']}
+before and after, with its reason. The lines on the figure check's objections are keyed now (`figcheck_dispositions_keyed.tsv`,
+{v['fk_lines']} lines). The data repository is not rebuilt in this release: its statements stand as published.
+
+## Posted pictures
+A picture stays as it was posted. `posted_figures.tsv` lists {v['pf_lines']} elements of {v['pf_pics']} pictures ({v['pf_posted']} of them
+posted, the others pictures of the same packs) that do not hold, each with the rule that found it ({v['pf_rules']}), the number as
+printed and as it would be.
+
+## Quotations that stand only in the OCR of a scanned page
+For version 2026-12-07c, a quotation that stands only in the OCR of a scanned page was read on the page image when its row carried a
+test; the quotations of the other rows were not. For the next version, wave v4p read such quotations on the page images: {v['v4p_read']}
+quotation fields (`ocr_reading_v4p.tsv`), {v['v4p_exact']} read exact and {v['v4p_differ']} that differ from the page. Its readers were
+also given {v['v4p_planted']} items altered on purpose and caught {v['v4p_caught']} (`ocr_reading_v4p_key_score.tsv`). The supervisor
+wrote {v['v4p_disp']} dispositions of the fields that differ or that two readings judged differently
+(`ocr_reading_v4p_dispositions.tsv`): {v['v4p_disp_same']} stands as it is; {v['v4p_disp_v4q']} change the next version's quotation
+(corrected, re-cut by the page's cells or narrowed; no word added) only once a further wave, v4q, reads the corrected words exact.
+{v['ocr_unread']} quotation fields of the next version have no exact reading on a page image yet (`ocr_still_unread.tsv`). These are
+findings about the next version's rows: the quotations of version 2026-12-07c stand as published.
+'''
+
+
+def ke_check_texts(root, vals):
+    """Each line of text_corrections.tsv: its `after`, filled with the page's fields, stands once in its file; its `before` stands
+    no more than inside that `after`. Returns the lines [(file, before, after filled)]."""
+    out = []
+    for r in tsv(os.path.join(root, KE, 'text_corrections.tsv')):
+        after = r['after'].replace('\\n', '\n').format(**vals)
+        with open(os.path.join(root, r['file']), encoding='utf-8') as fh:
+            t = fh.read()
+        if t.count(after) != 1 or t.count(r['before']) != after.count(r['before']):
+            raise ValueError(f'{r["file"]}: the corrected statement does not stand once, or the statement before it still stands: {after[:70]!r}')
+        out.append((r['file'], r['before'], after))
+    return out
+
+
+def recount_known(root, prev):
+    """The template `known_errors`: (items, fields). KNOWN_ERRORS.md must be the page filled with the fields counted again."""
+    rc = recount_known_errors(root)
+    vals = {f: v for f, v, _, _ in rc}
+    page = ke_page(vals)
+    p = os.path.join(root, KE_PAGE)
+    if not os.path.exists(p):
+        raise ValueError(f'{KE_PAGE} is missing')
+    with open(p, encoding='utf-8') as fh:
+        if fh.read() != page:
+            raise ValueError(f'{KE_PAGE} is not its page filled with the fields counted again from {KE}/')
+    tcs = ke_check_texts(root, vals)
+    items = render(KNOWN, vals)
+    items += [f'  - `{f}`: "{b}" -> "{a}"'.replace('\n', ' ') for f, b, a in tcs]
+    if vals.get('rule_added', '0') != '0' or vals.get('cut_n', '0') != '0':      # readmefix10: the supervisor's finding of round 16
+        items += render(KNOWN_RULE, vals)
+    items.append(POSTED_KE.format(**vals))
+    pf = tsv(os.path.join(root, KE, 'posted_figures.tsv'))
+    for pic in dict.fromkeys(r['picture'] for r in pf):
+        mine = [r for r in pf if r['picture'] == pic]
+        parts = []
+        for r in mine:
+            if r['rule'] in RULE_WORDS:
+                parts.append(f'{r["element"]} ({RULE_WORDS[r["rule"]]})')
+            else:
+                parts.append(f'{r["element"]} ({r["number_now"]} would be {r["as_it_would_be"]})')
+        items.append(f'  - `{pic}` (posted: {mine[0]["posted"]}): ' + '; '.join(parts) + '.')
+    rc += [('tc.' + str(i), f'{f}: {a}'.replace('\n', ' '), f, 'the corrected statement stands once and the statement before it does not')
+           for i, (f, _b, a) in enumerate(tcs, 1)]
+    return items, rc
+
+
+CORRECTED = [      # readmefix9 (Part 2): a corrected build beside a listed pack, `posted/<name>/corrected/` (scripts/add_posted_pack.py --add-corrected)
+    '- **A corrected build beside `posted/{name}/`: `posted/{name}/corrected/`** (not posted: no post of `POSTED.md` shows it). It holds '
+    '{pics_word} ({pics}), its tables of elements ({n_el} elements; the pack\'s {n_el_was}) and claims ({n_cl} lines; the pack\'s {n_cl_was}), '
+    'its check and the build and inputs that differ from the pack\'s, with `corrected/README.md`. Against the pack, only these elements '
+    'differ: {el_diff}; claim lines that differ: {cl_diff}. The pack\'s own files are unchanged: {pack_changed}.',
+    '- Its trial (`corrected/RUN.txt`: the pack with these files in their places, at a place of its own in a copy of the published release, '
+    'rebuilt): {trial}. Its check ends `{check_line}`; with `--control`, `{control_line}`. '
+    '`corrected/README.md` also names, as not corrected here, {not_corrected} lines of the picture that are known errors (`KNOWN_ERRORS.md`).',
+]
+
+
+def recount_corrected(root, name, prev, hand):
+    """The template `corrected` (arg: the pack's name): counted from posted/<name>/corrected/ and the pack beside it."""
+    out = [('label', hand.get('label', ''), '-', HAND)]
+    add = lambda f, v, t, r: out.append((f, str(v), t, r))
+    if not prev.ok():
+        raise ValueError(prev.why)
+    pd = os.path.join(root, 'posted', name)
+    cd = os.path.join(pd, 'corrected')
+    add('name', name, f'posted/{name}/', 'the folder of the pack')
+    pics = sorted(f for f in os.listdir(cd) if f.endswith('.png'))
+    add('pics', ticks(f'corrected/{p}' for p in pics), f'posted/{name}/corrected/', 'its PNG files, by name')
+    add('pics_word', {1: 'one picture', 2: 'two pictures'}.get(len(pics), f'{len(pics)} pictures'), f'posted/{name}/corrected/', 'how many PNG files it holds')
+    e_new, e_old = tsv(os.path.join(cd, 'elements.tsv')), tsv(os.path.join(pd, 'elements.tsv'))
+    key = lambda r: (r.get('image', ''), r['element'])
+    on = {key(r): r for r in e_new}; oo = {key(r): r for r in e_old}
+    add('n_el', len(e_new), f'posted/{name}/corrected/elements.tsv', 'its lines')
+    add('n_el_was', len(e_old), f'posted/{name}/elements.tsv', 'its lines')
+    diff = sorted(k for k in set(on) | set(oo) if on.get(k) != oo.get(k))
+    add('el_diff', ', '.join(f'`{k[1]}` of {k[0] or "the picture"}' + (' (gone)' if k not in on else ' (new)' if k not in oo else '') for k in diff) or 'none',
+        f'posted/{name}/corrected/elements.tsv', 'the elements (image and element) whose line differs from the pack\'s elements.tsv or that one of the two lacks')
+    c_new, c_old = tsv(os.path.join(cd, 'claims.tsv')), tsv(os.path.join(pd, 'claims.tsv'))
+    add('n_cl', len(c_new), f'posted/{name}/corrected/claims.tsv', 'its lines')
+    add('n_cl_was', len(c_old), f'posted/{name}/claims.tsv', 'its lines')
+    sn = {tuple(r.values()) for r in c_new}; so = {tuple(r.values()) for r in c_old}
+    els_c = sorted({r.get('element', '') for r in c_new if tuple(r.values()) not in so} | {r.get('element', '') for r in c_old if tuple(r.values()) not in sn})
+    add('cl_diff', f'{sum(1 for r in c_new if tuple(r.values()) not in so)} new, {sum(1 for r in c_old if tuple(r.values()) not in sn)} gone, of the elements '
+        + (', '.join(f'`{e}`' for e in els_c) or 'none'), f'posted/{name}/corrected/claims.tsv', 'its lines not in the pack\'s claims.tsv, and the pack\'s not in it, with their `element`')
+    now, was = files_now(root), manifest_text(prev.read('MANIFEST.sha256'))
+    ch = []
+    for rel in sorted(f for f in was if f.startswith(f'posted/{name}/')):
+        h = now.get(rel)
+        if h == '':
+            with open(os.path.join(root, rel), 'rb') as fh:
+                h = hashlib.sha256(fh.read()).hexdigest()
+        if h != was[rel]:
+            ch.append(rel)
+    add('pack_changed', f'{len(ch)} of its {sum(1 for f in was if f.startswith(f"posted/{name}/"))} files differ from release {prev.version}\'s'
+        + (': ' + ticks(ch) if ch else ''), 'MANIFEST.sha256', f'the files of posted/{name}/ that release {prev.version} lists, compared by sha256')
+    with open(os.path.join(cd, 'RUN.txt'), encoding='utf-8') as fh:
+        run = fh.read().split('\n')
+    res = [l for l in run if l.startswith('Result: ')]
+    if not res:
+        raise ValueError(f'posted/{name}/corrected/RUN.txt: no line beginning "Result: "')
+    add('trial', res[-1][len('Result: '):].rstrip('.'), f'posted/{name}/corrected/RUN.txt', 'its last line beginning "Result: "')
+    for f, w in (('check_line', 'Check: '), ('control_line', 'Control: ')):
+        x = [l for l in run if l.startswith(w)]
+        if not x:
+            raise ValueError(f'posted/{name}/corrected/RUN.txt: no line beginning "{w}"')
+        add(f, x[-1][len(w):], f'posted/{name}/corrected/RUN.txt', f'its last line beginning "{w}"')
+    with open(os.path.join(cd, 'README.md'), encoding='utf-8') as fh:
+        rm = fh.read()
+    nc = rm.split('Not corrected here', 1)
+    add('not_corrected', len(re.findall(r'^- ', nc[1], re.M)) if len(nc) == 2 else 0, f'posted/{name}/corrected/README.md',
+        'the items after its line beginning "Not corrected here"')
+    return out
+
+
 def templated_items(root, version, specs, prev, changes_text, n_hand, corrections=None):
     """(the templated items of the entry `version`, [(field, value, table, rule)] with a prefix per template). specs: [(kind, arg, hand)]
     with kind `texts_check` (arg: the wave), `pack` (arg: the pack's name; hand: its label, what, reads, stack) or `posted` (arg: the
@@ -495,6 +883,13 @@ def templated_items(root, version, specs, prev, changes_text, n_hand, correction
             rc = recount_further(root, arg, prev, hand)
             vals = dict({f: v for f, v, _, _ in rc}, previous=cv['previous'])
             items += render(FURTHER, vals)
+        elif kind == 'known_errors':      # readmefix9: KNOWN_ERRORS.md, the texts corrected, the known errors in posted figures
+            its, rc = recount_known(root, prev)
+            items += its
+        elif kind == 'corrected':      # readmefix9: a corrected build beside a listed pack
+            rc = recount_corrected(root, arg, prev, hand)
+            vals = dict({f: v for f, v, _, _ in rc})
+            items += render(CORRECTED, vals)
         else:
             raise ValueError(f'unknown template {kind}')
         fields += [(f'template.{k}', f'{kind} {arg}', '-', 'the template and what it is about')] + [(f'{kind}.{arg}.{f}', v, t, r) for f, v, t, r in rc]
@@ -590,9 +985,15 @@ def control(root, previous_folder):
     try:
         need = {'CHANGES.md', 'POSTED.md', 'MANIFEST.sha256', FIELDS_TABLE, 'method/models.tsv', 'method/checks/readme_check_statements.tsv',
                 'posted/match.tsv', 'posted/served/SERVED.tsv'}
+        if any(r['field'].startswith('template.') and r['value'].startswith('known_errors') for r in rows):      # readmefix9
+            need |= {KE + '/', KE_PAGE, 'README.md', 'AGENTS.md', 'figures/README.md', 'method/scripts/make_actcheck_lanes.py',
+                     'method/scripts/make_labelcheck_lanes.py'}
+        for r in rows:      # readmefix9: a corrected build beside a pack
+            if r['field'].startswith('template.') and r['value'].startswith('corrected '):
+                need |= {f'posted/{r["value"].split(" ", 1)[1]}/corrected/'}
         need |= {r['table'] for r in rows if r['table'] not in ('-',) and not r['table'].endswith('/')}
         for r in rows:
-            if r['field'].startswith(('pack.', 'posted.', 'further.')) and r['field'].endswith('.name'):
+            if r['field'].startswith(('pack.', 'posted.', 'further.', 'corrected.')) and r['field'].endswith('.name'):
                 need.add(f'posted/{r["value"]}/')
         prevf = previous_folder
         if not prevf:      # the previous release from the history, copied so the copy has no history
@@ -614,9 +1015,11 @@ def control(root, previous_folder):
                 shutil.rmtree(c)
             for rel in sorted(need, key=lambda x: (not x.endswith('/'), x)):      # folders first, then the files (some inside them)
                 s = os.path.join(root, rel)
-                if rel.endswith('/'):
+                if rel.endswith('/'):      # readmefix10: the copy is writable even when the repository is read-only
                     shutil.copytree(s, os.path.join(c, rel), ignore=shutil.ignore_patterns('build', 'checks', 'data', 'corrected'),
-                                    dirs_exist_ok=True)
+                                    dirs_exist_ok=True, copy_function=shutil.copyfile)      # files: no modes copied; folders: made writable
+                    for d_, _ds, _fs in os.walk(os.path.join(c, rel)):
+                        os.chmod(d_, os.stat(d_).st_mode | 0o700)
                 elif os.path.exists(s):
                     os.makedirs(os.path.dirname(os.path.join(c, rel)) or c, exist_ok=True)
                     shutil.copyfile(s, os.path.join(c, rel))
@@ -654,10 +1057,29 @@ def control(root, previous_folder):
             w = csv.writer(fh, delimiter='\t', lineterminator='\n'); w.writerow(list(rs[0].keys())); w.writerows([list(r.values()) for r in rs])
         b, _, _ = check(c, prevf, quiet=True)
         reported += bool(b); print(f'control 3 (the value of field {rs[k]["field"]} in the fields table raised by one): {len(b)} differences reported')
+        want = 3
+        if os.path.exists(os.path.join(root, KE_PAGE)) and any(r['value'].startswith('known_errors') for r in rows):      # readmefix9
+            # 4. a figure of KNOWN_ERRORS.md changed; 5. a corrected statement of the texts put back as it stood before
+            c = fresh()
+            kp = os.path.join(c, KE_PAGE)
+            t = open(kp, encoding='utf-8').read()
+            m = re.compile(r'(?<![\w.])(\d+)(?![\w.])').search(t, t.index('\n## '))
+            open(kp, 'w', encoding='utf-8').write(t[:m.start()] + str(int(m.group(1)) + 1) + t[m.end():])
+            b, _, _ = check(c, prevf, quiet=True)
+            reported += bool(b); print(f'control 4 (a figure of {KE_PAGE} changed: {m.group(1)} to {int(m.group(1)) + 1}): {len(b)} differences reported')
+            c = fresh()
+            r0 = tsv(os.path.join(c, KE, 'text_corrections.tsv'))[0]
+            vals = {f: v for f, v, _, _ in recount_known_errors(c)}
+            fp0 = os.path.join(c, r0['file'])
+            t = open(fp0, encoding='utf-8').read()
+            open(fp0, 'w', encoding='utf-8').write(t.replace(r0['after'].replace('\\n', '\n').format(**vals), r0['before'], 1))
+            b, _, _ = check(c, prevf, quiet=True)
+            reported += bool(b); print(f'control 5 (the first corrected statement of {r0["file"]} put back as it stood): {len(b)} differences reported')
+            want = 5
     finally:
         shutil.rmtree(tmp, ignore_errors=True)
-    print(f'CONTROL {"PASS" if reported == 3 else "FAIL"}: {reported} of 3 changes reported')
-    return 0 if reported == 3 else 1
+    print(f'CONTROL {"PASS" if reported == want else "FAIL"}: {reported} of {want} changes reported')
+    return 0 if reported == want else 1
 
 
 def main(argv):

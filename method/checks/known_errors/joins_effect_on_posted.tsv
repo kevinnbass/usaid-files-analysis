@@ -1,0 +1,72 @@
+file	line	claim	number_now	number_as_it_would_be	state	join	ids
+figure/figure_table.tsv	2	Monitoring what people, pages and outlets say (total)	235	221	changes	all joins	
+figure/figure_table.tsv	3	Paid or unattributed messaging to shift what audiences believe (total)	214	213	changes	all joins	
+figure/figure_table.tsv	4	Promoting USAID's own image (total)	141	137	changes	all joins	
+figure/figure_table.tsv	5	Asking platforms to remove, restrict or flag content (total)	90	88	changes	all joins	
+figure/figure_table_plain_fit.tsv	3	Monitoring what people, pages and outlets say (total, plain fit)	131	125 plus the joined entries judged plain	changes	all joins	
+figure/figure_table_plain_fit.tsv	4	Promoting USAID's own image (total, plain fit)	94	88 plus the joined entries judged plain	changes	all joins	
+figure/figure_table_plain_fit.tsv	5	Asking platforms to remove, restrict or flag content (total, plain fit)	47	46 plus the joined entries judged plain	changes	all joins	
+figures/amounts/claims.tsv	50	IRC request of $450,000 for 12-month OSINT media monitoring pilot	450000	450000	unchanged: this line's activity is one with c1_05-a009, which another line of the pack draws: the two lines draw one activity	c1_05-a009	c1_06-a003
+figures/amounts/claims.tsv	51	IRC request: $450,000 12-month vendor pilot monitoring MDM threats to USAID	450000	450000	unchanged: this line's activity is one with c1_06-a003, which another line of the pack draws: the two lines draw one activity	c1_05-a009	c1_05-a009
+figures/own_image/claims.tsv	18	24 more are a strained or split fit under this test	24	24	unchanged: one side of a join only	c1_05-a049 c1_05-a057	c1_05-a049 c1_05-a057
+figures/own_image/claims.tsv	70	43	43	43	unchanged: one side of a join only	c1_03-a012	c1_03-a012
+figures/own_image/claims.tsv	98	a program; its campaigns are also listed (beside the label of c1_03-a012)	a program; its campaigns are also listed	a program; its campaigns are also listed	unchanged: the activity is joined with one the pack does not draw	c1_03-a012	c1_03-a012
+figures/own_image/claims.tsv	99	IRC Communications Working Group proposal for reputational campaigns in three pilot countries	IRC Communications Working Group proposal for reputational c	IRC Communications Working Group proposal for reputational c	unchanged: the activity is joined with one the pack does not draw	c1_03-a012	c1_03-a012
+figures/own_image/claims.tsv	137	3 of the lines are programs whose 11 campaigns are also listed.	3 11	3 11	unchanged: the activity is joined with one the pack does not draw	c1_03-a012	c1_03-a012
+figures/own_image/claims.tsv	138	11 of the 410 activities of the first figure are programs described as a whole whose 45 named parts are also counted.	11	11	unchanged: one side of a join only	c1_03-a012	c1_03-a012
+posted/messaging_61/claims.tsv	345	No place named	No place named	No place named	unchanged: the activity is joined with one the pack does not draw	c3_11-a010	c3_11-a010
+posted/messaging_61/claims.tsv	346	increasing Missions' capacities to conduct strategic communication campaigns in countries with USAID activities	increasing Missions' capacities to conduct strategic communi	increasing Missions' capacities to conduct strategic communi	unchanged: the activity is joined with one the pack does not draw	c3_11-a010	c3_11-a010
+posted/messaging_61/claims.tsv	347	Briefer: Administrator Power's Remarks for a Senior-Level IRC Meeting (Final), p. 3	Briefer: Administrator Power's Remarks for a Senior-Level IR	Briefer: Administrator Power's Remarks for a Senior-Level IR	unchanged: the activity is joined with one the pack does not draw	c3_11-a010	c3_11-a010
+posted/places_68/claims.tsv	4	subtitle: Every country and territory named in the quoted passages of the 610 activities that meet at least one of six tests, counting every fit (391 if every pair the documents leave in doubt were on	610	590	changes	all joins	
+posted/places_68/claims.tsv	8	strip key: 327 of the 610 activities name a country or territory	610	590	changes	all joins	
+posted/places_68/claims.tsv	26	activities recorded for Georgia, every fit	31	31	unchanged: one side of a join only	c1_03-a012	c1_03-a012
+posted/places_68/claims.tsv	27	activities recorded for Georgia, every fit	31	31	unchanged: one side of a join only	c1_03-a012	c1_03-a012
+posted/places_68/claims.tsv	30	Georgia: activities whose strongest grade is proposed	3	3	unchanged: one side of a join only	c1_03-a012	c1_03-a012
+posted/places_68/claims.tsv	50	activities recorded for Moldova, every fit	19	19	unchanged: one side of a join only	c1_03-a012	c1_03-a012
+posted/places_68/claims.tsv	51	activities recorded for Moldova, every fit	19	19	unchanged: one side of a join only	c1_03-a012	c1_03-a012
+posted/places_68/claims.tsv	54	Moldova: activities whose strongest grade is proposed	5	5	unchanged: one side of a join only	c1_03-a012	c1_03-a012
+posted/places_68/claims.tsv	58	activities recorded for Serbia, every fit	19	19	unchanged: one side of a join only	c1_03-a012	c1_03-a012
+posted/places_68/claims.tsv	59	activities recorded for Serbia, every fit	19	19	unchanged: one side of a join only	c1_03-a012	c1_03-a012
+posted/places_68/claims.tsv	62	Serbia: activities whose strongest grade is proposed	7	7	unchanged: one side of a join only	c1_03-a012	c1_03-a012
+posted/places_68/claims.tsv	74	activities recorded for Kyrgyz Republic, every fit	15	15	unchanged: one side of a join only	c1_03-a012	c1_03-a012
+posted/places_68/claims.tsv	75	activities recorded for Kyrgyz Republic, every fit	15	15	unchanged: one side of a join only	c1_03-a012	c1_03-a012
+posted/places_68/claims.tsv	78	Kyrgyz Republic: activities whose strongest grade is proposed	7	7	unchanged: one side of a join only	c1_03-a012	c1_03-a012
+posted/places_68/claims.tsv	99	activities recorded for Guatemala, every fit	11	11	unchanged: one side of a join only	c1_03-a012	c1_03-a012
+posted/places_68/claims.tsv	100	activities recorded for Guatemala, every fit	11	11	unchanged: one side of a join only	c1_03-a012	c1_03-a012
+posted/places_68/claims.tsv	103	Guatemala: activities whose strongest grade is proposed	6	6	unchanged: one side of a join only	c1_03-a012	c1_03-a012
+posted/places_68/claims.tsv	107	activities recorded for Indonesia, every fit	10	9	changes	c3_01-a026	c3_01-a026 c3_02-a011
+posted/places_68/claims.tsv	108	activities recorded for Indonesia, every fit	10	9	changes	c3_01-a026	c3_01-a026 c3_02-a011
+posted/places_68/claims.tsv	109	Indonesia: activities whose strongest grade is paid for	6	5	changes	c3_01-a026	c3_01-a026 c3_02-a011
+posted/places_68/claims.tsv	116	activities recorded for Honduras, every fit	9	9	unchanged: one side of a join only	c1_03-a012	c1_03-a012
+posted/places_68/claims.tsv	117	activities recorded for Honduras, every fit	9	9	unchanged: one side of a join only	c1_03-a012	c1_03-a012
+posted/places_68/claims.tsv	122	activities recorded for Armenia, every fit	8	8	unchanged: one side of a join only	c1_03-a012	c1_03-a012
+posted/places_68/claims.tsv	123	activities recorded for Armenia, every fit	8	8	unchanged: one side of a join only	c1_03-a012	c1_03-a012
+posted/places_68/claims.tsv	126	activities recorded for Solomon Islands, every fit	8	8	unchanged: one side of a join only	c1_03-a012	c1_03-a012
+posted/places_68/claims.tsv	127	activities recorded for Solomon Islands, every fit	8	8	unchanged: one side of a join only	c1_03-a012	c1_03-a012
+posted/places_68/claims.tsv	130	activities recorded for Zambia, every fit	7	7	unchanged: one side of a join only	c1_03-a012	c1_03-a012
+posted/places_68/claims.tsv	131	activities recorded for Zambia, every fit	7	7	unchanged: one side of a join only	c1_03-a012	c1_03-a012
+posted/places_68/claims.tsv	134	activities recorded for Iraq, every fit	6	6	unchanged: one side of a join only	c1_03-a012	c1_03-a012
+posted/places_68/claims.tsv	135	activities recorded for Iraq, every fit	6	6	unchanged: one side of a join only	c1_03-a012	c1_03-a012
+posted/places_68/claims.tsv	138	activities recorded for Peru, every fit	6	6	unchanged: one side of a join only	c1_03-a012	c1_03-a012
+posted/places_68/claims.tsv	139	activities recorded for Peru, every fit	6	6	unchanged: one side of a join only	c1_03-a012	c1_03-a012
+posted/places_68/claims.tsv	156	activities recorded for Syria, every fit	4	4	unchanged: one side of a join only	c1_03-a012	c1_03-a012
+posted/places_68/claims.tsv	157	activities recorded for Syria, every fit	4	4	unchanged: one side of a join only	c1_03-a012	c1_03-a012
+posted/places_68/claims.tsv	158	activities recorded for Tunisia, every fit	4	4	unchanged: one side of a join only	c1_03-a012	c1_03-a012
+posted/places_68/claims.tsv	159	activities recorded for Tunisia, every fit	4	4	unchanged: one side of a join only	c1_03-a012	c1_03-a012
+posted/places_68/claims.tsv	164	activities recorded for Malawi, every fit	3	3	unchanged: one side of a join only	c1_03-a012	c1_03-a012
+posted/places_68/claims.tsv	165	activities recorded for Malawi, every fit	3	3	unchanged: one side of a join only	c1_03-a012	c1_03-a012
+posted/places_68/claims.tsv	175	activities recorded for Kazakhstan, every fit	2	2	unchanged: one side of a join only	c1_03-a012	c1_03-a012
+posted/places_68/claims.tsv	180	activities recorded for South Africa, every fit	2	2	unchanged: one side of a join only	c1_03-a012	c1_03-a012
+posted/places_68/claims.tsv	186	activities recorded for Bosnia and Herzegovina, every fit	1	1	unchanged: the activity is joined with one the pack does not draw	c1_03-a012	c1_03-a012
+posted/places_68/claims.tsv	225	activities recorded for global, every fit	22	20	changes	c1_05-a009 c3_02-a014	c3_02-a014 c3_09-a006 c1_05-a009 c1_06-a003
+posted/places_68/claims.tsv	227	activities recorded for no place named, every fit	236	219	changes	c1_05-a049 c1_05-a057 c1_06-a032 c1_06-a037 c1_06-a044 c3_01-a007 c3_01-a020 c3_01-a025 c3_02-a005 c3_02-a006 c3_03-a009 c3_03-a020 c3_03-a022 c3_06-a012 c3_09-a001 c3_09-a004 c3_11-a010	c3_02-a015 c3_11-a010 c3_11-a014 c3_09-a003 c3_11-a004 c3_09-a005 c1_05-a049 c1_05-a057 c1_06-a037 c3_01-a020 c3_02-a005 c3_02-a006 c3_03-a009 c3_11-a005 c3_11-a024 c3_10-a002 c3_10-a001 c3_09-a004 c1_06-a044 c3_01-a007 c3_01-a025 c3_01-a029 c3_03-a020 c3_06-a012 c3_09-a001 c3_09-a002 c3_09-a021 c3_09-a028 c3_11-a002 c3_11-a022 c1_06-a032 c3_03-a022 c3_06-a010 c3_06-a013
+posted/places_68/claims.tsv	228	foot: What this does not show. The administration chose which files to post, so nothing here is a share of USAID's work or budget. These are countries named in the quoted passages; an activity that na	610	590	changes	all joins	
+posted/platforms_90/claims.tsv	3	"90 activities in the USAID Files meet ""Asking platforms to remove, restrict or flag content"", counting every fit"	90	88	changes	all joins	
+posted/platforms_90/claims.tsv	4	"Of the 610 activities that the published version of the catalogue (2026-12-07c) finds in the 459 files posted on usaid.gov as the ""USAID Files"", the 90 under this test: 15 paid for, 33 done, 37 propos"	610	590	changes	all joins	
+posted/platforms_90/claims.tsv	37	"Of the 610 activities that the published version of the catalogue (2026-12-07c) finds in the 459 files posted on usaid.gov as the ""USAID Files"", the 90 under this test: 15 paid for, 33 done, 37 propos"	610	590	changes	all joins	
+posted/platforms_90/claims.tsv	275	No place named	No place named	No place named	unchanged: the activity is joined with one the pack does not draw	c3_06-a012	c3_10-a002
+posted/platforms_90/claims.tsv	276	July 11, 2022: the date of the memo	July 11, 2022: the date of the memo	July 11, 2022: the date of the memo	unchanged: the activity is joined with one the pack does not draw	c3_06-a012	c3_10-a002
+posted/platforms_90/claims.tsv	277	PROPOSED	PROPOSED	PROPOSED	unchanged: the activity is joined with one the pack does not draw	c3_06-a012	c3_10-a002
+posted/platforms_90/claims.tsv	278	A memo to the Administrator after a USAID workshop on disinformation:	A memo to the Administrator after a USAID workshop on disinf	A memo to the Administrator after a USAID workshop on disinf	unchanged: the activity is joined with one the pack does not draw	c3_06-a012	c3_10-a002
+posted/platforms_90/claims.tsv	279	"""USAID should coordinate and expand partnerships with both established digital platforms and emerging technology firms, ... ways for local media, civil society, democratic host-government counterparts"	USAID should coordinate and expand partnerships with both es	USAID should coordinate and expand partnerships with both es	unchanged: the activity is joined with one the pack does not draw	c3_06-a012	c3_10-a002
+posted/platforms_90/claims.tsv	280	Information Memo: USAID Initial Response to Disinformation and Related Issues, p. 3	Information Memo: USAID Initial Response to Disinformation a	Information Memo: USAID Initial Response to Disinformation a	unchanged: the activity is joined with one the pack does not draw	c3_06-a012	c3_10-a002

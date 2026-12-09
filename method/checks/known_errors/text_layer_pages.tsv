@@ -1,0 +1,10 @@
+doc_id	page	section	letters	almost_absent	rules	repair_pairs	tokens	examples	rows	rows_with_test
+publication-004	1	text layer	1460	t v w y	repair	36	440	PO_ER Ini_ial Disinforma_ion Rela_ed misinforma_ion disinforma_ion	x1_26-001 x1_26-003	
+publication-004	2	text layer	2181	t u v w y	base repair	68	641	par_nerships di_erse sec_ors responsibili_ies bo_h s_and	r1_26-001 x1_26-005 x1_26-007	r1_26-001
+publication-004	3	text layer	2021	t u v w y	base repair	73	608	implemen_ing disinforma_ion informa_ion le_el pro_iding ci_il	x1_26-009 x1_26-011 x1_26-013 x1_26-015 x1_26-017	x1_26-011
+publication-004	4	text layer	1993	t u v y	base repair	71	622	req_ires n_mber coordina_e effor_s le_el gi_e	x1_26-019 x1_26-021 x1_26-023 x1_26-025 x1_26-027 x1_26-029 x1_26-031	
+publication-004	5	text layer	608	t u	repair	11	186	Ac_ion o_r la_nch effor_s disinforma_ion La_ren	x1_26-031	
+publication-022	67	text layer	311	h	base	0	53			
+publication-052	3	text layer	522	h	base	0	76			
+publication-052	3	OCR of page image	527	h	base	0	77			
+publication-054	20	text layer	303	h	base	0	64			

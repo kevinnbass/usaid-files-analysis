@@ -1,0 +1,6 @@
+uid	field	doc_id	page	text_sha16	tests	grade	in_meta_rows	why_listed	form	in_flight
+x1_20-058	quote2	publication-018	84	14f6c14445d135dc		A_funded	yes	OCR of page image; no page-image reading exact on these words	table_row	
+x1_06-021	quote	batch-2-101	12	87641b8a0be53172		B_done	no	OCR of page image; no page-image reading exact on these words		
+x1_06-024	quote	batch-2-101	15	d881d259a4835a10		B_done	no	OCR of page image; no page-image reading exact on these words	table_row	
+x1_06-034	quote	batch-2-101	15	4e9ca98760bef484		B_done	no	OCR of page image; no page-image reading exact on these words	table_row	
+x1_19-052	quote	publication-018	43	64956c8c2ccb9c62	T2	A_funded	no	OCR of page image; no page-image reading exact on these words	table_row	

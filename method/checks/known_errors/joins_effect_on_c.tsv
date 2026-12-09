@@ -1,0 +1,140 @@
+version	join	sides_in_version	count	printed	change	after	after_if_plain	after_if_not_plain
+2026-12-07c	c1_05-a009 <- c1_06-a003	c1_05-a009 c1_06-a003	T2 activities	235	-1	234		
+2026-12-07c	c1_05-a009 <- c1_06-a003	c1_05-a009 c1_06-a003	T2 plain fit	131	-2 sides plain; the joined entry judged anew		130	129
+2026-12-07c	c1_05-a009 <- c1_06-a003	c1_05-a009 c1_06-a003	T2 proposed	79	-1	78		
+2026-12-07c	c1_05-a009 <- c1_06-a003	c1_05-a009 c1_06-a003	activities	610	-1	609		
+2026-12-07c	c1_05-a009 <- c1_06-a003	c1_05-a009 c1_06-a003	place global	22	-1	21		
+2026-12-07c	c1_05-a009 <- c1_06-a003	c1_05-a009 c1_06-a003	strongest grade proposed	227	-1	226		
+2026-12-07c	c1_05-a049 <- c3_11-a004	c1_05-a049 c3_11-a004	T5 activities	141	-1	140		
+2026-12-07c	c1_05-a049 <- c3_11-a004	c1_05-a049 c3_11-a004	T5 done	47	-1	46		
+2026-12-07c	c1_05-a049 <- c3_11-a004	c1_05-a049 c3_11-a004	T5 plain fit	94	-1 sides plain; the joined entry judged anew		94	93
+2026-12-07c	c1_05-a049 <- c3_11-a004	c1_05-a049 c3_11-a004	activities	610	-1	609		
+2026-12-07c	c1_05-a049 <- c3_11-a004	c1_05-a049 c3_11-a004	place no place named	236	-1	235		
+2026-12-07c	c1_05-a049 <- c3_11-a004	c1_05-a049 c3_11-a004	strongest grade done	156	-1	155		
+2026-12-07c	c1_05-a057 <- c3_11-a014	c1_05-a057 c3_11-a014	T5 activities	141	-1	140		
+2026-12-07c	c1_05-a057 <- c3_11-a014	c1_05-a057 c3_11-a014	T5 done	47	-1	46		
+2026-12-07c	c1_05-a057 <- c3_11-a014	c1_05-a057 c3_11-a014	T5 plain fit	94	-1 sides plain; the joined entry judged anew		94	93
+2026-12-07c	c1_05-a057 <- c3_11-a014	c1_05-a057 c3_11-a014	activities	610	-1	609		
+2026-12-07c	c1_05-a057 <- c3_11-a014	c1_05-a057 c3_11-a014	place no place named	236	-1	235		
+2026-12-07c	c1_05-a057 <- c3_11-a014	c1_05-a057 c3_11-a014	strongest grade done	156	-1	155		
+2026-12-07c	c1_06-a032 <- c3_06-a013	c1_06-a032 c3_06-a013	T2 activities	235	-1	234		
+2026-12-07c	c1_06-a032 <- c3_06-a013	c1_06-a032 c3_06-a013	T2 discussed	12	-1	11		
+2026-12-07c	c1_06-a032 <- c3_06-a013	c1_06-a032 c3_06-a013	T2 plain fit	131	-1 sides plain; the joined entry judged anew		131	130
+2026-12-07c	c1_06-a032 <- c3_06-a013	c1_06-a032 c3_06-a013	activities	610	-1	609		
+2026-12-07c	c1_06-a032 <- c3_06-a013	c1_06-a032 c3_06-a013	place no place named	236	-1	235		
+2026-12-07c	c1_06-a032 <- c3_06-a013	c1_06-a032 c3_06-a013	strongest grade discussed	33	-1	32		
+2026-12-07c	c1_06-a037 <- c3_02-a015	c1_06-a037 c3_02-a015	T2 activities	235	-1	234		
+2026-12-07c	c1_06-a037 <- c3_02-a015	c1_06-a037 c3_02-a015	T2 done	52	-1	51		
+2026-12-07c	c1_06-a037 <- c3_02-a015	c1_06-a037 c3_02-a015	activities	610	-1	609		
+2026-12-07c	c1_06-a037 <- c3_02-a015	c1_06-a037 c3_02-a015	place no place named	236	-1	235		
+2026-12-07c	c1_06-a037 <- c3_02-a015	c1_06-a037 c3_02-a015	strongest grade done	156	-1	155		
+2026-12-07c	c1_06-a044 <- c3_01-a029	c1_06-a044 c3_01-a029	T2 activities	235	-1	234		
+2026-12-07c	c1_06-a044 <- c3_01-a029	c1_06-a044 c3_01-a029	T2 proposed	79	-1	78		
+2026-12-07c	c1_06-a044 <- c3_01-a029	c1_06-a044 c3_01-a029	activities	610	-1	609		
+2026-12-07c	c1_06-a044 <- c3_01-a029	c1_06-a044 c3_01-a029	place no place named	236	-1	235		
+2026-12-07c	c1_06-a044 <- c3_01-a029	c1_06-a044 c3_01-a029	strongest grade proposed	227	-1	226		
+2026-12-07c	c3_01-a007 <- c3_09-a021	c3_01-a007 c3_09-a021	T2 activities	235	-1	234		
+2026-12-07c	c3_01-a007 <- c3_09-a021	c3_01-a007 c3_09-a021	T2 proposed	79	-1	78		
+2026-12-07c	c3_01-a007 <- c3_09-a021	c3_01-a007 c3_09-a021	activities	610	-1	609		
+2026-12-07c	c3_01-a007 <- c3_09-a021	c3_01-a007 c3_09-a021	place no place named	236	-1	235		
+2026-12-07c	c3_01-a007 <- c3_09-a021	c3_01-a007 c3_09-a021	strongest grade proposed	227	-1	226		
+2026-12-07c	c3_01-a025 <- c3_09-a028	c3_01-a025 c3_09-a028	T2 activities	235	-1	234		
+2026-12-07c	c3_01-a025 <- c3_09-a028	c3_01-a025 c3_09-a028	T2 plain fit	131	-1 sides plain; the joined entry judged anew		131	130
+2026-12-07c	c3_01-a025 <- c3_09-a028	c3_01-a025 c3_09-a028	T2 proposed	79	-1	78		
+2026-12-07c	c3_01-a025 <- c3_09-a028	c3_01-a025 c3_09-a028	activities	610	-1	609		
+2026-12-07c	c3_01-a025 <- c3_09-a028	c3_01-a025 c3_09-a028	place no place named	236	-1	235		
+2026-12-07c	c3_01-a025 <- c3_09-a028	c3_01-a025 c3_09-a028	strongest grade proposed	227	-1	226		
+2026-12-07c	c3_01-a026 <- c3_02-a011	c3_01-a026 c3_02-a011	T3 activities	214	-1	213		
+2026-12-07c	c3_01-a026 <- c3_02-a011	c3_01-a026 c3_02-a011	T3 paid for	92	-1	91		
+2026-12-07c	c3_01-a026 <- c3_02-a011	c3_01-a026 c3_02-a011	activities	610	-1	609		
+2026-12-07c	c3_01-a026 <- c3_02-a011	c3_01-a026 c3_02-a011	place Indonesia	10	-1	9		
+2026-12-07c	c3_01-a026 <- c3_02-a011	c3_01-a026 c3_02-a011	strongest grade paid for	194	-1	193		
+2026-12-07c	c3_02-a005 <- c3_09-a003	c3_02-a005 c3_09-a003	T2 activities	235	-1	234		
+2026-12-07c	c3_02-a005 <- c3_09-a003	c3_02-a005 c3_09-a003	T2 done	52	-1	51		
+2026-12-07c	c3_02-a005 <- c3_09-a003	c3_02-a005 c3_09-a003	activities	610	-1	609		
+2026-12-07c	c3_02-a005 <- c3_09-a003	c3_02-a005 c3_09-a003	place no place named	236	-1	235		
+2026-12-07c	c3_02-a005 <- c3_09-a003	c3_02-a005 c3_09-a003	strongest grade done	156	-1	155		
+2026-12-07c	c3_02-a006 <- c3_09-a005 c3_11-a005	c3_02-a006 c3_09-a005 c3_11-a005	T2 activities	235	-2	233		
+2026-12-07c	c3_02-a006 <- c3_09-a005 c3_11-a005	c3_02-a006 c3_09-a005 c3_11-a005	T2 done	52	-2	50		
+2026-12-07c	c3_02-a006 <- c3_09-a005 c3_11-a005	c3_02-a006 c3_09-a005 c3_11-a005	T2 plain fit	131	-1 sides plain; the joined entry judged anew		131	130
+2026-12-07c	c3_02-a006 <- c3_09-a005 c3_11-a005	c3_02-a006 c3_09-a005 c3_11-a005	activities	610	-2	608		
+2026-12-07c	c3_02-a006 <- c3_09-a005 c3_11-a005	c3_02-a006 c3_09-a005 c3_11-a005	place no place named	236	-2	234		
+2026-12-07c	c3_02-a006 <- c3_09-a005 c3_11-a005	c3_02-a006 c3_09-a005 c3_11-a005	strongest grade done	156	-2	154		
+2026-12-07c	c3_02-a014 <- c3_09-a006	c3_02-a014 c3_09-a006	T2 activities	235	-1	234		
+2026-12-07c	c3_02-a014 <- c3_09-a006	c3_02-a014 c3_09-a006	T2 paid for	92	-1	91		
+2026-12-07c	c3_02-a014 <- c3_09-a006	c3_02-a014 c3_09-a006	activities	610	-1	609		
+2026-12-07c	c3_02-a014 <- c3_09-a006	c3_02-a014 c3_09-a006	place global	22	-1	21		
+2026-12-07c	c3_02-a014 <- c3_09-a006	c3_02-a014 c3_09-a006	strongest grade paid for	194	-1	193		
+2026-12-07c	c3_03-a009 <- c3_11-a024	c3_03-a009 c3_11-a024	T5 activities	141	-1	140		
+2026-12-07c	c3_03-a009 <- c3_11-a024	c3_03-a009 c3_11-a024	T5 done	47	-1	46		
+2026-12-07c	c3_03-a009 <- c3_11-a024	c3_03-a009 c3_11-a024	T5 plain fit	94	-2 sides plain; the joined entry judged anew		93	92
+2026-12-07c	c3_03-a009 <- c3_11-a024	c3_03-a009 c3_11-a024	activities	610	-1	609		
+2026-12-07c	c3_03-a009 <- c3_11-a024	c3_03-a009 c3_11-a024	place no place named	236	-1	235		
+2026-12-07c	c3_03-a009 <- c3_11-a024	c3_03-a009 c3_11-a024	strongest grade done	156	-1	155		
+2026-12-07c	c3_03-a020 <- c3_11-a022	c3_03-a020 c3_11-a022	T5 activities	141	-1	140		
+2026-12-07c	c3_03-a020 <- c3_11-a022	c3_03-a020 c3_11-a022	T5 plain fit	94	-2 sides plain; the joined entry judged anew		93	92
+2026-12-07c	c3_03-a020 <- c3_11-a022	c3_03-a020 c3_11-a022	T5 proposed	64	-1	63		
+2026-12-07c	c3_03-a020 <- c3_11-a022	c3_03-a020 c3_11-a022	activities	610	-1	609		
+2026-12-07c	c3_03-a020 <- c3_11-a022	c3_03-a020 c3_11-a022	place no place named	236	-1	235		
+2026-12-07c	c3_03-a020 <- c3_11-a022	c3_03-a020 c3_11-a022	strongest grade proposed	227	-1	226		
+2026-12-07c	c3_03-a022 <- c3_06-a010	c3_03-a022 c3_06-a010	T2 activities	235	-1	234		
+2026-12-07c	c3_03-a022 <- c3_06-a010	c3_03-a022 c3_06-a010	T2 discussed	12	-1	11		
+2026-12-07c	c3_03-a022 <- c3_06-a010	c3_03-a022 c3_06-a010	activities	610	-1	609		
+2026-12-07c	c3_03-a022 <- c3_06-a010	c3_03-a022 c3_06-a010	place no place named	236	-1	235		
+2026-12-07c	c3_03-a022 <- c3_06-a010	c3_03-a022 c3_06-a010	strongest grade discussed	33	-1	32		
+2026-12-07c	c3_06-a012 <- c3_09-a002 c3_10-a002	c3_06-a012 c3_09-a002 c3_10-a002	T1 activities	90	-2	88		
+2026-12-07c	c3_06-a012 <- c3_09-a002 c3_10-a002	c3_06-a012 c3_09-a002 c3_10-a002	T1 plain fit	47	-1 sides plain; the joined entry judged anew		47	46
+2026-12-07c	c3_06-a012 <- c3_09-a002 c3_10-a002	c3_06-a012 c3_09-a002 c3_10-a002	T1 proposed	37	-2	35		
+2026-12-07c	c3_06-a012 <- c3_09-a002 c3_10-a002	c3_06-a012 c3_09-a002 c3_10-a002	T2 activities	235	-1	234		
+2026-12-07c	c3_06-a012 <- c3_09-a002 c3_10-a002	c3_06-a012 c3_09-a002 c3_10-a002	T2 proposed	79	-1	78		
+2026-12-07c	c3_06-a012 <- c3_09-a002 c3_10-a002	c3_06-a012 c3_09-a002 c3_10-a002	activities	610	-2	608		
+2026-12-07c	c3_06-a012 <- c3_09-a002 c3_10-a002	c3_06-a012 c3_09-a002 c3_10-a002	place no place named	236	-2	234		
+2026-12-07c	c3_06-a012 <- c3_09-a002 c3_10-a002	c3_06-a012 c3_09-a002 c3_10-a002	platform no company named in the quoted words	38	-2	36		
+2026-12-07c	c3_06-a012 <- c3_09-a002 c3_10-a002	c3_06-a012 c3_09-a002 c3_10-a002	strongest grade proposed	227	-2	225		
+2026-12-07c	c3_09-a001 <- c3_10-a001	c3_09-a001 c3_10-a001	T2 activities	235	-1	234		
+2026-12-07c	c3_09-a001 <- c3_10-a001	c3_09-a001 c3_10-a001	T2 proposed	79	-1	78		
+2026-12-07c	c3_09-a001 <- c3_10-a001	c3_09-a001 c3_10-a001	activities	610	-1	609		
+2026-12-07c	c3_09-a001 <- c3_10-a001	c3_09-a001 c3_10-a001	place no place named	236	-1	235		
+2026-12-07c	c3_09-a001 <- c3_10-a001	c3_09-a001 c3_10-a001	strongest grade proposed	227	-1	226		
+2026-12-07c	c3_09-a004 <- c3_11-a002	c3_09-a004 c3_11-a002	T2 activities	235	-1	234		
+2026-12-07c	c3_09-a004 <- c3_11-a002	c3_09-a004 c3_11-a002	T2 plain fit	131	-1 sides plain; the joined entry judged anew		131	130
+2026-12-07c	c3_09-a004 <- c3_11-a002	c3_09-a004 c3_11-a002	T2 proposed	79	-1	78		
+2026-12-07c	c3_09-a004 <- c3_11-a002	c3_09-a004 c3_11-a002	activities	610	-1	609		
+2026-12-07c	c3_09-a004 <- c3_11-a002	c3_09-a004 c3_11-a002	place no place named	236	-1	235		
+2026-12-07c	c3_09-a004 <- c3_11-a002	c3_09-a004 c3_11-a002	strongest grade proposed	227	-1	226		
+2026-12-07c	all joins		T1 activities	90	-2	88		
+2026-12-07c	all joins		T1 plain fit	47	-1 sides plain; the joined entries judged anew			46
+2026-12-07c	all joins		T1 proposed	37	-2	35		
+2026-12-07c	all joins		T2 activities	235	-14	221		
+2026-12-07c	all joins		T2 discussed	12	-2	10		
+2026-12-07c	all joins		T2 done	52	-4	48		
+2026-12-07c	all joins		T2 paid for	92	-1	91		
+2026-12-07c	all joins		T2 plain fit	131	-6 sides plain; the joined entries judged anew			125
+2026-12-07c	all joins		T2 proposed	79	-7	72		
+2026-12-07c	all joins		T3 activities	214	-1	213		
+2026-12-07c	all joins		T3 paid for	92	-1	91		
+2026-12-07c	all joins		T5 activities	141	-4	137		
+2026-12-07c	all joins		T5 done	47	-3	44		
+2026-12-07c	all joins		T5 plain fit	94	-6 sides plain; the joined entries judged anew			88
+2026-12-07c	all joins		T5 proposed	64	-1	63		
+2026-12-07c	all joins		activities	610	-20	590		
+2026-12-07c	all joins		place Indonesia	10	-1	9		
+2026-12-07c	all joins		place global	22	-2	20		
+2026-12-07c	all joins		place no place named	236	-17	219		
+2026-12-07c	all joins		platform no company named in the quoted words	38	-2	36		
+2026-12-07c	all joins		strongest grade discussed	33	-2	31		
+2026-12-07c	all joins		strongest grade done	156	-7	149		
+2026-12-07c	all joins		strongest grade paid for	194	-2	192		
+2026-12-07c	all joins		strongest grade proposed	227	-9	218		
+2026-12-07a	c1_05-a009 <- c1_06-a003	c1_05-a009 c1_06-a003	T2 activities	141	-1	140		
+2026-12-07a	c1_05-a009 <- c1_06-a003	c1_05-a009 c1_06-a003	T2 plain fit	110	-2 sides plain; the joined entry judged anew		109	108
+2026-12-07a	c1_05-a009 <- c1_06-a003	c1_05-a009 c1_06-a003	T2 proposed	43	-1	42		
+2026-12-07a	c1_05-a009 <- c1_06-a003	c1_05-a009 c1_06-a003	activities	410	-1	409		
+2026-12-07a	c1_05-a009 <- c1_06-a003	c1_05-a009 c1_06-a003	place global	15	-1	14		
+2026-12-07a	c1_05-a009 <- c1_06-a003	c1_05-a009 c1_06-a003	strongest grade proposed	147	-1	146		
+2026-12-07a	all joins		T2 activities	141	-1	140		
+2026-12-07a	all joins		T2 plain fit	110	-2 sides plain; the joined entries judged anew			108
+2026-12-07a	all joins		T2 proposed	43	-1	42		
+2026-12-07a	all joins		activities	410	-1	409		
+2026-12-07a	all joins		place global	15	-1	14		
+2026-12-07a	all joins		strongest grade proposed	147	-1	146		

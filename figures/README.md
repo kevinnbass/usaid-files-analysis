@@ -25,7 +25,7 @@ Read each figure with the version it names. 5 are drawn on version 2026-12-07a (
 - Version: 2026-12-07a. Drawn from `versions/2026-12-07a/cuts/overlaps.tsv`.
 - Tables: `overlaps/elements.tsv` (43 elements).
 - Check: Compared by script with `versions/2026-12-07a/cuts/overlaps.tsv` (43 elements, 36 table cells, no mismatch) and looked at; two changes were required first, one of them the sentence saying that the largest pair is partly so by definition.
-- Posted: no post that `POSTED.md` lists (the author's posts of 2026-12-06 and 2026-12-07, US Central time, that show a file of this repository) shows this picture.
+- Posted: no post that `POSTED.md` lists (the author's posts of 2026-12-07 and 2026-12-08, US Central time, that show a file of this repository) shows this picture.
 - Rebuilt (`overlaps/REPRODUCE.md`; `overlaps/RUN.txt`, the pack's trial on copies of the two repositories): the picture (3000 x 3076) and elements.tsv have the published bytes. check_figure.py: CHECK PASS 43 elements; --control: CONTROL PASS 2 of 2 changes reported. The same commands, run the same way on copies of analysis-v1.3 and data-v1.2 (released while this pack was built) at 2026-12-08T06:26:32Z: every comparison, check and control printed the same result.
 
 ## Of the 51 activities under the platforms test, 24 name Meta or its products (Facebook, Instagram, WhatsApp), 8 Google or YouTube, 4 Twitter

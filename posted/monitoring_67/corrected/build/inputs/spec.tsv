@@ -1,0 +1,68 @@
+activity_id	row	excerpt	second	second_kind	tags	deciding	note
+c1_01-a028	x1_05-142	Social listening consisted of keyword monitoring across multiple platforms.			social	social listening		
+c1_02-a005	x1_19-012	the Media Program in Ukraine uses media monitoring and fact-checking to collect data on the professionalism and objectivity of the media sector			news	media monitoring|media sector	
+c1_03-a030	x1_03-152	scrapes approximately 8500 images per day from Indonesian social media on Twitter, Instagram, Facebook based on misinformation keywords identified by local partners			social	social media|Twitter, Instagram, Facebook	
+c1_01-a002	x1_33-020	co-creating new approaches to map the sources and measure the impacts of disinformation			actors	sources	
+c1_01-a003	x1_03-243	Ongoing mapping of actors spreading disinformation to identify their partners, funders and supporters			actors	actors spreading disinformation	
+c1_01-a045	x1_11-083	create a hate speech lexicon and study the sources of online hate speech and MDM			hate social actors	hate speech|online hate speech|sources	
+c1_03-a008	r1_33-003	Employ custom software to identify what kind of socially harmful content and disinformation is prevalent ... within a specific region, event, or social media landscape			social	social media landscape	The words left out are "and how it is being spread".
+c1_03-a013	x1_03-085	activity to track inaccurate information			general	inaccurate information	
+c1_03-a077	x1_38-023	Internews will support journalists and civil society researchers to jointly investigate, map and document disinformation actors and networks			actors	disinformation actors and networks	
+c1_03-a078	x1_19-034	USAID activities work with public officials and other key stakeholders to improve media literacy and monitor disinformation narratives affecting the country			general	disinformation narratives	
+c1_01-a001	x1_08-004	Supporting CENI to better track and ... report accounts spreading ... manipulated content			social	accounts	The slide's two columns run together in the row's words; the left-out words belong to the other column.
+c1_01-a009	x1_09-177	USAID supported innovation competitions to create locally- driven tools that strengthen information integrity and tackle information manipulation			notsaid		
+c1_01-a020	x1_03-182	have helped uncover several incidents of coordinated inauthentic behavior on Facebook by multiple groups, foreign and domestic, engaging in disinformation efforts	As a result of their digital forensics efforts, Facebook removed dozens of accounts and pages.	red	social	Facebook	
+c1_01-a044	x1_08-148	supporting civil society-led fact-checking and monitoring social media page			social	social media page	
+c1_02-a026	x1_09-172	USAID has supported the development of innovative methods and tools for information manipulation monitoring efforts by citizen election observer groups			elections general	election observer|information manipulation	
+c1_02-a047	x1_07-042	media monitoring (research done by a local firm)			news	media monitoring	
+c1_03-a039	x1_08-014	USAID, through our media activity implemented by Internews, has funded Sense Analytics and the Center for New Ideas to track disinformation on social media platforms.			social	social media platforms	
+c1_03-a063	x1_27-021	OTI also supports a local organization in producing biweekly social media monitoring reports.			social	social media monitoring	
+c1_03-a066	x1_03-161	adapting international and citizen (domestic) election monitoring to focus on assessing and exposing disinformation			elections	election monitoring	
+c1_03-a073	x1_09-187	an information manipulation reporting platform under its Initiative for Media Freedom activity that has exposed more than 17,000 online articles or posts			social	online articles or posts	
+c1_06-a017	x1_03-151	builds domestic capacity among local actors to collect, analyze and visualize public media content across social media platforms and websites			social	social media platforms	
+c1_06-a020	x1_19-046	the Civil Society Innovation Initiative created regional hubs that develop research and monitoring activities to understand MDM			general	MDM	
+c3_07-a004	x1_08-025	With platforms on Facebook, Twitter, and Telegram, EthiopiaCheck investigates and verifies or debunks media information, images and social media posts.			social	social media posts	
+c1_02-a011	x1_27-070	the provision of real time / daily monitoring tools to quickly identify information threats			general	information threats	
+c1_02-a001	x1_02-213	OTI's Ukrainian media partners use the IRN's regular data validation meetings and analytical and media monitoring reports			news	media monitoring	
+c1_03-a023	x1_34-002	a self-sustaining network of media creators who can track and respond to specific disinformation campaigns or topics			general	disinformation campaigns	
+c1_03-a038	x1_33-027	CPS/OTI also conducted a social media analysis in 2020 that identified overarching narratives, influencers and influencing groups, and inauthentic behavior that influenced Iraqi social media.			social actors	social media|influencers	
+c1_03-a075	x1_07-032	PR firm "ALPAS" conducted daily monitoring and quick analysis of news reports and social media trends on COVID-19.			social news	social media trends|news reports	
+c1_01-a006	x1_19-014	The GIIP uses survey data, focus groups, sentiment analysis from social media, and other tools to study potential audiences and identify MDM narratives			social	social media	
+c1_01-a007	x1_20-026	IP staff produce monitoring reports every two weeks covering key narratives, sources, channels, and audiences for MDM.			actors general	sources|narratives	
+c1_01-a017	x1_39-060	Analyze online narratives and identify actors engaging in "coordinated inauthentic behavior".	The partner will share a list of accounts with Facebook/Meta who in turn will dig deeper and ultimately take them down or de-promote content.	plain	social actors	online narratives|actors	
+c1_01-a019	x1_03-144	USAID implementing partners continue to populate a live map of the network of disinformation actors in that country			actors	disinformation actors	
+c1_01-a049	x1_20-165	LOFIM works closely with the Tahra team to monitor and report hate speech and disinformation	works with several human rights partners to coordinate action with Facebook, YouTube, and Twitter, including the removal of divisive content.	plain	hate	hate speech	
+c1_01-a050	x1_20-164	the "KAFA" Facebook platform, which monitors and combats hate speech and dangerous speech that incites violence against activists			social hate	Facebook platform|hate speech	
+c1_01-a053	x1_20-158	helping the High National Electoral Commission (HNEC) establish a functional media observatory to counter misinformation,			news elections	media observatory|Electoral	
+c1_02-a006	x1_27-029	assist partners to address disinformation by augmenting high-quality, independent media production capacity and providing content monitoring and analysis support			general	content monitoring	
+c1_02-a007	x1_27-030	creating strong local media support organizations that conduct expert polling and media monitoring and mentor other burgeoning organizations in the region, such as in Belarus			news	media monitoring	
+c1_02-a014	x1_27-071	OTI partners with the MCIP, civil society experts, and the MRTOT to monitor, analyze, and respond to specific disinformation threats			general	disinformation threats	
+c1_02-a020	x1_27-054	USAID's support also improves the skills of civil-society actors to understand, track, and educate audiences about disinformation efforts	in Ukraine and Moldova, USAID's support has enabled troll-hunting organizations to report more than 200 inauthentic accounts to Facebook, which later disabled these accounts.	red	social	inauthentic accounts to Facebook	
+c1_02-a021	x1_39-016	a media watchdog carrying out reviews, in-depth analysis and critical assessments of Ukrainian TV and radio content			news	TV and radio content	
+c1_02-a022	x1_39-018	VoxCheck is a fact-checking project that monitors and verifies the statements of politicians and opinion leaders.			politicians	statements of politicians	
+c1_02-a023	x1_39-019	IMI manages the Media Inclusion List: monitoring media and producing a list of those that perform best according to professional media standards			news	monitoring media	
+c1_02-a024	x1_39-022	Center for Analytics and Investigations launched the fact-checking project Bez Brekhni (Without a Lie) examining politicians' statements			politicians	politicians' statements	
+c1_03-a006	x1_27-111	USAID has trained a cohort of cyber activists composed of journalists from multiple newsrooms to monitor social media for unauthentic and/or coordinated behavior	Hundreds of troll accounts have been deactivated because of their diligent efforts.	red	social	monitor social media	
+c1_03-a007	x1_27-139	USAID also provides grant and expert support to a local Anti-Trolling Investigative Group to investigate troll farms and other coordinated disinformation activities			actors	troll farms	
+c1_03-a022	x1_27-055	strengthened the members' skills in gathering near real-time data on disinformation efforts in advance of the 2019 parliamentary elections			elections general	parliamentary elections|disinformation efforts	
+c1_03-a061	x1_03-190	On March 18, USAID delivered IT equipment for a Disinformation, Research, and Monitoring Hub (DRMH).			general	Disinformation	
+c1_03-a072	x1_33-053	Map disinformation ecosystem • Build awareness and report disinformation			general	disinformation ecosystem	
+c1_03-a076	x1_34-034	USAID supports local civil society and media organizations that monitor, identify, and expose hate speech and disinformation online.			social hate	online|hate speech	
+c1_03-a082	x1_03-194	USAID provided support to the Afghan news wire, Pajhowk, for fact checking services that examine key stories and issues emerging from ongoing negotiations.			general	key stories and issues	
+c1_03-a083	x1_33-002	Through social listening this activity identified, analyzed and contextualized narrative trends, particularly of disinformation and hate speech, across social and traditional media.			social news hate	social listening|traditional media|hate speech	
+c1_03-a099	x1_04-083	conducted an analysis of social media posts and online news articles from January 2022 to November 2023 to identify the prevalence of gendered information manipulation			social news	social media posts|online news articles	
+c1_03-a100	x1_08-022	USAID supported social media monitoring and analysis during Nigeria's elections to address disinformation	These efforts helped expose coordinated fake news networks and signs of inauthentic automated accounts.	plain	social elections	social media monitoring|elections	
+c1_04-a001	x1_39-058	USAID has strong media and civil society programs that track the online conversation and point out inappropriate use.			social	online conversation	
+c1_04-a002	x1_03-179	components within media strengthening programs that track, expose, and explain disinformation efforts			general	disinformation efforts	
+c1_04-a014	x1_33-050	Aid in identifying the producers/disseminators of disinformation, understanding types of disinformation, and the pathways of disinformation in the media ecosystem of Niger			actors	producers/disseminators	
+c1_06-a025	x1_02-201	Supporting independent research and reporting on the mechanics, networks, pathways, and topics used to spread disinformation and hate speech			actors hate	networks|hate speech	
+c1_06-a052	x2_21-a002	Media-Monitoring: Analyzing content to understand what citizens are seeing.			news	Media-Monitoring	
+c1_06-a053	x1_21-053	This category includes efforts to monitor disinformation, expose its sources, understand how it spreads, and evaluate or pursue appropriate responses.			general actors	monitor disinformation|sources	
+c1_06-a059	x1_27-006	financial support to organizations conducting gender and social media monitoring, among other approaches			social	social media monitoring	
+c1_06-a066	x1_39-059	investigative journalists or think tanks doing online investigations are able to map out the bad actors on social media platforms.	They use the evidence to petition the platforms to get 'inauthentic" accounts taken down.	plain	social actors	social media platforms|bad actors	
+c1_06-a079	x1_08-020	strengthen and adapt citizen and international election monitoring methodologies and tools to assess, expose, and discourage the use of information manipulation in elections.			elections	election monitoring	
+c3_01-a009	x1_39-017	Texty.org is a data journalism agency which focuses on studying Russian propaganda and disinformation in the media.			news	in the media	
+c3_01-a028	x1_39-015	They do regular explainers and analysis of Russian disinformation trends in the Ukrainian infosphere.			general	disinformation trends	
+c3_04-a010	x1_02-219	Ecuador Chequea has fact-checked all eight presidential candidates' plans to tackle insecurity, public discourse about security issues, and two live presidential debates.			politicians	presidential candidates' plans|presidential debates	
+c3_07-a009	x1_09-014	USAID's partners examined representation / misrepresentation of religious and ethnic minority groups by analyzing media outlets in Lebanon, Libya, and Yemen			news	media outlets	
+c3_09-a024	x1_10-107	our elections mechanism partners with NDI, IRI, and IFES to examine election related disinformation campaigns			elections general	election related disinformation|disinformation campaigns	

@@ -1,0 +1,550 @@
+id	kind	text	source	support
+n.all	count	610	catalogue_activities.tsv (2026-12-07c)	rows of the table
+n.t2	count	235	catalogue_activities.tsv (2026-12-07c)	T2_grade not empty
+n.t2.paid_for	count	92	catalogue_activities.tsv (2026-12-07c)	T2_grade = paid for
+n.t2.done	count	52	catalogue_activities.tsv (2026-12-07c)	T2_grade = done
+n.t2.proposed	count	79	catalogue_activities.tsv (2026-12-07c)	T2_grade = proposed
+n.t2.discussed	count	12	catalogue_activities.tsv (2026-12-07c)	T2_grade = discussed
+n.t2.plain	count	131	catalogue_activities.tsv (2026-12-07c)	T2_fit = plain
+n.t2.strained	count	70	catalogue_activities.tsv (2026-12-07c)	T2_fit = strained
+n.t2.split	count	34	catalogue_activities.tsv (2026-12-07c)	T2_fit = split
+n.t2.largest	fact	yes	catalogue_activities.tsv (2026-12-07c)	T1=90 T2=235 T3=214 T4=49 T5=141 T6=30
+n.u	count	67	catalogue_activities.tsv (2026-12-07c)	T2_grade = paid for and T2_fit = plain
+n.u.programs	count	5	catalogue_activities.tsv (2026-12-07c)	universe, umbrella_of not empty
+n.u.parts	count	9	catalogue_activities.tsv (2026-12-07c)	universe, part_of not empty
+n.u.parts_with_program_in_u	count	8	catalogue_activities.tsv (2026-12-07c)	universe parts whose program is also in the universe
+n.u.t6	count	0	catalogue_activities.tsv (2026-12-07c)	universe with a T6 grade
+n.programs_all	count	11	catalogue_activities.tsv (2026-12-07c)	umbrella_of not empty
+n.parts_all	count	45	catalogue_activities.tsv (2026-12-07c)	distinct parts named in umbrella_of
+n.u.each1	count	1	place_mapping.tsv over universe	bucket label: countries named by this many activities each
+n.u.each2	count	2	place_mapping.tsv over universe	bucket label: countries named by this many activities each
+n.u.countries	count	28	place_mapping.tsv over universe countries field	distinct countries or territories
+n.u.with_country	count	55	same	activities naming a country
+n.u.no_country	count	12	same	activities naming no country (a region, global, or no place)
+n.u.no_place	count	7	same	activities with an empty countries field
+n.u.place1	count	"Ukraine	15"	same	activities naming it
+n.u.place2	count	"Georgia	10"	same	activities naming it
+n.u.place3	count	"Libya	6"	same	activities naming it
+n.u.place4	count	"Kyrgyz Republic	4"	same	activities naming it
+n.u.place5	count	"Moldova	4"	same	activities naming it
+n.u.place6	count	"Philippines	4"	same	activities naming it
+n.u.place7	count	"Ethiopia	3"	same	activities naming it
+n.u.place8	count	"Afghanistan	2"	same	activities naming it
+n.u.place9	count	"Belarus	2"	same	activities naming it
+n.u.place10	count	"Ecuador	2"	same	activities naming it
+n.u.place11	count	"Iraq	2"	same	activities naming it
+n.u.place12	count	"Armenia	1"	same	activities naming it
+n.u.place13	count	"Burkina Faso	1"	same	activities naming it
+n.u.place14	count	"Burma (Myanmar)	1"	same	activities naming it
+n.u.place15	count	"Honduras	1"	same	activities naming it
+n.u.place16	count	"Indonesia	1"	same	activities naming it
+n.u.place17	count	"Kenya	1"	same	activities naming it
+n.u.place18	count	"Kosovo	1"	same	activities naming it
+n.u.place19	count	"Lebanon	1"	same	activities naming it
+n.u.place20	count	"Mali	1"	same	activities naming it
+n.u.place21	count	"Nepal	1"	same	activities naming it
+n.u.place22	count	"Niger	1"	same	activities naming it
+n.u.place23	count	"Nigeria	1"	same	activities naming it
+n.u.place24	count	"Peru	1"	same	activities naming it
+n.u.place25	count	"Serbia	1"	same	activities naming it
+n.u.place26	count	"Sudan	1"	same	activities naming it
+n.u.place27	count	"Yemen	1"	same	activities naming it
+n.u.place28	count	"Zambia	1"	same	activities naming it
+a.c1_01-a028.class	class	social	spec.tsv; deciding words in the drawn words	social listening
+a.c1_01-a028.tags	classes	social	spec.tsv	social listening
+a.c1_01-a028.place	place	Kenya; East Africa	catalogue_activities.tsv countries (c1_01-a028)	Kenya; East Africa
+a.c1_01-a028.q	quotation	Social listening consisted of keyword monitoring across multiple platforms.	catalogue_rows.tsv row x1_05-142 (c1_01-a028)	We conducted a social listening analysis and found that overall sentiment has shifted during and after the campaign. • Social listening consisted of keyword monitoring across multiple platforms.
+a.c1_01-a028.paid	owner_line	"These words are from a passage graded done. Paid for: the pilot's budget lists ""social listening, data analysis"" (Information Resilience Council Communications Working Group Update, p. 1)."	the data owner's check of 2026-12-08, item F1; quoted words: catalogue_rows.tsv row x1_05-038 (batch-2-090 p. 1, paid for, T2)	$50K budget, with $20K for ad buys and $30K for social listening, data analysis...ads ran on FB, YT, IG, and Eskimi
+a.c1_01-a028.doc	document	IRC Kenya Ad Pilot Debrief (Extended), p. 16	catalogue_rows.tsv row x1_05-142 (c1_01-a028)	batch-2-098 | https://www.usaid.gov/files/IRC%20Kenya%20Ad%20Pilot%20Debrief%20-%20Presentation%20Version%20for%20Interagency.pdf
+a.c1_01-a028.prog	program_mark	A named part of a program not drawn here	catalogue_activities.tsv (2026-12-07c)	c1_01-a027
+a.c1_01-a028.meta	meta	"x1_05-142	batch-2-098	16	paid for	plain	done"	catalogue_rows.tsv row x1_05-142 (c1_01-a028)	Kenya food security digital ad pilot 'We stand with Kenya', November 2022-March 2023
+a.c1_02-a005.class	class	news	spec.tsv; deciding words in the drawn words	media monitoring|media sector
+a.c1_02-a005.tags	classes	news	spec.tsv	media monitoring|media sector
+a.c1_02-a005.place	place	Ukraine	catalogue_activities.tsv countries (c1_02-a005)	Ukraine
+a.c1_02-a005.q	quotation	the Media Program in Ukraine uses media monitoring and fact-checking to collect data on the professionalism and objectivity of the media sector	catalogue_rows.tsv row x1_19-012 (c1_02-a005)	For example, the Media Program in Ukraine uses media monitoring and fact-checking to collect data on the professionalism and objectivity of the media sector to assess USAID- supported media development activities. Between 2019 and 2022, hundreds of monitoring reports found that the objectivity of TV news content rose from 57 percent to 73 percent and more than doubled in print outlets—an increase from 21percent to 47 percent.
+a.c1_02-a005.doc	document	DRG-KER II Program Review of Information Integrity and Resilience Activities, p. 54	catalogue_rows.tsv row x1_19-012 (c1_02-a005)	publication-018 | https://www.usaid.gov/files/drg-ker-ii-mdm-program-review-n088-final-14aug2023-dwj-edits-on-trust-and-safety-3-redacted-75677cd163f4.pdf
+a.c1_02-a005.meta	meta	"x1_19-012	publication-018	54	paid for	plain	paid for"	catalogue_rows.tsv row x1_19-012 (c1_02-a005)	Media Program in Ukraine (MPU), Internews, including its media monitoring and supported blogger
+a.c1_03-a030.class	class	social	spec.tsv; deciding words in the drawn words	social media|Twitter, Instagram, Facebook
+a.c1_03-a030.tags	classes	social	spec.tsv	social media|Twitter, Instagram, Facebook
+a.c1_03-a030.place	place	Indonesia	catalogue_activities.tsv countries (c1_03-a030)	Indonesia
+a.c1_03-a030.q	quotation	scrapes approximately 8500 images per day from Indonesian social media on Twitter, Instagram, Facebook based on misinformation keywords identified by local partners	catalogue_rows.tsv row x1_03-152 (c1_03-a030)	Example: In Indonesia, computer scientists from the University of Notre Dame work with local groups to develop a “Misinformation Early Warning System” that scrapes approximately 8500 images per day from Indonesian social media on Twitter, Instagram, Facebook based on misinformation keywords identified by local partners.
+a.c1_03-a030.doc	document	Deputies Committee Briefer: USG Efforts to Counter Information Manipulation, p. 14	catalogue_rows.tsv row x1_03-152 (c1_03-a030)	batch-2-066 | https://www.usaid.gov/files/DA_AID%20DC%20on%20USG%20Efforts%20to%20Counter%20Information%20Manipulation.pdf
+a.c1_03-a030.meta	meta	"x1_03-152	batch-2-066	14	paid for	plain	paid for"	catalogue_rows.tsv row x1_03-152 (c1_03-a030)	Notre Dame Advancing Media Literacy project and Misinformation Early Warning System (MEWS), Indonesia
+a.c1_01-a002.class	class	actors	spec.tsv; deciding words in the drawn words	sources
+a.c1_01-a002.tags	classes	actors	spec.tsv	sources
+a.c1_01-a002.place	place	Georgia	catalogue_activities.tsv countries (c1_01-a002)	Georgia
+a.c1_01-a002.q	quotation	co-creating new approaches to map the sources and measure the impacts of disinformation	catalogue_rows.tsv row x1_33-020 (c1_01-a002)	The program will advance this goal by supporting innovation, co-creating new approaches to map the sources and measure the impacts of disinformation and develop and disseminate fact-based messages accordingly.
+a.c1_01-a002.doc	document	Disinformation Activity Data Sheet, p. 34	catalogue_rows.tsv row x1_33-020 (c1_01-a002)	publication-022 | https://www.usaid.gov/files/disinformation-activity-data-sheet-b61218963f8b.pdf
+a.c1_01-a002.prog	program_mark	A program described as a whole; its named parts are also counted	catalogue_activities.tsv (2026-12-07c)	c1_01-a003 c1_01-a004 c1_01-a005 c1_01-a007 c1_01-a008 c1_01-a009 c1_01-a010 c1_01-a011 c1_01-a012 c1_01-a014 c1_01-a015 c1_01-a016 c1_01-a017
+a.c1_01-a002.meta	meta	"x1_33-020	publication-022	34	paid for	plain	paid for"	catalogue_rows.tsv row x1_33-020 (c1_01-a002)	Georgia Information Integrity Program (GIIP), Zinc Network, $7.5 million, 2020-2025
+a.c1_01-a003.class	class	actors	spec.tsv; deciding words in the drawn words	actors spreading disinformation
+a.c1_01-a003.tags	classes	actors	spec.tsv	actors spreading disinformation
+a.c1_01-a003.place	place	Georgia	catalogue_activities.tsv countries (c1_01-a003)	Georgia
+a.c1_01-a003.q	quotation	Ongoing mapping of actors spreading disinformation to identify their partners, funders and supporters	catalogue_rows.tsv row x1_03-243 (c1_01-a003)	INVESTIGATIONS Ongoing mapping of actors spreading disinformation to identify their partners, funders and supporters
+a.c1_01-a003.doc	document	IR Council Briefing Slides, p. 19	catalogue_rows.tsv row x1_03-243 (c1_01-a003)	batch-2-067 | https://www.usaid.gov/files/Copy%20of%20IR%20Council%20Briefing%20-%2012_6.pptx.pdf
+a.c1_01-a003.prog	program_mark	A named part of a program also drawn here	catalogue_activities.tsv (2026-12-07c)	c1_01-a002
+a.c1_01-a003.meta	meta	"x1_03-243	batch-2-067	19	paid for	plain	paid for"	catalogue_rows.tsv row x1_03-243 (c1_01-a003)	GIIP mapping of disinformation actors, channels and audiences in Georgia
+a.c1_01-a045.class	class	social	spec.tsv; deciding words in the drawn words	hate speech|online hate speech|sources
+a.c1_01-a045.tags	classes	hate social actors	spec.tsv	hate speech|online hate speech|sources
+a.c1_01-a045.place	place	Libya	catalogue_activities.tsv countries (c1_01-a045)	Libya
+a.c1_01-a045.q	quotation	create a hate speech lexicon and study the sources of online hate speech and MDM	catalogue_rows.tsv row x1_11-083 (c1_01-a045)	Libya Elections and Legislative Strengthening Activity: Worked with journalists and other stakeholders to create a hate speech lexicon and study the sources of online hate speech and MDM
+a.c1_01-a045.doc	document	Talking Points from NORC's Program Review, OGP Conference, p. 3	catalogue_rows.tsv row x1_11-083 (c1_01-a045)	batch-2-208 | https://www.usaid.gov/files/Talking%20Points%20Derived%20from%20NORC%E2%80%99s%20Program%20Review%20for%20Vera%20Zakem_.pdf
+a.c1_01-a045.prog	program_mark	A named part of a program also drawn here	catalogue_activities.tsv (2026-12-07c)	c1_01-a044
+a.c1_01-a045.meta	meta	"x1_11-083	batch-2-208	3	paid for	plain	paid for"	catalogue_rows.tsv row x1_11-083 (c1_01-a045)	LELSA hate speech lexicon with journalists, Libya
+a.c1_03-a008.class	class	social	spec.tsv; deciding words in the drawn words	social media landscape
+a.c1_03-a008.tags	classes	social	spec.tsv	social media landscape
+a.c1_03-a008.place	place	Kyrgyz Republic	catalogue_activities.tsv countries (c1_03-a008), each place once through place_mapping.tsv	Kyrgyz Republic; Kyrgyzstan
+a.c1_03-a008.q	quotation	Employ custom software to identify what kind of socially harmful content and disinformation is prevalent ... within a specific region, event, or social media landscape	catalogue_rows.tsv row r1_33-003 (c1_03-a008)	1- Employ custom software to identify what kind of socially harmful content and disinformation is prevalent, and how it is being spread within a specific region, event, or social media landscape
+a.c1_03-a008.doc	document	Disinformation Activity Data Sheet, p. 44	catalogue_rows.tsv row r1_33-003 (c1_03-a008)	publication-022 | https://www.usaid.gov/files/disinformation-activity-data-sheet-b61218963f8b.pdf
+a.c1_03-a008.note	note	"The words left out are ""and how it is being spread""."	lane, from the row's words	1- Employ custom software to identify what kind of socially harmful content and disinformation is prevalent, and how it is being spread within a specific region, event, or social media landscape
+a.c1_03-a008.prog	program_mark	A program described as a whole; its named parts are also counted	catalogue_activities.tsv (2026-12-07c)	c1_03-a006
+a.c1_03-a008.meta	meta	"r1_33-003	publication-022	44	paid for	plain	paid for"	catalogue_rows.tsv row r1_33-003 (c1_03-a008)	Cultivating Media Independence (Media-K) program, Kyrgyz Republic
+a.c1_03-a013.class	class	general	spec.tsv; deciding words in the drawn words	inaccurate information
+a.c1_03-a013.tags	classes	general	spec.tsv	inaccurate information
+a.c1_03-a013.place	place	Mali	catalogue_activities.tsv countries (c1_03-a013)	Mali
+a.c1_03-a013.q	quotation	activity to track inaccurate information	catalogue_rows.tsv row x1_03-085 (c1_03-a013); the data owner's corrected words (corrected_words.tsv)	2-year, $4.5M activity to track inaccurate information, improve media literacy and improve production of high quality content
+a.c1_03-a013.doc	document	Information Integrity in the Sahel, p. 6	catalogue_rows.tsv row x1_03-085 (c1_03-a013)	batch-2-050 | https://www.usaid.gov/files/IRC%20Presentation_%20Info%20Integrity%20in%20the%20Sahel.pptx%20-%20Google%20Slides.pdf
+a.c1_03-a013.meta	meta	"x1_03-085	batch-2-050	6	paid for	plain	paid for"	catalogue_rows.tsv row x1_03-085 (c1_03-a013)	USAID/Mali two-year $4.5M activity, Basiki ni Tagne Kunafoni, tracking disinformation and media literacy
+a.c1_03-a077.class	class	actors	spec.tsv; deciding words in the drawn words	disinformation actors and networks
+a.c1_03-a077.tags	classes	actors	spec.tsv	disinformation actors and networks
+a.c1_03-a077.place	place	Southeast Asia	catalogue_activities.tsv countries (c1_03-a077), each place once through place_mapping.tsv	Southeast Asia; SEA
+a.c1_03-a077.q	quotation	Internews will support journalists and civil society researchers to jointly investigate, map and document disinformation actors and networks	catalogue_rows.tsv row x1_38-023 (c1_03-a077)	"Activity 2.3: Disinformation Investigations
+
+   Building on the “pre-bunking” reports in Activity 2.1, Internews will support journalists and civil society researchers to
+   jointly investigate, map and document disinformation actors and networks and then communicate their findings."
+a.c1_03-a077.doc	document	Re: Potential synergies with YouTube, p. 4	catalogue_rows.tsv row x1_38-023 (c1_03-a077)	publication-196 | https://www.usaid.gov/files/re-potential-synergies-with-youtube-e1880c92fa92.pdf
+a.c1_03-a077.meta	meta	"x1_38-023	publication-196	4	paid for	plain	paid for"	catalogue_rows.tsv row x1_38-023 (c1_03-a077)	Media and Human Rights in SEA disinformation investigations with 12 story grants
+a.c1_03-a078.class	class	general	spec.tsv; deciding words in the drawn words	disinformation narratives
+a.c1_03-a078.tags	classes	general	spec.tsv	disinformation narratives
+a.c1_03-a078.place	place	Ecuador	catalogue_activities.tsv countries (c1_03-a078)	Ecuador
+a.c1_03-a078.q	quotation	USAID activities work with public officials and other key stakeholders to improve media literacy and monitor disinformation narratives affecting the country	catalogue_rows.tsv row x1_19-034 (c1_03-a078)	Ecuador, USAID activities work with public officials and other key stakeholders to improve media literacy and monitor disinformation narratives affecting the country.
+a.c1_03-a078.doc	document	DRG-KER II Program Review of Information Integrity and Resilience Activities, p. 35	catalogue_rows.tsv row x1_19-034 (c1_03-a078)	publication-018 | https://www.usaid.gov/files/drg-ker-ii-mdm-program-review-n088-final-14aug2023-dwj-edits-on-trust-and-safety-3-redacted-75677cd163f4.pdf
+a.c1_03-a078.meta	meta	"x1_19-034	publication-018	35	paid for	plain	paid for"	catalogue_rows.tsv row x1_19-034 (c1_03-a078)	Ecuador Verifica disinformation monitoring hub (Fundamedios)
+a.c1_01-a001.class	class	social	spec.tsv; deciding words in the drawn words	accounts
+a.c1_01-a001.tags	classes	social	spec.tsv	accounts
+a.c1_01-a001.place	place	Burkina Faso	catalogue_activities.tsv countries (c1_01-a001)	Burkina Faso
+a.c1_01-a001.q	quotation	Supporting CENI to better track and ... report accounts spreading ... manipulated content	catalogue_rows.tsv row x1_08-004 (c1_01-a001)	• Supporting CENI to better track and digital campaigns to and report accounts spreading increase media literacy manipulated content
+a.c1_01-a001.doc	document	Information Integrity in the Sahel, p. 6	catalogue_rows.tsv row x1_08-004 (c1_01-a001)	batch-2-131 | https://www.usaid.gov/files/IRC%20Presentation_%20Info%20Integrity%20in%20the%20Sahel.pdf
+a.c1_01-a001.note	note	The slide's two columns run together in the row's words; the left-out words belong to the other column.	lane, from the row's words	• Supporting CENI to better track and digital campaigns to and report accounts spreading increase media literacy manipulated content
+a.c1_01-a001.meta	meta	"x1_08-004	batch-2-131	6	paid for	plain	paid for"	catalogue_rows.tsv row x1_08-004 (c1_01-a001)	CENI tracking of accounts spreading manipulated content, Burkina Faso
+a.c1_01-a009.class	class	notsaid	spec.tsv; deciding words in the drawn words	
+a.c1_01-a009.tags	classes	notsaid	spec.tsv	
+a.c1_01-a009.place	place	Georgia	catalogue_activities.tsv countries (c1_01-a009)	Georgia
+a.c1_01-a009.q	quotation	USAID supported innovation competitions to create locally- driven tools that strengthen information integrity and tackle information manipulation	catalogue_rows.tsv row x1_09-177 (c1_01-a009)	Enabling local solutions: In Georgia, USAID supported innovation competitions to create locally- driven tools that strengthen information integrity and tackle information manipulation.
+a.c1_01-a009.doc	document	Briefer: Summit for Democracy, Information Integrity and Elections, p. 5	catalogue_rows.tsv row x1_09-177 (c1_01-a009)	batch-2-174 | https://www.usaid.gov/files/Vera%20S4D3%20X%20IIR%20and%20Elections.pdf
+a.c1_01-a009.prog	program_mark	A named part of a program also drawn here	catalogue_activities.tsv (2026-12-07c)	c1_01-a002
+a.c1_01-a009.meta	meta	"x1_09-177	batch-2-174	5	paid for	plain	paid for"	catalogue_rows.tsv row x1_09-177 (c1_01-a009)	GIIP accelerator: Georgian-language speech-to-text tools for scanning media
+a.c1_01-a020.class	class	social	spec.tsv; deciding words in the drawn words	Facebook
+a.c1_01-a020.tags	classes	social	spec.tsv	Facebook
+a.c1_01-a020.place	place	Georgia	catalogue_activities.tsv countries (c1_01-a020)	Georgia
+a.c1_01-a020.q	quotation	have helped uncover several incidents of coordinated inauthentic behavior on Facebook by multiple groups, foreign and domestic, engaging in disinformation efforts	catalogue_rows.tsv row x1_03-182 (c1_01-a020)	A local partner under GIIP, Digital Forensics Lab, and the International Society for Fair Elections and Democracy (ISFED), which is supported under another USAID/Georgia program, have helped uncover several incidents of coordinated inauthentic behavior on Facebook by multiple groups, foreign and domestic, engaging in disinformation efforts. As a result of their digital forensics efforts, Facebook removed dozens of accounts and pages.
+a.c1_01-a020.q2	quotation_red	As a result of their digital forensics efforts, Facebook removed dozens of accounts and pages.	catalogue_rows.tsv row x1_03-182 (c1_01-a020)	A local partner under GIIP, Digital Forensics Lab, and the International Society for Fair Elections and Democracy (ISFED), which is supported under another USAID/Georgia program, have helped uncover several incidents of coordinated inauthentic behavior on Facebook by multiple groups, foreign and domestic, engaging in disinformation efforts. As a result of their digital forensics efforts, Facebook removed dozens of accounts and pages.
+a.c1_01-a020.doc	document	Deputies Committee Briefer: USG Efforts to Counter Information Manipulation, p. 17	catalogue_rows.tsv row x1_03-182 (c1_01-a020)	batch-2-066 | https://www.usaid.gov/files/DA_AID%20DC%20on%20USG%20Efforts%20to%20Counter%20Information%20Manipulation.pdf
+a.c1_01-a020.meta	meta	"x1_03-182	batch-2-066	17	paid for	plain	paid for"	catalogue_rows.tsv row x1_03-182 (c1_01-a020)	Digital Forensics Lab and ISFED uncovering coordinated inauthentic behavior on Facebook, Georgia
+a.c1_01-a044.class	class	social	spec.tsv; deciding words in the drawn words	social media page
+a.c1_01-a044.tags	classes	social	spec.tsv	social media page
+a.c1_01-a044.place	place	Libya	catalogue_activities.tsv countries (c1_01-a044)	Libya
+a.c1_01-a044.q	quotation	supporting civil society-led fact-checking and monitoring social media page	catalogue_rows.tsv row x1_08-148 (c1_01-a044)	The Libya Elections and Legislative Strengthening Activity (LELSA) is supported by the CEPPS consortium (NDI, IRI, and IFES) as well as subawards to domestic and international organizations to 1) bolster civic processes, 2) build democratic institutions, and 3) counter corrosive influences. LELSA supports legislative reform and combats hate speech and disinformation by providing information to promote inclusion and social cohesion and supporting civil society-led fact-checking and monitoring social media page
+a.c1_01-a044.doc	document	Primer: Regional Best Practices, p. 7	catalogue_rows.tsv row x1_08-148 (c1_01-a044)	batch-2-153 | https://www.usaid.gov/files/Primer_%20Regional%20Best%20Practices.pdf
+a.c1_01-a044.prog	program_mark	A program described as a whole; its named parts are also counted	catalogue_activities.tsv (2026-12-07c)	c1_01-a045 c1_01-a046 c1_01-a047 c1_01-a048 c1_01-a053
+a.c1_01-a044.meta	meta	"x1_08-148	batch-2-153	7	paid for	plain	paid for"	catalogue_rows.tsv row x1_08-148 (c1_01-a044)	Libya Elections and Legislative Strengthening Activity (LELSA), CEPPS
+a.c1_02-a026.class	class	elections	spec.tsv; deciding words in the drawn words	election observer|information manipulation
+a.c1_02-a026.tags	classes	elections general	spec.tsv	election observer|information manipulation
+a.c1_02-a026.place	place	Nepal; Georgia; Ukraine	catalogue_activities.tsv countries (c1_02-a026)	Nepal; Georgia; Ukraine
+a.c1_02-a026.q	quotation	USAID has supported the development of innovative methods and tools for information manipulation monitoring efforts by citizen election observer groups	catalogue_rows.tsv row x1_09-172 (c1_02-a026)	For example, USAID has supported the development of innovative methods and tools for information manipulation monitoring efforts by citizen election observer groups in several countries, including Nepal, Georgia, and Ukraine.
+a.c1_02-a026.doc	document	Briefer: Summit for Democracy, Information Integrity and Elections, p. 3	catalogue_rows.tsv row x1_09-172 (c1_02-a026)	batch-2-174 | https://www.usaid.gov/files/Vera%20S4D3%20X%20IIR%20and%20Elections.pdf
+a.c1_02-a026.meta	meta	"x1_09-172	batch-2-174	3	paid for	plain	paid for"	catalogue_rows.tsv row x1_09-172 (c1_02-a026)	Information manipulation monitoring tools for citizen election observers, Nepal, Georgia, Ukraine
+a.c1_02-a047.class	class	news	spec.tsv; deciding words in the drawn words	media monitoring
+a.c1_02-a047.tags	classes	news	spec.tsv	media monitoring
+a.c1_02-a047.place	place	Serbia	catalogue_activities.tsv countries (c1_02-a047)	Serbia
+a.c1_02-a047.q	quotation	media monitoring (research done by a local firm)	catalogue_rows.tsv row x1_07-042 (c1_02-a047)	Serbia, for instance, has a budget of $6,000 per year on media monitoring (research done by a local firm).
+a.c1_02-a047.doc	document	MDM Report Readout, p. 14	catalogue_rows.tsv row x1_07-042 (c1_02-a047)	batch-2-116 | https://www.usaid.gov/files/MDM%20report_%20read%20out.pdf
+a.c1_02-a047.meta	meta	"x1_07-042	batch-2-116	14	paid for	plain	paid for"	catalogue_rows.tsv row x1_07-042 (c1_02-a047)	USAID/Serbia media monitoring by a local firm, $6,000 a year
+a.c1_03-a039.class	class	social	spec.tsv; deciding words in the drawn words	social media platforms
+a.c1_03-a039.tags	classes	social	spec.tsv	social media platforms
+a.c1_03-a039.place	place	Belarus	catalogue_activities.tsv countries (c1_03-a039)	Belarus
+a.c1_03-a039.q	quotation	USAID, through our media activity implemented by Internews, has funded Sense Analytics and the Center for New Ideas to track disinformation on social media platforms.	catalogue_rows.tsv row x1_08-014 (c1_03-a039)	USAID, through our media activity implemented by Internews, has funded Sense Analytics and the Center for New Ideas to track disinformation on social media platforms. Please find their third bi-monthly edition of the Disinformation report, covering the period July-August 2024, attached.
+a.c1_03-a039.doc	document	Information Integrity Social Media Monitoring: Disinformation Report, July–August 2024, p. 1	catalogue_rows.tsv row x1_08-014 (c1_03-a039)	batch-2-132 | https://www.usaid.gov/files/Information%20Integrity%20_%20social%20media%20monitoring%20_%20Disinformation%20report%20%28July-August%202024%29.pdf
+a.c1_03-a039.meta	meta	"x1_08-014	batch-2-132	1	paid for	plain	paid for"	catalogue_rows.tsv row x1_08-014 (c1_03-a039)	Belarus Media Activity (Freedom House/Internews), including Sense Analytics disinformation monitoring reports
+a.c1_03-a063.class	class	social	spec.tsv; deciding words in the drawn words	social media monitoring
+a.c1_03-a063.tags	classes	social	spec.tsv	social media monitoring
+a.c1_03-a063.place	place	Ethiopia	catalogue_activities.tsv countries (c1_03-a063)	Ethiopia
+a.c1_03-a063.q	quotation	OTI also supports a local organization in producing biweekly social media monitoring reports.	catalogue_rows.tsv row x1_27-021 (c1_03-a063)	To better understand the relationships among mis/disinformation, good governance, and conflict mitigation, OTI also supports a local organization in producing biweekly social media monitoring reports.
+a.c1_03-a063.doc	document	Information Memo: USAID's Response to Disinformation Across Bureaus, p. 6	catalogue_rows.tsv row x1_27-021 (c1_03-a063)	publication-003 | https://www.usaid.gov/files/3a-im-on-usaids-response-to-disinformation-across-bureaus-february-22-2022-7d2255cb4195.pdf
+a.c1_03-a063.meta	meta	"x1_27-021	publication-003	6	paid for	plain	paid for"	catalogue_rows.tsv row x1_27-021 (c1_03-a063)	OTI-supported biweekly social media monitoring reports, Ethiopia
+a.c1_03-a066.class	class	elections	spec.tsv; deciding words in the drawn words	election monitoring
+a.c1_03-a066.tags	classes	elections	spec.tsv	election monitoring
+a.c1_03-a066.place	place	Ethiopia; Zambia; Honduras; Peru; Iraq; Armenia; Georgia; Kyrgyzstan; Moldova; Ukraine	catalogue_activities.tsv countries (c1_03-a066)	Ethiopia; Zambia; Honduras; Peru; Iraq; Armenia; Georgia; Kyrgyzstan; Moldova; Ukraine
+a.c1_03-a066.q	quotation	adapting international and citizen (domestic) election monitoring to focus on assessing and exposing disinformation	catalogue_rows.tsv row x1_03-161 (c1_03-a066)	GEPT has supported a wide range of activities to promote information integrity and to counter disinformation efforts, particularly around elections. This includes adapting international and citizen (domestic) election monitoring to focus on assessing and exposing disinformation; building the capacity of election management bodies to plan for and mitigate disinformation-related threats during elections; and increasing the supply of objective, factual electoral information through voter education.
+a.c1_03-a066.doc	document	Deputies Committee Briefer: USG Efforts to Counter Information Manipulation, p. 15	catalogue_rows.tsv row x1_03-161 (c1_03-a066)	batch-2-066 | https://www.usaid.gov/files/DA_AID%20DC%20on%20USG%20Efforts%20to%20Counter%20Information%20Manipulation.pdf
+a.c1_03-a066.meta	meta	"x1_03-161	batch-2-066	15	paid for	plain	paid for"	catalogue_rows.tsv row x1_03-161 (c1_03-a066)	Global Elections and Political Transitions mechanism information integrity work in ten countries
+a.c1_03-a073.class	class	social	spec.tsv; deciding words in the drawn words	online articles or posts
+a.c1_03-a073.tags	classes	social	spec.tsv	online articles or posts
+a.c1_03-a073.place	place	Philippines	catalogue_activities.tsv countries (c1_03-a073)	Philippines
+a.c1_03-a073.q	quotation	an information manipulation reporting platform under its Initiative for Media Freedom activity that has exposed more than 17,000 online articles or posts	catalogue_rows.tsv row x1_09-187 (c1_03-a073)	Example: USAID supported the creation of an information manipulation reporting platform under its Initiative for Media Freedom activity that has exposed more than 17,000 online articles or posts containing false
+a.c1_03-a073.doc	document	Information Integrity and Resilience Field Guidance Outline, p. 1	catalogue_rows.tsv row x1_09-187 (c1_03-a073)	batch-2-177 | https://www.usaid.gov/files/IIR%20Field%20Guidance%20Outline.docx%20%28converted%29.pdf
+a.c1_03-a073.prog	program_mark	A named part of a program also drawn here	catalogue_activities.tsv (2026-12-07c)	c1_03-a072
+a.c1_03-a073.meta	meta	"x1_09-187	batch-2-177	1	paid for	plain	paid for"	catalogue_rows.tsv row x1_09-187 (c1_03-a073)	Initiative for Media Freedom information manipulation reporting platform, 17,000 posts, Philippines
+a.c1_06-a017.class	class	social	spec.tsv; deciding words in the drawn words	social media platforms
+a.c1_06-a017.tags	classes	social	spec.tsv	social media platforms
+a.c1_06-a017.place	place	No place named	catalogue_activities.tsv countries (c1_06-a017)	
+a.c1_06-a017.q	quotation	builds domestic capacity among local actors to collect, analyze and visualize public media content across social media platforms and websites	catalogue_rows.tsv row x1_03-151 (c1_06-a017)	USAID’s work entails decentralized, context-specific programming that builds domestic capacity among local actors to collect, analyze and visualize public media content across social media platforms and websites to identify emerging disinformation threats that threaten the stability of a country’s democracy, conflict dynamics, or public health.
+a.c1_06-a017.doc	document	Deputies Committee Briefer: USG Efforts to Counter Information Manipulation, p. 13	catalogue_rows.tsv row x1_03-151 (c1_06-a017)	batch-2-066 | https://www.usaid.gov/files/DA_AID%20DC%20on%20USG%20Efforts%20to%20Counter%20Information%20Manipulation.pdf
+a.c1_06-a017.meta	meta	"x1_03-151	batch-2-066	13	paid for	plain	paid for"	catalogue_rows.tsv row x1_03-151 (c1_06-a017)	USAID programs building local actors' capacity for social media analysis
+a.c1_06-a020.class	class	general	spec.tsv; deciding words in the drawn words	MDM
+a.c1_06-a020.tags	classes	general	spec.tsv	MDM
+a.c1_06-a020.place	place	Global	catalogue_activities.tsv countries (c1_06-a020)	global
+a.c1_06-a020.q	quotation	the Civil Society Innovation Initiative created regional hubs that develop research and monitoring activities to understand MDM	catalogue_rows.tsv row x1_19-046 (c1_06-a020)	Globally, the Civil Society Innovation Initiative created regional hubs that develop research and monitoring activities to understand MDM and inform civil society responses.
+a.c1_06-a020.doc	document	DRG-KER II Program Review of Information Integrity and Resilience Activities, p. 55	catalogue_rows.tsv row x1_19-046 (c1_06-a020)	publication-018 | https://www.usaid.gov/files/drg-ker-ii-mdm-program-review-n088-final-14aug2023-dwj-edits-on-trust-and-safety-3-redacted-75677cd163f4.pdf
+a.c1_06-a020.meta	meta	"x1_19-046	publication-018	55	paid for	plain	paid for"	catalogue_rows.tsv row x1_19-046 (c1_06-a020)	Civil Society Innovation Initiative regional hubs researching and monitoring MDM
+a.c3_07-a004.class	class	social	spec.tsv; deciding words in the drawn words	social media posts
+a.c3_07-a004.tags	classes	social	spec.tsv	social media posts
+a.c3_07-a004.place	place	Ethiopia	catalogue_activities.tsv countries (c3_07-a004)	Ethiopia
+a.c3_07-a004.q	quotation	With platforms on Facebook, Twitter, and Telegram, EthiopiaCheck investigates and verifies or debunks media information, images and social media posts.	catalogue_rows.tsv row x1_08-025 (c3_07-a004)	Example: In Ethiopia, USAID has supported EthiopiaCheck to combat information manipulation. With platforms on Facebook, Twitter, and Telegram, EthiopiaCheck investigates and verifies or debunks media information, images and social media posts.
+a.c3_07-a004.doc	document	Information Integrity and Resilience in Electoral Processes, p. 2	catalogue_rows.tsv row x1_08-025 (c3_07-a004)	batch-2-135 | https://www.usaid.gov/files/Information%20Integrity%20and%20Resilience%20in%20Electoral%20Processes%20--%20IIR%20Primer%20Draft.pdf
+a.c3_07-a004.meta	meta	"x1_08-025	batch-2-135	2	paid for	plain	paid for"	catalogue_rows.tsv row x1_08-025 (c3_07-a004)	USAID/Ethiopia support to EthiopiaCheck fact-checking, including 2021 national elections
+a.c1_02-a011.class	class	general	spec.tsv; deciding words in the drawn words	information threats
+a.c1_02-a011.tags	classes	general	spec.tsv	information threats
+a.c1_02-a011.place	place	Ukraine	catalogue_activities.tsv countries (c1_02-a011)	Ukraine
+a.c1_02-a011.q	quotation	the provision of real time / daily monitoring tools to quickly identify information threats	catalogue_rows.tsv row x1_27-070 (c1_02-a011)	OTI has deepened its support for the CSC to enable it to produce high quality content and be readily recognized as a credible institution. This includes embedding short-term technical experts, the provision of real time / daily monitoring tools to quickly identify information threats, support for the rapid development of targeted campaigns on key narratives and other creative communications products, such as podcasts and video blogs that air on national channels.
+a.c1_02-a011.doc	document	Information Memo: USAID's Response to Disinformation Across Bureaus, p. 28	catalogue_rows.tsv row x1_27-070 (c1_02-a011)	publication-003 | https://www.usaid.gov/files/3a-im-on-usaids-response-to-disinformation-across-bureaus-february-22-2022-7d2255cb4195.pdf
+a.c1_02-a011.meta	meta	"x1_27-070	publication-003	28	paid for	plain	paid for"	catalogue_rows.tsv row x1_27-070 (c1_02-a011)	OTI support to Ukraine's CSC: experts, monitoring tools, videos and posts, 2021-2022
+a.c1_02-a001.class	class	news	spec.tsv; deciding words in the drawn words	media monitoring
+a.c1_02-a001.tags	classes	news	spec.tsv	media monitoring
+a.c1_02-a001.place	place	Ukraine	catalogue_activities.tsv countries (c1_02-a001)	Ukraine
+a.c1_02-a001.q	quotation	OTI's Ukrainian media partners use the IRN's regular data validation meetings and analytical and media monitoring reports	catalogue_rows.tsv row x1_02-213 (c1_02-a001)	For example, several of OTI’s Ukrainian media partners use the IRN’s regular data validation meetings and analytical and media monitoring reports to develop a coordinated response to counter Russia’s disinformation and manipulative narratives.
+a.c1_02-a001.doc	document	Justification Language for Information Integrity and Resilience, p. 2	catalogue_rows.tsv row x1_02-213 (c1_02-a001)	batch-2-037 | https://www.usaid.gov/files/Justification%20Language%20for%20Information%20Integrity%20and%20Resilience.docx.pdf
+a.c1_02-a001.meta	meta	"x1_02-213	batch-2-037	2	paid for	plain	paid for"	catalogue_rows.tsv row x1_02-213 (c1_02-a001)	Informational Resilience Network (IRN), OTI-supported coordination platform, Ukraine, from 2022
+a.c1_03-a023.class	class	general	spec.tsv; deciding words in the drawn words	disinformation campaigns
+a.c1_03-a023.tags	classes	general	spec.tsv	disinformation campaigns
+a.c1_03-a023.place	place	Moldova	catalogue_activities.tsv countries (c1_03-a023)	Moldova
+a.c1_03-a023.q	quotation	a self-sustaining network of media creators who can track and respond to specific disinformation campaigns or topics	catalogue_rows.tsv row x1_34-002 (c1_03-a023)	The result will be a self-sustaining network of media creators who can track and respond to specific disinformation campaigns or topics through continued training and mentoring in disinformation monitoring, investigative verification, social footprint analysis, and debunking strategies.
+a.c1_03-a023.doc	document	Anti-Viral Media Squad Fact Sheet, p. 2	catalogue_rows.tsv row x1_34-002 (c1_03-a023)	publication-013 | https://www.usaid.gov/files/anti-viral-media-squad-one-pager-3223fc01aabd.pdf
+a.c1_03-a023.meta	meta	"x1_34-002	publication-013	2	paid for	plain	paid for"	catalogue_rows.tsv row x1_34-002 (c1_03-a023)	Anti-Viral Media Squad network of media creators, Moldova, 2018-2019
+a.c1_03-a038.class	class	social	spec.tsv; deciding words in the drawn words	social media|influencers
+a.c1_03-a038.tags	classes	social actors	spec.tsv	social media|influencers
+a.c1_03-a038.place	place	Iraq	catalogue_activities.tsv countries (c1_03-a038)	Iraq
+a.c1_03-a038.q	quotation	CPS/OTI also conducted a social media analysis in 2020 that identified overarching narratives, influencers and influencing groups, and inauthentic behavior that influenced Iraqi social media.	catalogue_rows.tsv row x1_33-027 (c1_03-a038)	CPS/OTI also conducted a social media analysis in 2020 that identified overarching narratives, influencers and influencing groups, and inauthentic behavior that influenced Iraqi social media.
+a.c1_03-a038.doc	document	Disinformation Activity Data Sheet, p. 41	catalogue_rows.tsv row x1_33-027 (c1_03-a038)	publication-022 | https://www.usaid.gov/files/disinformation-activity-data-sheet-b61218963f8b.pdf
+a.c1_03-a038.meta	meta	"x1_33-027	publication-022	41	paid for	plain	paid for"	catalogue_rows.tsv row x1_33-027 (c1_03-a038)	OTI Iraq ICRI: CSO meme and cartoon hate-speech campaign and 2020 social media analysis
+a.c1_03-a075.class	class	social	spec.tsv; deciding words in the drawn words	social media trends|news reports
+a.c1_03-a075.tags	classes	social news	spec.tsv	social media trends|news reports
+a.c1_03-a075.place	place	Philippines	catalogue_activities.tsv countries (c1_03-a075)	Philippines
+a.c1_03-a075.q	quotation	"PR firm ""ALPAS"" conducted daily monitoring and quick analysis of news reports and social media trends on COVID-19."	catalogue_rows.tsv row x1_07-032 (c1_03-a075)	PR firm “ALPAS” conducted daily monitoring and quick analysis of news reports and social media trends on COVID-19.
+a.c1_03-a075.doc	document	MDM Report Readout, p. 12	catalogue_rows.tsv row x1_07-032 (c1_03-a075)	batch-2-116 | https://www.usaid.gov/files/MDM%20report_%20read%20out.pdf
+a.c1_03-a075.meta	meta	"x1_07-032	batch-2-116	12	paid for	plain	paid for"	catalogue_rows.tsv row x1_07-032 (c1_03-a075)	ALPAS daily COVID-19 media monitoring for Philippine Department of Health
+a.c1_01-a006.class	class	social	spec.tsv; deciding words in the drawn words	social media
+a.c1_01-a006.tags	classes	social	spec.tsv	social media
+a.c1_01-a006.place	place	Georgia	catalogue_activities.tsv countries (c1_01-a006)	Georgia
+a.c1_01-a006.q	quotation	The GIIP uses survey data, focus groups, sentiment analysis from social media, and other tools to study potential audiences and identify MDM narratives	catalogue_rows.tsv row x1_19-014 (c1_01-a006)	The GIIP uses survey data, focus groups, sentiment analysis from social media, and other tools to study potential audiences and identify MDM narratives which civil society could work to address through strategic communications campaigns.
+a.c1_01-a006.doc	document	DRG-KER II Program Review of Information Integrity and Resilience Activities, p. 55	catalogue_rows.tsv row x1_19-014 (c1_01-a006)	publication-018 | https://www.usaid.gov/files/drg-ker-ii-mdm-program-review-n088-final-14aug2023-dwj-edits-on-trust-and-safety-3-redacted-75677cd163f4.pdf
+a.c1_01-a006.meta	meta	"x1_19-014	publication-018	55	paid for	plain	paid for"	catalogue_rows.tsv row x1_19-014 (c1_01-a006)	GIIP surveys, focus groups and sentiment analysis to identify MDM narratives
+a.c1_01-a007.class	class	actors	spec.tsv; deciding words in the drawn words	sources|narratives
+a.c1_01-a007.tags	classes	actors general	spec.tsv	sources|narratives
+a.c1_01-a007.place	place	Georgia	catalogue_activities.tsv countries (c1_01-a007)	Georgia
+a.c1_01-a007.q	quotation	IP staff produce monitoring reports every two weeks covering key narratives, sources, channels, and audiences for MDM.	catalogue_rows.tsv row x1_20-026 (c1_01-a007)	It includes a significant research element: IP staff produce monitoring reports every two weeks covering key narratives, sources, channels, and audiences for MDM.
+a.c1_01-a007.doc	document	DRG-KER II Program Review of Information Integrity and Resilience Activities, p. 78	catalogue_rows.tsv row x1_20-026 (c1_01-a007)	publication-018 | https://www.usaid.gov/files/drg-ker-ii-mdm-program-review-n088-final-14aug2023-dwj-edits-on-trust-and-safety-3-redacted-75677cd163f4.pdf
+a.c1_01-a007.prog	program_mark	A named part of a program also drawn here	catalogue_activities.tsv (2026-12-07c)	c1_01-a002
+a.c1_01-a007.meta	meta	"x1_20-026	publication-018	78	paid for	plain	paid for"	catalogue_rows.tsv row x1_20-026 (c1_01-a007)	GIIP biweekly MDM monitoring reports by Zinc Network, Georgia
+a.c1_01-a017.class	class	social	spec.tsv; deciding words in the drawn words	online narratives|actors
+a.c1_01-a017.tags	classes	social actors	spec.tsv	online narratives|actors
+a.c1_01-a017.place	place	Georgia	catalogue_activities.tsv countries (c1_01-a017)	Georgia
+a.c1_01-a017.q	quotation	"Analyze online narratives and identify actors engaging in ""coordinated inauthentic behavior""."	catalogue_rows.tsv row x1_39-060 (c1_01-a017)	Analyze online narratives and identify actors engaging in “coordinated inauthentic behavior”. The partner will share a list of accounts with Facebook/Meta who in turn will dig deeper and ultimately take them down or de-promote content.
+a.c1_01-a017.q2	quotation_plain	The partner will share a list of accounts with Facebook/Meta who in turn will dig deeper and ultimately take them down or de-promote content.	catalogue_rows.tsv row x1_39-060 (c1_01-a017)	Analyze online narratives and identify actors engaging in “coordinated inauthentic behavior”. The partner will share a list of accounts with Facebook/Meta who in turn will dig deeper and ultimately take them down or de-promote content.
+a.c1_01-a017.doc	document	Responding to Social Media Targeting 2022 03 30, p. 2	catalogue_rows.tsv row x1_39-060 (c1_01-a017)	publication-237 | https://www.usaid.gov/files/responding-to-social-media-targeting-2022-03-30-82a8e807d1eb.pdf
+a.c1_01-a017.prog	program_mark	A named part of a program also drawn here	catalogue_activities.tsv (2026-12-07c)	c1_01-a002
+a.c1_01-a017.meta	meta	"x1_39-060	publication-237	2	paid for	plain	paid for"	catalogue_rows.tsv row x1_39-060 (c1_01-a017)	Georgia Information Integrity Program partner sharing CIB account lists with Meta
+a.c1_01-a019.class	class	actors	spec.tsv; deciding words in the drawn words	disinformation actors
+a.c1_01-a019.tags	classes	actors	spec.tsv	disinformation actors
+a.c1_01-a019.place	place	Georgia	catalogue_activities.tsv countries (c1_01-a019)	Georgia
+a.c1_01-a019.q	quotation	USAID implementing partners continue to populate a live map of the network of disinformation actors in that country	catalogue_rows.tsv row x1_03-144 (c1_01-a019)	In the Republic of Georgia, for example, USAID implementing partners continue to populate a live map of the network of disinformation actors in that country, drawing on their contacts in Russia, the EU, and Africa to track these actors’ political and economic interests and the flow of their disinformation campaigns.
+a.c1_01-a019.doc	document	Deputies Committee Briefer: USG Efforts to Counter Information Manipulation, p. 5	catalogue_rows.tsv row x1_03-144 (c1_01-a019)	batch-2-066 | https://www.usaid.gov/files/DA_AID%20DC%20on%20USG%20Efforts%20to%20Counter%20Information%20Manipulation.pdf
+a.c1_01-a019.meta	meta	"x1_03-144	batch-2-066	5	paid for	plain	paid for"	catalogue_rows.tsv row x1_03-144 (c1_01-a019)	Live map of disinformation actors by USAID partners in Georgia
+a.c1_01-a049.class	class	hate	spec.tsv; deciding words in the drawn words	hate speech
+a.c1_01-a049.tags	classes	hate	spec.tsv	hate speech
+a.c1_01-a049.place	place	Libya	catalogue_activities.tsv countries (c1_01-a049)	Libya
+a.c1_01-a049.q	quotation	LOFIM works closely with the Tahra team to monitor and report hate speech and disinformation	catalogue_rows.tsv row x1_20-165 (c1_01-a049)	LOFIM works closely with the Tahra team to monitor and report hate speech and disinformation and works with several human rights partners to coordinate action with Facebook, YouTube, and Twitter, including the removal of divisive content.
+a.c1_01-a049.q2	quotation_plain	works with several human rights partners to coordinate action with Facebook, YouTube, and Twitter, including the removal of divisive content.	catalogue_rows.tsv row x1_20-165 (c1_01-a049)	LOFIM works closely with the Tahra team to monitor and report hate speech and disinformation and works with several human rights partners to coordinate action with Facebook, YouTube, and Twitter, including the removal of divisive content.
+a.c1_01-a049.doc	document	DRG-KER II Program Review of Information Integrity and Resilience Activities, p. 108	catalogue_rows.tsv row x1_20-165 (c1_01-a049)	publication-018 | https://www.usaid.gov/files/drg-ker-ii-mdm-program-review-n088-final-14aug2023-dwj-edits-on-trust-and-safety-3-redacted-75677cd163f4.pdf
+a.c1_01-a049.meta	meta	"x1_20-165	publication-018	108	paid for	plain	paid for"	catalogue_rows.tsv row x1_20-165 (c1_01-a049)	LOFIM and Tahra reporting hate speech to Facebook, YouTube, Twitter, Libya
+a.c1_01-a050.class	class	social	spec.tsv; deciding words in the drawn words	Facebook platform|hate speech
+a.c1_01-a050.tags	classes	social hate	spec.tsv	Facebook platform|hate speech
+a.c1_01-a050.place	place	Libya	catalogue_activities.tsv countries (c1_01-a050)	Libya
+a.c1_01-a050.q	quotation	"the ""KAFA"" Facebook platform, which monitors and combats hate speech and dangerous speech that incites violence against activists"	catalogue_rows.tsv row x1_20-164 (c1_01-a050)	"One notable exception is ABA ROLI's partnership with the Libyan Organization for Independent Media (LOFIM) to establish the ""KAFA"" Facebook platform, which monitors and combats hate speech and dangerous speech that incites violence against activists, human rights defenders, women, religious and ethnic minorities, and other under-represented groups."
+a.c1_01-a050.doc	document	DRG-KER II Program Review of Information Integrity and Resilience Activities, p. 108	catalogue_rows.tsv row x1_20-164 (c1_01-a050)	publication-018 | https://www.usaid.gov/files/drg-ker-ii-mdm-program-review-n088-final-14aug2023-dwj-edits-on-trust-and-safety-3-redacted-75677cd163f4.pdf
+a.c1_01-a050.prog	program_mark	A program described as a whole; its named parts are also counted	catalogue_activities.tsv (2026-12-07c)	c1_01-a051 c1_01-a052
+a.c1_01-a050.meta	meta	"x1_20-164	publication-018	108	paid for	plain	paid for"	catalogue_rows.tsv row x1_20-164 (c1_01-a050)	KAFA Facebook platform with LOFIM against hate speech, Libya
+a.c1_01-a053.class	class	news	spec.tsv; deciding words in the drawn words	media observatory|Electoral
+a.c1_01-a053.tags	classes	news elections	spec.tsv	media observatory|Electoral
+a.c1_01-a053.place	place	Libya	catalogue_activities.tsv countries (c1_01-a053)	Libya
+a.c1_01-a053.q	quotation	helping the High National Electoral Commission (HNEC) establish a functional media observatory to counter misinformation,	catalogue_rows.tsv row x1_20-158 (c1_01-a053)	helping the High National Electoral Commission (HNEC) establish a functional media observatory to counter misinformation,
+a.c1_01-a053.doc	document	DRG-KER II Program Review of Information Integrity and Resilience Activities, p. 108	catalogue_rows.tsv row x1_20-158 (c1_01-a053)	publication-018 | https://www.usaid.gov/files/drg-ker-ii-mdm-program-review-n088-final-14aug2023-dwj-edits-on-trust-and-safety-3-redacted-75677cd163f4.pdf
+a.c1_01-a053.prog	program_mark	A named part of a program also drawn here	catalogue_activities.tsv (2026-12-07c)	c1_01-a044
+a.c1_01-a053.meta	meta	"x1_20-158	publication-018	108	paid for	plain	paid for"	catalogue_rows.tsv row x1_20-158 (c1_01-a053)	HNEC Media Monitoring Unit set up with ABA ROLI under LELSA
+a.c1_02-a006.class	class	general	spec.tsv; deciding words in the drawn words	content monitoring
+a.c1_02-a006.tags	classes	general	spec.tsv	content monitoring
+a.c1_02-a006.place	place	Ukraine	catalogue_activities.tsv countries (c1_02-a006)	Ukraine
+a.c1_02-a006.q	quotation	assist partners to address disinformation by augmenting high-quality, independent media production capacity and providing content monitoring and analysis support	catalogue_rows.tsv row x1_27-029 (c1_02-a006)	USAID/Ukraine’s media-related programs total $60 million and assist partners to address disinformation by augmenting high-quality, independent media production capacity and providing content monitoring and analysis support.
+a.c1_02-a006.doc	document	Information Memo: USAID's Response to Disinformation Across Bureaus, p. 17	catalogue_rows.tsv row x1_27-029 (c1_02-a006)	publication-003 | https://www.usaid.gov/files/3a-im-on-usaids-response-to-disinformation-across-bureaus-february-22-2022-7d2255cb4195.pdf
+a.c1_02-a006.meta	meta	"x1_27-029	publication-003	17	paid for	plain	paid for"	catalogue_rows.tsv row x1_27-029 (c1_02-a006)	USAID/Ukraine media-related programs totalling $60 million
+a.c1_02-a007.class	class	news	spec.tsv; deciding words in the drawn words	media monitoring
+a.c1_02-a007.tags	classes	news	spec.tsv	media monitoring
+a.c1_02-a007.place	place	Ukraine; Belarus	catalogue_activities.tsv countries (c1_02-a007)	Ukraine; Belarus
+a.c1_02-a007.q	quotation	creating strong local media support organizations that conduct expert polling and media monitoring and mentor other burgeoning organizations in the region, such as in Belarus	catalogue_rows.tsv row x1_27-030 (c1_02-a007)	creating strong local media support organizations that conduct expert polling and media monitoring and mentor other burgeoning organizations in the region, such as in Belarus
+a.c1_02-a007.doc	document	Information Memo: USAID's Response to Disinformation Across Bureaus, p. 17	catalogue_rows.tsv row x1_27-030 (c1_02-a007)	publication-003 | https://www.usaid.gov/files/3a-im-on-usaids-response-to-disinformation-across-bureaus-february-22-2022-7d2255cb4195.pdf
+a.c1_02-a007.meta	meta	"x1_27-030	publication-003	17	paid for	plain	paid for"	catalogue_rows.tsv row x1_27-030 (c1_02-a007)	USAID media support in Ukraine over thirty years, local media support organizations mentoring Belarus
+a.c1_02-a014.class	class	general	spec.tsv; deciding words in the drawn words	disinformation threats
+a.c1_02-a014.tags	classes	general	spec.tsv	disinformation threats
+a.c1_02-a014.place	place	Ukraine	catalogue_activities.tsv countries (c1_02-a014)	Ukraine
+a.c1_02-a014.q	quotation	OTI partners with the MCIP, civil society experts, and the MRTOT to monitor, analyze, and respond to specific disinformation threats	catalogue_rows.tsv row x1_27-071 (c1_02-a014)	OTI partners with the MCIP, civil society experts, and the MRTOT to monitor, analyze, and respond to specific disinformation threats related to the work of the MRTOT.
+a.c1_02-a014.doc	document	Information Memo: USAID's Response to Disinformation Across Bureaus, p. 28	catalogue_rows.tsv row x1_27-071 (c1_02-a014)	publication-003 | https://www.usaid.gov/files/3a-im-on-usaids-response-to-disinformation-across-bureaus-february-22-2022-7d2255cb4195.pdf
+a.c1_02-a014.meta	meta	"x1_27-071	publication-003	28	paid for	plain	paid for"	catalogue_rows.tsv row x1_27-071 (c1_02-a014)	OTI work with MCIP and MRTOT on disinformation about the Reintegration Ministry, Ukraine
+a.c1_02-a020.class	class	social	spec.tsv; deciding words in the drawn words	inauthentic accounts to Facebook
+a.c1_02-a020.tags	classes	social	spec.tsv	inauthentic accounts to Facebook
+a.c1_02-a020.place	place	Ukraine; Moldova	catalogue_activities.tsv countries (c1_02-a020)	Ukraine; Moldova
+a.c1_02-a020.q	quotation	USAID's support also improves the skills of civil-society actors to understand, track, and educate audiences about disinformation efforts	catalogue_rows.tsv row x1_27-054 (c1_02-a020)	USAID’s support also improves the skills of civil-society actors to understand, track, and educate audiences about disinformation efforts, whether they are via internal or external actors. For example, in Ukraine and Moldova, USAID’s support has enabled troll-hunting organizations to report more than 200 inauthentic accounts to Facebook, which later disabled these accounts.
+a.c1_02-a020.q2	quotation_red	in Ukraine and Moldova, USAID's support has enabled troll-hunting organizations to report more than 200 inauthentic accounts to Facebook, which later disabled these accounts.	catalogue_rows.tsv row x1_27-054 (c1_02-a020)	USAID’s support also improves the skills of civil-society actors to understand, track, and educate audiences about disinformation efforts, whether they are via internal or external actors. For example, in Ukraine and Moldova, USAID’s support has enabled troll-hunting organizations to report more than 200 inauthentic accounts to Facebook, which later disabled these accounts.
+a.c1_02-a020.doc	document	Information Memo: USAID's Response to Disinformation Across Bureaus, p. 24	catalogue_rows.tsv row x1_27-054 (c1_02-a020)	publication-003 | https://www.usaid.gov/files/3a-im-on-usaids-response-to-disinformation-across-bureaus-february-22-2022-7d2255cb4195.pdf
+a.c1_02-a020.meta	meta	"x1_27-054	publication-003	24	paid for	plain	paid for"	catalogue_rows.tsv row x1_27-054 (c1_02-a020)	USAID-supported troll-hunting organizations reporting 200 inauthentic accounts to Facebook, Ukraine and Moldova
+a.c1_02-a021.class	class	news	spec.tsv; deciding words in the drawn words	TV and radio content
+a.c1_02-a021.tags	classes	news	spec.tsv	TV and radio content
+a.c1_02-a021.place	place	Ukraine	catalogue_activities.tsv countries (c1_02-a021)	Ukraine
+a.c1_02-a021.q	quotation	a media watchdog carrying out reviews, in-depth analysis and critical assessments of Ukrainian TV and radio content	catalogue_rows.tsv row x1_39-016 (c1_02-a021)	Detector Media is a Ukrainian NGO focusing on democratic media development, media reforms and combating propaganda, as well as a media watchdog carrying out reviews, in-depth analysis and critical assessments of Ukrainian TV and radio content, and current Ukrainian media trends. Detector Media collects and documents Kremlin disinformation around Russia’s invasion of Ukraine.
+a.c1_02-a021.doc	document	USAID Disinformation Research Partners in Ukraine and the Region, p. 1	catalogue_rows.tsv row x1_39-016 (c1_02-a021)	publication-245 | https://www.usaid.gov/files/usaid-disinformation-research-partners-in-ukraine-and-the-region-f9f8e7516a4e.pdf
+a.c1_02-a021.meta	meta	"x1_39-016	publication-245	1	paid for	plain	paid for"	catalogue_rows.tsv row x1_39-016 (c1_02-a021)	Detector Media, USAID Ukraine Mission partner, TV and radio review, Kremlin disinformation, 2022
+a.c1_02-a022.class	class	politicians	spec.tsv; deciding words in the drawn words	statements of politicians
+a.c1_02-a022.tags	classes	politicians	spec.tsv	statements of politicians
+a.c1_02-a022.place	place	Ukraine	catalogue_activities.tsv countries (c1_02-a022)	Ukraine
+a.c1_02-a022.q	quotation	VoxCheck is a fact-checking project that monitors and verifies the statements of politicians and opinion leaders.	catalogue_rows.tsv row x1_39-018 (c1_02-a022)	VoxCheck is a fact-checking project that monitors and verifies the statements of politicians and opinion leaders.
+a.c1_02-a022.doc	document	USAID Disinformation Research Partners in Ukraine and the Region, p. 1	catalogue_rows.tsv row x1_39-018 (c1_02-a022)	publication-245 | https://www.usaid.gov/files/usaid-disinformation-research-partners-in-ukraine-and-the-region-f9f8e7516a4e.pdf
+a.c1_02-a022.meta	meta	"x1_39-018	publication-245	1	paid for	plain	paid for"	catalogue_rows.tsv row x1_39-018 (c1_02-a022)	VoxCheck fact-checking, USAID Ukraine Mission partner
+a.c1_02-a023.class	class	news	spec.tsv; deciding words in the drawn words	monitoring media
+a.c1_02-a023.tags	classes	news	spec.tsv	monitoring media
+a.c1_02-a023.place	place	Ukraine	catalogue_activities.tsv countries (c1_02-a023)	Ukraine
+a.c1_02-a023.q	quotation	IMI manages the Media Inclusion List: monitoring media and producing a list of those that perform best according to professional media standards	catalogue_rows.tsv row x1_39-019 (c1_02-a023)	IMI manages the Media Inclusion List: monitoring media and producing a list of those that perform best according to professional media standards, and therefore safe places for advertisers to promote their brands.
+a.c1_02-a023.doc	document	USAID Disinformation Research Partners in Ukraine and the Region, p. 1	catalogue_rows.tsv row x1_39-019 (c1_02-a023)	publication-245 | https://www.usaid.gov/files/usaid-disinformation-research-partners-in-ukraine-and-the-region-f9f8e7516a4e.pdf
+a.c1_02-a023.meta	meta	"x1_39-019	publication-245	1	paid for	plain	paid for"	catalogue_rows.tsv row x1_39-019 (c1_02-a023)	Institute of Mass Information media monitoring and Media Inclusion List, USAID Ukraine Mission partner
+a.c1_02-a024.class	class	politicians	spec.tsv; deciding words in the drawn words	politicians' statements
+a.c1_02-a024.tags	classes	politicians	spec.tsv	politicians' statements
+a.c1_02-a024.place	place	Ukraine	catalogue_activities.tsv countries (c1_02-a024)	Ukraine
+a.c1_02-a024.q	quotation	Center for Analytics and Investigations launched the fact-checking project Bez Brekhni (Without a Lie) examining politicians' statements	catalogue_rows.tsv row x1_39-022 (c1_02-a024)	Center for Analytics and Investigations launched the fact-checking project Bez Brekhni (Without a Lie) examining politicians‘ statements, and specializing in conducting fact-checking trainings. It created the first Ukrainian rating of Politicians‘ Truths and Lies.
+a.c1_02-a024.doc	document	USAID Disinformation Research Partners in Ukraine and the Region, p. 1	catalogue_rows.tsv row x1_39-022 (c1_02-a024)	publication-245 | https://www.usaid.gov/files/usaid-disinformation-research-partners-in-ukraine-and-the-region-f9f8e7516a4e.pdf
+a.c1_02-a024.meta	meta	"x1_39-022	publication-245	1	paid for	plain	paid for"	catalogue_rows.tsv row x1_39-022 (c1_02-a024)	Center for Analytics and Investigations, Bez Brekhni fact-checking, USAID Ukraine Mission partner
+a.c1_03-a006.class	class	social	spec.tsv; deciding words in the drawn words	monitor social media
+a.c1_03-a006.tags	classes	social	spec.tsv	monitor social media
+a.c1_03-a006.place	place	Kyrgyz Republic	catalogue_activities.tsv countries (c1_03-a006)	Kyrgyz Republic
+a.c1_03-a006.q	quotation	USAID has trained a cohort of cyber activists composed of journalists from multiple newsrooms to monitor social media for unauthentic and/or coordinated behavior	catalogue_rows.tsv row x1_27-111 (c1_03-a006)	USAID has trained a cohort of cyber activists composed of journalists from multiple newsrooms to monitor social media for unauthentic and/or coordinated behavior, compile lists of suspicious accounts, and report them to social networks. Hundreds of troll accounts have been deactivated because of their diligent efforts.
+a.c1_03-a006.q2	quotation_red	Hundreds of troll accounts have been deactivated because of their diligent efforts.	catalogue_rows.tsv row x1_27-111 (c1_03-a006)	USAID has trained a cohort of cyber activists composed of journalists from multiple newsrooms to monitor social media for unauthentic and/or coordinated behavior, compile lists of suspicious accounts, and report them to social networks. Hundreds of troll accounts have been deactivated because of their diligent efforts.
+a.c1_03-a006.doc	document	Information Memo: USAID's Response to Disinformation Across Bureaus, p. 44	catalogue_rows.tsv row x1_27-111 (c1_03-a006)	publication-003 | https://www.usaid.gov/files/3a-im-on-usaids-response-to-disinformation-across-bureaus-february-22-2022-7d2255cb4195.pdf
+a.c1_03-a006.prog	program_mark	A named part of a program also drawn here	catalogue_activities.tsv (2026-12-07c)	c1_03-a008
+a.c1_03-a006.meta	meta	"x1_27-111	publication-003	44	paid for	plain	paid for"	catalogue_rows.tsv row x1_27-111 (c1_03-a006)	Media-K training of journalist cyber activists to report suspicious accounts, Kyrgyz Republic
+a.c1_03-a007.class	class	actors	spec.tsv; deciding words in the drawn words	troll farms
+a.c1_03-a007.tags	classes	actors	spec.tsv	troll farms
+a.c1_03-a007.place	place	Kyrgyz Republic	catalogue_activities.tsv countries (c1_03-a007)	Kyrgyz Republic
+a.c1_03-a007.q	quotation	USAID also provides grant and expert support to a local Anti-Trolling Investigative Group to investigate troll farms and other coordinated disinformation activities	catalogue_rows.tsv row x1_27-139 (c1_03-a007)	USAID also provides grant and expert support to a local Anti-Trolling Investigative Group to investigate troll farms and other coordinated disinformation activities by local and foreign malign actors.
+a.c1_03-a007.doc	document	Information Memo: USAID's Response to Disinformation Across Bureaus, p. 44	catalogue_rows.tsv row x1_27-139 (c1_03-a007)	publication-003 | https://www.usaid.gov/files/3a-im-on-usaids-response-to-disinformation-across-bureaus-february-22-2022-7d2255cb4195.pdf
+a.c1_03-a007.meta	meta	"x1_27-139	publication-003	44	paid for	plain	paid for"	catalogue_rows.tsv row x1_27-139 (c1_03-a007)	Grant support to local Anti-Trolling Investigative Group, Kyrgyz Republic
+a.c1_03-a022.class	class	elections	spec.tsv; deciding words in the drawn words	parliamentary elections|disinformation efforts
+a.c1_03-a022.tags	classes	elections general	spec.tsv	parliamentary elections|disinformation efforts
+a.c1_03-a022.place	place	Moldova	catalogue_activities.tsv countries (c1_03-a022)	Moldova
+a.c1_03-a022.q	quotation	strengthened the members' skills in gathering near real-time data on disinformation efforts in advance of the 2019 parliamentary elections	catalogue_rows.tsv row x1_27-055 (c1_03-a022)	Support also fostered the creation of the first national fact-checking coalition in Moldova and strengthened the members’ skills in gathering near real-time data on disinformation efforts in advance of the 2019 parliamentary elections.
+a.c1_03-a022.doc	document	Information Memo: USAID's Response to Disinformation Across Bureaus, p. 24	catalogue_rows.tsv row x1_27-055 (c1_03-a022)	publication-003 | https://www.usaid.gov/files/3a-im-on-usaids-response-to-disinformation-across-bureaus-february-22-2022-7d2255cb4195.pdf
+a.c1_03-a022.meta	meta	"x1_27-055	publication-003	24	paid for	plain	paid for"	catalogue_rows.tsv row x1_27-055 (c1_03-a022)	First national fact-checking coalition in Moldova before 2019 parliamentary elections
+a.c1_03-a061.class	class	general	spec.tsv; deciding words in the drawn words	Disinformation
+a.c1_03-a061.tags	classes	general	spec.tsv	Disinformation
+a.c1_03-a061.place	place	Sudan	catalogue_activities.tsv countries (c1_03-a061)	Sudan
+a.c1_03-a061.q	quotation	On March 18, USAID delivered IT equipment for a Disinformation, Research, and Monitoring Hub (DRMH).	catalogue_rows.tsv row x1_03-190 (c1_03-a061)	USAID/Sudan. USAID aims to improve the transitional government’s disinformation management in Sudan. On March 18, USAID delivered IT equipment for a Disinformation, Research, and Monitoring Hub (DRMH).
+a.c1_03-a061.doc	document	Deputies Committee Briefer: USG Efforts to Counter Information Manipulation, p. 18	catalogue_rows.tsv row x1_03-190 (c1_03-a061)	batch-2-066 | https://www.usaid.gov/files/DA_AID%20DC%20on%20USG%20Efforts%20to%20Counter%20Information%20Manipulation.pdf
+a.c1_03-a061.meta	meta	"x1_03-190	batch-2-066	18	paid for	plain	paid for"	catalogue_rows.tsv row x1_03-190 (c1_03-a061)	IT equipment and media kits delivered to Sudan transitional government's Disinformation, Research, and Monitoring Hub; training planned
+a.c1_03-a072.class	class	general	spec.tsv; deciding words in the drawn words	disinformation ecosystem
+a.c1_03-a072.tags	classes	general	spec.tsv	disinformation ecosystem
+a.c1_03-a072.place	place	Philippines	catalogue_activities.tsv countries (c1_03-a072)	Philippines
+a.c1_03-a072.q	quotation	Map disinformation ecosystem • Build awareness and report disinformation	catalogue_rows.tsv row x1_33-053 (c1_03-a072)	Objective Two Bolster capacity of media and other organizations to address disinformation Confront information disorder at critical points on both the supply and demand sides of information dissemination • Map disinformation ecosystem • Build awareness and report disinformation • Hold media outlets and platforms accountable
+a.c1_03-a072.doc	document	Disinformation Activity Data Sheet, p. 75	catalogue_rows.tsv row x1_33-053 (c1_03-a072)	publication-022 | https://www.usaid.gov/files/disinformation-activity-data-sheet-b61218963f8b.pdf
+a.c1_03-a072.prog	program_mark	A program described as a whole; its named parts are also counted	catalogue_activities.tsv (2026-12-07c)	c1_03-a073 c1_03-a074
+a.c1_03-a072.meta	meta	"x1_33-053	publication-022	75	paid for	plain	paid for"	catalogue_rows.tsv row x1_33-053 (c1_03-a072)	Initiative for Media Freedom (Internews), Philippines
+a.c1_03-a076.class	class	social	spec.tsv; deciding words in the drawn words	online|hate speech
+a.c1_03-a076.tags	classes	social hate	spec.tsv	online|hate speech
+a.c1_03-a076.place	place	Myanmar; the Philippines	catalogue_activities.tsv countries (c1_03-a076)	Myanmar; the Philippines
+a.c1_03-a076.q	quotation	USAID supports local civil society and media organizations that monitor, identify, and expose hate speech and disinformation online.	catalogue_rows.tsv row x1_34-034 (c1_03-a076)	I understand that in countries such as Myanmar and the Philippines, USAID supports local civil society and media organizations that monitor, identify, and expose hate speech and disinformation online.
+a.c1_03-a076.doc	document	Consolidated Q&A, p. 8	catalogue_rows.tsv row x1_34-034 (c1_03-a076)	publication-015 | https://www.usaid.gov/files/consolidated-q-a-a8cbdb8346b0.pdf
+a.c1_03-a076.meta	meta	"x1_34-034	publication-015	8	paid for	plain	paid for"	catalogue_rows.tsv row x1_34-034 (c1_03-a076)	Support to local groups monitoring hate speech and disinformation, Myanmar and Philippines
+a.c1_03-a082.class	class	general	spec.tsv; deciding words in the drawn words	key stories and issues
+a.c1_03-a082.tags	classes	general	spec.tsv	key stories and issues
+a.c1_03-a082.place	place	Afghanistan	catalogue_activities.tsv countries (c1_03-a082)	Afghanistan
+a.c1_03-a082.q	quotation	USAID provided support to the Afghan news wire, Pajhowk, for fact checking services that examine key stories and issues emerging from ongoing negotiations.	catalogue_rows.tsv row x1_03-194 (c1_03-a082)	USAID provided support to the Afghan news wire, Pajhowk, for fact checking services that examine key stories and issues emerging from ongoing negotiations.
+a.c1_03-a082.doc	document	Deputies Committee Briefer: USG Efforts to Counter Information Manipulation, p. 19	catalogue_rows.tsv row x1_03-194 (c1_03-a082)	batch-2-066 | https://www.usaid.gov/files/DA_AID%20DC%20on%20USG%20Efforts%20to%20Counter%20Information%20Manipulation.pdf
+a.c1_03-a082.meta	meta	"x1_03-194	batch-2-066	19	paid for	plain	paid for"	catalogue_rows.tsv row x1_03-194 (c1_03-a082)	Support for Pajhwok fact-checking of Afghan peace negotiation stories
+a.c1_03-a083.class	class	social	spec.tsv; deciding words in the drawn words	social listening|traditional media|hate speech
+a.c1_03-a083.tags	classes	social news hate	spec.tsv	social listening|traditional media|hate speech
+a.c1_03-a083.place	place	Afghanistan	catalogue_activities.tsv countries (c1_03-a083)	Afghanistan
+a.c1_03-a083.q	quotation	Through social listening this activity identified, analyzed and contextualized narrative trends, particularly of disinformation and hate speech, across social and traditional media.	catalogue_rows.tsv row x1_33-002 (c1_03-a083)	Through social listening this activity identified, analyzed and contextualized narrative trends, particularly of disinformation and hate speech, across social and traditional media.
+a.c1_03-a083.doc	document	Disinformation Activity Data Sheet, p. 5	catalogue_rows.tsv row x1_33-002 (c1_03-a083)	publication-022 | https://www.usaid.gov/files/disinformation-activity-data-sheet-b61218963f8b.pdf
+a.c1_03-a083.meta	meta	"x1_33-002	publication-022	5	paid for	plain	paid for"	catalogue_rows.tsv row x1_33-002 (c1_03-a083)	OTI Peace Support Initiative (DAI), Afghanistan, 2020-2021
+a.c1_03-a099.class	class	social	spec.tsv; deciding words in the drawn words	social media posts|online news articles
+a.c1_03-a099.tags	classes	social news	spec.tsv	social media posts|online news articles
+a.c1_03-a099.place	place	Kosovo	catalogue_activities.tsv countries (c1_03-a099)	Kosovo
+a.c1_03-a099.q	quotation	conducted an analysis of social media posts and online news articles from January 2022 to November 2023 to identify the prevalence of gendered information manipulation	catalogue_rows.tsv row x1_04-083 (c1_03-a099)	One USAID/Kosovo sub-grantee, Democracy for Development (D4D), in partnership with Pikasa Analytics, conducted an analysis of social media posts and online news articles from January 2022 to November 2023 to identify the prevalence of gendered information manipulation in the Albanian and Serbian languages.
+a.c1_03-a099.doc	document	IIR Primer: Gendered Disinformation, p. 3	catalogue_rows.tsv row x1_04-083 (c1_03-a099)	batch-2-076 | https://www.usaid.gov/files/IIR%20Primer%20x%20Gendered%20Disinfo.docx.pdf
+a.c1_03-a099.meta	meta	"x1_04-083	batch-2-076	3	paid for	plain	paid for"	catalogue_rows.tsv row x1_04-083 (c1_03-a099)	D4D and Pikasa Analytics gendered disinformation analysis, Kosovo, 2022-2023
+a.c1_03-a100.class	class	social	spec.tsv; deciding words in the drawn words	social media monitoring|elections
+a.c1_03-a100.tags	classes	social elections	spec.tsv	social media monitoring|elections
+a.c1_03-a100.place	place	Nigeria	catalogue_activities.tsv countries (c1_03-a100)	Nigeria
+a.c1_03-a100.q	quotation	USAID supported social media monitoring and analysis during Nigeria's elections to address disinformation	catalogue_rows.tsv row x1_08-022 (c1_03-a100)	Example: USAID supported social media monitoring and analysis during Nigeria’s elections to address disinformation through fact checking, media literacy, and further research into the online environment. These efforts helped expose coordinated fake news networks and signs of inauthentic automated accounts.
+a.c1_03-a100.q2	quotation_plain	These efforts helped expose coordinated fake news networks and signs of inauthentic automated accounts.	catalogue_rows.tsv row x1_08-022 (c1_03-a100)	Example: USAID supported social media monitoring and analysis during Nigeria’s elections to address disinformation through fact checking, media literacy, and further research into the online environment. These efforts helped expose coordinated fake news networks and signs of inauthentic automated accounts.
+a.c1_03-a100.doc	document	Information Integrity and Resilience in Electoral Processes, p. 2	catalogue_rows.tsv row x1_08-022 (c1_03-a100)	batch-2-135 | https://www.usaid.gov/files/Information%20Integrity%20and%20Resilience%20in%20Electoral%20Processes%20--%20IIR%20Primer%20Draft.pdf
+a.c1_03-a100.meta	meta	"x1_08-022	batch-2-135	2	paid for	plain	paid for"	catalogue_rows.tsv row x1_08-022 (c1_03-a100)	Social media monitoring during Nigeria elections
+a.c1_04-a001.class	class	social	spec.tsv; deciding words in the drawn words	online conversation
+a.c1_04-a001.tags	classes	social	spec.tsv	online conversation
+a.c1_04-a001.place	place	Asia; E&E	catalogue_activities.tsv countries (c1_04-a001)	Asia; E&E
+a.c1_04-a001.q	quotation	USAID has strong media and civil society programs that track the online conversation and point out inappropriate use.	catalogue_rows.tsv row x1_39-058 (c1_04-a001)	USAID has strong media and civil society programs that track the online conversation and point out inappropriate use. It should be noted that most of these programs are in Asia and E&E.
+a.c1_04-a001.doc	document	Responding to Social Media Targeting 2022 03 30, p. 1	catalogue_rows.tsv row x1_39-058 (c1_04-a001)	publication-237 | https://www.usaid.gov/files/responding-to-social-media-targeting-2022-03-30-82a8e807d1eb.pdf
+a.c1_04-a001.meta	meta	"x1_39-058	publication-237	1	paid for	plain	paid for"	catalogue_rows.tsv row x1_39-058 (c1_04-a001)	USAID media and civil society programs tracking online conversation, Asia and E&E
+a.c1_04-a002.class	class	general	spec.tsv; deciding words in the drawn words	disinformation efforts
+a.c1_04-a002.tags	classes	general	spec.tsv	disinformation efforts
+a.c1_04-a002.place	place	Europe and Eurasia	catalogue_activities.tsv countries (c1_04-a002)	Europe and Eurasia
+a.c1_04-a002.q	quotation	components within media strengthening programs that track, expose, and explain disinformation efforts	catalogue_rows.tsv row x1_03-179 (c1_04-a002)	EE has a robust set of programming to address disinformation and strengthen information integrity, both indirectly and directly. Indirect programs include independent media strengthening programs that address supply (content production), demand (media literacy), and the legal enabling environment; while direct programs include information integrity/resilience programs, like in Georgia, as well as components within media strengthening programs that track, expose, and explain disinformation efforts.
+a.c1_04-a002.doc	document	Deputies Committee Briefer: USG Efforts to Counter Information Manipulation, p. 17	catalogue_rows.tsv row x1_03-179 (c1_04-a002)	batch-2-066 | https://www.usaid.gov/files/DA_AID%20DC%20on%20USG%20Efforts%20to%20Counter%20Information%20Manipulation.pdf
+a.c1_04-a002.meta	meta	"x1_03-179	batch-2-066	17	paid for	plain	paid for"	catalogue_rows.tsv row x1_03-179 (c1_04-a002)	Europe and Eurasia bureau media strengthening and information integrity programs
+a.c1_04-a014.class	class	actors	spec.tsv; deciding words in the drawn words	producers/disseminators
+a.c1_04-a014.tags	classes	actors	spec.tsv	producers/disseminators
+a.c1_04-a014.place	place	Niger	catalogue_activities.tsv countries (c1_04-a014)	Niger
+a.c1_04-a014.q	quotation	Aid in identifying the producers/disseminators of disinformation, understanding types of disinformation, and the pathways of disinformation in the media ecosystem of Niger	catalogue_rows.tsv row x1_33-050 (c1_04-a014)	The purpose of this research is to provide USAID with a better understanding of disinformation in Niger. The research is built upon the identification of disinformation as an emerging concern in Niger through an earlier study conducted by the SSG project related to TOC. This research will serve to: • Aid in identifying the producers/disseminators of disinformation, understanding types of disinformation, and the pathways of disinformation in the media ecosystem of Niger;
+a.c1_04-a014.doc	document	Disinformation Activity Data Sheet, p. 71	catalogue_rows.tsv row x1_33-050 (c1_04-a014)	publication-022 | https://www.usaid.gov/files/disinformation-activity-data-sheet-b61218963f8b.pdf
+a.c1_04-a014.meta	meta	"x1_33-050	publication-022	71	paid for	plain	paid for"	catalogue_rows.tsv row x1_33-050 (c1_04-a014)	Chemonics disinformation research in Niger under rule-of-law task order, 2021
+a.c1_06-a025.class	class	hate	spec.tsv; deciding words in the drawn words	networks|hate speech
+a.c1_06-a025.tags	classes	actors hate	spec.tsv	networks|hate speech
+a.c1_06-a025.place	place	No place named	catalogue_activities.tsv countries (c1_06-a025)	
+a.c1_06-a025.q	quotation	Supporting independent research and reporting on the mechanics, networks, pathways, and topics used to spread disinformation and hate speech	catalogue_rows.tsv row x1_02-201 (c1_06-a025)	Supporting independent research and reporting on the mechanics, networks, pathways, and topics used to spread disinformation and hate speech
+a.c1_06-a025.doc	document	Justification Language for Information Integrity and Resilience, p. 1	catalogue_rows.tsv row x1_02-201 (c1_06-a025)	batch-2-037 | https://www.usaid.gov/files/Justification%20Language%20for%20Information%20Integrity%20and%20Resilience.docx.pdf
+a.c1_06-a025.meta	meta	"x1_02-201	batch-2-037	1	paid for	plain	paid for"	catalogue_rows.tsv row x1_02-201 (c1_06-a025)	OTI support for research on disinformation and hate speech networks
+a.c1_06-a052.class	class	news	spec.tsv; deciding words in the drawn words	Media-Monitoring
+a.c1_06-a052.tags	classes	news	spec.tsv	Media-Monitoring
+a.c1_06-a052.place	place	No place named	catalogue_activities.tsv countries (c1_06-a052)	
+a.c1_06-a052.q	quotation	Media-Monitoring: Analyzing content to understand what citizens are seeing.	catalogue_rows.tsv row x2_21-a002 (c1_06-a052)	Media-Monitoring: Analyzing content to understand what citizens are seeing. Fact-Checking can fit here if it serves a monitoring or data collection purpose.
+a.c1_06-a052.doc	document	SA Resilience and Integrity Program Review, Draft Report, p. 23	catalogue_rows.tsv row x2_21-a002 (c1_06-a052)	publication-041 | https://www.usaid.gov/files/sa-resilience-and-integrity-program-review-draft-report-07-july-2023-e8e17d514404.pdf
+a.c1_06-a052.meta	meta	"x2_21-a002	publication-041	23	paid for	plain	paid for"	catalogue_rows.tsv row x2_21-a002 (c1_06-a052)	Program review count of two of 23 programs including media monitoring
+a.c1_06-a053.class	class	actors	spec.tsv; deciding words in the drawn words	monitor disinformation|sources
+a.c1_06-a053.tags	classes	general actors	spec.tsv	monitor disinformation|sources
+a.c1_06-a053.place	place	No place named	catalogue_activities.tsv countries (c1_06-a053)	
+a.c1_06-a053.q	quotation	This category includes efforts to monitor disinformation, expose its sources, understand how it spreads, and evaluate or pursue appropriate responses.	catalogue_rows.tsv row x1_21-053 (c1_06-a053)	Understanding, Exposing, and Reacting to MDM(8 out of 23 programs). This category includes efforts to monitor disinformation, expose its sources, understand how it spreads, and evaluate or pursue appropriate responses.
+a.c1_06-a053.doc	document	SA Resilience and Integrity Program Review, Draft Report, p. 27	catalogue_rows.tsv row x1_21-053 (c1_06-a053)	publication-041 | https://www.usaid.gov/files/sa-resilience-and-integrity-program-review-draft-report-07-july-2023-e8e17d514404.pdf
+a.c1_06-a053.meta	meta	"x1_21-053	publication-041	27	paid for	plain	paid for"	catalogue_rows.tsv row x1_21-053 (c1_06-a053)	Program review count of eight of 23 programs understanding and exposing MDM
+a.c1_06-a059.class	class	social	spec.tsv; deciding words in the drawn words	social media monitoring
+a.c1_06-a059.tags	classes	social	spec.tsv	social media monitoring
+a.c1_06-a059.place	place	No place named	catalogue_activities.tsv countries (c1_06-a059)	
+a.c1_06-a059.q	quotation	financial support to organizations conducting gender and social media monitoring, among other approaches	catalogue_rows.tsv row x1_27-006 (c1_06-a059)	financial support to organizations conducting gender and social media monitoring, among other approaches
+a.c1_06-a059.doc	document	Information Memo: USAID's Response to Disinformation Across Bureaus, p. 1	catalogue_rows.tsv row x1_27-006 (c1_06-a059)	publication-003 | https://www.usaid.gov/files/3a-im-on-usaids-response-to-disinformation-across-bureaus-february-22-2022-7d2255cb4195.pdf
+a.c1_06-a059.meta	meta	"x1_27-006	publication-003	1	paid for	plain	paid for"	catalogue_rows.tsv row x1_27-006 (c1_06-a059)	USAID financial support to gender and social media monitoring organizations
+a.c1_06-a066.class	class	social	spec.tsv; deciding words in the drawn words	social media platforms|bad actors
+a.c1_06-a066.tags	classes	social actors	spec.tsv	social media platforms|bad actors
+a.c1_06-a066.place	place	No place named	catalogue_activities.tsv countries (c1_06-a066)	
+a.c1_06-a066.q	quotation	investigative journalists or think tanks doing online investigations are able to map out the bad actors on social media platforms.	catalogue_rows.tsv row x1_39-059 (c1_06-a066)	Manipulative Actors: In some of USAID’s more developed programs, partners, specifically investigative journalists or think tanks doing online investigations are able to map out the bad actors on social media platforms. They use the evidence to petition the platforms to get ‘inauthentic” accounts taken down.
+a.c1_06-a066.q2	quotation_plain	"They use the evidence to petition the platforms to get 'inauthentic"" accounts taken down."	catalogue_rows.tsv row x1_39-059 (c1_06-a066)	Manipulative Actors: In some of USAID’s more developed programs, partners, specifically investigative journalists or think tanks doing online investigations are able to map out the bad actors on social media platforms. They use the evidence to petition the platforms to get ‘inauthentic” accounts taken down.
+a.c1_06-a066.doc	document	Responding to Social Media Targeting 2022 03 30, p. 2	catalogue_rows.tsv row x1_39-059 (c1_06-a066)	publication-237 | https://www.usaid.gov/files/responding-to-social-media-targeting-2022-03-30-82a8e807d1eb.pdf
+a.c1_06-a066.meta	meta	"x1_39-059	publication-237	2	paid for	plain	paid for"	catalogue_rows.tsv row x1_39-059 (c1_06-a066)	Partners mapping social media actors and petitioning platforms to remove accounts
+a.c1_06-a079.class	class	elections	spec.tsv; deciding words in the drawn words	election monitoring
+a.c1_06-a079.tags	classes	elections	spec.tsv	election monitoring
+a.c1_06-a079.place	place	Global	catalogue_activities.tsv countries (c1_06-a079)	global
+a.c1_06-a079.q	quotation	strengthen and adapt citizen and international election monitoring methodologies and tools to assess, expose, and discourage the use of information manipulation in elections.	catalogue_rows.tsv row x1_08-020 (c1_06-a079)	Second, USAID supports efforts to strengthen and adapt citizen and international election monitoring methodologies and tools to assess, expose, and discourage the use of information manipulation in elections.
+a.c1_06-a079.doc	document	Information Integrity and Resilience in Electoral Processes, p. 2	catalogue_rows.tsv row x1_08-020 (c1_06-a079)	batch-2-135 | https://www.usaid.gov/files/Information%20Integrity%20and%20Resilience%20in%20Electoral%20Processes%20--%20IIR%20Primer%20Draft.pdf
+a.c1_06-a079.meta	meta	"x1_08-020	batch-2-135	2	paid for	plain	paid for"	catalogue_rows.tsv row x1_08-020 (c1_06-a079)	Support to citizen and international election monitoring of information manipulation
+a.c3_01-a009.class	class	news	spec.tsv; deciding words in the drawn words	in the media
+a.c3_01-a009.tags	classes	news	spec.tsv	in the media
+a.c3_01-a009.place	place	Ukraine	catalogue_activities.tsv countries (c3_01-a009)	Ukraine
+a.c3_01-a009.q	quotation	Texty.org is a data journalism agency which focuses on studying Russian propaganda and disinformation in the media.	catalogue_rows.tsv row x1_39-017 (c3_01-a009)	Texty.org is a data journalism agency which focuses on studying Russian propaganda and disinformation in the media. Texty.org developed a browser add-on called “Fakecrunch” for Google Chrome and Mozilla Firefox which allows users to report disinformation.
+a.c3_01-a009.doc	document	USAID Disinformation Research Partners in Ukraine and the Region, p. 1	catalogue_rows.tsv row x1_39-017 (c3_01-a009)	publication-245 | https://www.usaid.gov/files/usaid-disinformation-research-partners-in-ukraine-and-the-region-f9f8e7516a4e.pdf
+a.c3_01-a009.meta	meta	"x1_39-017	publication-245	1	paid for	plain	paid for"	catalogue_rows.tsv row x1_39-017 (c3_01-a009)	Texty.org Fakecrunch browser add-on, USAID Ukraine Mission partner, 2022
+a.c3_01-a028.class	class	general	spec.tsv; deciding words in the drawn words	disinformation trends
+a.c3_01-a028.tags	classes	general	spec.tsv	disinformation trends
+a.c3_01-a028.place	place	Ukraine	catalogue_activities.tsv countries (c3_01-a028)	Ukraine
+a.c3_01-a028.q	quotation	They do regular explainers and analysis of Russian disinformation trends in the Ukrainian infosphere.	catalogue_rows.tsv row x1_39-015 (c3_01-a028)	Ukraine World is NGO Internews Ukraine’s topical news and information resource focusing on Ukrainian issues which brings together around 300 experts and journalists from Ukraine and around the world. They do regular explainers and analysis of Russian disinformation trends in the Ukrainian infosphere.
+a.c3_01-a028.doc	document	USAID Disinformation Research Partners in Ukraine and the Region, p. 1	catalogue_rows.tsv row x1_39-015 (c3_01-a028)	publication-245 | https://www.usaid.gov/files/usaid-disinformation-research-partners-in-ukraine-and-the-region-f9f8e7516a4e.pdf
+a.c3_01-a028.meta	meta	"x1_39-015	publication-245	1	paid for	plain	paid for"	catalogue_rows.tsv row x1_39-015 (c3_01-a028)	Ukraine World explainers on Russian disinformation, Internews Ukraine, USAID Ukraine Mission partner
+a.c3_04-a010.class	class	politicians	spec.tsv; deciding words in the drawn words	presidential candidates' plans|presidential debates
+a.c3_04-a010.tags	classes	politicians	spec.tsv	presidential candidates' plans|presidential debates
+a.c3_04-a010.place	place	Ecuador	catalogue_activities.tsv countries (c3_04-a010)	Ecuador
+a.c3_04-a010.q	quotation	Ecuador Chequea has fact-checked all eight presidential candidates' plans to tackle insecurity, public discourse about security issues, and two live presidential debates.	catalogue_rows.tsv row x1_02-219 (c3_04-a010)	In August 2023, to counter disinformation related to citizen security during the presidential elections in Ecuador, USAID/OTI supported a local media organization, Fundamedios, to launch a fact-checking campaign on their Ecuador Chequea platform. Since its launch, Ecuador Chequea has fact-checked all eight presidential candidates’ plans to tackle insecurity, public discourse about security issues, and two live presidential debates.
+a.c3_04-a010.doc	document	Justification Language for Information Integrity and Resilience, p. 3	catalogue_rows.tsv row x1_02-219 (c3_04-a010)	batch-2-037 | https://www.usaid.gov/files/Justification%20Language%20for%20Information%20Integrity%20and%20Resilience.docx.pdf
+a.c3_04-a010.meta	meta	"x1_02-219	batch-2-037	3	paid for	plain	paid for"	catalogue_rows.tsv row x1_02-219 (c3_04-a010)	Ecuador Chequea fact-checking campaign by Fundamedios with OTI support, presidential elections, 2023
+a.c3_07-a009.class	class	news	spec.tsv; deciding words in the drawn words	media outlets
+a.c3_07-a009.tags	classes	news	spec.tsv	media outlets
+a.c3_07-a009.place	place	Lebanon; Libya; Yemen	catalogue_activities.tsv countries (c3_07-a009)	Lebanon; Libya; Yemen
+a.c3_07-a009.q	quotation	USAID's partners examined representation / misrepresentation of religious and ethnic minority groups by analyzing media outlets in Lebanon, Libya, and Yemen	catalogue_rows.tsv row x1_09-014 (c3_07-a009)	In the Middle East, USAID’s partners examined representation /​ ​misrepresentation of religious and ethnic minority groups by​ ​analyzing media outlets in Lebanon, Libya, and Yemen, and​ ​produced a series of recommendations
+a.c3_07-a009.doc	document	IRC Four Streams, p. 1	catalogue_rows.tsv row x1_09-014 (c3_07-a009)	batch-2-161 | https://www.usaid.gov/files/IRC%204%20Streams.docx%20-%20Google%20Docs.pdf
+a.c3_07-a009.meta	meta	"x1_09-014	batch-2-161	1	paid for	plain	paid for"	catalogue_rows.tsv row x1_09-014 (c3_07-a009)	Partner analysis of media representation of minorities in Lebanon, Libya and Yemen
+a.c3_09-a024.class	class	elections	spec.tsv; deciding words in the drawn words	election related disinformation|disinformation campaigns
+a.c3_09-a024.tags	classes	elections general	spec.tsv	election related disinformation|disinformation campaigns
+a.c3_09-a024.place	place	No place named	catalogue_activities.tsv countries (c3_09-a024)	
+a.c3_09-a024.q	quotation	our elections mechanism partners with NDI, IRI, and IFES to examine election related disinformation campaigns	catalogue_rows.tsv row x1_10-107 (c3_09-a024)	our elections mechanism partners with NDI, IRI, and IFES to examine election related disinformation campaigns
+a.c3_09-a024.doc	document	Talking Points: MDM Webinar, p. 2	catalogue_rows.tsv row x1_10-107 (c3_09-a024)	batch-2-202 | https://www.usaid.gov/files/MDM%20Webinar%20on%20March%2027th.pdf
+a.c3_09-a024.meta	meta	"x1_10-107	batch-2-202	2	paid for	plain	paid for"	catalogue_rows.tsv row x1_10-107 (c3_09-a024)	Elections mechanism with NDI, IRI and IFES examining election disinformation campaigns
+n.class.social	count	26	record a.*.class	activities drawn under the class
+n.tag.social	count	26	record a.*.tags	activities whose drawn words name the class
+n.class.news	count	10	record a.*.class	activities drawn under the class
+n.tag.news	count	13	record a.*.tags	activities whose drawn words name the class
+n.class.hate	count	2	record a.*.class	activities drawn under the class
+n.tag.hate	count	6	record a.*.tags	activities whose drawn words name the class
+n.class.politicians	count	3	record a.*.class	activities drawn under the class
+n.tag.politicians	count	3	record a.*.tags	activities whose drawn words name the class
+n.class.actors	count	8	record a.*.class	activities drawn under the class
+n.tag.actors	count	13	record a.*.tags	activities whose drawn words name the class
+n.class.elections	count	5	record a.*.class	activities drawn under the class
+n.tag.elections	count	7	record a.*.tags	activities whose drawn words name the class
+n.class.general	count	12	record a.*.class	activities drawn under the class
+n.tag.general	count	17	record a.*.tags	activities whose drawn words name the class
+n.class.notsaid	count	1	record a.*.class	activities drawn under the class
+n.tag.notsaid	count	1	record a.*.tags	activities whose drawn words name the class
+n.u.red	count	3	spec.tsv	rows with a red line (the passage says accounts or pages were removed, disabled or deactivated)
+n.social.countries	count	16	place_mapping over social-tagged activities	Afghanistan, Belarus, Burkina Faso, Burma (Myanmar), Ethiopia, Georgia, Indonesia, Iraq, Kenya, Kosovo, Kyrgyz Republic, Libya, Moldova, Nigeria, Philippines, Ukraine
+n.img1	count	36	record classes	drawn on image 1: social media and news media
+n.img2	count	31	record classes	drawn on image 2: every other class
+c.social.label	class_label	Social media	lane wording	the quoted words name social media, a platform, social listening, or online posts, pages, accounts or conversation
+c.social.def	class_def	the quoted words name social media, a platform, social listening, or online posts, pages, accounts or conversation	lane wording	
+c.news.label	class_label	News media	lane wording	"the quoted words name media monitoring, a media watchdog or observatory, media outlets, news, TV, radio or ""the media"""
+c.news.def	class_def	"the quoted words name media monitoring, a media watchdog or observatory, media outlets, news, TV, radio or ""the media"""	lane wording	
+c.hate.label	class_label	Hate speech	lane wording	the quoted words name hate speech
+c.hate.def	class_def	the quoted words name hate speech	lane wording	
+c.politicians.label	class_label	Politicians and candidates	lane wording	the quoted words name politicians' or candidates' statements, plans or debates
+c.politicians.def	class_def	the quoted words name politicians' or candidates' statements, plans or debates	lane wording	
+c.actors.label	class_label	Who spreads it	lane wording	the quoted words name the actors, networks, sources, trolls or producers of disinformation
+c.actors.def	class_def	the quoted words name the actors, networks, sources, trolls or producers of disinformation	lane wording	
+c.elections.label	class_label	Elections	lane wording	the quoted words name election monitoring or an election
+c.elections.def	class_def	the quoted words name election monitoring or an election	lane wording	
+c.general.label	class_label	Disinformation, no medium named	lane wording	the quoted words name only disinformation, narratives, threats, campaigns or stories
+c.general.def	class_def	the quoted words name only disinformation, narratives, threats, campaigns or stories	lane wording	
+c.notsaid.label	class_label	Not said in the quoted words	lane wording	the quoted words do not say what was watched
+c.notsaid.def	class_def	the quoted words do not say what was watched	lane wording	
+t.selection	owner_sentence	The administration chose which files to post: nothing here is a share of USAID's work or budget.	cuts/CUTS.md line 7 (word for word)	The administration chose which files to post: nothing here is a share of USAID's work or budget.
+t.programs	owner_sentence	11 of the 610 activities are programs described as a whole (for example a four-country campaign program); their 45 named parts (for example each country's campaign) are separate activities and are also counted. Without the 11 programs there would be 599.	"cuts/CUTS.md ""Programs and their parts"" (word for word)"	11 of the 610 activities are programs described as a whole (for example a four-country campaign program); their 45 named parts (for example each country's campaign) are separate activities and are also counted. Without the 11 programs there would be 599.
+t.kicker	text	THE USAID FILES · MONITORING WHAT PEOPLE, PAGES AND OUTLETS SAY · IMAGE 1 OF 2	lane wording; test name from CATALOGUE.md section heading	THE USAID FILES · MONITORING WHAT PEOPLE, PAGES AND OUTLETS SAY · IMAGE 1 OF 2
+t.title	text	"67 activities the USAID Files show as paid for, each a plain fit to ""Monitoring what people, pages and outlets say"": the quoted words of 26 name social media, online posts or accounts"	lane wording from record counts	"{n.u} activities the USAID Files show as paid for, each a plain fit to ""Monitoring what people, pages and outlets say"": the quoted words of {n.class.social} name social media, online posts or accounts"
+t.sub	text	"Of the 610 activities that the published version of the catalogue (2026-12-07c) finds in the 459 files posted on usaid.gov as the ""USAID Files"", 235 meet its test ""Monitoring what people, pages and outlets say"", the largest of its six tests. Drawn below, all of them: the 67 of the 235 that the documents show as paid for and that the readers found a plain fit to the test."	CATALOGUE.md lines 3 and 238; record counts	"Of the {n.all} activities that the published version of the catalogue (2026-12-07c) finds in the 459 files posted on usaid.gov as the ""USAID Files"", {n.t2} meet its test ""Monitoring what people, pages and outlets say"", the largest of its six tests. Drawn below, all of them: the {n.u} of the {n.t2} that the documents show as paid for and that the readers found a plain fit to the test."
+t.strip1.h	text	ALL 235 UNDER THE TEST	record counts	ALL {n.t2} UNDER THE TEST
+t.strip1.fit	text	131 a plain fit · 70 strained · 34 split	record counts	{n.t2.plain} a plain fit · {n.t2.strained} strained · {n.t2.split} split
+t.strip2.h	text	DRAWN: PAID FOR AND A PLAIN FIT	lane wording	DRAWN: PAID FOR AND A PLAIN FIT
+t.strip2.n	text	67	record count	{n.u}
+t.strip2.lab	text	every one is a row below, grouped by what its quoted words say was watched	lane wording	every one is a row below, grouped by what its quoted words say was watched
+t.strip3.h	text	WHAT WAS WATCHED, BY THE QUOTED WORDS (EACH ACTIVITY ONCE)	lane wording	WHAT WAS WATCHED, BY THE QUOTED WORDS (EACH ACTIVITY ONCE)
+t.strip4.h	text	COUNTRIES NAMED (ACTIVITIES OF THE 67)	"lane wording; CUTS.md ""countries named in the quoted passages"""	COUNTRIES NAMED (ACTIVITIES OF THE {n.u})
+t.strip4.note	text	"28 countries in all; 12 of the 67 name no country (a region, ""global"" or no place). An activity naming two countries counts under each."	record counts; CUTS.md places rule	"{n.u.countries} countries in all; {n.u.no_country} of the {n.u} name no country (a region, ""global"" or no place). An activity naming two countries counts under each."
+t.legend.red	text	Red: the same passage says accounts or pages were removed, disabled or deactivated; the red words are the page's own.	lane wording	Red: the same passage says accounts or pages were removed, disabled or deactivated; the red words are the page's own.
+t.legend.class	text	"Each activity is drawn once, under the first class its drawn words name in the order of the bars above; ""also names"" gives the others."	lane wording	"Each activity is drawn once, under the first class its drawn words name in the order of the bars above; ""also names"" gives the others."
+t.foot.selection	text	The administration chose which files to post: nothing here is a share of USAID's work or budget.	CUTS.md	{t.selection}
+t.foot.passage	text	A passage shows what a document says was paid for, not what was then done with what was watched.	lane wording (CUTS.md has no wording for this test)	A passage shows what a document says was paid for, not what was then done with what was watched.
+t.foot.programs	text	11 of the 610 activities are programs described as a whole (for example a four-country campaign program); their 45 named parts (for example each country's campaign) are separate activities and are also counted. Without the 11 programs there would be 599. Of the 67 drawn here, 5 are programs described as a whole and 9 are named parts of a program (8 of them parts of a program also drawn here).	CUTS.md word for word, then record counts	{t.programs} Of the {n.u} drawn here, {n.u.programs} are programs described as a whole and {n.u.parts} are named parts of a program ({n.u.parts_with_program_in_u} of them parts of a program also drawn here).
+t.foot.grades	text	Paid for: the document shows USAID funding: an award, an amount, a purchase, a named grantee, or it presents the work as USAID's own program. At least two independent readers, all of them AI models, judged every activity under every test against its pages; a plain fit is one every reader who judged the fit found plain.	CATALOGUE.md line 4 (grade definition); pattern foot passed by the owner	Paid for: the document shows USAID funding: an award, an amount, a purchase, a named grantee, or it presents the work as USAID's own program. At least two independent readers, all of them AI models, judged every activity under every test against its pages; a plain fit is one every reader who judged the fit found plain.
+t.foot.t6	text	"None of the 67 meets the catalogue's sixth test, ""Reaching or concerning audiences in the United States""."	record count n.u.t6 = 0; test name from CATALOGUE.md heading	"None of the {n.u} meets the catalogue's sixth test, ""Reaching or concerning audiences in the United States""."
+t.foot.classes	text	"The classes are this figure's, read from the drawn words only; quotations are cut from the row's quoted passage, ""..."" where words are left out, curly marks straightened. A third reader still missed about one known passage in five, so the files hold more than any version lists."	lane wording; last sentence from CUTS.md	"The classes are this figure's, read from the drawn words only; quotations are cut from the row's quoted passage, ""..."" where words are left out, curly marks straightened. A third reader still missed about one known passage in five, so the files hold more than any version lists."
+t.foot.src	text	Sources: the USAID Files as posted on usaid.gov (each row names its document and page); the catalogue and its tables, github.com/kevinnbass/usaid-files-analysis.	pattern foot	Sources: the USAID Files as posted on usaid.gov (each row names its document and page); the catalogue and its tables, github.com/kevinnbass/usaid-files-analysis.
+t.kicker2	text	THE USAID FILES · MONITORING WHAT PEOPLE, PAGES AND OUTLETS SAY · IMAGE 2 OF 2	lane wording	THE USAID FILES · MONITORING WHAT PEOPLE, PAGES AND OUTLETS SAY · IMAGE 2 OF 2
+t.title2	text	The other 31 of the 67: disinformation with no medium named, who spreads it, elections, politicians and hate speech	lane wording from record counts	The other {n.img2} of the {n.u}: disinformation with no medium named, who spreads it, elections, politicians and hate speech
+t.sub2	text	"The same 67 activities as image 1 (paid for, a plain fit to the catalogue's test ""Monitoring what people, pages and outlets say"", 235 activities in all): image 1 draws the 36 whose quoted words name social media or news media; this image draws the rest."	lane wording from record counts	"The same {n.u} activities as image 1 (paid for, a plain fit to the catalogue's test ""Monitoring what people, pages and outlets say"", {n.t2} activities in all): image 1 draws the {n.img1} whose quoted words name social media or news media; this image draws the rest."
+c.social.also	class_label_short	social media	lane wording	
+c.news.also	class_label_short	news media	lane wording	
+c.hate.also	class_label_short	hate speech	lane wording	
+c.politicians.also	class_label_short	politicians and candidates	lane wording	
+c.actors.also	class_label_short	who spreads it	lane wording	
+c.elections.also	class_label_short	elections	lane wording	
+c.general.also	class_label_short	disinformation, no medium named	lane wording	
+c.notsaid.also	class_label_short	Not said in the quoted words	lane wording	

@@ -1,0 +1,14 @@
+First build (image 2, sha256 d33aca1cb75011da75e9fe1800e9a7a5f6725758ac91f8e04bb31a7316f881ae): the Mali row (activity c1_03-a013, row x1_03-085, Information Integrity in the Sahel, p. 6) drew "activity to track ... inaccurate information" with the note "The slide's two columns run together in the row's words; the left-out words belong to the other column."
+
+Corrected build (image 2, sha256 09b19f5a56f7460d392edbf7c1af9d32d691c01dd7facfc0be0b737e2637eacd): the Mali row draws "activity to track inaccurate information" and has no note.
+
+Why: row x1_03-085's quotation ran two columns of its page together (its line of `method/checks/known_errors/joined_quotations.tsv` gives the corrected words, read exact on the page image): "2-year, $4.5M activity to track inaccurate information, improve media literacy and improve production of high quality content"; the pack's input `build/inputs/corrected_words.tsv` took them from the author's quotation-layout table (sha256 80ecffa98c1eec2bc23d91cd164f93134ae73c229ee8f4a375766e89c1fe1e00, not in the repositories); the Mali column reads straight through, so the dots and the note that explained them go.
+
+Only element a.c1_03-a013.q differs and a.c1_03-a013.note is gone (378 elements, was 379); the card under Mali in its column (Moldova) moves up 34.1875 CSS px, a padding of 8.828125 CSS px under that group keeps everything else in place, and image 1 and every other pixel of image 2 are unchanged. To reproduce, put spec.tsv, corrected_words.tsv and record.tsv in build/inputs/, build_record.py and build.py in build/, and check_figure.py, elements.tsv and claims.tsv beside REPRODUCE.md, then run its command and check (the check reads the corrected words as an input; --control now reports 4 of 4). The picture build needs the software of `posted/monitoring_67/REPRODUCE.md` (Python 3.14.4 with playwright 1.62.0 (and greenlet 3.5.5, pyee 13.0.1, typing_extensions 4.16.0) and Pillow 12.3.0, and Google Chrome 158.0.8127.88); `corrected/RUN.txt` is its trial.
+
+Image 1 (not changed here): the dots of a.c1_01-a001.q honestly marked words left out of its row as the row then stood; the corrected row reads straight through.
+
+Not corrected here (known errors of the picture as drawn, listed in `KNOWN_ERRORS.md` and `method/checks/known_errors/posted_figures.tsv`):
+- "235 activities in all": the count of version 2026-12-07c; with the joins of `KNOWN_ERRORS.md` it would be 221.
+- "11 of the 610 activities are programs ... Without the 11 programs there would be 599": with the joins the 610 would be 590; the 599 is not counted again.
+- "At least two independent readers, all of them AI models, judged every activity under every test against its pages": the final check gave a reader at most the first 6 rows of an entry (`KNOWN_ERRORS.md`, "Entries the final check judged on part of their rows").

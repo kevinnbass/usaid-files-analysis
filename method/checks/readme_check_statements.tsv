@@ -6,3 +6,4 @@ fifth	rc5	959	725	100	26	108	method/checks/readme_check5_findings.tsv	154	method
 sixth	rc6	592	469	61	0	62	method/checks/readme_check6_findings.tsv	73	method/checks/readme_check6_dispositions.tsv	0		
 seventh	rc7	63	30	11	2	6	method/checks/readme_check7_findings.tsv	11	method/checks/readme_check7_dispositions.tsv	14	8	8
 eighth	rc8	33	20	8	1	2	method/checks/readme_check8_findings.tsv	3	method/checks/readme_check8_dispositions.tsv	2	8	8
+ninth	rc9	102	83	13	3	3	method/checks/readme_check9_findings.tsv	10	method/checks/readme_check9_dispositions.tsv	0	9	9

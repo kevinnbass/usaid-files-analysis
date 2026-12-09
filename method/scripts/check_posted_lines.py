@@ -9,7 +9,9 @@ Run from the root of this repository (Python 3, standard library only):
                                                                     pictures in POSTED.md's first paragraph); each must be reported;
                                                                     last line `CONTROL PASS: 4 of 4 changes reported`
 Which packs: those of `posted/` whose line in `POSTED.md` has the form the build writes for a listed pack ("- `posted/<name>/`: <what>.
-<pictures>; <n> elements, <n> claim lines. It reads catalogue version ... Its folder holds the same tables ... `RUN.pack-trial.txt` ...").
+<pictures>; <n> elements, <n> claim lines. It reads catalogue version ... Its folder holds the same tables ... `RUN.pack-trial.txt` ...",
+then any further sentences); a line that holds "Its folder holds the same tables and the same kind of pack as the others" but does not
+have that form is a fault (since v1.13: before it, a line ending with a further sentence that began with a backquote was not read).
 What is checked, for each such pack:
   POSTED.md   the pictures (the PNG files at the top of the folder, in order), the counts of elements and claim lines (the lines of
               `elements.tsv` and `claims.tsv` without the header), the catalogue version (as the pack's `REPRODUCE.md` names it, "version
@@ -41,7 +43,10 @@ LINE = re.compile(r"^- `posted/([a-z0-9_]+)/`: (.*?)\. ((?:`[^`]+\.png`(?:, )?)+
                   r"Its folder holds the same tables and the same kind of pack as the others, with `RUN\.txt` \(its trial at this place\) and "
                   r"`RUN\.pack-trial\.txt` \(the trial its builder ran\)\. (Posted: (.*?) \(US Central time; the table above\)"
                   r"(?:; (\w+) of its (\w+) pictures (?:was|were) posted, ((?:`[^`]+\.png`(?:, )?)+))?\.|"
-                  r"It had not been posted when this release was built\.)((?: [A-Z][^\n]*)?)$")      # postedadd: the sentences of FURTHER and KNOWN
+                  r"It had not been posted when this release was built\.)((?: \S[^\n]*)?)$")      # postedadd: the sentences of FURTHER and KNOWN;
+# readmefix10 (round 16): any further sentence (it read only one beginning with a capital letter, so a line ending with the sentence on
+# `corrected/`, which begins with a backquote, was not read as a listed pack and none of its fields was checked)
+HELD = 'Its folder holds the same tables and the same kind of pack as the others'      # a sentence only the line of a listed pack has
 FURTHER = re.compile(r' (\w+) posts show pictures of the pack: (.*?) \(US Central time; the table above\)\.')
 KNOWN = re.compile(r' A known error of `([^`]+)` is listed in `CHANGES\.md` \((v\d+\.\d+), "Known errors in posted figures"\); the picture '
                    r'stays as it was posted\.')
@@ -77,6 +82,8 @@ def check(texts):
         m = LINE.match(line)
         if m:
             packs.append(m)
+        elif line.startswith('- `posted/') and HELD in line:      # readmefix10: a listed pack's line the pattern does not read is a fault
+            need(False, f'POSTED.md: the line of {line.split("`")[1]} has the sentences of a listed pack but is not read as one')
     table = [l for l in texts['POSTED.md'].split('\n') if l.startswith('|') and 'posted/' in l]
     for m in packs:
         name = m.group(1)
