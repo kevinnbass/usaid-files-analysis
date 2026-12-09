@@ -86,3 +86,12 @@ aug_downrank	x1_12-020	Downrank: Work with platforms to downrank this content in
 aug_downrank_w	x1_12-020	Downrank	aug
 aug_deplat	x1_12-021	Deplatform: Work with platforms to block or eliminate the most egregious disinformation peddlers in these countries that violate existing platform policies, as identified by the GDI MMRs.	aug
 aug_deplat_w	x1_12-021	Deplatform	aug
+sep26_vague	G-0033	Any reactions? Seems oddly vague about what they'd do	sep26a
+sep26_not	G-0035	This is not what we need right now at all.	sep26b
+sep26_other	G-0035	I'm introducing the agency about another capability that is desperately needed.	sep26b
+sep26_road	G-0040	this is something we can explore down the road, but what the agency needs is a social media analytics capability to help with risk and programs.	sep26c
+sep27_value	G-0048	I still don't see the immediate value added	sep27
+sep27_run	G-0048	this will need to be run not by us but by EE and the missions	sep27
+feb13_revisit	G-0050	I think we will want to revisit this	feb13
+feb13_revisit_w	G-0050	revisit	feb13
+feb13_wait	x1_35-032	this will need to wait until after the Summit for Democracy	feb13r

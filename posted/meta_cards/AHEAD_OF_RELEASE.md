@@ -1,6 +1,6 @@
 # This folder is on the branch `meta-cards`, ahead of the release that lists it
 
-The branch `meta-cards` is release v1.12 of this repository (the branch `main`, commit 6a79149) with four folders added on
+The branch `meta-cards` is release v1.12 of this repository (commit 6a79149; `main` has since moved on to v1.13) with four folders added on
 2026-12-09: `posted/meta_cards/` (this one), `posted/midterms_email_oct_7_2022/`, `posted/nsm_answer_oct_31_2022/` and
 `posted/gdi_cards/`. `main` does not hold them until a release lists them.
 
@@ -8,10 +8,10 @@ On this branch, until then:
 
 - `MANIFEST.sha256`, `README.md`, `POSTED.md`, `FIELDS.md`, `AGENTS.md` and `figures/README.md` do not name these folders or
   their files, and `CHANGES.md` has no entry for them;
-- `python3 -I -B method/scripts/match_posted.py` ends `MATCH FAIL 797 failures`: it compares every PNG of the repository with
-  every picture served for a post, and `posted/match.tsv` has no pairs for the 24 pictures of the four folders yet (on `main`
-  it ends `MATCH PASS 33 pictures`; with this folder alone it ended `MATCH FAIL 366 failures`, with the first three
-  `MATCH FAIL 432 failures`); `sha256sum -c MANIFEST.sha256`,
+- `python3 -I -B method/scripts/match_posted.py` ends `MATCH FAIL 830 failures`: it compares every PNG of the repository with
+  every picture served for a post, and `posted/match.tsv` has no pairs for the 25 pictures of the four folders yet (at release
+  v1.12 it ends `MATCH PASS 33 pictures`; with this folder alone it ended `MATCH FAIL 366 failures`, with the first three
+  `MATCH FAIL 432 failures`, with a set of ten in `posted/gdi_cards/` `MATCH FAIL 797 failures`); `sha256sum -c MANIFEST.sha256`,
   `method/scripts/check_posted_lines.py` and `method/scripts/check_changes_entry.py` end as on `main`;
 - this note is not a line of `PACK.tsv`.
 

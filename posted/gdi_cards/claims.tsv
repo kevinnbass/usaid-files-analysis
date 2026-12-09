@@ -40,7 +40,7 @@ F:timeline_key	fixed	Each line: the date the page prints (for the talk, the date
 C:n_files	count	459						the number of rows of documents
 F:source_line	fixed	Source: the {n_files} files usaid.gov posted as the USAID Files (data release v1.2). Quotations are word for word; each carries its file, page and the date its page prints (for the talk, the date in the video's posted title).						company.json
 F:series	fixed	The USAID Files · USAID and GDI						company.json
-C:cards	count	10						story.tsv: the number of cards
+C:cards	count	11						story.tsv: the number of cards
 T:publication-072	title	My Work Email Address		publication-072				documents.title_on_usaid_gov
 Q:nov14_web	quote	Please let me know if you'd like to build out a 1 hour webinar that will be open to all of USAID.	G-0178	publication-072	1	text layer		word for word in the checked passage (data/passages.tsv) and on its page (data repository, table pages)
 Q:nov14_topic	quote	I'm thinking something along the lines of disinformation, dark web, authoritarianism.	G-0178	publication-072	1	text layer		word for word in the checked passage (data/passages.tsv) and on its page (data repository, table pages)
@@ -148,6 +148,8 @@ R:ingram	role	Anna Ingram, writing from a disinformationindex.org address		publi
 N:ingram	name	Anna Ingram		publication-063	7		disinformationindex.org Anna Ingram	company.json people
 N:zakem	name	Vera Zakem		publication-063	5		"Vera Zakem, Senior Advisor for Tech and Democracy: Johnny Walsh's e-mail of June 13, 2022 (publication-063 p. 5): ""adding Vera Zakem, our new Senior Advisor for Tech and Democracy and overall lead on disinformation"""	company.json people
 N:rodriguez	name	Sofia Rodriguez		publication-063	7		srodriguez@usaid.gov Sofia Rodriguez	company.json people
+N:zakem_sep	name	Vera Zakem		publication-063	33		Vera Zakem / Senior Technology and Policy Advisor / USAID (a signature on publication-063 p. 33, the page of the e-mail of September 27, 2022; and p. 29)	company.json people
+N:zakem_feb	name	Vera Zakem		publication-063	45		Vera Zakem / Chief Digital Democracy and Rights Officer / USAID | www.usaid.gov/democracy (the signature block that closes the e-mail of February 13, 2023, publication-063 p. 45)	company.json people
 Q:jun16_invite	quote	Morning everyone, I have now circulated the invite (thank you Sofie for being so quick to reply!)	G-0022	publication-063	12	OCR of the page image, read on the image: exact on the image		word for word in the checked passage (data/passages.tsv) and on its page (data repository, table pages)
 D:jun16	date	June 16, 2022	G-0022	publication-063	12	Thursday, June 16, 2022 at 4:13:23 AM Eastern Daylight Time	Thursday, June 16, 2022 at 4:13:23 AM	the date as the page prints it
 R:melford	role	Clare Melford, Co-founder & CEO, The Global Disinformation Index		publication-063	2		Clare Melford / Co-founder & CEO, The Global Disinformation Index	company.json people: the name and the role or address as the page prints them
@@ -174,12 +176,34 @@ G:x1_12-020	grade	proposed	x1_12-020				C_proposed	DATA table rows, column grade
 G:x1_12-021	grade	proposed	x1_12-021				C_proposed	DATA table rows, column grade
 Q:aug_downrank_w	quote	Downrank	x1_12-020	publication-065	4	text layer		word for word in the checked passage (data/passages.tsv) and on its page (data repository, table pages)
 Q:aug_deplat_w	quote	Deplatform	x1_12-021	publication-065	4	text layer		word for word in the checked passage (data/passages.tsv) and on its page (data repository, table pages)
-C:n_passages	count	40						counted by the builder from the quotations drawn
-C:n_pages	count	23						counted by the builder from the quotations drawn
+S:s10	scene	reply	G-0033 G-0035 G-0040 G-0048 G-0050	publication-063	21 25 29 33 42		USAID (the replies on the concept note)	scenes.tsv: whose act the scene is and what its words are (nature)
+Q:sep26_vague	quote	Any reactions? Seems oddly vague about what they'd do	G-0033	publication-063	21	OCR of the page image, read on the image: exact on the image		word for word in the checked passage (data/passages.tsv) and on its page (data repository, table pages)
+D:sep26a	date	September 26, 2022	G-0033	publication-063	21	Monday, September 26, 2022 at 9:51:40 AM Eastern Daylight Time	Monday, September 26, 2022 at 9:51:40 AM	the date as the page prints it
+Q:sep26_not	quote	This is not what we need right now at all.	G-0035	publication-063	25	OCR of the page image, read on the image: exact on the image		word for word in the checked passage (data/passages.tsv) and on its page (data repository, table pages)
+D:sep26b	date	September 26, 2022	G-0035	publication-063	25	Monday, September 26, 2022 at 9:55:13 AM Eastern Daylight Time	Monday, September 26, 2022 at 9:55:13 AM	the date as the page prints it
+Q:sep26_other	quote	I'm introducing the agency about another capability that is desperately needed.	G-0035	publication-063	25	OCR of the page image, read on the image: exact on the image		word for word in the checked passage (data/passages.tsv) and on its page (data repository, table pages)
+Q:sep26_road	quote	this is something we can explore down the road, but what the agency needs is a social media analytics capability to help with risk and programs.	G-0040	publication-063	29	OCR of the page image, read on the image: exact on the image		word for word in the checked passage (data/passages.tsv) and on its page (data repository, table pages)
+D:sep26c	date	September 26, 2022	G-0040	publication-063	29	Monday, September 26, 2022 at 4:33:15 PM Eastern Daylight Time	Monday, September 26, 2022 at 4:33:15 PM Eastern Daylight Time	the date as the page prints it
+R:zakem_sep	role	Vera Zakem, Senior Technology and Policy Advisor		publication-063	33		Vera Zakem / Senior Technology and Policy Advisor / USAID (a signature on publication-063 p. 33, the page of the e-mail of September 27, 2022; and p. 29)	company.json people: the name and the role or address as the page prints them
+Q:sep27_value	quote	I still don't see the immediate value added	G-0048	publication-063	33	OCR of the page image, read on the image: exact on the image		word for word in the checked passage (data/passages.tsv) and on its page (data repository, table pages)
+D:sep27	date	September 27, 2022	G-0048	publication-063	33	Tuesday, September 27, 2022 at 11:20:07 AM Eastern Daylight Time	Tuesday, September 27, 2022 at 11:20:07 AM Eastern Daylight Time	the date as the page prints it
+Q:sep27_run	quote	this will need to be run not by us but by EE and the missions	G-0048	publication-063	33	OCR of the page image, read on the image: exact on the image		word for word in the checked passage (data/passages.tsv) and on its page (data repository, table pages)
+S:s10r	scene	reply	x1_35-032	publication-063	42		USAID (its answer to GDI)	scenes.tsv: whose act the scene is and what its words are (nature)
+R:zakem_feb	role	Vera Zakem, Chief Digital Democracy and Rights Officer		publication-063	45		Vera Zakem / Chief Digital Democracy and Rights Officer / USAID | www.usaid.gov/democracy (the signature block that closes the e-mail of February 13, 2023, publication-063 p. 45)	company.json people: the name and the role or address as the page prints them
+R:jenks	role	Jo Jenks of GDI		publication-063	42		disinformationindex.org Jo Jenks (the To line, publication-063 p. 42)	company.json people: the name and the role or address as the page prints them
+N:jenks	name	Jo Jenks		publication-063	42		disinformationindex.org Jo Jenks (the To line, publication-063 p. 42)	company.json people
+Q:feb13_revisit	quote	I think we will want to revisit this	G-0050	publication-063	42	OCR of the page image, read on the image: exact on the image		word for word in the checked passage (data/passages.tsv) and on its page (data repository, table pages)
+D:feb13	date	February 13, 2023	G-0050	publication-063	42	Monday, February 13, 2023 at 6:10:10 PM Eastern Standard Time	Monday, February 13, 2023 at 6:10:10 PM Eastern Standard Time	the date as the page prints it
+Q:feb13_wait	quote	this will need to wait until after the Summit for Democracy	x1_35-032	publication-063	42	text layer		word for word in the checked passage (data/passages.tsv) and on its page (data repository, table pages)
+D:feb13r	date	February 13, 2023	x1_35-032	publication-063	42	Monday, February 13, 2023	Monday, February 13, 2023	the date as the page prints it
+G:x1_35-032	grade	done	x1_35-032				B_done	DATA table rows, column grade
+Q:feb13_revisit_w	quote	revisit	G-0050	publication-063	42	OCR of the page image, read on the image: exact on the image		word for word in the checked passage (data/passages.tsv) and on its page (data repository, table pages)
+C:n_passages	count	46						counted by the builder from the quotations drawn
+C:n_pages	count	28						counted by the builder from the quotations drawn
 C:n_docs	count	8						counted by the builder from the quotations drawn
-C:n_image	count	13						counted by the builder from the quotations drawn
+C:n_image	count	18						counted by the builder from the quotations drawn
 C:n_transcript	count	11						counted by the builder from the quotations drawn
-C:n_rows	count	2						counted by the builder from the quotations drawn
+C:n_rows	count	3						counted by the builder from the quotations drawn
 C:n_wait	count	0						counted by the builder from the quotations drawn
 F:sec_read	fixed	What was read						builder
 F:sec_not	fixed	What these passages do not show						builder

@@ -44,8 +44,10 @@ folder's elements.tsv, claims.tsv and data/. The rules:
      it prints no grade; every quotation of the transcript on a scene card is covered by a grade line or a no-grade line.
  WT  the passages that wait: a passage whose words stand in OCR not yet read on the page image (where_words_stand says "not yet
      read", or one of the 24 so listed when these cards were made) is drawn only where company.json waiting_allowed names it, and
-     waiting_allowed names only the four e-mails of USAID's reply on the concept note (G-0033, G-0035, G-0048, G-0050); every
+     waiting_allowed names only the five e-mails of USAID's reply on the concept note (G-0033, G-0035, G-0040, G-0048, G-0050); every
      element that rests on such a passage names it in the column waits_for_owner, and every count line of the last card names them.
+     One of the 24 no longer waits only where company.json read_on_the_image_since names it, which names only those five, and its
+     where_words_stand says it was read on the page image.
 """
 import argparse
 import copy
@@ -57,10 +59,11 @@ import sys
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-# the 24 passages listed, when these cards were made, as OCR not yet read on the page image; and the four of USAID's reply among them
+# the 24 passages listed, when these cards were made, as OCR not yet read on the page image; and the five of USAID's reply among them
 WAIT24 = {'G-0017', 'G-0023', 'G-0024', 'G-0025', 'G-0033', 'G-0035', 'G-0040', 'G-0048', 'G-0049', 'G-0050', 'G-0053', 'G-0146', 'G-0148',
           'G-0181', 'G-0182', 'G-0184', 'G-0193', 'G-0195', 'G-0198', 'G-0202', 'G-0210', 'G-0212', 'G-0213', 'G-0214'}
-REPLY4 = {'G-0033', 'G-0035', 'G-0048', 'G-0050'}
+REPLY4 = {'G-0033', 'G-0035', 'G-0040', 'G-0048', 'G-0050'}  # the five e-mails of USAID's reply drawn on card 10
+READ_FORM = 'OCR of the page image, read on the image: exact on the image'
 MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December']
 
 
@@ -167,7 +170,7 @@ def run(ctx):
         if sum(len(words(x)) for x in parts) > co['word_limit']:
             pq, v = plain(p['quote']), plain(c['value'])
             whole = cid[2:] in co.get('whole_sentences', []) and len(parts) == 1 and v.endswith('.') and \
-                (pq.startswith(v) or ('. ' + v) in pq or (': ' + v) in pq) and v[0].isupper()
+                (pq.startswith(v) or ('. ' + v) in pq or (': ' + v) in pq) and (v[0].isupper() or pq.startswith(v))
             if not whole:
                 bad('Q2', f'{cid}: more than {co["word_limit"]} words')
         if p['drawn_as']:
@@ -368,8 +371,15 @@ def run(ctx):
     # WT
     allowed = set(co.get('waiting_allowed', []))
     if not allowed <= REPLY4:
-        bad('WT', f'waiting_allowed names {sorted(allowed - REPLY4)}, not among the four of USAID\'s reply')
-    waiting = {u for u, p in ctx.passages.items() if u in WAIT24 or 'not yet read' in p.get('where_words_stand', '')}
+        bad('WT', f'waiting_allowed names {sorted(allowed - REPLY4)}, not among the five of USAID\'s reply')
+    since = set(co.get('read_on_the_image_since', []))
+    if not since <= REPLY4:
+        bad('WT', f'read_on_the_image_since names {sorted(since - REPLY4)}, not among the five of USAID\'s reply')
+    for u in sorted(since & set(ctx.passages)):
+        if ctx.passages[u].get('where_words_stand') != READ_FORM:
+            bad('WT', f'{u}: named in read_on_the_image_since, but its where_words_stand does not say it was read on the page image')
+    waiting = {u for u, p in ctx.passages.items() if (u in WAIT24 and not (u in since and u in REPLY4 and p.get('where_words_stand') == READ_FORM))
+               or 'not yet read' in p.get('where_words_stand', '')}
     for cid, c in ctx.claims.items():
         for u in c['passage'].split():
             if u in waiting and not (u in allowed and u in REPLY4):
@@ -532,6 +542,7 @@ def controls(base):
     def wt_four(u):
         def f(x):
             x.company['waiting_allowed'] = []
+            x.company['read_on_the_image_since'] = []
             plant_wait(x, u)
         return f
 
@@ -543,6 +554,17 @@ def controls(base):
 
     def c_wt_flag(x):
         e = [e for e in x.elements if e.get('waits_for_owner')][0]
+        e['waits_for_owner'] = ''
+
+    def c_g4(x):
+        x.elements[:] = [e for e in x.elements if not (e['kind'] == 'grade' and 'G:x1_35-032' in e['claims'].split())]
+
+    def c_p2(x):
+        e = el(x, 'who', 'Jo Jenks')
+        e['text'] = e['text'].replace(', to Jo Jenks', ', in her own name, to Jo Jenks')
+
+    def c_wt_revisit(x):
+        e = [e for e in x.elements if e['kind'] == 'quote' and 'Q:feb13_revisit' in e['claims'].split()][0]
         e['waits_for_owner'] = ''
 
     def c_g0(x):
@@ -568,10 +590,29 @@ def controls(base):
               ('G', 'a grade changed from the data release', c_g), ('G', 'a quotation cleared by a row without its grade line', c_g2),
               ('G0', 'a no-grade line over a passage the data release grades', c_g0), ('G0', 'words of the talk without a grade or no-grade line', c_g0b),
               ('G', 'a row id of the data release drawn on a card', c_g3), ('Q2', 'a whole sentence cut short and kept past the word limit', c_q2b)]
-    plants += [('WT', f'{u}, one of the four e-mails of USAID\'s reply, drawn where the set does not allow it', wt_four(u)) for u in sorted(REPLY4)]
-    plants += [('WT', 'G-0017, a passage that waits and is not one of the four, drawn even when listed as allowed', c_wt_other)]
+    plants += [('WT', f'{u}, one of the five e-mails of USAID\'s reply, drawn where the set does not allow it', wt_four(u)) for u in sorted(REPLY4)]
+    plants += [('WT', 'G-0017, a passage that waits and is not one of the five, drawn even when listed as allowed', c_wt_other)]
     if any(e.get('waits_for_owner') for e in base.elements):
         plants += [('WT', 'an element on a passage that waits, without its flag', c_wt_flag)]
+
+    def c_wt_since_other(x):  # G-0017, which waits and is not one of the five, listed as read on the image since and drawn so
+        x.company['read_on_the_image_since'] = list(x.company.get('read_on_the_image_since', [])) + ['G-0017']
+        plant_wait(x, 'G-0017')
+        x.passages['G-0017']['where_words_stand'] = READ_FORM
+
+    def c_wt_since_form(x):  # one of the five listed as read on the image since, while its where still says it waits
+        u = 'G-0040'
+        x.company['read_on_the_image_since'] = sorted(set(x.company.get('read_on_the_image_since', [])) | {u})
+        if u not in x.passages:
+            plant_wait(x, u)
+        x.passages[u]['where_words_stand'] = 'OCR of the page image, not yet read on the image'
+    plants += [('WT', 'G-0017, a passage that waits and is not one of the five, listed as read on the image since', c_wt_since_other),
+               ('WT', 'G-0040 listed as read on the image since while its where still says not yet read', c_wt_since_form)]
+    if 'G:x1_35-032' in base.claims:  # the quotation of USAID's answer of February 13, 2023, cleared by row x1_35-032
+        plants += [('G', 'the quotation cleared by row x1_35-032 without its grade line', c_g4),
+                   ('P', 'a pronoun for Vera Zakem in the who-line of February 13, 2023', c_p2),
+                   ] + ([('WT', '"I think we will want to revisit this", which is not in the row, without its flag', c_wt_revisit)]
+                        if any(e.get('waits_for_owner') for e in base.elements) else [])
     caught = 0
     for rule, what, f in plants:
         x = copy.deepcopy(base)

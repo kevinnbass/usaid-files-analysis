@@ -285,11 +285,12 @@ class Build:
                 pcs = ''.join(card.el('piece', '"' + self.inp.quotes[q]['text'] + '"', [self.q_claim(q), sc], cls='pc') for q in b['pieces'])
                 parts.append(f'<div class="qblk {b["bar"]}"><div class="pcs">{pcs}</div>' + self.qsource(card, b['pieces'][0]) + '</div>')
             for qd in b.get('quotes', []):
+                qsc = self.s_claim(qd['scene']) if qd.get('scene') else sc  # a quotation may rest on a scene other than its block's
                 inner = ''
                 if qd.get('note'):
                     nt, nc = self.fill(qd['note'])
-                    inner += card.el('qnote', nt, [sc] + nc, tag='div', cls='qn')
-                inner += '<div class="qt">' + card.el('quote', '"' + self.inp.quotes[qd['q']]['text'] + '"', [self.q_claim(qd['q']), sc]) + '</div>'
+                    inner += card.el('qnote', nt, [qsc] + nc, tag='div', cls='qn')
+                inner += '<div class="qt">' + card.el('quote', '"' + self.inp.quotes[qd['q']]['text'] + '"', [self.q_claim(qd['q']), qsc]) + '</div>'
                 inner += self.qsource(card, qd['q'])
                 parts.append(f'<div class="qblk {b["bar"]}">{inner}</div>')
             for ln in b.get('lines', []):

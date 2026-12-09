@@ -6,9 +6,17 @@
  "word_limit": 25,
  "whole_sentences": [
   "aug_ind",
-  "aug_deplat"
+  "aug_deplat",
+  "sep26_road"
  ],
  "waiting_allowed": [],
+ "read_on_the_image_since": [
+  "G-0033",
+  "G-0035",
+  "G-0040",
+  "G-0048",
+  "G-0050"
+ ],
  "people": {
   "stolkowski": {
    "name": "Daniel Stolkowski",
@@ -90,6 +98,10 @@
     [
      "publication-063",
      2
+    ],
+    [
+     "publication-063",
+     21
     ]
    ],
    "printed_as": "Johnny Walsh / Deputy Assistant Administrator for Democracy, Human Rights, and Governance / U.S. Agency for International Development"
@@ -153,6 +165,54 @@
     ]
    ],
    "printed_as": "srodriguez@usaid.gov Sofia Rodriguez"
+  },
+  "zakem_sep": {
+   "name": "Vera Zakem",
+   "form": "{name}, {role}",
+   "role": "Senior Technology and Policy Advisor",
+   "at": [
+    [
+     "publication-063",
+     33
+    ],
+    [
+     "publication-063",
+     29
+    ],
+    [
+     "publication-063",
+     25
+    ]
+   ],
+   "printed_as": "Vera Zakem / Senior Technology and Policy Advisor / USAID (a signature on publication-063 p. 33, the page of the e-mail of September 27, 2022; and p. 29)"
+  },
+  "jenks": {
+   "name": "Jo Jenks",
+   "form": "{name} of GDI",
+   "role": "",
+   "at": [
+    [
+     "publication-063",
+     42
+    ],
+    [
+     "publication-063",
+     21
+    ]
+   ],
+   "printed_as": "disinformationindex.org Jo Jenks (the To line, publication-063 p. 42)"
+  },
+  "zakem_feb": {
+   "name": "Vera Zakem",
+   "form": "{name}, {role}",
+   "role": "Chief Digital Democracy and Rights Officer",
+   "at": [
+    [
+     "publication-063",
+     45
+    ]
+   ],
+   "printed_as": "Vera Zakem / Chief Digital Democracy and Rights Officer / USAID | www.usaid.gov/democracy (the signature block that closes the e-mail of February 13, 2023, publication-063 p. 45)"
   }
  },
  "redacted": {

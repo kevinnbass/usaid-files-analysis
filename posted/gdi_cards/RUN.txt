@@ -1,5 +1,5 @@
 RUN.txt: the trial of posted/gdi_cards/ (paths: <trial> the trial folder, <data> the data repository, <python> a Python with playwright 1.62.0 and Pillow 12.3.0)
-started 2026-12-09T22:35:01Z; the command ended 2026-12-09T22:35:11Z; the checks ended 2026-12-09T22:35:13Z (clock: date -u)
+started 2026-12-09T23:34:25Z; the command ended 2026-12-09T23:34:36Z; the checks ended 2026-12-09T23:34:38Z (clock: date -u)
 <trial>/analysis: an otherwise empty folder holding a copy of this pack at posted/gdi_cards/ (without RUN.txt, PACK.tsv and SHA256SUMS.txt), made read-only before the command
 <data>: the data repository at release data-v1.2, read-only use
 browser: Google Chrome 158.0.8127.88 
@@ -8,15 +8,15 @@ environment of the shell (all of it): PATH=<python>/bin:/usr/bin:/bin HOME=<tria
 the command, as written in REPRODUCE.md ("## The command"), run with bash -e:
   python3 -I -B "$ANALYSIS/posted/gdi_cards/build/build_gdi_cards.py" --data "$DATA" --out "$OUT/cards" --png --browser chrome
   (cd "$OUT" && sha256sum -c "$ANALYSIS/posted/gdi_cards/build/EXPECTED.sha256")
-  for i in 1 2 3 4 5 6 7 8 9 10; do cp "$OUT/cards/card-$i.png" "$OUT/gdi_card_$(printf %02d "$i").png"; done
+  for i in 1 2 3 4 5 6 7 8 9 10 11; do cp "$OUT/cards/card-$i.png" "$OUT/gdi_card_$(printf %02d "$i").png"; done
   cp "$OUT/cards/set-long.png" "$OUT/gdi_cards_all_in_one.png"
-  for i in 1 2 3 4 5 6 7 8 9 10; do cmp "$OUT/cards/card-$i.png" "$ANALYSIS/posted/gdi_cards/gdi_card_$(printf %02d "$i").png"; done
+  for i in 1 2 3 4 5 6 7 8 9 10 11; do cmp "$OUT/cards/card-$i.png" "$ANALYSIS/posted/gdi_cards/gdi_card_$(printf %02d "$i").png"; done
   cmp "$OUT/cards/set-long.png" "$ANALYSIS/posted/gdi_cards/gdi_cards_all_in_one.png"
 exit status 0
 its output:
-  cards 10; elements 315; claims 187
-  counts n_passages=40 n_pages=23 n_docs=8 n_files=459 n_image=13 n_transcript=11 n_rows=2 n_wait=0
-  captured 10 cards with google-chrome 158.0.8127.88: card-1.png 1290x3612, card-2.png 1290x5196, card-3.png 1290x3462, card-4.png 1290x4536, card-5.png 1290x4389, card-6.png 1290x4815, card-7.png 1290x4620, card-8.png 1290x4953, card-9.png 1290x4464, card-10.png 1290x3294
+  cards 11; elements 349; claims 211
+  counts n_passages=46 n_pages=28 n_docs=8 n_files=459 n_image=18 n_transcript=11 n_rows=3 n_wait=0
+  captured 11 cards with google-chrome 158.0.8127.88: card-1.png 1290x3612, card-2.png 1290x5196, card-3.png 1290x3462, card-4.png 1290x4536, card-5.png 1290x4389, card-6.png 1290x4815, card-7.png 1290x4620, card-8.png 1290x4953, card-9.png 1290x4464, card-10.png 1290x4923, card-11.png 1290x3492
   cards/card-1.html: OK
   cards/card-2.html: OK
   cards/card-3.html: OK
@@ -27,6 +27,7 @@ its output:
   cards/card-8.html: OK
   cards/card-9.html: OK
   cards/card-10.html: OK
+  cards/card-11.html: OK
   cards/elements.tsv: OK
   cards/claims.tsv: OK
   cards/card-1.png: OK
@@ -39,6 +40,7 @@ its output:
   cards/card-8.png: OK
   cards/card-9.png: OK
   cards/card-10.png: OK
+  cards/card-11.png: OK
   cards/set-long.png: OK
 
 the check, as written in REPRODUCE.md ("## How to check every element"), run with bash -e:
@@ -65,7 +67,7 @@ its output:
   G: ok
   G0: ok
   WT: ok
-  CHECK PASS 315 elements
+  CHECK PASS 349 elements
   control Q1: a quotation altered on the card and in its claim: reported (Q:dec14_review: not word for word in passage G-0151)
   control Q1: a quotation without a claim added to a headline: reported (c1.headline33: quotation "Deplatform" has no quote claim)
   control Q2: a quotation lengthened past the word limit: reported (Q:aug_defund: more than 25 words)
@@ -92,16 +94,21 @@ its output:
   control W: GDI's sentence called USAID's words: reported (c9.whose10: calls the words USAID's)
   control W: a question of the talk without its whose-words line: reported (card 5: words of G-0134 without a whose-words line naming Speaker A)
   control G: a grade changed from the data release: reported (c9.grade21: the grade of x1_12-019 is not the data release's)
-  control G: a quotation cleared by a row without its grade line: reported (card 9: a quotation cleared by row x1_12-020 without a grade line naming it)
+  control G: a quotation cleared by a row without its grade line: reported (card 9: a quotation cleared by row x1_12-021 without a grade line naming it)
   control G0: a no-grade line over a passage the data release grades: reported (card 3: words of G-0101 with neither a grade line nor a no-grade line)
-  control G0: words of the talk without a grade or no-grade line: reported (card 4: words of G-0111 with neither a grade line nor a no-grade line)
+  control G0: words of the talk without a grade or no-grade line: reported (card 4: words of G-0128 with neither a grade line nor a no-grade line)
   control G: a row id of the data release drawn on a card: reported (c9.grade21: a row id of the data release drawn on a card)
   control Q2: a whole sentence cut short and kept past the word limit: reported (Q:aug_ind: more than 25 words)
-  control WT: G-0033, one of the four e-mails of USAID's reply, drawn where the set does not allow it: reported (Q:planted_G-0033: rests on G-0033, which waits for its reading on the page image)
-  control WT: G-0035, one of the four e-mails of USAID's reply, drawn where the set does not allow it: reported (Q:planted_G-0035: rests on G-0035, which waits for its reading on the page image)
-  control WT: G-0048, one of the four e-mails of USAID's reply, drawn where the set does not allow it: reported (Q:planted_G-0048: rests on G-0048, which waits for its reading on the page image)
-  control WT: G-0050, one of the four e-mails of USAID's reply, drawn where the set does not allow it: reported (Q:planted_G-0050: rests on G-0050, which waits for its reading on the page image)
-  control WT: G-0017, a passage that waits and is not one of the four, drawn even when listed as allowed: reported (waiting_allowed names ['G-0017'], not among the four of USAID's reply)
-  CONTROL PASS: 36 of 36 changes reported
+  control WT: G-0033, one of the five e-mails of USAID's reply, drawn where the set does not allow it: reported (S:s10: rests on G-0033, which waits for its reading on the page image and is not)
+  control WT: G-0035, one of the five e-mails of USAID's reply, drawn where the set does not allow it: reported (S:s10: rests on G-0033, which waits for its reading on the page image and is not)
+  control WT: G-0040, one of the five e-mails of USAID's reply, drawn where the set does not allow it: reported (S:s10: rests on G-0033, which waits for its reading on the page image and is not)
+  control WT: G-0048, one of the five e-mails of USAID's reply, drawn where the set does not allow it: reported (S:s10: rests on G-0033, which waits for its reading on the page image and is not)
+  control WT: G-0050, one of the five e-mails of USAID's reply, drawn where the set does not allow it: reported (S:s10: rests on G-0033, which waits for its reading on the page image and is not)
+  control WT: G-0017, a passage that waits and is not one of the five, drawn even when listed as allowed: reported (waiting_allowed names ['G-0017'], not among the five of USAID's reply)
+  control WT: G-0017, a passage that waits and is not one of the five, listed as read on the image since: reported (read_on_the_image_since names ['G-0017'], not among the five of USAID's reply)
+  control WT: G-0040 listed as read on the image since while its where still says not yet read: reported (G-0040: named in read_on_the_image_since, but its where_words_stand does not say)
+  control G: the quotation cleared by row x1_35-032 without its grade line: reported (card 10: a quotation cleared by row x1_35-032 without a grade line naming it)
+  control P: a pronoun for Vera Zakem in the who-line of February 13, 2023: reported (c10.who22: pronoun 'her')
+  CONTROL PASS: 41 of 41 changes reported
 
 files written or changed in the analysis copy: 0

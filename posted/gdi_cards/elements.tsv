@@ -34,7 +34,7 @@ c1.kicker32	1	kicker	Date by date, in the agency's own files	S:s1 S:s2 S:s4 S:s5
 c1.headline33	1	headline	"USAID asked Danny Rogers of GDI to give a talk for the agency. At the talk, on Breitbart News: ""they're certainly on our radar ... as a high-risk outlet"". Then GDI proposed ""Defund"" for media in Moldova, Zambia and Armenia"	S:s1 S:s2 S:s4 S:s5 S:s8 S:s9 R:rogers Q:bb_radar_s Q:aug_defund_w N:rogers N:drrogers O:USAID O:GDI O:Breitbart_News O:Moldova O:Zambia O:Armenia
 c1.foot34	1	foot	Source: the 459 files usaid.gov posted as the USAID Files (data release v1.2). Quotations are word for word; each carries its file, page and the date its page prints (for the talk, the date in the video's posted title).	C:n_files F:source_line O:USAID
 c1.mast35	1	mast	The USAID Files · USAID and GDI	F:series O:USAID O:GDI
-c1.pagenum36	1	pagenum	1 / 10	C:cards
+c1.pagenum36	1	pagenum	1 / 11	C:cards
 c2.label01	2	label	The invitation, in USAID's own e-mail	S:s1 O:USAID
 c2.who02	2	who	Daniel Stolkowski, USAID Office of Security (the signature), to Danny Rogers. The file is posted as My Work Email Address.	S:s1 R:stolkowski T:publication-072 N:stolkowski N:rogers N:drrogers O:USAID
 c2.quote03	2	quote	"""Please let me know if you'd like to build out a 1 hour webinar that will be open to all of USAID."""	Q:nov14_web S:s1
@@ -70,7 +70,7 @@ c2.kicker32	2	kicker	The e-mails of November and December 2021	S:s1 S:s2
 c2.headline33	2	headline	"USAID asked Danny Rogers of GDI to ""build out a 1 hour webinar that will be open to all of USAID"". The notice of the talk: ""This will be sent to thousands of people"""	S:s1 S:s2 R:rogers Q:nov14_web_s Q:dec14_s N:rogers N:drrogers O:USAID O:GDI
 c2.foot34	2	foot	Source: the 459 files usaid.gov posted as the USAID Files (data release v1.2). Quotations are word for word; each carries its file, page and the date its page prints (for the talk, the date in the video's posted title).	C:n_files F:source_line O:USAID
 c2.mast35	2	mast	The USAID Files · USAID and GDI	F:series O:USAID O:GDI
-c2.pagenum36	2	pagenum	2 / 10	C:cards
+c2.pagenum36	2	pagenum	2 / 11	C:cards
 c3.label01	3	label	The host introduces the guest	S:s3
 c3.whose02	3	whose	The host, whom the transcript does not name. The video is posted as Information Disorder and Its Threat to Democracy (2022-01-05 at 10 00 GMT-8).	S:s3 W:G-0101 T:publication-066
 c3.quote03	3	quote	"""it's my pleasure to introduce today's guest speaker, Dr. Daniel Rogers. Dr. Rogers is the co-founder and executive director at the Global Disinformation Index"""	Q:talk_intro S:s3
@@ -92,7 +92,7 @@ c3.kicker18	3	kicker	The talk: January 5, 2022, as the posted title gives it	S:s
 c3.headline19	3	headline	"USAID's guest speaker from GDI: ""this really is fifth-generation warfare that we are currently experiencing"""	S:s3 Q:war O:USAID O:GDI
 c3.foot20	3	foot	Source: the 459 files usaid.gov posted as the USAID Files (data release v1.2). Quotations are word for word; each carries its file, page and the date its page prints (for the talk, the date in the video's posted title).	C:n_files F:source_line O:USAID
 c3.mast21	3	mast	The USAID Files · USAID and GDI	F:series O:USAID O:GDI
-c3.pagenum22	3	pagenum	3 / 10	C:cards
+c3.pagenum22	3	pagenum	3 / 11	C:cards
 c4.label01	4	label	On Breitbart News, p. 2 of the transcript	S:s4 O:Breitbart_News
 c4.whose02	4	whose	Dr. Daniel Rogers, co-founder and executive director at the Global Disinformation Index, as the checked passages give the speaker.	S:s4 W:G-0108 R:drrogers N:rogers N:drrogers O:Global_Disinformation_Index
 c4.qnote03	4	qnote	"Breitbart News, the speaker says, is ""widely considered"" by ""the community at this point"" to be:"	S:s4 Q:bb_widely Q:bb_community O:Breitbart_News
@@ -121,7 +121,7 @@ c4.kicker25	4	kicker	The talk: January 5, 2022, as the posted title gives it	S:s
 c4.headline26	4	headline	"At USAID's talk, the speaker from GDI on Breitbart News: ""they're certainly on our radar ... as a high-risk outlet"""	S:s4 Q:bb_radar_s O:USAID O:GDI O:Breitbart_News
 c4.foot27	4	foot	Source: the 459 files usaid.gov posted as the USAID Files (data release v1.2). Quotations are word for word; each carries its file, page and the date its page prints (for the talk, the date in the video's posted title).	C:n_files F:source_line O:USAID
 c4.mast28	4	mast	The USAID Files · USAID and GDI	F:series O:USAID O:GDI
-c4.pagenum29	4	pagenum	4 / 10	C:cards
+c4.pagenum29	4	pagenum	4 / 11	C:cards
 c5.label01	5	label	The first words of the questions, p. 4	S:s5
 c5.whose02	5	whose	Speaker B, the transcript's label for the voice that leads the questions; the transcript prints no full name in this turn.	S:s5 W:G-0124
 c5.quote03	5	quote	"""The work you're doing is amazing. The analysis you presented is amazing"""	Q:qa_praise S:s5
@@ -150,7 +150,7 @@ c5.kicker25	5	kicker	The talk: January 5, 2022, as the posted title gives it	S:s
 c5.headline26	5	headline	"A question at the talk: ""And because we are USAID"". The speaker from GDI, on the platforms: ""taking away this ridiculous immunity"""	S:s5 Q:usaid_q_s Q:imm_s O:GDI
 c5.foot27	5	foot	Source: the 459 files usaid.gov posted as the USAID Files (data release v1.2). Quotations are word for word; each carries its file, page and the date its page prints (for the talk, the date in the video's posted title).	C:n_files F:source_line O:USAID
 c5.mast28	5	mast	The USAID Files · USAID and GDI	F:series O:USAID O:GDI
-c5.pagenum29	5	pagenum	5 / 10	C:cards
+c5.pagenum29	5	pagenum	5 / 11	C:cards
 c6.label01	6	label	The title slide, p. 1	S:s6
 c6.who02	6	who	The deck is posted as GDI - D Rogers - USAID. Its title slide, piece by piece:	S:s6 T:publication-064 N:rogers N:drrogers O:USAID O:GDI
 c6.piece03	6	piece	"""Information Disorder and Its Threat to Democracy"""	Q:d1_title S:s6
@@ -193,7 +193,7 @@ c6.kicker39	6	kicker	GDI's deck, January 2022	S:s6 O:GDI
 c6.headline40	6	headline	"In GDI's deck, slides 6 and 8 show BREITBART pages under ""Adversarial Narratives"" and ""Examples of Pernicious Adversarial Narratives"""	S:s6 Q:d6_title Q:d8_title O:GDI O:BREITBART
 c6.foot41	6	foot	Source: the 459 files usaid.gov posted as the USAID Files (data release v1.2). Quotations are word for word; each carries its file, page and the date its page prints (for the talk, the date in the video's posted title).	C:n_files F:source_line O:USAID
 c6.mast42	6	mast	The USAID Files · USAID and GDI	F:series O:USAID O:GDI
-c6.pagenum43	6	pagenum	6 / 10	C:cards
+c6.pagenum43	6	pagenum	6 / 11	C:cards
 c7.label01	7	label	Slide 4, p. 4	S:s7
 c7.quote02	7	quote	"""Winning in narrative conflict requires a new approach that rapidly identifies and persistently outs the sources of disinformation."""	Q:d4_outs S:s7
 c7.qsource03	7	qsource	GDI - D Rogers - USAID, p. 4 · deck dated January 2022 · read on the page image	T:publication-064 Q:d4_outs D:deck N:rogers N:drrogers O:USAID O:GDI
@@ -228,7 +228,7 @@ c7.kicker31	7	kicker	GDI's deck, January 2022	S:s7 O:GDI
 c7.headline32	7	headline	"GDI's deck on GDI's work: ""Along with our partners, we've redirected nearly $100M worth of ad revenue away from disinformation and toward quality journalism."""	S:s7 Q:d14_100m O:GDI
 c7.foot33	7	foot	Source: the 459 files usaid.gov posted as the USAID Files (data release v1.2). Quotations are word for word; each carries its file, page and the date its page prints (for the talk, the date in the video's posted title).	C:n_files F:source_line O:USAID
 c7.mast34	7	mast	The USAID Files · USAID and GDI	F:series O:USAID O:GDI
-c7.pagenum35	7	pagenum	7 / 10	C:cards
+c7.pagenum35	7	pagenum	7 / 11	C:cards
 c8.label01	8	label	The introduction, June 10, 2022	S:s8
 c8.who02	8	who	A person at the Office of the Director of National Intelligence whose name the files redact, writing to GDI. The file is posted as Introduction at USAID on Democracy; the office stands in the signature (p. 2).	S:s8 T:publication-063 O:USAID O:GDI O:Office_of_the_Director_of_National_Intelligence
 c8.quote03	8	quote	"""I'm writing to introduce my friend Johnny Walsh, DAA for Democracy, Human Rights, and Governance at USAID."""	Q:jun10_intro S:s8
@@ -237,7 +237,7 @@ c8.quote05	8	quote	"""As I mentioned GDI is the best organization I know working
 c8.qsource06	8	qsource	Introduction at USAID on Democracy, p. 1 · e-mail of June 10, 2022 · read on the page image	T:publication-063 Q:jun10_best D:jun10 O:USAID
 c8.limit07	8	limit	The introduction is this person's act. The signature on p. 2 prints the role drawn here: Johnny Walsh, Deputy Assistant Administrator for Democracy, Human Rights, and Governance.	S:s8 R:walsh N:walsh
 c8.label08	8	label	The call set up, June 16, 2022	S:s8
-c8.who09	8	who	Anna Ingram, writing from a disinformationindex.org address, to Danny Rogers, with Vera Zakem, Johnny Walsh and Sofia Rodriguez (usaid.gov addresses) in copy.	S:s8 R:ingram N:rogers N:drrogers N:walsh N:ingram N:zakem N:rodriguez
+c8.who09	8	who	Anna Ingram, writing from a disinformationindex.org address, to Danny Rogers, with Vera Zakem, Johnny Walsh and Sofia Rodriguez (usaid.gov addresses) in copy.	S:s8 R:ingram N:rogers N:drrogers N:walsh N:ingram N:zakem N:rodriguez N:zakem_sep N:zakem_feb
 c8.quote10	8	quote	"""Morning everyone, I have now circulated the invite (thank you Sofie for being so quick to reply!)"""	Q:jun16_invite S:s8
 c8.qsource11	8	qsource	Introduction at USAID on Democracy, p. 12 · e-mail of June 16, 2022 · read on the page image	T:publication-063 Q:jun16_invite D:jun16 O:USAID
 c8.limit12	8	limit	These pages do not show what was said on the call.	S:s8
@@ -249,7 +249,7 @@ c8.quote17	8	quote	"""we'd love to hear your reactions, and better yet a one-pag
 c8.qsource18	8	qsource	Great Talking to You (GDI), p. 1 · e-mail of July 14, 2022	T:publication-071 Q:jul14_onepager D:jul14w O:GDI
 c8.limit19	8	limit	The page lists the ten countries under the e-mail. A list sent and a one-pager asked for.	S:s8
 c8.label20	8	label	GDI's answer, the same day	S:s8 O:GDI
-c8.who21	8	who	Danny Rogers, writing from a disinformationindex.org address, to Johnny Walsh and Vera Zakem.	S:s8 N:rogers N:drrogers N:walsh N:zakem
+c8.who21	8	who	Danny Rogers, writing from a disinformationindex.org address, to Johnny Walsh and Vera Zakem.	S:s8 N:rogers N:drrogers N:walsh N:zakem N:zakem_sep N:zakem_feb
 c8.quote22	8	quote	"""We'll put together a concept note focused on the countries you outlined, so thank you for the list."""	Q:jul14_note S:s8
 c8.qsource23	8	qsource	Great Talking to You (GDI), p. 1 · e-mail of July 14, 2022	T:publication-071 Q:jul14_note D:jul14r O:GDI
 c8.limit24	8	limit	A concept note promised.	S:s8
@@ -258,7 +258,7 @@ c8.kicker26	8	kicker	The e-mails of June 10 to July 14, 2022	S:s8
 c8.headline27	8	headline	"Johnny Walsh of USAID was introduced to GDI in June 2022. In July, Walsh sent GDI ""the 10 countries we particularly have in mind"""	S:s8 Q:jul14_ten_s N:walsh O:USAID O:GDI
 c8.foot28	8	foot	Source: the 459 files usaid.gov posted as the USAID Files (data release v1.2). Quotations are word for word; each carries its file, page and the date its page prints (for the talk, the date in the video's posted title).	C:n_files F:source_line O:USAID
 c8.mast29	8	mast	The USAID Files · USAID and GDI	F:series O:USAID O:GDI
-c8.pagenum30	8	pagenum	8 / 10	C:cards
+c8.pagenum30	8	pagenum	8 / 11	C:cards
 c9.label01	9	label	A proposal, in GDI's own note	S:s9 O:GDI
 c9.who02	9	who	The note is posted as GDI Concept Note for USAID. Its first line, and p. 2:	S:s9 T:publication-065 O:USAID O:GDI
 c9.quote03	9	quote	"""Concept note prepared for USAID – August 2022"""	Q:aug_head S:s9
@@ -286,31 +286,65 @@ c9.kicker24	9	kicker	GDI's concept note, August 2022	S:s9 O:GDI
 c9.headline25	9	headline	"GDI proposed to USAID three things to do with the platforms: ""Defund"", ""Downrank"", ""Deplatform"""	S:s9 Q:aug_defund_w Q:aug_downrank_w Q:aug_deplat_w O:USAID O:GDI
 c9.foot26	9	foot	Source: the 459 files usaid.gov posted as the USAID Files (data release v1.2). Quotations are word for word; each carries its file, page and the date its page prints (for the talk, the date in the video's posted title).	C:n_files F:source_line O:USAID
 c9.mast27	9	mast	The USAID Files · USAID and GDI	F:series O:USAID O:GDI
-c9.pagenum28	9	pagenum	9 / 10	C:cards
-c10.sec01	10	sec	What was read	F:sec_read
-c10.read02	10	read	These cards quote 40 passages from 23 pages of 8 files, of the 459 files usaid.gov posted. Each quoted page was read whole.	C:n_passages C:n_pages C:n_docs C:n_files C:n_image C:n_transcript C:n_rows C:n_wait
-c10.read03	10	read	13 of those passages were read on the page image (the slides and scanned e-mails); 11 are a machine transcript of the posted video, checked by a second machine transcription; 2 are quoted from rows of the data release.	C:n_passages C:n_pages C:n_docs C:n_files C:n_image C:n_transcript C:n_rows C:n_wait
-c10.read04	10	read	Each date is the one the page prints; the date of the talk stands only in the video's posted title.	C:n_passages C:n_pages C:n_docs C:n_files C:n_image C:n_transcript C:n_rows C:n_wait
-c10.read05	10	read	People are named as the pages print them, with a title only where a page prints one. The person who wrote the introduction of June 10, 2022 is not named: the files redact the name.	C:n_passages C:n_pages C:n_docs C:n_files C:n_image C:n_transcript C:n_rows C:n_wait
-c10.sec06	10	sec	What these passages do not show	F:sec_not
-c10.not_show07	10	not_show	In the checked passages there is none in which USAID pays GDI or accepts the concept note.	F:not_show O:USAID O:GDI
-c10.not_show08	10	not_show	The talk's quotations are what was said there, in a machine transcript; what a speaker said is not an act of USAID.	F:not_show O:USAID
-c10.not_show09	10	not_show	"The deck and the concept note are GDI's words. ""Defund"", ""Downrank"" and ""Deplatform"" are proposals in GDI's note, not things shown done."	F:not_show Q:aug_defund_w Q:aug_downrank_w Q:aug_deplat_w O:GDI
-c10.not_show10	10	not_show	The introduction of June 2022 is the act of a person at the Office of the Director of National Intelligence whose name the files redact.	F:not_show O:Office_of_the_Director_of_National_Intelligence X:redacted
-c10.not_show11	10	not_show	USAID's own acts in these passages: the invitations and requests to Danny Rogers, the scheduling, hosting the talk, and the list of ten countries.	F:not_show N:rogers N:drrogers O:USAID
-c10.not_show12	10	not_show	Later e-mails on the concept note, of September 2022 to February 2023, are not quoted on these cards.	F:not_show
-c10.not_show13	10	not_show	The administration chose which files to post, so nothing here is a share of USAID's dealings with GDI.	F:not_show O:USAID O:GDI
-c10.sec14	10	sec	The files quoted on these cards, by posted title · 8	C:n_docs
-c10.file15	10	file	Draft Notice to All USAID	T:publication-068 O:USAID
-c10.file16	10	file	GDI - D Rogers - USAID	T:publication-064 N:rogers N:drrogers O:USAID O:GDI
-c10.file17	10	file	GDI Concept Note for USAID	T:publication-065 O:USAID O:GDI
-c10.file18	10	file	Good News: Agency-Wide Date Change	T:publication-070
-c10.file19	10	file	Great Talking to You (GDI)	T:publication-071 O:GDI
-c10.file20	10	file	Information Disorder and Its Threat to Democracy (2022-01-05 at 10 00 GMT-8)	T:publication-066
-c10.file21	10	file	Introduction at USAID on Democracy	T:publication-063 O:USAID
-c10.file22	10	file	My Work Email Address	T:publication-072
-c10.kicker23	10	kicker	The last card	F:last_head
-c10.headline24	10	headline	What was read, and what these passages do not show	F:last_head
-c10.foot25	10	foot	Source: the 459 files usaid.gov posted as the USAID Files (data release v1.2). Quotations are word for word; each carries its file, page and the date its page prints (for the talk, the date in the video's posted title).	C:n_files F:source_line O:USAID
-c10.mast26	10	mast	The USAID Files · USAID and GDI	F:series O:USAID O:GDI
-c10.pagenum27	10	pagenum	10 / 10	C:cards
+c9.pagenum28	9	pagenum	9 / 11	C:cards
+c10.label01	10	label	Walsh to Zakem, September 26, 2022	S:s10 N:walsh N:zakem N:zakem_sep N:zakem_feb
+c10.who02	10	who	Johnny Walsh, Deputy Assistant Administrator for Democracy, Human Rights, and Governance (a signature on p. 21), to Vera Zakem, with GDI's follow-up on the concept note. The file is posted as Introduction at USAID on Democracy.	S:s10 R:walsh T:publication-063 N:walsh N:zakem N:zakem_sep N:zakem_feb O:USAID O:GDI
+c10.quote03	10	quote	"""Any reactions? Seems oddly vague about what they'd do"""	Q:sep26_vague S:s10
+c10.qsource04	10	qsource	Introduction at USAID on Democracy, p. 21 · e-mail of September 26, 2022 · read on the page image	T:publication-063 Q:sep26_vague D:sep26a O:USAID
+c10.label05	10	label	Zakem's answer, the same day	S:s10 N:zakem N:zakem_sep N:zakem_feb
+c10.who06	10	who	Vera Zakem, to Johnny Walsh (usaid.gov addresses).	S:s10 N:walsh N:zakem N:zakem_sep N:zakem_feb
+c10.quote07	10	quote	"""This is not what we need right now at all."""	Q:sep26_not S:s10
+c10.qsource08	10	qsource	Introduction at USAID on Democracy, p. 25 · e-mail of September 26, 2022 · read on the page image	T:publication-063 Q:sep26_not D:sep26b O:USAID
+c10.quote09	10	quote	"""I'm introducing the agency about another capability that is desperately needed."""	Q:sep26_other S:s10
+c10.qsource10	10	qsource	Introduction at USAID on Democracy, p. 25 · e-mail of September 26, 2022 · read on the page image	T:publication-063 Q:sep26_other D:sep26b O:USAID
+c10.qnote11	10	qnote	Later the same day, a second e-mail from Zakem to Walsh:	S:s10 N:walsh N:zakem N:zakem_sep N:zakem_feb
+c10.quote12	10	quote	"""this is something we can explore down the road, but what the agency needs is a social media analytics capability to help with risk and programs."""	Q:sep26_road S:s10
+c10.qsource13	10	qsource	Introduction at USAID on Democracy, p. 29 · e-mail of September 26, 2022 · read on the page image	T:publication-063 Q:sep26_road D:sep26c O:USAID
+c10.label14	10	label	The next day, September 27, 2022	S:s10
+c10.who15	10	who	Vera Zakem, Senior Technology and Policy Advisor (a signature on p. 33), to Johnny Walsh.	S:s10 R:zakem_sep N:walsh N:zakem N:zakem_sep N:zakem_feb
+c10.quote16	10	quote	"""I still don't see the immediate value added"""	Q:sep27_value S:s10
+c10.qsource17	10	qsource	Introduction at USAID on Democracy, p. 33 · e-mail of September 27, 2022 · read on the page image	T:publication-063 Q:sep27_value D:sep27 O:USAID
+c10.qnote18	10	qnote	The same sentence goes on:	S:s10
+c10.quote19	10	quote	"""this will need to be run not by us but by EE and the missions"""	Q:sep27_run S:s10
+c10.qsource20	10	qsource	Introduction at USAID on Democracy, p. 33 · e-mail of September 27, 2022 · read on the page image	T:publication-063 Q:sep27_run D:sep27 O:USAID
+c10.label21	10	label	To GDI, February 13, 2023, in USAID's own e-mail	S:s10r O:USAID O:GDI
+c10.who22	10	who	Vera Zakem, Chief Digital Democracy and Rights Officer (the signature block that closes the e-mail, p. 45), to Jo Jenks of GDI.	S:s10r R:zakem_feb R:jenks N:zakem N:zakem_sep N:jenks N:zakem_feb O:GDI
+c10.quote23	10	quote	"""I think we will want to revisit this"""	Q:feb13_revisit S:s10
+c10.qsource24	10	qsource	Introduction at USAID on Democracy, p. 42 · e-mail of February 13, 2023 · read on the page image	T:publication-063 Q:feb13_revisit D:feb13 O:USAID
+c10.quote25	10	quote	"""this will need to wait until after the Summit for Democracy"""	Q:feb13_wait S:s10r
+c10.qsource26	10	qsource	Introduction at USAID on Democracy, p. 42 · e-mail of February 13, 2023	T:publication-063 Q:feb13_wait D:feb13r O:USAID
+c10.grade27	10	grade	In the record: done (the answer as USAID sent it).	S:s10r G:x1_35-032 O:USAID
+c10.limit28	10	limit	"A reply that puts the note off. In the checked passages there is none in which USAID accepts the concept note or ends the matter; ""revisit"" is the page's word."	S:s10r Q:feb13_revisit_w S:s10 O:USAID
+c10.key29	10	key	Each quotation is word for word from its page. An orange bar marks words of USAID's own e-mails, written from a usaid.gov address; a grey bar, words of GDI or others, and every word said at the talk.	F:key_line O:USAID O:GDI
+c10.kicker30	10	kicker	The e-mails of September 2022 to February 2023	S:s10 S:s10r
+c10.headline31	10	headline	"Zakem answers Walsh: ""This is not what we need right now at all."" To GDI, in February 2023: ""this will need to wait until after the Summit for Democracy"""	S:s10 S:s10r Q:sep26_not Q:feb13_wait N:walsh N:zakem N:zakem_sep N:zakem_feb O:GDI
+c10.foot32	10	foot	Source: the 459 files usaid.gov posted as the USAID Files (data release v1.2). Quotations are word for word; each carries its file, page and the date its page prints (for the talk, the date in the video's posted title).	C:n_files F:source_line O:USAID
+c10.mast33	10	mast	The USAID Files · USAID and GDI	F:series O:USAID O:GDI
+c10.pagenum34	10	pagenum	10 / 11	C:cards
+c11.sec01	11	sec	What was read	F:sec_read
+c11.read02	11	read	These cards quote 46 passages from 28 pages of 8 files, of the 459 files usaid.gov posted. Each quoted page was read whole.	C:n_passages C:n_pages C:n_docs C:n_files C:n_image C:n_transcript C:n_rows C:n_wait
+c11.read03	11	read	18 of those passages were read on the page image (the slides and scanned e-mails); 11 are a machine transcript of the posted video, checked by a second machine transcription; 3 are quoted from rows of the data release.	C:n_passages C:n_pages C:n_docs C:n_files C:n_image C:n_transcript C:n_rows C:n_wait
+c11.read04	11	read	Each date is the one the page prints; the date of the talk stands only in the video's posted title.	C:n_passages C:n_pages C:n_docs C:n_files C:n_image C:n_transcript C:n_rows C:n_wait
+c11.read05	11	read	People are named as the pages print them, with a title only where a page prints one. The person who wrote the introduction of June 10, 2022 is not named: the files redact the name.	C:n_passages C:n_pages C:n_docs C:n_files C:n_image C:n_transcript C:n_rows C:n_wait
+c11.sec06	11	sec	What these passages do not show	F:sec_not
+c11.not_show07	11	not_show	In the checked passages there is none in which USAID pays GDI or accepts the concept note.	F:not_show O:USAID O:GDI
+c11.not_show08	11	not_show	The talk's quotations are what was said there, in a machine transcript; what a speaker said is not an act of USAID.	F:not_show O:USAID
+c11.not_show09	11	not_show	"The deck and the concept note are GDI's words. ""Defund"", ""Downrank"" and ""Deplatform"" are proposals in GDI's note, not things shown done."	F:not_show Q:aug_defund_w Q:aug_downrank_w Q:aug_deplat_w O:GDI
+c11.not_show10	11	not_show	The introduction of June 2022 is the act of a person at the Office of the Director of National Intelligence whose name the files redact.	F:not_show O:Office_of_the_Director_of_National_Intelligence X:redacted
+c11.not_show11	11	not_show	USAID's own acts in these passages: the invitations and requests to Danny Rogers, the scheduling, hosting the talk, and the list of ten countries; on card 10, its replies on the concept note.	F:not_show S:s10 N:rogers N:drrogers O:USAID
+c11.not_show12	11	not_show	"Card 10 quotes USAID's own e-mails on the concept note, of September 2022 to February 2023: Vera Zakem writes to Johnny Walsh: ""This is not what we need right now at all."" In February 2023, Zakem tells GDI: ""this will need to wait until after the Summit for Democracy"". These passages show the note put off; in the checked passages there is none in which it is taken up or ended."	F:not_show Q:sep26_not Q:feb13_wait S:s10 N:walsh N:zakem N:zakem_sep N:zakem_feb O:USAID O:GDI
+c11.not_show13	11	not_show	The administration chose which files to post, so nothing here is a share of USAID's dealings with GDI.	F:not_show O:USAID O:GDI
+c11.sec14	11	sec	The files quoted on these cards, by posted title · 8	C:n_docs
+c11.file15	11	file	Draft Notice to All USAID	T:publication-068 O:USAID
+c11.file16	11	file	GDI - D Rogers - USAID	T:publication-064 N:rogers N:drrogers O:USAID O:GDI
+c11.file17	11	file	GDI Concept Note for USAID	T:publication-065 O:USAID O:GDI
+c11.file18	11	file	Good News: Agency-Wide Date Change	T:publication-070
+c11.file19	11	file	Great Talking to You (GDI)	T:publication-071 O:GDI
+c11.file20	11	file	Information Disorder and Its Threat to Democracy (2022-01-05 at 10 00 GMT-8)	T:publication-066
+c11.file21	11	file	Introduction at USAID on Democracy	T:publication-063 O:USAID
+c11.file22	11	file	My Work Email Address	T:publication-072
+c11.kicker23	11	kicker	The last card	F:last_head
+c11.headline24	11	headline	What was read, and what these passages do not show	F:last_head
+c11.foot25	11	foot	Source: the 459 files usaid.gov posted as the USAID Files (data release v1.2). Quotations are word for word; each carries its file, page and the date its page prints (for the talk, the date in the video's posted title).	C:n_files F:source_line O:USAID
+c11.mast26	11	mast	The USAID Files · USAID and GDI	F:series O:USAID O:GDI
+c11.pagenum27	11	pagenum	11 / 11	C:cards
