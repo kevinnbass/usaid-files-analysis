@@ -1,0 +1,32 @@
+id	kind	value	row	document	page	page_source	header_line	nature	split	basis
+S:sn	scene	e-mail		publication-038	1			report	no	scenes.tsv: what the scene's words are (nature) and whether the row's platforms fit is split
+F:label.1.sn	fixed	The White House note the thread answers								story.tsv
+R:p_ostp:a	role	Assistant Director for Health Technologies, White House Office of Science and Technology Policy		publication-038:1			Assistant Director for Health Technologies White House Office of Science and Technology Policy			"NAMES_HELD.tsv: publication-038 p. 1 (text layer; the signature of the forwarded note, two lines, under ""Jennifer Roberts, Ph.D."")"
+N:Jennifer_Roberts	name	Jennifer Roberts								NAMES_HELD.tsv print_name yes
+N:Diana_Parzik	name	Diana Parzik								NAMES_HELD.tsv print_name yes
+N:Meral_Karan	name	Meral Karan								NAMES_HELD.tsv print_name yes
+D:sn	date	2022-10-06		publication-038	1		Date: Thu, Oct 6, 2022 at 8:49 PM			the date printed in the header line of the message quoted
+Q:sn.a	quote	DHS, CISA, and NSF projects on misinformation correction are receiving negative social media attention. Link below to the original article (which NSF notes that it contains misinformation).		publication-038	1	text layer		report	no	word for word from the page (data repository, table pages)
+T:publication-038	title	You May Be Interested		publication-038						documents.title_on_usaid_gov
+F:no_grade	fixed	Not graded: these words are in no row of the data release.								company.json no_grade_line
+S:sf	scene	internal e-mail	x1_24-072	publication-038	1			done	no	scenes.tsv: what the scene's words are (nature) and whether the row's platforms fit is split
+F:label.1.sf	fixed	The forwarding line, inside USAID								story.tsv
+R:p_karan:a	role	Team Lead, Democratic Resilience and Innovation Team, Center for Democracy, Human Rights, and Governance		publication-038:1			Team Lead, Democratic Resilience and Innovation Team Center for Democracy, Human Rights, and Governance			NAMES_HELD.tsv: publication-038 p. 1 (text layer; the signature under the name, two lines)
+D:sf	date	2022-10-07	x1_24-072	publication-038	1		On Fri, Oct 7, 2022 at 5:05 AM Meral Karan <mkaran@usaid.gov> wrote:			the date printed in the header line of the message quoted
+Q:sf.a	quote	The below was sent by our colleagues in the White House whom we are working with on their national research strategy related to MDM.	x1_24-072	publication-038	1	text layer		done	no	word for word from the page (data repository, table pages)
+G:sf	grade	done	x1_24-072	publication-038	1					the row's grade in the data repository (rows.grade), in plain words
+F:limit.1.sf	fixed	What the record grades is the work with the White House that the sentence reports.								story.tsv
+S:sr	scene	internal e-mail	x1_24-073	publication-038	1			view	no	scenes.tsv: what the scene's words are (nature) and whether the row's platforms fit is split
+F:label.1.sr	fixed	The reply								story.tsv
+R:p_zakem:a	role	Senior Technology and Policy Advisor, USAID		publication-038:2			Vera Zakem Senior Technology and Policy Advisor USAID			"NAMES_HELD.tsv: publication-038 p. 2 (OCR of the scanned page; the signature under the reply, four lines: ""Vera Zakem / Senior Technology and Policy Advisor / USAID / vzakem@usaid.gov""; read on the page image)"
+N:Vera_Zakem	name	Vera Zakem								NAMES_HELD.tsv print_name yes
+D:sr	date	2022-10-07	x1_24-073	publication-038	1		vzakem@usaid.gov Vera Zakem Friday, October 7, 2022 at 8:58:33 AM Eastern Daylight Time			the date printed in the header line of the message quoted
+Q:sr.a	quote	I think the biggest issue as we saw with DHS is how this issue is playing out on the right leading to US elections. This only confirms the point that we need to get through the midterms without any leaks!	x1_24-073	publication-038	1	text layer		view	no	word for word from the page (data repository, table pages)
+G:sr	grade	discussed	x1_24-073	publication-038	1					the row's grade in the data repository (rows.grade), in plain words
+Q:sr.l	quote	leaks	x1_24-073	publication-038	1	text layer		view	no	word for word from the page (data repository, table pages)
+F:limit.1.sr	fixed	The e-mail does not say what {q:sr.l} means.								story.tsv
+F:quote_key	fixed	Each quotation is word for word from its page. An orange bar marks words written at USAID; a grey bar, words written by others.								company.json
+Q:sr.h	quote	we need to get through the midterms without any leaks!	x1_24-073	publication-038	1	text layer		view	no	word for word from the page (data repository, table pages)
+C:all_files	count	459								the number of lines of the data repository's table documents
+F:foot	fixed	Source: the {all} files usaid.gov posted as the USAID Files (data release v1.2). Quotations are word for word; each carries its file, page and the date its page prints.								company.json
+F:masthead	fixed	The USAID Files · In the agency's own files								company.json

@@ -1,16 +1,17 @@
 # This folder is on the branch `meta-cards`, ahead of the release that lists it
 
-The branch `meta-cards` is release v1.12 of this repository (the branch `main`, commit 6a79149) with this one folder added on
-2026-12-09. `main` does not hold the folder until a release lists it.
+The branch `meta-cards` is release v1.12 of this repository (the branch `main`, commit 6a79149) with three folders added on
+2026-12-09: `posted/meta_cards/` (this one), `posted/midterms_email_oct_7_2022/` and `posted/nsm_answer_oct_31_2022/`. `main` does
+not hold them until a release lists them.
 
 On this branch, until then:
 
-- `MANIFEST.sha256`, `README.md`, `POSTED.md`, `FIELDS.md`, `AGENTS.md` and `figures/README.md` do not name this folder or its
-  files, and `CHANGES.md` has no entry for it;
-- `python3 -I -B method/scripts/match_posted.py` ends `MATCH FAIL 366 failures`: it compares every PNG of the repository with
-  every picture served for a post, and `posted/match.tsv` has no pairs for this folder's 11 pictures yet (on `main` it ends
-  `MATCH PASS 33 pictures`); `sha256sum -c MANIFEST.sha256`, `method/scripts/check_posted_lines.py` and
-  `method/scripts/check_changes_entry.py` end as on `main`;
+- `MANIFEST.sha256`, `README.md`, `POSTED.md`, `FIELDS.md`, `AGENTS.md` and `figures/README.md` do not name these folders or
+  their files, and `CHANGES.md` has no entry for them;
+- `python3 -I -B method/scripts/match_posted.py` ends `MATCH FAIL 432 failures`: it compares every PNG of the repository with
+  every picture served for a post, and `posted/match.tsv` has no pairs for the 13 pictures of the three folders yet (on `main`
+  it ends `MATCH PASS 33 pictures`; with this folder alone it ended `MATCH FAIL 366 failures`); `sha256sum -c MANIFEST.sha256`,
+  `method/scripts/check_posted_lines.py` and `method/scripts/check_changes_entry.py` end as on `main`;
 - this note is not a line of `PACK.tsv`.
 
 The folder is complete in itself:
@@ -20,4 +21,4 @@ The folder is complete in itself:
   at release v1.2 (the 11 pictures came out byte for byte; `CHECK PASS 244 elements`; `CONTROL PASS: 24 of 24 changes reported`);
 - `PACK.tsv`: the sha256 of every file of the folder but itself and this note (27 files).
 
-The release that lists the folder adds the pairs to `posted/match.tsv` and does not carry this note.
+The release that lists the folders adds the pairs to `posted/match.tsv` and does not carry this note.

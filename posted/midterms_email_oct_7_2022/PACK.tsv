@@ -1,0 +1,19 @@
+path	sha256	copied_from_or_written	published_already
+REPRODUCE.md	bb0a51a60c201a1c7b09cbf5b14d61d1905c139a8e038118a91705112dd8d5c0	written for this pack in the form of posted/meta_cards/REPRODUCE.md	no
+RUN.txt	17063b24d5fa67d175625f9c2083cad35d7efafcbe7e446ad7e7e834ca957951	written by the trial of this pack (three runs and a control on copies of the pack alone)	no
+build/EXPECTED.sha256	5d5f4d8c653b9b078ed3c4552079024d2794c58bb1321554c4560a97f33bbe84	the sha256 of the 4 files the command writes, from the build of this pack	no
+build/INPUTS.tsv	282d04b65b5ad8b8b562bbf20df716aac6d83ba412e55fb254fefcc0e5328cca	the sha256 of every input of the build	no
+build/build_company_cards.py	275aa24c03b57fe2710c7f7d7e916c46c279cbd0171f794b3f1064d59c2da0f5	the builder of posted/meta_cards/ with the changes its head lists	no
+build/capture_company_cards.py	1f5515dcc8b0e8c488dbb275dc9a845c146194cdc067419e70b30bb575dca203	copied byte for byte from posted/meta_cards/build/capture_company_cards.py	no
+build/power_style.py	5f22510a624210c0854bbe660d4113d4e8618fa879918650c77d32647cd263b8	copied byte for byte from posted/meta_cards/build/power_style.py	no
+check_figure.py	66795efb22dedb4fcc0c8d91f92f54696aafb0ae08e0cd4791cc84d8c8cdedac	the check of posted/meta_cards/ with the changes its head lists	no
+claims.tsv	f96e36744444252a099fdfa128638d35f824c9b381f16b84b1a54aecc25edb6e	written by build/build_company_cards.py	no
+data/FIELDS.md	f68a0458c3b210273b4b3e002e44b0fa74646ce279d1144cff402a8931cd1f73	written for this pack (data/: the card specification and the lists its check uses)	no
+data/NAMES_HELD.tsv	4bf68b9a7ef5e752b6f1b66637ca2a7b65a2c03c68a4aeddf991e7e82e6c7743	written for this pack (data/: the card specification and the lists its check uses)	no
+data/company.json	08ef0a9f068130b542d77e2c285fa288236685b2ba4bcebbc76149f9437a28ac	written for this pack (data/: the card specification and the lists its check uses)	no
+data/controls.tsv	92021935140b6e5eb2fa83ebd637945aa5e5615d63b4a51756f40b6a03e5da48	written for this pack (data/: the card specification and the lists its check uses)	no
+data/quotes.tsv	f3f81f70b7832f9d0a95b56f84f5df52243672ebc2dccac31f3ba1a345bc8af1	written for this pack (data/: the card specification and the lists its check uses)	no
+data/scenes.tsv	9b16ef6e825deb9b598483f1e53a5d14fbcf8a4f2e2a7ad8ab673c8524e81c26	written for this pack (data/: the card specification and the lists its check uses)	no
+data/story.tsv	04d5c21eee95fc41f740fd4ed9cdef58ac812169ccfe08034567f50c46053c13	written for this pack (data/: the card specification and the lists its check uses)	no
+elements.tsv	1a626e6cd87ffc7b52765625cc4250b7a3ef7cadcee1dc2338fdad2d7235bc1b	written by build/build_company_cards.py	no
+midterms_email_oct_7_2022.png	79d7f0f4c37228ddb5dc5505c31287015f9a2283c58d5baa829ae63274c7fe71	written by build/build_company_cards.py (card-1.png), under the pack's picture name	no

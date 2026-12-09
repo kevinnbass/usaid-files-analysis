@@ -1,0 +1,28 @@
+element	card	kind	text	claims
+c1.label01	1	label	The White House note the thread answers	S:sn F:label.1.sn
+c1.who02	1	who	Jennifer Roberts, Assistant Director for Health Technologies, White House Office of Science and Technology Policy, writing to Diana Parzik and Meral Karan of USAID.	R:p_ostp:a N:Jennifer_Roberts N:Diana_Parzik N:Meral_Karan S:sn D:sn
+c1.quote03	1	quote	"""DHS, CISA, and NSF projects on misinformation correction are receiving negative social media attention. Link below to the original article (which NSF notes that it contains misinformation)."""	Q:sn.a S:sn
+c1.qsource04	1	qsource	You May Be Interested, p. 1	T:publication-038 Q:sn.a
+c1.date05	1	date	e-mail of October 6, 2022	D:sn
+c1.no_grade06	1	no_grade	Not graded: these words are in no row of the data release.	S:sn F:no_grade
+c1.label07	1	label	The forwarding line, inside USAID	S:sf F:label.1.sf
+c1.who08	1	who	Meral Karan, Team Lead, Democratic Resilience and Innovation Team, Center for Democracy, Human Rights, and Governance, forwarding the note.	R:p_karan:a N:Meral_Karan S:sf D:sf
+c1.quote09	1	quote	"""The below was sent by our colleagues in the White House whom we are working with on their national research strategy related to MDM."""	Q:sf.a S:sf
+c1.qsource10	1	qsource	You May Be Interested, p. 1	T:publication-038 Q:sf.a
+c1.date11	1	date	e-mail of October 7, 2022	D:sf
+c1.grade12	1	grade	In the record: done.	G:sf
+c1.limit13	1	limit	What the record grades is the work with the White House that the sentence reports.	S:sf F:limit.1.sf
+c1.label14	1	label	The reply	S:sr F:label.1.sr
+c1.who15	1	who	Vera Zakem, Senior Technology and Policy Advisor, USAID, replying to Meral Karan.	R:p_zakem:a N:Vera_Zakem N:Meral_Karan S:sr D:sr
+c1.role_src16	1	role_src	Vera Zakem, Senior Technology and Policy Advisor, USAID: the title as the signature under the reply prints it (the same file, p. 2)	T:publication-038 R:p_zakem:a S:sr
+c1.quote17	1	quote	"""I think the biggest issue as we saw with DHS is how this issue is playing out on the right leading to US elections. This only confirms the point that we need to get through the midterms without any leaks!"""	Q:sr.a S:sr
+c1.qnote18	1	qnote	The last two sentences of the reply, as the page prints them.	S:sr
+c1.qsource19	1	qsource	You May Be Interested, p. 1	T:publication-038 Q:sr.a
+c1.date20	1	date	e-mail of October 7, 2022	D:sr
+c1.grade21	1	grade	In the record: discussed.	G:sr
+c1.limit22	1	limit	"The e-mail does not say what ""leaks"" means."	Q:sr.l S:sr F:limit.1.sr
+c1.key23	1	key	Each quotation is word for word from its page. An orange bar marks words written at USAID; a grey bar, words written by others.	F:quote_key
+c1.kicker24	1	kicker	The e-mail of October 7, 2022	D:sn D:sf D:sr S:sn S:sf S:sr
+c1.headline25	1	headline	"Vera Zakem of USAID: ""we need to get through the midterms without any leaks!"""	N:Vera_Zakem Q:sr.h D:sn D:sf D:sr S:sn S:sf S:sr
+c1.foot26	1	foot	Source: the 459 files usaid.gov posted as the USAID Files (data release v1.2). Quotations are word for word; each carries its file, page and the date its page prints.	C:all_files F:foot
+c1.mast27	1	mast	The USAID Files · In the agency's own files	F:masthead

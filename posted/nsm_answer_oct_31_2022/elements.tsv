@@ -1,0 +1,29 @@
+element	card	kind	text	claims
+c1.label01	1	label	USAID's answer to the Administrator	S:sb F:label.1.sb
+c1.who02	1	who	Vera Zakem, USAID head of Information Resilience and DRG Senior Advisor, the drafter, under the heading:	R:p_zakem:a N:Vera_Zakem S:sb D:sb
+c1.quote03	1	quote	"""Response to Administrator's October 30, 2022 Questions Regarding USAID response to disinformation efforts across bureaus"""	Q:sb.t S:sb
+c1.qsource04	1	qsource	MDM Response to February 2022 Disinformation Memo, p. 1	T:publication-024 Q:sb.t
+c1.date05	1	date	dated 10/31/2022	D:sb
+c1.quote06	1	quote	"""Whatever happened to NSM?"""	Q:sb.q S:sb
+c1.qnote07	1	qnote	The question the answer is set under, as the page prints it.	S:sb
+c1.qsource08	1	qsource	MDM Response to February 2022 Disinformation Memo, p. 1	T:publication-024 Q:sb.q
+c1.date09	1	date	dated 10/31/2022	D:sb
+c1.quote10	1	quote	"""This IPC met an untimely end earlier this year, when the draft NSM it produced failed to square the challenges of domestic vs. foreign disinformation. The Suite pulled it down, used the planned DC instead for an open-ended discussion of the issue, and NSC is just now preparing to reboot the process in the next month, with a focus exclusively on disinformation abroad."""	Q:sb.a S:sb
+c1.qnote11	1	qnote	"The answer's first two sentences, as the page prints them. Whose act each is, as the page gives it: the draft is the committee's (""the draft NSM it produced""); the reboot is NSC's; the page does not say who ""The Suite"" is."	Q:sb.p Q:sb.s S:sb
+c1.qsource12	1	qsource	MDM Response to February 2022 Disinformation Memo, p. 1	T:publication-024 Q:sb.a
+c1.date13	1	date	dated 10/31/2022	D:sb
+c1.no_grade14	1	no_grade	Not graded: these words are in no row of the data release.	S:sb F:no_grade
+c1.limit15	1	limit	"NSM: a National Security Memorandum, spelled out on the same page in the passage it shows as an image under the question: the committee ""is developing a National Security Memorandum on how to respond to disinformation""."	Q:sb.n S:sb F:limit.1.sb
+c1.label16	1	label	USAID's own part, in the same answer	S:sw F:label.1.sw
+c1.who17	1	who	Named in the same answer: Vera Zakem and Johnny Walsh, Deputy Assistant Administrator for Democracy, Human Rights, and Governance.	N:Vera_Zakem R:p_walsh:a N:Johnny_Walsh S:sw D:sw
+c1.role_src18	1	role_src	Johnny Walsh, Deputy Assistant Administrator for Democracy, Human Rights, and Governance: the title as printed in Re: Meeting with Meta today, p. 2	T:publication-187 R:p_walsh:a S:sw
+c1.quote19	1	quote	"""Vera Zakem and Johnny Walsh are attending; on October 27th, they met with Rob Bershinski and Caitlin Durkovich, the new Deputy Homeland Security Advisor"""	Q:sw.a S:sw
+c1.qsource20	1	qsource	MDM Response to February 2022 Disinformation Memo, p. 1	T:publication-024 Q:sw.a
+c1.date21	1	date	dated 10/31/2022	D:sw
+c1.grade22	1	grade	In the record: done.	G:sw
+c1.limit23	1	limit	The page prints no title for Rob Bershinski.	N:Rob_Bershinski S:sw F:limit.1.sw
+c1.key24	1	key	Each quotation is word for word from its page. An orange bar marks words written at USAID; a grey bar, words written by others.	F:quote_key
+c1.kicker25	1	kicker	The answer dated 10/31/2022	D:sb D:sw S:sb S:sw
+c1.headline26	1	headline	"The Administrator asked ""Whatever happened to NSM?"" The answer, drafted by Vera Zakem of USAID: the draft NSM ""failed to square the challenges of domestic vs. foreign disinformation"""	Q:sb.q N:Vera_Zakem Q:sb.h D:sb D:sw S:sb S:sw
+c1.foot27	1	foot	Source: the 459 files usaid.gov posted as the USAID Files (data release v1.2). Quotations are word for word; each carries its file, page and the date its page prints.	C:all_files F:foot
+c1.mast28	1	mast	The USAID Files · In the agency's own files	F:masthead
