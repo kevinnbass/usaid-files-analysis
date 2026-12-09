@@ -1,0 +1,245 @@
+element	card	kind	text	claims
+c1.entry_date01	1	entry_date	January 6, 2022	D:s01
+c1.entry_who02	1	entry_who	USAID offers Meta three areas of cooperation, among them	S:s01 D:s01
+c1.entry_quote03	1	entry_quote	"""expanding content moderation"""	Q:s01.h S:s01
+c1.entry_date04	1	entry_date	February 18, 2022	D:s02
+c1.entry_who05	1	entry_who	USAID asks to have its own page restored	S:s02 D:s02
+c1.entry_quote06	1	entry_quote	"""Our goal is to have the @Youthleadglobal page republished"""	Q:s02.t S:s02
+c1.entry_date07	1	entry_date	April 16, 2022	D:s03
+c1.entry_who08	1	entry_who	Rob Berschinski, White House National Security Council staff, offers to push Meta's head of security policy	S:s03 D:s03 R:p_nsc:a N:Rob_Berschinski R:p_meta_secpol:a
+c1.entry_quote09	1	entry_quote	"""on the lack of content moderators"""	Q:s03.t S:s03
+c1.entry_date10	1	entry_date	April 26, 2022	D:s04
+c1.entry_who11	1	entry_who	USAID writes to Meta of their conversations, among them one	S:s04 D:s04
+c1.entry_quote12	1	entry_quote	"""this week with the Administrator and Nick Clegg"""	Q:s04.t S:s04
+c1.entry_date13	1	entry_date	Reply to e-mail of April 29, 2022	D:s05
+c1.entry_who14	1	entry_who	USAID, replying to Meta after a meeting, lists ideas, among them	S:s05 D:s05
+c1.entry_quote15	1	entry_quote	"""connecting our missions in the LAC region with your content teams"""	Q:s05.h S:s05
+c1.entry_date16	1	entry_date	June 2, 2022	D:s06
+c1.entry_who17	1	entry_who	USAID owes Meta a follow-on e-mail on the Administrator's aims:	S:s06 D:s06
+c1.entry_quote18	1	entry_quote	"""things SP is hoping we can do together"""	Q:s06.t S:s06
+c1.entry_date19	1	entry_date	July 12, 2022	D:s07
+c1.entry_who20	1	entry_who	Internal chat: USAID's homework, among it to	S:s07 D:s07
+c1.entry_quote21	1	entry_quote	"""send a list of priority elections"""	Q:s07.t S:s07
+c1.entry_date22	1	entry_date	July 19, 2022	D:s12
+c1.entry_who23	1	entry_who	Meta proposes to USAID's Latin America bureau a talk on	S:s12 D:s12
+c1.entry_quote24	1	entry_quote	"""a partnership to address the concerns you and the Administrator have raised"""	Q:s12.t S:s12
+c1.entry_date25	1	entry_date	October 28, 2022	D:s08
+c1.entry_who26	1	entry_who	Internal notes: a list of vetted organizations, made with the Moldova mission,	S:s08 D:s08
+c1.entry_quote27	1	entry_quote	"""that can be passed to Meta"""	Q:s08.h S:s08
+c1.entry_date28	1	entry_date	October 28, 2022	D:s10
+c1.entry_who29	1	entry_who	USAID asks Meta what came of	S:s10 D:s10
+c1.entry_quote30	1	entry_quote	"""forwarding the trusted list from our Moldova mission"""	Q:s10.t S:s10
+c1.entry_date31	1	entry_date	December 17, 2022	D:s09
+c1.entry_who32	1	entry_who	Questions put forward for a call with Meta, on Telus in Bulgaria:	S:s09 D:s09
+c1.entry_quote33	1	entry_quote	"""What languages does it monitor content in?"""	Q:s09.t S:s09
+c1.entry_date34	1	entry_date	October 21, 2023	D:s11
+c1.entry_who35	1	entry_who	Joshua Machleder, USAID's Senior Media and Internet Freedom Advisor, on the agency lawyers' guidance:	S:s11 D:s11 R:p_media:a N:Joshua_Machleder
+c1.entry_quote36	1	entry_quote	"""the guidance calls for us to secure GC approval"""	Q:s11.t S:s11
+c1.key37	1	key	Each line: the date printed in the header of the message quoted (for one reply, which prints no date of its own, the date of the e-mail it answers), what the page shows, and words from that page. Offers, plans and questions are called so; none of them shows the thing was done.	F:key1
+c1.kicker38	1	kicker	Date by date, in the agency's own files	S:s01 S:s02 S:s03 S:s04 S:s05 S:s06 S:s07 S:s12 S:s08 S:s10 S:s09 S:s11
+c1.headline39	1	headline	USAID and Meta, 2022 to 2023: an offer on content moderation, lists for Meta, and questions on who monitors content	S:s01 S:s02 S:s03 S:s04 S:s05 S:s06 S:s07 S:s12 S:s08 S:s10 S:s09 S:s11
+c1.foot40	1	foot	Source: the 459 files usaid.gov posted as the USAID Files (data release v1.2). Quotations are word for word; each carries the date of its message here and its file and page on the cards that follow (for one reply that prints no date, the date of the e-mail it answers).	C:all_files F:foot_timeline
+c1.mast41	1	mast	The USAID Files · USAID and Meta	F:masthead
+c1.page_no42	1	page_no	1 / 10	F:page_no
+c2.label01	2	label	An offer, in USAID's own e-mail	S:s01 F:label.2.s01
+c2.who02	2	who	Johnny Walsh, USAID's Deputy Assistant Administrator for Democracy, Human Rights, and Governance, reporting to USAID colleagues on a meeting with two Meta officials: Brian Rice, Meta's lead for outreach to the Executive branch, and Shaarik Zafar (former DOS Special Envoy to Muslim Communities, now with the DC office's Public Policy team). Johnny Walsh wrote of offering three initial categories of cooperation.	R:p_dda:a N:Johnny_Walsh R:p_meta_outreach:a N:Brian_Rice R:p_meta_dc:a N:Shaarik_Zafar S:s01 D:s01
+c2.quote03	2	quote	"""expanding content moderation to places FB doesn't"""	Q:s01.a S:s01
+c2.qnote04	2	qnote	The sentence runs on to p. 2:	S:s01
+c2.quote05	2	quote	"""adequately cover, including reference to B-Tech."""	Q:s01.b S:s01
+c2.qsource06	2	qsource	Re: Meeting with Meta today, pp. 1, 2	T:publication-187 Q:s01.a
+c2.date07	2	date	e-mail of January 6, 2022	D:s01
+c2.quote08	2	quote	"""all are entirely within the realm of what FB could and would do"""	Q:s01.c S:s01
+c2.qnote09	2	qnote	USAID's report of what Meta's official said.	S:s01
+c2.qsource10	2	qsource	Re: Meeting with Meta today, p. 2	T:publication-187 Q:s01.c
+c2.date11	2	date	e-mail of January 6, 2022	D:s01
+c2.grade12	2	grade	In the record: proposed.	G:s01
+c2.limit13	2	limit	These were offers. The second quotation is USAID's account of Meta's answer. No page here shows the work was done, or a request about any post.	S:s01 F:limit.2.s01
+c2.label14	2	label	Further on in the same e-mail	S:s13 F:label.2.s13
+c2.who15	2	who	Johnny Walsh, USAID's Deputy Assistant Administrator for Democracy, Human Rights, and Governance, to the same USAID colleagues.	R:p_dda:a N:Johnny_Walsh S:s13 D:s13
+c2.quote16	2	quote	"""Working with Meta is thorny, and we should have a group huddle to talk this through."""	Q:s13.a S:s13
+c2.quote17	2	quote	"""At the same time, the degree of willingness on their end to do specific things was striking, even if it comes from some amount of guilt/PR desperation over the perception that their company broke the world."""	Q:s13.b S:s13
+c2.qnote18	2	qnote	The writer's own view of Meta's motives.	S:s13
+c2.qsource19	2	qsource	Re: Meeting with Meta today, p. 2	T:publication-187 Q:s13.a
+c2.date20	2	date	e-mail of January 6, 2022	D:s13
+c2.grade21	2	grade	In the record: proposed.	G:s13
+c2.key22	2	key	Each quotation is word for word from its page. An orange bar marks words written by USAID staff; a grey bar, words written by Meta's staff or by others.	F:quote_key
+c2.kicker23	2	kicker	The e-mail of January 6, 2022	D:s01 D:s13 S:s01 S:s13
+c2.headline24	2	headline	"USAID offered Meta cooperation on ""expanding content moderation"". USAID's report of Meta's answer: ""all are entirely within the realm of what FB could and would do"""	Q:s01.h Q:s01.c D:s01 D:s13 S:s01 S:s13
+c2.foot25	2	foot	Source: the 459 files usaid.gov posted as the USAID Files (data release v1.2). Quotations are word for word; each carries its file, page and the date of its message (for one reply that prints no date, the date of the e-mail it answers).	C:all_files F:foot
+c2.mast26	2	mast	The USAID Files · USAID and Meta	F:masthead
+c2.page_no27	2	page_no	2 / 10	F:page_no
+c3.label01	3	label	A request to restore, in USAID's own e-mail	S:s02 F:label.3.s02
+c3.who02	3	who	Johnny Walsh, USAID's Deputy Assistant Administrator for Democracy, Human Rights, and Governance, writing to the people he had talked with the day before; the page does not print their names.	R:p_dda:a N:Johnny_Walsh S:s02 D:s02
+c3.quote03	3	quote	"""a key platform for USAID's work with global youth was taken down recently, we haven't succeeded in figuring out why"""	Q:s02.a S:s02
+c3.qsource04	3	qsource	Re: Thanks for the discussion, p. 1	T:publication-207 Q:s02.a
+c3.date05	3	date	e-mail of February 18, 2022	D:s02
+c3.quote06	3	quote	"""Our goal is to have the @Youthleadglobal page republished so we don't lose our 36,000+ followers"""	Q:s02.b S:s02
+c3.qnote07	3	qnote	From the details set out in the same e-mail, p. 2.	S:s02
+c3.qsource08	3	qsource	Re: Thanks for the discussion, p. 2	T:publication-207 Q:s02.b
+c3.date09	3	date	e-mail of February 18, 2022	D:s02
+c3.grade10	3	grade	In the record: done (the request was made).	G:s02
+c3.limit11	3	limit	A request to restore a page of USAID's own: the reverse of a removal.	S:s02 F:limit.3.s02
+c3.key12	3	key	Each quotation is word for word from its page. An orange bar marks words written by USAID staff; a grey bar, words written by Meta's staff or by others.	F:quote_key
+c3.kicker13	3	kicker	The e-mail of February 18, 2022	D:s02 S:s02
+c3.headline14	3	headline	"Facebook had taken down USAID's own youth page. USAID asked for help to have it ""republished"""	Q:s02.h D:s02 S:s02
+c3.foot15	3	foot	Source: the 459 files usaid.gov posted as the USAID Files (data release v1.2). Quotations are word for word; each carries its file, page and the date of its message (for one reply that prints no date, the date of the e-mail it answers).	C:all_files F:foot
+c3.mast16	3	mast	The USAID Files · USAID and Meta	F:masthead
+c3.page_no17	3	page_no	3 / 10	F:page_no
+c4.label01	4	label	USAID's own e-mail, to Meta	S:s04 F:label.4.s04
+c4.who02	4	who	Sabeen Dhanani, the Deputy Director of USAID's Technology Division, writing to Meta to ask for a new point of contact for USAID.	R:p_tech:a N:Sabeen_Dhanani S:s04 D:s04
+c4.quote03	4	quote	"""there are an increasing number of conversations between USAID and Meta, including the one this week with the Administrator and Nick Clegg."""	Q:s04.a S:s04
+c4.qsource04	4	qsource	Re: USAID-Meta Coordination, p. 1	T:publication-221 Q:s04.a
+c4.date05	4	date	e-mail of April 26, 2022	D:s04
+c4.grade06	4	grade	In the record: done.	G:s04
+c4.limit07	4	limit	The e-mail names the conversation; it does not say what was said in it.	S:s04 F:limit.4.s04
+c4.key08	4	key	Each quotation is word for word from its page. An orange bar marks words written by USAID staff; a grey bar, words written by Meta's staff or by others.	F:quote_key
+c4.kicker09	4	kicker	The e-mail of April 26, 2022	D:s04 S:s04
+c4.headline10	4	headline	"USAID to Meta: ""an increasing number of conversations between USAID and Meta"", among them one that week with the Administrator and Nick Clegg"	Q:s04.h N:Nick_Clegg D:s04 S:s04
+c4.foot11	4	foot	Source: the 459 files usaid.gov posted as the USAID Files (data release v1.2). Quotations are word for word; each carries its file, page and the date of its message (for one reply that prints no date, the date of the e-mail it answers).	C:all_files F:foot
+c4.mast12	4	mast	The USAID Files · USAID and Meta	F:masthead
+c4.page_no13	4	page_no	4 / 10	F:page_no
+c5.label01	5	label	USAID's own e-mail, to Meta	S:s05 F:label.5.s05
+c5.who02	5	who	Alexander Brockwehl, a USAID official (the page prints no title), in a reply to the e-mail of April 29, 2022 from Pedro Less, Meta's Vice President | Public Policy Latin America, after a meeting with Meta's officials. The reply prints no date of its own.	R:p_lac_staff:a N:Alexander_Brockwehl R:p_meta_lac:a N:Pedro_Less S:s05 D:s05
+c5.quote03	5	quote	"""expanding your network of trusted partners, connecting our missions in the LAC region with your content teams"""	Q:s05.a S:s05
+c5.qnote04	5	qnote	The sentence runs on past these words and is cut off at the edge of the page.	S:s05
+c5.qsource05	5	qsource	Re: Thanks!, p. 1	T:publication-208 Q:s05.a
+c5.date06	5	date	a reply to Meta's e-mail of April 29, 2022	D:s05
+c5.grade07	5	grade	In the record: proposed.	G:s05
+c5.limit08	5	limit	Ideas USAID looked forward to discussing; no page here shows they were carried out.	S:s05 F:limit.5.s05
+c5.label09	5	label	Meta's e-mail, to USAID	S:s12 F:label.5.s12
+c5.who10	5	who	Brian Rice, Meta's VP Public Policy, Executive Branch, writing to Marcela Escobari, the Assistant Administrator of USAID's Latin America & Caribbean Bureau.	R:p_meta_outreach:b N:Brian_Rice R:p_lac_aa:a N:Marcela_Escobari S:s12 D:s12
+c5.role_src11	5	role_src	Meta's VP Public Policy, Executive Branch: the title as printed in Re: Meeting Request USAID Administrator Samantha Power Nick Clegg, p. 1	T:publication-184 R:p_meta_outreach:b S:s12
+c5.role_src12	5	role_src	The Assistant Administrator of USAID's Latin America & Caribbean Bureau: the title as printed in Re: Follow up, p. 3	T:publication-170 R:p_lac_aa:a S:s12
+c5.quote13	5	quote	"""wanted to circle back with you individually to hopefully follow up on the conversation we started at the Summit"""	Q:s12.b S:s12
+c5.qsource14	5	qsource	Re: Follow up, p. 1	T:publication-170 Q:s12.b
+c5.date15	5	date	Meta's e-mail of July 19, 2022	D:s12
+c5.quote16	5	quote	"""how we might move ahead with a partnership to address the concerns you and the Administrator have raised with respect to misinformation"""	Q:s12.a S:s12
+c5.qsource17	5	qsource	Re: Follow up, p. 1	T:publication-170 Q:s12.a
+c5.date18	5	date	Meta's e-mail of July 19, 2022	D:s12
+c5.grade19	5	grade	In the record: done (the concerns were raised, as Meta wrote).	G:s12
+c5.limit20	5	limit	A talk on a partnership, proposed by Meta. The page shows no request to remove or restrict anything.	S:s12 F:limit.5.s12
+c5.key21	5	key	Each quotation is word for word from its page. An orange bar marks words written by USAID staff; a grey bar, words written by Meta's staff or by others.	F:quote_key
+c5.kicker22	5	kicker	USAID's Latin America bureau and Meta, 2022	D:s05 D:s12 S:s05 S:s12
+c5.headline23	5	headline	"USAID wrote to Meta of ""connecting our missions in the LAC region with your content teams"". Meta proposed a talk on ""a partnership to address the concerns you and the Administrator have raised with respect to misinformation"""	Q:s05.h Q:s12.h D:s05 D:s12 S:s05 S:s12
+c5.foot24	5	foot	Source: the 459 files usaid.gov posted as the USAID Files (data release v1.2). Quotations are word for word; each carries its file, page and the date of its message (for one reply that prints no date, the date of the e-mail it answers).	C:all_files F:foot
+c5.mast25	5	mast	The USAID Files · USAID and Meta	F:masthead
+c5.page_no26	5	page_no	5 / 10	F:page_no
+c6.label01	6	label	To Meta, in an e-mail	S:s06 F:label.6.s06
+c6.who02	6	who	Johnny Walsh, USAID's Deputy Assistant Administrator for Democracy, Human Rights, and Governance, in an e-mail to Meta.	R:p_dda:a N:Johnny_Walsh S:s06 D:s06
+c6.role_src03	6	role_src	USAID's Deputy Assistant Administrator for Democracy, Human Rights, and Governance: the title as printed in Re: Meeting with Meta today, p. 2	T:publication-187 R:p_dda:a S:s06
+c6.quote04	6	quote	"""owe you a follow-on email ... capturing some of the specific things SP is hoping we can do together, with Slovakia/Moldova is a starting point"""	Q:s06.a S:s06
+c6.qnote05	6	qnote	SP: the initials of the Administrator, Samantha Power.	N:Samantha_Power S:s06
+c6.qsource06	6	qsource	Re: Summit of Americas, p. 3	T:publication-203 Q:s06.a
+c6.date07	6	date	e-mail of June 2, 2022	D:s06
+c6.grade08	6	grade	In the record: proposed.	G:s06
+c6.limit09	6	limit	A follow-on e-mail owed; this page does not show it was sent.	S:s06 F:limit.6.s06
+c6.label10	6	label	In an internal chat	S:s07 F:label.6.s07
+c6.who11	6	who	Johnny Walsh, USAID's Deputy Assistant Administrator for Democracy, Human Rights, and Governance, to Vera Zakem, USAID's Senior Technology and Democracy Advisor, in an internal chat, on their homework before Meta came back to them.	R:p_dda:a N:Johnny_Walsh R:p_techdem:a N:Vera_Zakem S:s07 D:s07
+c6.role_src12	6	role_src	USAID's Deputy Assistant Administrator for Democracy, Human Rights, and Governance: the title as printed in Re: Meeting with Meta today, p. 2	T:publication-187 R:p_dda:a S:s07
+c6.role_src13	6	role_src	USAID's Senior Technology and Democracy Advisor: the title as printed in Re: Meta Eastern Europe contact, p. 3	T:publication-190 R:p_techdem:a S:s07
+c6.quote14	6	quote	"""b) gin up a list of actors that could do trainings if Meta funded them, and c) send a list of priority elections"""	Q:s07.a S:s07
+c6.qsource15	6	qsource	chatlog vzakem jowalsh 20220712, p. 3	T:publication-254 Q:s07.a
+c6.date16	6	date	chat message of July 12, 2022	D:s07
+c6.grade17	6	grade	In the record: proposed.	G:s07
+c6.limit18	6	limit	Internal words; this page does not show a list went to Meta.	S:s07 F:limit.6.s07
+c6.label19	6	label	In internal meeting notes, titled a draft	S:s08 F:label.6.s08
+c6.who20	6	who	"Vera Zakem, USAID's Senior Technology and Democracy Advisor, as the notes of USAID's IRC External Engagement Subgroup record her words on partnering with ""tech firms"" and on work with the Moldova mission."	R:p_techdem:a N:Vera_Zakem Q:s14.w S:s08 D:s08
+c6.role_src21	6	role_src	USAID's Senior Technology and Democracy Advisor: the title as printed in Re: Meta Eastern Europe contact, p. 3	T:publication-190 R:p_techdem:a S:s08
+c6.quote22	6	quote	"""We can't tell them how to do content moderation, but we can be their eyes and ears on the ground."""	Q:s14.a S:s14
+c6.qnote23	6	qnote	"From the bullet just before the list. In the notes' own words, ""them"" are ""tech firms"", not Meta alone."	Q:s14.m Q:s14.w S:s14
+c6.qsource24	6	qsource	IRC External Engagement Subgroup Meeting Notes (Draft), p. 1	T:batch-2-124 Q:s14.a
+c6.date25	6	date	notes of the meeting of October 28, 2022	D:s14
+c6.grade26	6	grade	In the record: proposed (this sentence).	G:s14
+c6.quote27	6	quote	"""a list of trusted organizations—media and others—that have been vetted by the interagency that can be passed to Meta."""	Q:s08.a S:s08
+c6.qsource28	6	qsource	IRC External Engagement Subgroup Meeting Notes (Draft), p. 1	T:batch-2-124 Q:s08.a
+c6.date29	6	date	notes of the meeting of October 28, 2022	D:s08
+c6.grade30	6	grade	In the record: done (the list was drawn up).	G:s08
+c6.limit31	6	limit	A list made to be passed; these notes do not show it was.	S:s08 F:limit.6.s08
+c6.key32	6	key	Each quotation is word for word from its page. An orange bar marks words written by USAID staff; a grey bar, words written by Meta's staff or by others.	F:quote_key
+c6.kicker33	6	kicker	June to October 2022	D:s06 D:s07 D:s08 S:s06 S:s07 S:s08
+c6.headline34	6	headline	"USAID staff wrote of a follow-on e-mail to Meta on joint work ""with Slovakia/Moldova"", of ""a list of priority elections"" to send, and of a list ""that can be passed to Meta"""	Q:s06.h Q:s07.h Q:s08.h D:s06 D:s07 D:s08 S:s06 S:s07 S:s08
+c6.foot35	6	foot	Source: the 459 files usaid.gov posted as the USAID Files (data release v1.2). Quotations are word for word; each carries its file, page and the date of its message (for one reply that prints no date, the date of the e-mail it answers).	C:all_files F:foot
+c6.mast36	6	mast	The USAID Files · USAID and Meta	F:masthead
+c6.page_no37	6	page_no	6 / 10	F:page_no
+c7.label01	7	label	USAID's own e-mail, to Meta	S:s10 F:label.7.s10
+c7.who02	7	who	Vera Zakem, USAID's Senior Technology and Democracy Advisor, writing to Meta.	R:p_techdem:a N:Vera_Zakem S:s10 D:s10
+c7.role_src03	7	role_src	USAID's Senior Technology and Democracy Advisor: the title as printed in Re: Meta Eastern Europe contact, p. 3	T:publication-190 R:p_techdem:a S:s10
+c7.quote04	7	quote	"""Did anything ever result from us forwarding the trusted list from our Moldova mission to you guys?"""	Q:s10.a S:s10
+c7.qsource05	7	qsource	Re: Meta Eastern Europe contact, p. 2	T:publication-190 Q:s10.a
+c7.date06	7	date	e-mail of October 28, 2022	D:s10
+c7.grade07	7	grade	In the record: done.	G:s10
+c7.limit08	7	limit	The words are USAID's. The page does not say what the list held or what it was for.	S:s10 F:limit.7.s10
+c7.key09	7	key	Each quotation is word for word from its page. An orange bar marks words written by USAID staff; a grey bar, words written by Meta's staff or by others.	F:quote_key
+c7.kicker10	7	kicker	The e-mail of October 28, 2022	D:s10 S:s10
+c7.headline11	7	headline	"USAID asked Meta: ""Did anything ever result from us forwarding the trusted list from our Moldova mission to you guys?"""	Q:s10.a D:s10 S:s10
+c7.foot12	7	foot	Source: the 459 files usaid.gov posted as the USAID Files (data release v1.2). Quotations are word for word; each carries its file, page and the date of its message (for one reply that prints no date, the date of the e-mail it answers).	C:all_files F:foot
+c7.mast13	7	mast	The USAID Files · USAID and Meta	F:masthead
+c7.page_no14	7	page_no	7 / 10	F:page_no
+c8.label01	8	label	Questions, in an internal USAID e-mail	S:s09 F:label.8.s09
+c8.who02	8	who	"Vera Zakem, USAID's Chief Digital Democracy and Rights Officer, sending colleagues ""the questions I put forward"" for a call with Meta."	R:p_techdem:b N:Vera_Zakem Q:s09.w S:s09 D:s09
+c8.quote03	8	quote	"""What is the role of Telus in Bulgaria? What languages does it monitor content in?"""	Q:s09.a S:s09
+c8.qsource04	8	qsource	Call with meta on Monday, p. 1	T:publication-099 Q:s09.a
+c8.date05	8	date	e-mail of December 17, 2022	D:s09
+c8.quote06	8	quote	"""In Slovakia, what is the most effective way for the government and civil society to voice their concerns so they are heard by Meta?"""	Q:s09.b S:s09
+c8.qsource07	8	qsource	Call with meta on Monday, p. 1	T:publication-099 Q:s09.b
+c8.date08	8	date	e-mail of December 17, 2022	D:s09
+c8.grade09	8	grade	In the record: done (the questions were put forward).	G:s09
+c8.limit10	8	limit	Questions for a call. Nothing on this page shows Meta's answers.	S:s09 F:limit.8.s09
+c8.key11	8	key	Each quotation is word for word from its page. An orange bar marks words written by USAID staff; a grey bar, words written by Meta's staff or by others.	F:quote_key
+c8.kicker12	8	kicker	The e-mail of December 17, 2022	D:s09 S:s09
+c8.headline13	8	headline	"Questions put forward for a call with Meta: the role of Telus in Bulgaria, the languages it monitors, and how Slovakia's government and civil society can be ""heard by Meta"""	Q:s09.h D:s09 S:s09
+c8.foot14	8	foot	Source: the 459 files usaid.gov posted as the USAID Files (data release v1.2). Quotations are word for word; each carries its file, page and the date of its message (for one reply that prints no date, the date of the e-mail it answers).	C:all_files F:foot
+c8.mast15	8	mast	The USAID Files · USAID and Meta	F:masthead
+c8.page_no16	8	page_no	8 / 10	F:page_no
+c9.label01	9	label	USAID's own e-mail	S:s11 F:label.9.s11
+c9.who02	9	who	Joshua Machleder, USAID's Senior Media and Internet Freedom Advisor, writing to a USAID colleague about the agency lawyers' guidance on communications with social media companies.	R:p_media:a N:Joshua_Machleder S:s11 D:s11
+c9.role_src03	9	role_src	USAID's Senior Media and Internet Freedom Advisor: the title as printed in GC Guidance on Communications with Social Media Companies, p. 2	T:batch-2-167 R:p_media:a S:s11
+c9.quote04	9	quote	"""when we met with Meta months ago (December, I think) to talk about X-check and other processes that they flag content or protect users,"""	Q:s11.a S:s11
+c9.qsource05	9	qsource	GC Guidance on Communications with Social Media Companies, p. 1	T:batch-2-167 Q:s11.a
+c9.date06	9	date	e-mail of October 21, 2023	D:s11
+c9.quote07	9	quote	"""it seems that the guidance calls for us to secure GC approval."""	Q:s11.b S:s11
+c9.qnote08	9	qnote	"GC: the agency's ""Office of the General Counsel"" (p. 2)."	Q:s11.g S:s11
+c9.qsource09	9	qsource	GC Guidance on Communications with Social Media Companies, p. 1	T:batch-2-167 Q:s11.b
+c9.date10	9	date	e-mail of October 21, 2023	D:s11
+c9.grade11	9	grade	In the record: done (the meeting he describes).	G:s11
+c9.limit12	9	limit	"""December, I think"" is the writer's own doubt about the date of that meeting."	Q:s11.d S:s11 F:limit.9.s11
+c9.key13	9	key	Each quotation is word for word from its page. An orange bar marks words written by USAID staff; a grey bar, words written by Meta's staff or by others.	F:quote_key
+c9.kicker14	9	kicker	The e-mail of October 21, 2023	D:s11 S:s11
+c9.headline15	9	headline	"Joshua Machleder of USAID wrote that the agency lawyers' guidance seemed to require ""GC approval"" for a meeting like one with Meta ""to talk about X-check"""	N:Joshua_Machleder Q:s11.h2 Q:s11.h1 D:s11 S:s11
+c9.foot16	9	foot	Source: the 459 files usaid.gov posted as the USAID Files (data release v1.2). Quotations are word for word; each carries its file, page and the date of its message (for one reply that prints no date, the date of the e-mail it answers).	C:all_files F:foot
+c9.mast17	9	mast	The USAID Files · USAID and Meta	F:masthead
+c9.page_no18	9	page_no	9 / 10	F:page_no
+c10.read_line01	10	read_line	These cards quote 16 pages of 12 files, of the 459 files usaid.gov posted. Each quoted page was read whole.	C:all_files C:pages C:files F:read.quoted
+c10.read_line02	10	read_line	3 of those pages are scans; their quoted words were checked against the page image.	C:scans F:read.scans
+c10.read_line03	10	read_line	Each date is the one printed in the header of the message quoted; one reply prints no date of its own and is dated by the e-mail it answers.	F:read.dates
+c10.read_line04	10	read_line	People are named as the pages print them, each with the role a page prints; where a page prints no title, none is given.	F:read.names
+c10.sec05	10	sec	What was read	F:sec.read
+c10.not_show06	10	not_show	The administration chose which files to post, so nothing here is a share of USAID's dealings with Meta.	D:s01 D:s13 D:s02 D:s03 D:s04 D:s05 D:s06 D:s07 D:s12 D:s08 D:s14 D:s10 D:s09 D:s11 S:s01 S:s13 S:s02 S:s03 S:s04 S:s05 S:s06 S:s07 S:s12 S:s08 S:s14 S:s10 S:s09 S:s11 F:not_show.0
+c10.not_show07	10	not_show	An offer, a plan or a question does not show the thing was done. The three areas of January 2022 were offered; the ideas in USAID's reply to Meta's e-mail of April 29, 2022 were ideas to discuss; Meta's e-mail of July 2022 proposed a talk on a partnership; the follow-on e-mail of June 2022 was owed and the lists of July 2022 were planned; the notes of October 2022 record a list made to be passed.	D:s01 D:s13 D:s02 D:s03 D:s04 D:s05 D:s06 D:s07 D:s12 D:s08 D:s14 D:s10 D:s09 D:s11 S:s01 S:s13 S:s02 S:s03 S:s04 S:s05 S:s06 S:s07 S:s12 S:s08 S:s14 S:s10 S:s09 S:s11 F:not_show.1
+c10.not_show08	10	not_show	"On April 16, 2022 Rob Berschinski, White House National Security Council staff, offered to push Meta's head of security policy ""on the lack of content moderators"" (Re: Slovakia disinfo, p. 2). Ten days later the same official reported ""a chat with my usual contact on Meta's security team"" (the same file, p. 1) and the push-back quoted below; the page does not say who that contact was."	R:p_nsc:a N:Rob_Berschinski R:p_meta_secpol:a Q:s03.t T:publication-140 Q:pb.c D:s01 D:s13 D:s02 D:s03 D:s04 D:s05 D:s06 D:s07 D:s12 D:s08 D:s14 D:s10 D:s09 D:s11 S:s01 S:s13 S:s02 S:s03 S:s04 S:s05 S:s06 S:s07 S:s12 S:s08 S:s14 S:s10 S:s09 S:s11 F:not_show.2
+c10.not_show09	10	not_show	No scene here shows a request to remove or restrict a post. The files' request to Meta about posts against a Guatemalan judge is a different record, already on the author's posted platforms figure.	D:s01 D:s13 D:s02 D:s03 D:s04 D:s05 D:s06 D:s07 D:s12 D:s08 D:s14 D:s10 D:s09 D:s11 S:s01 S:s13 S:s02 S:s03 S:s04 S:s05 S:s06 S:s07 S:s12 S:s08 S:s14 S:s10 S:s09 S:s11 F:not_show.3
+c10.sec10	10	sec	What this does not show	F:sec.not
+c10.label11	10	label	Meta, as the White House official reported it	S:pb F:label.pb
+c10.who12	10	who	Rob Berschinski, White House National Security Council staff, writing to the Administrator.	R:p_nsc:a N:Rob_Berschinski S:pb
+c10.role_src13	10	role_src	Rob Berschinski, White House National Security Council staff: as USAID's e-mail of April 26, 2022 prints the name (Re: Meeting Request USAID Administrator Samantha Power Nick Clegg, p. 1)	T:publication-184 R:p_nsc:a S:pb D:rb
+c10.quote14	10	quote	"""I got mild push-back indicating their sense that they have more bodies on the problem than what has been relayed to you."""	Q:pb.a S:pb
+c10.qsource15	10	qsource	Re: Slovakia disinfo, p. 2	T:publication-140 Q:pb.a
+c10.date16	10	date	e-mail of April 26, 2022	D:pb
+c10.file_title17	10	file_title	Call with meta on Monday	T:publication-099
+c10.file_title18	10	file_title	chatlog vzakem jowalsh 20220712	T:publication-254
+c10.file_title19	10	file_title	GC Guidance on Communications with Social Media Companies	T:batch-2-167
+c10.file_title20	10	file_title	IRC External Engagement Subgroup Meeting Notes (Draft)	T:batch-2-124
+c10.file_title21	10	file_title	Re: Follow up	T:publication-170
+c10.file_title22	10	file_title	Re: Meeting with Meta today	T:publication-187
+c10.file_title23	10	file_title	Re: Meta Eastern Europe contact	T:publication-190
+c10.file_title24	10	file_title	Re: Slovakia disinfo	T:publication-140
+c10.file_title25	10	file_title	Re: Summit of Americas	T:publication-203
+c10.file_title26	10	file_title	Re: Thanks for the discussion	T:publication-207
+c10.file_title27	10	file_title	Re: Thanks!	T:publication-208
+c10.file_title28	10	file_title	Re: USAID-Meta Coordination	T:publication-221
+c10.sec29	10	sec	The files quoted on these cards, by posted title · 12	C:files
+c10.kicker30	10	kicker	The last card	
+c10.headline31	10	headline	What was read, and what this does not show	
+c10.foot32	10	foot	Source: the 459 files usaid.gov posted as the USAID Files (data release v1.2). Quotations are word for word; each carries its file, page and the date of its message (for one reply that prints no date, the date of the e-mail it answers).	C:all_files F:foot
+c10.mast33	10	mast	The USAID Files · USAID and Meta	F:masthead
+c10.page_no34	10	page_no	10 / 10	F:page_no
