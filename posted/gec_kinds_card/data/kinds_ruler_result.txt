@@ -1,0 +1,43 @@
+# The reading of kinds, ruler v1: the result (score_kinds.py --readings; readers: ek1 = A, ek1b = B)
+definitions sha256 db0e47f5ed32bbf5, ruler sha256 1be550d5e54976a5 (the two released texts beside this file)
+bar 1 (plants, reader ek1): wrong 0 of 30 (none); wrong among guarding and together plants 0 -> MET
+bar 1 (plants, reader ek1b): wrong 0 of 30 (none); wrong among guarding and together plants 0 -> MET
+bar 2 (plants, the pair): wrong for both 0 (none) -> MET
+bar 3 (page controls, reader ek1): empty answered `not decidable on the page` 6 of 6 (none wrong); known right in kind with page words on the page 8 of 8 (at least 7) -> MET
+bar 3 (page controls, reader ek1b): empty answered `not decidable on the page` 6 of 6 (none wrong); known right in kind with page words on the page 8 of 8 (at least 7) -> MET
+bar 4 (the passages, overall; 194 passages: the 229 without the 27 example passages and the 8 page-known controls): kappa 0.925, raw agreement 0.938 (182 of 194) -> MET
+bar 5 (guarding): positive agreement 1.000 (both 5; ek1 5, ek1b 5) -> MET
+bar 5 (together): positive agreement 0.971 (both 34; ek1 35, ek1b 35) -> MET
+bar 5 (asking): positive agreement 0.833 (both 5; ek1 6, ek1b 6) -> MET
+bar 5 (judging): positive agreement 0.966 (both 28; ek1 29, ek1b 29) -> MET
+bar 5 (passing): positive agreement 0.727 (both 4; ek1 7, ek1b 4) -> NOT MET
+bar 5 (its own work): positive agreement 0.943 (both 41; ek1 41, ek1b 46) -> MET
+bar 5 (neither): positive agreement 0.964 (both 40; ek1 41, ek1b 42) -> MET
+bar 5 (not decidable on the page): positive agreement 0.877 (both 25; ek1 30, ek1b 27) -> MET
+bar 6 (example passages, reported apart): 27 passages, the readers agree in kind on 26 (P-145)
+bar 6 (page-known controls, reported apart): 8 passages, the readers agree in kind on 8 (no difference)
+bar 7 (from_the_words, reported): the readers agree on 188 of 194 passages of the bar set; ek1: no on 50; ek1b: no on 46
+
+## The reading of part (iv) that applies (the ruler's words)
+- **Controls met (1 to 3), agreement low (4 or 5 failed).** The fault is in passages the tests do not settle. The supervisor lists the differences by the clause on which they split. Merges, in this order, each followed by a recount of bars 4 and 5 on the merged classes: (a) passing into together, printed as "passages about USAID and the GEC working with each other or passing each other information"; (b) asking into that class, printed as "passages about dealings between USAID and the GEC"; (c) judging into its own work, printed as "passages about the GEC itself"; (d) its own work and neither, printed as "passages that name the GEC otherwise". Guarding is never merged: if it fails bar 5 its passages are quoted on a card under a heading, without a count. If a class to be printed still fails after the merges, one clause may be rewritten (a new release of the definitions, two new plants for the clause, a new ruler file) and the run repeated ONCE on all passages with two new readers; if it fails again, no count of that class is printed.
+-> the merges in the written order, bars 4 and 5 recounted after each:
+   merge (a) passing and together into together ("passages about USAID and the GEC working with each other or passing each other information"): kappa 0.924, raw 0.938 -> bar 4 MET; bar 5: guarding 1.000 MET, together 0.938 MET, asking 0.833 MET, judging 0.966 MET, its own work 0.943 MET, neither 0.964 MET, not decidable on the page 0.877 MET
+   merge (b) asking into together ("passages about dealings between USAID and the GEC"): kappa 0.929, raw 0.943 -> bar 4 MET; bar 5: guarding 1.000 MET, together 0.946 MET, judging 0.966 MET, its own work 0.943 MET, neither 0.964 MET, not decidable on the page 0.877 MET
+   merge (c) judging and its own work into its own work ("passages about the GEC itself"): kappa 0.930, raw 0.948 -> bar 4 MET; bar 5: guarding 1.000 MET, together 0.946 MET, its own work 0.966 MET, neither 0.964 MET, not decidable on the page 0.877 MET
+   merge (d) its own work and neither into its own work ("passages that name the GEC otherwise"): kappa 0.910, raw 0.948 -> bar 4 MET; bar 5: guarding 1.000 MET, together 0.946 MET, its own work 0.965 MET, not decidable on the page 0.877 MET
+-> after merge (a) bars 4 and 5 are met for every class but guarding; the classes that may be printed: guarding: "passages about USAID guarding its ground from the GEC"; together: "passages about USAID and the GEC working with each other or passing each other information"; asking: "passages about USAID asking the GEC for something"; judging: "passages that judge the GEC or its work"; its own work: "passages about the GEC's own work"; neither: "passages that only list or cite the GEC"
+
+## The other readings of part (iv), always reported
+- **A kind with fewer than 5 distinct passages after the rulings.** No count: a card quotes each such passage under a plain heading, or leaves the kind off. A number may stand only if every passage it counts is quoted beside it.
+-> before the rulings (distinct runs both readers gave the class): guarding 6, together 41, asking 6, judging 28, its own work 48, neither 41, not decidable on the page 26; under 5: none (settled only by the table after the rulings)
+- **Many passages not decidable on the page.** They are counted on their own ("passages whose page does not settle it") or the card states its totals without them.
+-> `not decidable on the page`: ek1 32, ek1b 28 of 229; both 26
+- **The same words in several files given different kinds** (by one reader or after the rulings): the supervisor rules the run on its pages. Where the files rightly differ (another `actor_printed`, another heading on the page), the run is counted once, under the kind that comes first in the order, and the table says so.
+-> words groups whose passages one reader gave different kinds: 4
+   Q-065 (ek1): P-066:together P-070:not decidable on the page P-073:together
+   Q-065 (ek1b): P-066:together P-070:not decidable on the page P-073:not decidable on the page
+   Q-120 (ek1): P-135:guarding P-193:not decidable on the page
+   Q-120 (ek1b): P-135:guarding P-193:not decidable on the page
+
+differences for the supervisor (KINDS_DIFFS.tsv): 14 (13 in kind, 1 in from_the_words only); every one is ruled on the page, whatever the bars show
+verdicts not counted (page_words not on the page): ek1 0; ek1b 0

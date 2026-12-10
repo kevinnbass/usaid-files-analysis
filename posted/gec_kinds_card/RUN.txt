@@ -1,0 +1,89 @@
+RUN.txt: the trial of posted/gec_kinds_card/ (paths: <trial> the trial folder, <data> the data repository, <python> a Python with playwright 1.62.0)
+started 2026-12-10T10:14:30Z; the command ended 2026-12-10T10:14:31Z; the checks ended 2026-12-10T10:14:33Z (clock: date -u)
+<trial>/analysis: an otherwise empty folder holding a copy of this pack at posted/gec_kinds_card/ (without RUN.txt, PACK.tsv and SHA256SUMS.txt), made read-only before the command
+<data>: the data repository, read-only use
+browser: Google Chrome 158.0.8127.88 
+environment of the shell (all of it): PATH=<python>/bin:/usr/bin:/bin HOME=<trial>/home TMPDIR=<trial>/tmp ANALYSIS=<trial>/analysis DATA=<data> OUT=<trial>/out
+
+the command, as written in REPRODUCE.md ("## The command"), run with bash -e:
+  python3 -I -B "$ANALYSIS/posted/gec_kinds_card/build/build_card.py" --data "$DATA" --out "$OUT/card" --png --browser chrome
+  (cd "$OUT" && sha256sum -c "$ANALYSIS/posted/gec_kinds_card/build/EXPECTED.sha256")
+  cp "$OUT/card/card-1.png" "$OUT/gec_kinds_card_01.png"
+  cmp "$OUT/card/card-1.png" "$ANALYSIS/posted/gec_kinds_card/gec_kinds_card_01.png"
+exit status 0
+its output:
+  cards 1; elements 33; claims 44
+  captured with google-chrome 158.0.8127.88: card-1.png 3000x3000
+  card/card-1.html: OK
+  card/elements.tsv: OK
+  card/claims.tsv: OK
+  card/card-1.png: OK
+
+the check, as written in REPRODUCE.md ("## How to check every element"), run with bash -e:
+  python3 -I -B "$ANALYSIS/posted/gec_kinds_card/check_figure.py" --data "$DATA"
+  python3 -I -B "$ANALYSIS/posted/gec_kinds_card/check_figure.py" --data "$DATA" --control
+exit status 0
+its output:
+  V: ok
+  C: ok
+  W: ok
+  O: ok
+  F: ok
+  Q1: ok
+  Q2: ok
+  Q3: ok
+  Q4: ok
+  S: ok
+  CL: ok
+  G: ok
+  R: ok
+  K: ok
+  H: ok
+  N: ok
+  T: ok
+  D: ok
+  A: ok
+  M: ok
+  PR: ok
+  P: ok
+  U: ok
+  CHECK PASS 33 elements
+  reported by C: a count by kind off by one
+  reported by C: a count element that differs from its claim
+  reported by C: a count of "passing" alone
+  reported by C: the passages whose page does not settle it as a count by kind
+  reported by W: the merged class in other words
+  reported by W: a class word changed
+  reported by W: "times" in the headline
+  reported by W: "passing" alone in the foot
+  reported by O: two rows swapped
+  reported by O: the undecided row without "no kind"
+  reported by F: the foot list off in one place
+  reported by F: the foot without what a kind is
+  reported by Q1: a word of a quotation changed
+  reported by Q2: a quotation on another page
+  reported by Q3: a quotation over 25 words
+  reported by Q4: an element quoting words of no claim it cites
+  reported by S: a quotation outside the one piece of its drawn_as
+  reported by CL: a quotation of another class beside a row
+  reported by CL: a quotation whose row is not in its passage
+  reported by G: a quotation that does not name the GEC
+  reported by R: a quotation an earlier card draws
+  reported by K: a memo drawn as the briefer
+  reported by H: a kicker without a year
+  reported by N: a name claim without its table line
+  reported by N: a role the page does not print
+  reported by T: a title cut short
+  reported by D: a date a day off
+  reported by PR: a pronoun outside quotation marks
+  reported by P: an act stated outside quotation marks
+  reported by U: a row id drawn
+  reported by V: an element citing a claim that is not there
+  reported by A: the briefer's words without the meeting's date, and the date after them as an element of its own
+  reported by M: the foot's method words as "two AI models blind to each other"
+  reported by M: REPRODUCE.md: "by two AI models working blind to each other"
+  reported by M: REPRODUCE.md: "because the two readers could not tell them apart at the bar"
+  CONTROL PASS: 35 of 35 changes reported
+
+pictures of the pack written at the top of OUT, byte for byte: 1 of 1; lines of the table of expected outputs that hold: 4 of 4
+files written or changed in the analysis copy: 0

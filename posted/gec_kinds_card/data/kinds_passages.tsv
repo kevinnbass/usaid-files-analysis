@@ -1,0 +1,230 @@
+passage	uids	words_group	doc_id	page	kind	kinds_met	from_the_words	unprinted	page_words	route	merged_class
+P-001	E-0001	Q-001	batch-2-001	2	neither	neither	yes			both readers	
+P-002	E-0002	Q-002	batch-2-004	1	together	together	yes			both readers	
+P-003	E-0003	Q-003	batch-2-004	1	its own work	its own work	yes			both readers	
+P-004	E-0005	Q-004	batch-2-004	1	its own work	its own work	yes			both readers	
+P-005	E-0006	Q-005	batch-2-004	1	its own work	its own work	yes			both readers	
+P-006	E-0007	Q-006	batch-2-004	1	its own work	its own work	no	"the subject ""He"""	SE Rubin shared that GEC will publish a report on PRC information manipulation within the next two weeks.	both readers	
+P-007	E-0008 E-0250	Q-007	batch-2-004	1	its own work	its own work	yes			both readers	
+P-008	E-0011	Q-008	batch-2-004	1	asking	asking	yes			both readers	
+P-009	E-0012	Q-009	batch-2-004	1	asking	ek1: asking; ek1b: asking its own work	yes			both readers	
+P-010	E-0015	Q-010	batch-2-004	1	its own work	its own work	yes			both readers	
+P-011	E-0021	Q-011	batch-2-011	1	neither	neither	yes			both readers	
+P-012	E-0022	Q-012	batch-2-011	2	neither	neither	yes			both readers	
+P-013	E-0024	Q-013	batch-2-011	3	its own work	its own work	no	the referent of 'This' (what the GEC tried to do)	We should be firm against any Global Engagement Center (GEC) attempt to seize programming control and resources.	both readers	
+P-014	E-0026	Q-014	batch-2-011	5	its own work	its own work	yes			both readers	
+P-015	E-0027	Q-015	batch-2-011	6	its own work	its own work	yes			both readers	
+P-016	E-0028	Q-016	batch-2-011	6	together	together	yes			both readers	
+P-017	E-0029	Q-017	batch-2-011	7	its own work	its own work	yes			both readers	
+P-018	E-0031 E-0257	Q-018	batch-2-016	1	together	together	no	'your', the one in the June 14 meeting with James Rubin	INFORMATION MEMO FOR ADMINISTRATOR POWER	both readers	
+P-019	E-0033	Q-019	batch-2-016	1	together	ek1: together; ek1b: together its own work	yes			both readers	
+P-020	E-0035	Q-020	batch-2-016	1	its own work	its own work	yes			both readers	
+P-021	E-0037 E-0258	Q-021	batch-2-016	1	passing	passing	yes			both readers	together
+P-022	E-0040	Q-022	batch-2-017	2	its own work	its own work	yes			both readers	
+P-023	E-0042	Q-023	batch-2-018	1	its own work	its own work	yes			both readers	
+P-024	E-0043	Q-024	batch-2-018	1	its own work	its own work	no	the owner of the Mission and Vision (a missing subject)	Global Engagement Center	both readers	
+P-025	E-0049	Q-025	batch-2-019	1	judging	judging	yes			both readers	
+P-026	E-0050	Q-026	batch-2-019	2	judging	judging	yes			both readers	
+P-027	E-0051	Q-027	batch-2-020	2	judging	judging	yes			both readers	
+P-028	E-0052	Q-028	batch-2-021	1	its own work	its own work	yes			both readers	
+P-029	E-0053 E-0321	Q-029	batch-2-028	10	together	together	yes			both readers	
+P-030	E-0054	Q-030	batch-2-030	8	together	together	yes			both readers	
+P-031	E-0055	Q-031	batch-2-030	12	its own work	its own work	yes			both readers	
+P-032	E-0056	Q-032	batch-2-030	14	neither	neither	yes			both readers	
+P-033	E-0057	Q-033	batch-2-030	16	judging	judging neither	yes			both readers	
+P-034	E-0058	Q-034	batch-2-034	1	together	together	yes			both readers	
+P-035	E-0059	Q-035	batch-2-042	2	guarding	guarding	yes			both readers	
+P-036	E-0060	Q-036	batch-2-042	5	guarding	guarding	yes			both readers	
+P-037	E-0063	Q-037	batch-2-046	1	together	together	yes			both readers	
+P-038	E-0064	Q-038	batch-2-046	1	together	together	yes			both readers	
+P-039	E-0065	Q-039	batch-2-046	1	together	together	yes			both readers	
+P-040	E-0067	Q-040	batch-2-046	2	together	together	yes			both readers	
+P-041	E-0071	Q-041	batch-2-046	2	judging	judging	yes			both readers	
+P-042	E-0076 E-0270	Q-042	batch-2-046	3	asking	ek1: asking; ek1b: asking its own work	no	whose products are asked to be made unclassified, and so the one asked	Follow up on declassifying GEC materials for greater impact.	both readers	
+P-043	E-0082	Q-043	batch-2-046	4	its own work	its own work	yes			both readers	
+P-044	E-0085	Q-044	batch-2-046	4	judging	ek1: judging its own work; ek1b: judging	yes			both readers	
+P-045	E-0088	Q-045	batch-2-046	5	its own work	its own work	yes			both readers	
+P-046	E-0089	Q-046	batch-2-046	5	judging	judging	yes			both readers	
+P-047	E-0091 E-0277 E-0338	Q-047	batch-2-046	5	guarding	guarding together	yes			both readers	
+P-048	E-0093 E-0339	Q-048	batch-2-046	5	guarding	ek1: guarding; ek1b: guarding its own work	yes			both readers	
+P-049	E-0094	Q-049	batch-2-046	6	together	together	yes			both readers	
+P-050	E-0095	Q-050	batch-2-046	6	judging	judging	yes			both readers	
+P-051	E-0096	Q-051	batch-2-046	6	judging	judging	yes			both readers	
+P-052	E-0099	Q-052	batch-2-050	5	neither	neither	yes			both readers	
+P-053	E-0100	Q-053	batch-2-057	1	neither	neither	yes			both readers	
+P-054	E-0101	Q-054	batch-2-057	2	neither	neither	yes			both readers	
+P-055	E-0103	Q-055	batch-2-057	5	neither	neither	yes			both readers	
+P-056	E-0104	Q-056	batch-2-057	5	neither	neither	yes			ruled	
+P-057	E-0115 E-0279	Q-057	batch-2-075	1	together	together	yes			both readers	
+P-058	E-0117	Q-058	batch-2-089	14	judging	judging	yes			both readers	
+P-059	E-0118 E-0342	Q-059	batch-2-089	14	judging	judging	yes			both readers	
+P-060	E-0119	Q-060	batch-2-089	17	judging	ek1: judging; ek1b: judging its own work	yes			both readers	
+P-061	E-0120	Q-061	batch-2-089	17	judging	ek1: judging; ek1b: judging its own work	yes			both readers	
+P-062	E-0124 E-0343	Q-062	batch-2-094	1	its own work	its own work	yes			both readers	
+P-063	E-0125	Q-063	batch-2-094	4	its own work	its own work	yes			both readers	
+P-064	E-0126	Q-064	batch-2-101	12	judging	judging	yes			both readers	
+P-065	E-0127 E-0344	Q-059	batch-2-101	14	judging	judging	yes			both readers	
+P-066	E-0128	Q-065	batch-2-101	15	together	together	yes			ruled	
+P-067	E-0129	Q-066	batch-2-113	2	together	ek1: together passing; ek1b: together	yes			both readers	
+P-068	E-0130	Q-064	batch-2-115	12	judging	judging	yes			both readers	
+P-069	E-0131 E-0345	Q-059	batch-2-115	14	judging	judging	yes			both readers	
+P-070	E-0132	Q-065	batch-2-115	15	together	together	yes			ruled	
+P-071	E-0133	Q-058	batch-2-116	17	judging	judging	yes			both readers	
+P-072	E-0134 E-0346	Q-067	batch-2-116	17	judging	judging	yes			both readers	
+P-073	E-0135	Q-065	batch-2-116	18	together	together	yes			ruled	
+P-074	E-0137	Q-068	batch-2-116	20	judging	judging	no	'we' and 'this' (whose desk is compared with what the GEC offers)	Is this an appropriate need for USAID and where would it sit?	both readers	
+P-075	E-0138	Q-052	batch-2-131	5	neither	neither	yes			both readers	
+P-076	E-0139	Q-028	batch-2-137	1	its own work	its own work	yes			both readers	
+P-077	E-0141	Q-069	batch-2-157	2	its own work	its own work	yes			both readers	
+P-078	E-0142	Q-070	batch-2-168	1	together	together	yes			both readers	
+P-079	E-0149	Q-071	batch-2-171	4	its own work	its own work	yes			both readers	
+P-080	E-0150	Q-072	batch-2-171	4	together	together	yes			both readers	
+P-081	E-0154 E-0347	Q-073	batch-2-171	5	judging	judging	yes			both readers	
+P-082	E-0155 E-0282 E-0348	Q-074	batch-2-171	5	judging	judging	yes			both readers	
+P-083	E-0160	Q-075	batch-2-203	1	judging	judging	no	'we': the group the notes speak for	IRC Technical Working Group Meeting	ruled	
+P-084	E-0164	Q-076	batch-2-207	4	together	together	yes			both readers	
+P-085	E-0165	Q-077	batch-2-207	4	its own work	its own work	yes			both readers	
+P-086	E-0166	Q-078	batch-2-207	4	its own work	its own work	yes			both readers	
+P-087	E-0167 E-0349	Q-079	publication-002	12	judging	ek1: judging; ek1b: judging its own work	yes			both readers	
+P-088	E-0168	Q-080	publication-003	2	guarding	guarding	yes			both readers	
+P-089	E-0169	Q-081	publication-003	5	its own work	its own work	yes			both readers	
+P-090	E-0170 E-0351	Q-082	publication-003	5	its own work	its own work	yes			both readers	
+P-091	E-0171 E-0172 E-0352	Q-083	publication-003	6	passing	passing	yes			both readers	together
+P-092	E-0173 E-0353	Q-084	publication-003	69	passing	passing	yes			both readers	together
+P-093	E-0174	Q-085	publication-003	90	its own work	its own work	yes			both readers	
+P-094	E-0175	Q-086	publication-003	118	its own work	its own work	yes			both readers	
+P-095	E-0177	Q-087	publication-003	119	its own work	its own work	yes			both readers	
+P-096	E-0178	Q-088	publication-003	130	its own work	its own work	yes			both readers	
+P-097	E-0179 E-0361	Q-079	publication-004	2	judging	judging	yes			both readers	
+P-098	E-0180 E-0288 E-0289 E-0362	Q-089	publication-009	9	judging	judging	yes			both readers	
+P-099	E-0183 E-0363	Q-079	publication-010	2	judging	judging its own work	yes			both readers	
+P-100	E-0184 E-0366	Q-080	publication-024	1	guarding	guarding	yes			both readers	
+P-101	E-0186	Q-090	publication-024	2	its own work	its own work	yes			both readers	
+P-102	E-0187 E-0368	Q-091	publication-024	2	its own work	its own work	yes			both readers	
+P-103	E-0188	Q-092	publication-024	4	its own work	its own work	yes			both readers	
+P-104	E-0189	Q-093	publication-024	4	neither	neither	yes			both readers	
+P-105	E-0190	Q-094	publication-024	4	judging	ek1: judging passing its own work; ek1b: judging passing	yes			both readers	
+P-106	E-0191	Q-095	publication-024	4	judging	judging	yes			both readers	
+P-107	E-0192	Q-096	publication-024	4	together	ek1: together; ek1b: together its own work	yes			both readers	
+P-108	E-0193	Q-097	publication-032	1	together	together	no	'your', the one whose working relationship with the GEC is asked about	To: Maguire, Shannon M. (E&E/DGST) <smaguire@usaid.gov>	both readers	
+P-109	E-0194	Q-098	publication-032	2	neither	neither	yes			both readers	
+P-110	E-0195	Q-099	publication-033	1	its own work	its own work	yes			both readers	
+P-111	E-0197	Q-100	publication-033	2	its own work	its own work	yes			both readers	
+P-112	E-0198	Q-101	publication-039	1	together	together	yes			both readers	
+P-113	E-0209	Q-102	publication-045	5	judging	judging	yes			both readers	
+P-114	E-0210 E-0372	Q-103	publication-045	6	judging	judging	yes			both readers	
+P-115	E-0215	Q-086	publication-049	50	its own work	its own work	yes			both readers	
+P-116	E-0218	Q-088	publication-049	63	its own work	its own work	yes			both readers	
+P-117	E-0219	Q-104	publication-049	77	neither	neither	yes			both readers	
+P-118	E-0222	Q-105	publication-074	1	its own work	its own work	yes			both readers	
+P-119	E-0223	Q-106	publication-085	1	neither	neither	yes			both readers	
+P-120	E-0224	Q-107	publication-085	4	its own work	its own work	yes			both readers	
+P-121	E-0225 E-0305	Q-108	publication-085	5	its own work	its own work	yes			both readers	
+P-122	E-0226 E-0306	Q-109	publication-085	5	its own work	its own work	yes			both readers	
+P-123	E-0231	Q-110	publication-107	25	judging	judging	yes			both readers	
+P-124	E-0232	Q-111	publication-110	1	together	together	yes			both readers	
+P-125	E-0233	Q-112	publication-116	1	passing	passing	no	'you', the receiver of the readout	To: Zakem, Vera (DDI/DRG) <vzakem@usaid.gov>	both readers	together
+P-126	E-0240	Q-113	publication-144	1	neither	neither	yes			both readers	
+P-127	E-0243	Q-114	publication-234	1	its own work	its own work	yes			both readers	
+P-128	E-0244	Q-115	publication-237	4	its own work	its own work neither	no	the subject of piece 2 ('Direct and coordinate ...'): the row label it stands under	Global Engagement Direct and coordinate Federal Government GEC Website Center (GEC) efforts to recognize, understand, expose,	both readers	
+P-129	E-0245	Q-111	publication-241	3	together	ek1: together; ek1b: together neither	yes			both readers	
+P-130	E-0246	Q-111	publication-246	1	together	together	yes			both readers	
+P-131	E-0247 E-0248	Q-116	publication-246	1	its own work	its own work	yes			both readers	
+P-132	E-0249	Q-117	batch-2-004	1	asking	asking	no	"the one asked (to whom CDDRO Zakem responded) and ""these conversations"""	Special Envoy Jamie Rubin said that	both readers	
+P-133	E-0251 E-0252	Q-118	batch-2-004	2	passing	passing	no	the receiver of the sharing	GEC to share information with USAID on countries that may sign onto their framework	ruled	together
+P-134	E-0253 E-0254	Q-119	batch-2-004	2	passing	passing	yes			both readers	together
+P-135	E-0255	Q-120	batch-2-011	3	guarding	ek1: guarding; ek1b: guarding judging	yes			both readers	
+P-136	E-0256	Q-121	batch-2-011	3	together	together	no	'We' and the party to align and collaborate with	Resource Mission Creep: USAID has extensive programming expertise and is placing growing attention on information manipulation and disinformation. We should be firm against any Global Engagement Center (GEC) attempt to seize programming control and resources.	both readers	
+P-137	E-0259	Q-122	batch-2-016	3	together	together	yes			both readers	
+P-138	E-0260	Q-002	batch-2-046	1	together	together	yes			both readers	
+P-139	E-0261 E-0262	Q-123	batch-2-046	1	together	together	yes			both readers	
+P-140	E-0263 E-0264	Q-124	batch-2-046	2	together	together	no	the other party of 'this growing relationship' and 'you' (the GEC side)	the aligned visit to Côte d'Ivoire of USAID’s Chris Runyan, who helps lead our information resilience effort, and the GEC’s Africa lead Stevie Hamilton.	both readers	
+P-141	E-0265 E-0266	Q-125	batch-2-046	2	asking	asking	yes			both readers	
+P-142	E-0267 E-0268	Q-126	batch-2-046	2	asking	asking	no	the one the Ask is put to	The GEC team has faced unfair scrutiny from some members of the public and Congress, and we commend your efforts to explain your important work.	ruled	
+P-143	E-0269	Q-127	batch-2-046	3	its own work	its own work	yes			both readers	
+P-144	E-0271 E-0272	Q-128	batch-2-046	3	asking	asking passing	yes			ruled	
+P-145	E-0273 E-0274	Q-129	batch-2-046	4	not decidable on the page		no	'you': the one asked		ruled	
+P-146	E-0275 E-0276	Q-130	batch-2-046	4	not decidable on the page		no	the GEC side as the party with whom the coordination would be (a missing 'with whom')		both readers	
+P-147	E-0278	Q-131	batch-2-046	8	its own work	its own work	yes			both readers	
+P-148	E-0280	Q-132	batch-2-145	1	neither	neither	yes			both readers	
+P-149	E-0281	Q-133	batch-2-171	4	together	together	yes			both readers	
+P-150	E-0283	Q-134	batch-2-171	6	neither	neither	yes			both readers	
+P-151	E-0284 E-0285	Q-135	batch-2-190	7	together	together	yes			both readers	
+P-152	E-0286	Q-136	batch-2-203	2	not decidable on the page		no	who will have the conversation with the GEC		ruled	
+P-153	E-0287	Q-137	publication-003	118	its own work	its own work	no	whose 'Key points' these are	The Global Engagement Center (GEC) at the U.S. Department of State recommends a combined debunking and discrediting approach	both readers	
+P-154	E-0290	Q-138	publication-024	1	neither	neither	no	the referent of 'the impasse'	while NSC would like State's Global Engagement Center to take on a coordinating role, USAID believes it should co-own foreign disinformation efforts	ruled	
+P-155	E-0291	Q-139	publication-039	1	neither	neither	no	the thing approved (the GEC side)	Recommendation: Approve the four (4) month non-reimbursable detail request for Rebecca Webb to USAID/DDI/DRG from the DoS/GEC	both readers	
+P-156	E-0292	Q-140	publication-039	1	together	together	yes			both readers	
+P-157	E-0293	Q-141	publication-039	1	together	together passing	yes			both readers	
+P-158	E-0294	Q-142	publication-039	1	together	together passing	yes			both readers	
+P-159	E-0295	Q-143	publication-039	1	together	together passing	no	'her', the person on detail and where from	Subject: Request a Non-Reimbursable Detail of Rebecca Webb to DDI/DRG from the Department of State's (DoS) Global Engagement Center (GEC)	both readers	
+P-160	E-0296	Q-144	publication-039	2	together	ek1: together neither; ek1b: together	yes			both readers	
+P-161	E-0297	Q-145	publication-039	2	not decidable on the page		no	the GEC side (a USAID HCTM clearance line names no GEC)		both readers	
+P-162	E-0298 E-0299	Q-084	publication-049	2	passing	passing	yes			both readers	together
+P-163	E-0300 E-0301	Q-085	publication-049	22	its own work	its own work	yes			both readers	
+P-164	E-0302 E-0303	Q-146	publication-049	51	its own work	its own work	yes			both readers	
+P-165	E-0304	Q-147	publication-049	77	neither	neither	yes			both readers	
+P-166	E-0307	Q-148	publication-116	1	not decidable on the page		no	a GEC side and the referent of 'this' as a GEC act		both readers	
+P-167	E-0308	Q-149	publication-116	1	neither	neither	yes			both readers	
+P-168	E-0309 E-0310	Q-109	publication-116	1	its own work	its own work	yes			both readers	
+P-169	E-0311	Q-150	publication-116	2	neither	neither	yes			both readers	
+P-170	E-0312 E-0313	Q-151	publication-144	1	neither	neither	yes			both readers	
+P-171	E-0314	Q-152	batch-2-004	1	neither	neither	yes			both readers	
+P-172	E-0315	Q-153	batch-2-004	1	not decidable on the page		no	a GEC side: the words name only USAID's officer, the interagency FMI process and donor coordination		both readers	
+P-173	E-0316	Q-154	batch-2-011	6	its own work	its own work	no	'the Framework' (whose framework it is)	The Framework will serve as the foundation for GEC’s diplomatic engagement with international partners.	both readers	
+P-174	E-0317	Q-155	batch-2-011	6	not decidable on the page		no	the referent of 'the Framework' (whose framework it is)		both readers	
+P-175	E-0318	Q-156	batch-2-016	1	its own work	its own work	no	the referent of 'The report'	the GEC plans to release a comprehensive report at the end of September	both readers	
+P-176	E-0319	Q-157	batch-2-017	2	not decidable on the page		no	whose Framework		ruled	
+P-177	E-0320	Q-032	batch-2-017	4	neither	neither	yes			both readers	
+P-178	E-0322	Q-158	batch-2-030	8	not decidable on the page		no	the GEC side (the words name only 'the interagency', RLO and GC)		both readers	
+P-179	E-0323	Q-159	batch-2-046	1	together	together	no	the second of 'the two coordinators' with whom USAID aligns	Vera Zakem’s Meeting with Jamie Rubin, Special Envoy and Coordinator of Department of State, Global Engagement Center	both readers	
+P-180	E-0324	Q-160	batch-2-046	1	neither	neither	yes			both readers	
+P-181	E-0325	Q-161	batch-2-046	1	not decidable on the page		no	the GEC side (the words name only USAID)		both readers	
+P-182	E-0326	Q-162	batch-2-046	2	not decidable on the page		no	GEC side (the words name only USAID and State, and State alone never stands for the GEC)		both readers	
+P-183	E-0327	Q-163	batch-2-046	2	not decidable on the page		no	the GEC side (the words name only USAID and the FMI construct)		both readers	
+P-184	E-0328	Q-164	batch-2-046	3	not decidable on the page		no	the 'with whom' of 'Discuss'		both readers	
+P-185	E-0329	Q-165	batch-2-046	3	not decidable on the page		no	to whom it is flagged and with whom the partnership would be		ruled	
+P-186	E-0330	Q-166	batch-2-046	3	asking	asking	yes			both readers	
+P-187	E-0331	Q-167	batch-2-046	3	judging	judging	yes			both readers	
+P-188	E-0332	Q-168	batch-2-046	4	not decidable on the page		no	the GEC side (the words print none; the bullet above would add an act of informing, which step 2 may not add)		both readers	
+P-189	E-0333	Q-169	batch-2-046	4	not decidable on the page		no	the GEC side (the words name only USAID's Kenya pilot)		both readers	
+P-190	E-0334	Q-170	batch-2-046	4	not decidable on the page		no	the GEC side (the words name only USAID)		both readers	
+P-191	E-0335	Q-171	batch-2-046	5	judging	judging	no	the referent of 'Any framework' (the GEC's framework)	The election interference section of the GEC framework could be particularly problematic.	both readers	
+P-192	E-0336	Q-172	batch-2-046	5	not decidable on the page		no	the GEC side: the one asked to 'let us know'		both readers	
+P-193	E-0337	Q-120	batch-2-046	5	not decidable on the page		no	the GEC side (the words print none and no pronoun or missing party for the page to fill)		both readers	
+P-194	E-0340	Q-173	batch-2-046	6	judging	judging	no	the referent of 'More sharing' and 'Materials' (GEC information and analytical products)	USAID field missions report challenges in accessing and fully utilizing GEC information and analytical products	both readers	
+P-195	E-0341	Q-174	batch-2-057	6	not decidable on the page		no	the GEC side, a party of the collaboration		both readers	
+P-196	E-0350	Q-175	publication-003	5	not decidable on the page		no	the GEC side (the referent 'these posts' is U.S. Embassy posts, not the GEC)		both readers	
+P-197	E-0354	Q-176	publication-003	118	neither	neither	yes			both readers	
+P-198	E-0355	Q-177	publication-003	118	neither	neither	yes			both readers	
+P-199	E-0356	Q-178	publication-003	147	neither	neither	yes			both readers	
+P-200	E-0357	Q-179	publication-003	147	neither	neither	yes			both readers	
+P-201	E-0358	Q-180	publication-003	156	neither	neither	yes			both readers	
+P-202	E-0359	Q-181	publication-003	157	neither	neither	yes			both readers	
+P-203	E-0360	Q-182	publication-003	166	neither	neither	yes			both readers	
+P-204	E-0364	Q-183	publication-014	36	neither	neither	yes			both readers	
+P-205	E-0365	Q-184	publication-014	60	neither	neither	yes			both readers	
+P-206	E-0367	Q-185	publication-024	2	not decidable on the page		no	"the GEC side (who is meant by ""who leads"")"		both readers	
+P-207	E-0369	Q-186	publication-033	1	judging	judging	no	the referent of 'that tool'	Global Engagement Center at State produces an index (I believe it's Global Disinformation Resilience Index)	ruled	
+P-208	E-0370	Q-187	publication-039	1	together	ek1: together; ek1b: together judging	no	the person 'her' (whose work and skills DDI/DRG builds on in the detail)	Ms. Webb recently completed a detail in PPL where she supported USAID in interagency processes related to the People’s Republic of China (PRC), disinformation and other related topics.	both readers	
+P-209	E-0371	Q-188	publication-045	5	not decidable on the page		no	a GEC side: 'state' and 'they' alone never stand for the GEC		both readers	
+P-210	E-0373	Q-189	publication-049	22	not decidable on the page		no	any GEC side: the words print none and hold no pronoun or referent that step 2 could fill		both readers	
+P-211	E-0374	Q-190	publication-049	50	neither	neither	yes			both readers	
+P-212	E-0375	Q-181	publication-049	85	neither	neither	yes			both readers	
+P-213	E-0376	Q-182	publication-049	92	neither	neither	yes			both readers	
+P-214	E-0377	Q-191	publication-085	1	neither	neither	yes			both readers	
+P-215	E-0378	Q-192	publication-085	5	not decidable on the page		no	who 'All parties' are (any GEC or USAID side)		both readers	
+P-216	E-0379	Q-193	publication-107	3	not decidable on the page		no	the GEC side (no party of any test is printed)		both readers	
+P-217	E-0380	Q-194	publication-116	1	not decidable on the page		no	GEC side (the thing to be shared and with whom)		both readers	
+P-218	E-0381	Q-195	publication-116	1	neither	neither	yes			both readers	
+P-219	E-0382	Q-196	publication-116	1	neither	neither	yes			both readers	
+P-220	E-0383	Q-197	publication-116	1	neither	neither	yes			both readers	
+P-221	E-0384	Q-198	publication-116	1	passing	passing	no	'you', the one offered help	To: Zakem, Vera (DDI/DRG) <vzakem@usaid.gov>	both readers	together
+P-222	E-0385	Q-199	publication-144	1	neither	neither	yes			both readers	
+P-223	E-0386	Q-200	publication-144	1	neither	neither	yes			both readers	
+P-224	E-0387	Q-201	publication-144	1	neither	neither	yes			both readers	
+P-225	E-0388	Q-202	publication-144	1	neither	neither	yes			both readers	
+P-226	E-0389	Q-203	publication-237	4	neither	neither	no	the owner of the listed resource (the GEC row of the table)	Global Engagement Direct and coordinate Federal Government GEC Website Center (GEC)	both readers	
+P-227	E-0390	Q-204	publication-241	3	neither	neither	no	the referent of 'this'	State/GEC's Silicon Valley Rep? What would be the most useful?	ruled	
+P-228	E-0391	Q-205	publication-246	1	not decidable on the page		no	"GEC side (the referent of ""they"")"		both readers	
+P-229	E-0392	Q-206	publication-246	1	not decidable on the page		no	a GEC side: 'you' and 'us' are not named as the GEC		both readers	

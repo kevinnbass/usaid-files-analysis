@@ -1,0 +1,45 @@
+id	kind	value	passage	document	page	where	printed_as	basis
+C:n_runs	count	206						distinct passages: the lines of data/kinds.tsv (the same words in several files once)
+C:y0	count	2020						the first year a passage's rows print (data/rows.tsv, column date_printed)
+C:y1	count	2024						the last year a passage prints
+CK:guarding	count_kind	6						guarding; distinct passages
+CK:together	count_kind	42						together; distinct passages
+CK:asking	count_kind	8						asking; distinct passages
+CK:judging	count_kind	30						judging; distinct passages
+CK:its_own_work	count_kind	48						its own work; distinct passages
+CK:neither	count_kind	44						neither; distinct passages
+C:n_undecided	count	28						"lines of data/kinds.tsv whose kind is ""not decidable on the page"": no kind, never a count by kind"
+F:The_USAID_Files_State_s_Global_Engagemen	fixed	The USAID Files · State's Global Engagement Center, 2020 to 2024						card.json
+F:USAID_s_own_files_on_State_s_Global_Enga	fixed	USAID's own files on State's Global Engagement Center (GEC), {y0} to {y1}: the {n_runs} distinct passages, by what each is about						card.json
+F:y0_to_y1_n_together_passages_about_USAI	fixed	{y0} to {y1}: {n_together} passages about USAID and the GEC working with each other or passing each other information; {n_guarding} passages about USAID guarding its ground from the GEC						card.json
+F:passages_about_USAID_guarding_its_ground	fixed	passages about USAID guarding its ground from the GEC						card.json
+Q:q_guarding	quote	While the GEC receives appropriations to do programming, we should continue to be firm ... and guard the development approach to information disorder.	E-0277	batch-2-046	5	said_of_her		word for word inside this checked passage's quotation (data/rows.tsv) and on its page (DATA table pages); passage P-047 of data/kinds_passages.tsv, class guarding
+K:k_briefer	card	USAID's briefer for the meeting of Sept. 13, 2023 with the GEC's Special Envoy, under Red Flags; no writer printed		batch-2-046	1	p. 1: Chief Digital Democracy and Rights Officer Vera Zakem's Meeting with Jamie Rubin, Special Envoy and Coordinator of Department of State, Global Engagement Center, and the date line of that meeting, September 13, 2023, 3:15-3:45 p.m. (the meeting's date; the briefer prints no date of its own); p. 4: the heading Red Flags, under which the bullets of pp. 4-5 stand; no writer is printed on any page		the card's own words: what the page says where no checked passage carries the line
+D:d_guarding	date	Sept. 13, 2023		batch-2-046	1	September 13, 2023, 3:15	September 13, 2023	the date line of the meeting as p. 1 prints it: the date of the meeting, drawn inside the card's words, not a date of the briefer, which prints none of its own
+T:batch-2-046	title	BCL: Vera Zakem Meeting with Special Envoy Rubin, GEC		batch-2-046				documents.title_on_usaid_gov
+F:passages_about_USAID_and_the_GEC_working	fixed	passages about USAID and the GEC working with each other or passing each other information						card.json
+Q:q_together	quote	USAID developed the attached MOU with the Department of State's GEC to temporarily detail Ms. Rebecca Webb to DDI's DRG Center.	E-0292	publication-039	1	said_of_her		word for word inside this checked passage's quotation (data/rows.tsv) and on its page (DATA table pages); passage P-156 of data/kinds_passages.tsv, class together
+N:fickenscher	name	Karl Fickenscher		publication-039	1	the From line of the action memo of April 20, 2022	Karl Fickenscher	NAMES line 85 (the names table, sha256 4c79542e): Karl Fickenscher, DDI/A-AA, publication-039 p. 1
+R:fickenscher	role	DDI/A-AA		publication-039	1	the From line of the action memo of April 20, 2022	From: DDI/A-AA, Karl Fickenscher	NAMES line 85 (the names table, sha256 4c79542e): Karl Fickenscher, DDI/A-AA, publication-039 p. 1
+D:d_together	date	April 20, 2022		publication-039	1	Date: April 20, 2022	April 20, 2022	the date line as the page prints it
+T:publication-039	title	Rebecca Webb Action Memo		publication-039				documents.title_on_usaid_gov
+F:passages_about_USAID_asking_the_GEC_for	fixed	passages about USAID asking the GEC for something						card.json
+F:passages_that_judge_the_GEC_or_its_work	fixed	passages that judge the GEC or its work						card.json
+Q:q_judging	quote	Other agencies are much better equipped in this area; State's Global Engagement Center has grown to an FY22 budget of $12 million	E-0051	batch-2-020	2	said_of_her		word for word inside this checked passage's quotation (data/rows.tsv) and on its page (DATA table pages); passage P-027 of data/kinds_passages.tsv, class judging
+N:walsh020	name	Johnny Walsh		batch-2-020	1	the From line of the action memo of August 26, 2022	Johnny Walsh	NAMES line 17 (the names table, sha256 4c79542e): Johnny Walsh, DDI/DAA Democracy, Human Rights, and Governance (DRG), batch-2-020 p. 1
+R:walsh020	role	DDI/DAA Democracy, Human Rights, and Governance (DRG)		batch-2-020	1	the From line of the action memo of August 26, 2022	Johnny Walsh, DDI/DAA Democracy, Human Rights, and Governance (DRG)	NAMES line 17 (the names table, sha256 4c79542e): Johnny Walsh, DDI/DAA Democracy, Human Rights, and Governance (DRG), batch-2-020 p. 1
+D:d_judging	date	Aug. 26, 2022		batch-2-020	1	August 26, 2022	August 26, 2022	the date line as the page prints it
+T:batch-2-020	title	Action Memo: Information Resilience Council		batch-2-020				documents.title_on_usaid_gov
+F:passages_about_the_GEC_s_own_work	fixed	passages about the GEC's own work						card.json
+F:passages_that_only_list_or_cite_the_GEC	fixed	passages that only list or cite the GEC						card.json
+F:passages_whose_page_does_not_settle_it	fixed	passages whose page does not settle it						card.json
+F:no_kind	fixed	no kind						card.json
+C:nw_guarding	count	0						lines of data/kinds.tsv of the class guarding with from_the_words no
+C:nw_together	count	10						lines of data/kinds.tsv of the class together with from_the_words no
+C:nw_asking	count	3						lines of data/kinds.tsv of the class asking with from_the_words no
+C:nw_judging	count	5						lines of data/kinds.tsv of the class judging with from_the_words no
+C:nw_its_own_work	count	7						lines of data/kinds.tsv of the class its own work with from_the_words no
+C:nw_neither	count	4						lines of data/kinds.tsv of the class neither with from_the_words no
+F:Counted_distinct_passages_the_same_words	fixed	Counted: distinct passages (the same words in several files once), {n_runs} in all, each classed twice by an AI model, the two readings blind to each other, every difference ruled on its page in a third reading. A kind is what a passage is about, not that the thing was done. Resting on the page's words, not the quoted words alone, row by row: {nw_list}.						card.json
+C:n_files	count	459						DATA table documents
+F:Source_the_n_files_files_usaid_gov_poste	fixed	Source: the {n_files} files usaid.gov posted as the USAID Files. The State Department's Global Engagement Center (GEC) of 2020 to 2024 in USAID's own files, word for word.						card.json

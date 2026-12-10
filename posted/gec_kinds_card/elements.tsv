@@ -1,0 +1,34 @@
+element	card	kind	text	claims	waiting	whose_words
+c1.mast01	1	mast	The USAID Files · State's Global Engagement Center, 2020 to 2024	F:The_USAID_Files_State_s_Global_Engagemen		
+c1.kicker02	1	kicker	USAID's own files on State's Global Engagement Center (GEC), 2020 to 2024: the 206 distinct passages, by what each is about	C:y0 C:y1 C:n_runs F:USAID_s_own_files_on_State_s_Global_Enga		
+c1.headline03	1	headline	2020 to 2024: 42 passages about USAID and the GEC working with each other or passing each other information; 6 passages about USAID guarding its ground from the GEC	C:y0 C:y1 CK:together CK:guarding F:y0_to_y1_n_together_passages_about_USAI		
+c1.count04	1	count	6	CK:guarding		
+c1.class05	1	class	passages about USAID guarding its ground from the GEC	CK:guarding F:passages_about_USAID_guarding_its_ground		
+c1.quote06	1	quote	"""While the GEC receives appropriations to do programming, we should continue to be firm ... and guard the development approach to information disorder."""	Q:q_guarding		usaid_briefer_red_flags
+c1.cardwords07	1	cardwords	USAID's briefer for the meeting of Sept. 13, 2023 with the GEC's Special Envoy, under Red Flags; no writer printed	K:k_briefer D:d_guarding		
+c1.source09	1	source	BCL: Vera Zakem Meeting with Special Envoy Rubin, GEC, p. 5	T:batch-2-046		
+c1.count10	1	count	42	CK:together		
+c1.class11	1	class	passages about USAID and the GEC working with each other or passing each other information	CK:together F:passages_about_USAID_and_the_GEC_working		
+c1.quote12	1	quote	"""USAID developed the attached MOU with the Department of State's GEC to temporarily detail Ms. Rebecca Webb to DDI's DRG Center."""	Q:q_together		usaid_memo
+c1.name13	1	name	Karl Fickenscher,	N:fickenscher		
+c1.role14	1	role	DDI/A-AA	R:fickenscher		
+c1.date15	1	date	April 20, 2022	D:d_together		
+c1.source16	1	source	Rebecca Webb Action Memo, p. 1	T:publication-039		
+c1.count17	1	count	8	CK:asking		
+c1.class18	1	class	passages about USAID asking the GEC for something	CK:asking F:passages_about_USAID_asking_the_GEC_for		
+c1.count19	1	count	30	CK:judging		
+c1.class20	1	class	passages that judge the GEC or its work	CK:judging F:passages_that_judge_the_GEC_or_its_work		
+c1.quote21	1	quote	"""Other agencies are much better equipped in this area; State's Global Engagement Center has grown to an FY22 budget of $12 million"""	Q:q_judging		usaid_memo
+c1.name22	1	name	Johnny Walsh,	N:walsh020		
+c1.role23	1	role	DDI/DAA Democracy, Human Rights, and Governance (DRG)	R:walsh020		
+c1.date24	1	date	Aug. 26, 2022	D:d_judging		
+c1.source25	1	source	Action Memo: Information Resilience Council, p. 2	T:batch-2-020		
+c1.count26	1	count	48	CK:its_own_work		
+c1.class27	1	class	passages about the GEC's own work	CK:its_own_work F:passages_about_the_GEC_s_own_work		
+c1.count28	1	count	44	CK:neither		
+c1.class29	1	class	passages that only list or cite the GEC	CK:neither F:passages_that_only_list_or_cite_the_GEC		
+c1.count30	1	count	28	C:n_undecided		
+c1.class31	1	class	passages whose page does not settle it	C:n_undecided F:passages_whose_page_does_not_settle_it		
+c1.tag32	1	tag	no kind	F:no_kind		
+c1.count_foot33	1	count_foot	Counted: distinct passages (the same words in several files once), 206 in all, each classed twice by an AI model, the two readings blind to each other, every difference ruled on its page in a third reading. A kind is what a passage is about, not that the thing was done. Resting on the page's words, not the quoted words alone, row by row: 0, 10, 3, 5, 7, 4.	C:n_runs C:nw_guarding C:nw_together C:nw_asking C:nw_judging C:nw_its_own_work C:nw_neither F:Counted_distinct_passages_the_same_words		
+c1.foot34	1	foot	Source: the 459 files usaid.gov posted as the USAID Files. The State Department's Global Engagement Center (GEC) of 2020 to 2024 in USAID's own files, word for word.	C:n_files F:Source_the_n_files_files_usaid_gov_poste		

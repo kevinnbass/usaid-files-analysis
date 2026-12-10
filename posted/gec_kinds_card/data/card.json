@@ -1,0 +1,65 @@
+{
+ "mast": "The USAID Files · State's Global Engagement Center, 2020 to 2024",
+ "kicker": "USAID's own files on State's Global Engagement Center (GEC), {y0} to {y1}: the {n_runs} distinct passages, by what each is about",
+ "headline": "{y0} to {y1}: {n_together} passages about USAID and the GEC working with each other or passing each other information; {n_guarding} passages about USAID guarding its ground from the GEC",
+ "classes": [
+  {
+   "key": "guarding",
+   "words": "passages about USAID guarding its ground from the GEC",
+   "q": "q_guarding",
+   "accent": "acc"
+  },
+  {
+   "key": "together",
+   "words": "passages about USAID and the GEC working with each other or passing each other information",
+   "q": "q_together",
+   "accent": "acc"
+  },
+  {
+   "key": "asking",
+   "words": "passages about USAID asking the GEC for something",
+   "q": "",
+   "accent": ""
+  },
+  {
+   "key": "judging",
+   "words": "passages that judge the GEC or its work",
+   "q": "q_judging",
+   "accent": ""
+  },
+  {
+   "key": "its own work",
+   "words": "passages about the GEC's own work",
+   "q": "",
+   "accent": ""
+  },
+  {
+   "key": "neither",
+   "words": "passages that only list or cite the GEC",
+   "q": "",
+   "accent": ""
+  }
+ ],
+ "undecided": {
+  "key": "not decidable on the page",
+  "words": "passages whose page does not settle it",
+  "tag": "no kind"
+ },
+ "attrib": {
+  "q_guarding": {
+   "cardwords": "k_briefer",
+   "d": "d_guarding",
+   "date_in_words": "the meeting"
+  },
+  "q_together": {
+   "p": "fickenscher",
+   "d": "d_together"
+  },
+  "q_judging": {
+   "p": "walsh020",
+   "d": "d_judging"
+  }
+ },
+ "foot2": "Counted: distinct passages (the same words in several files once), {n_runs} in all, each classed twice by an AI model, the two readings blind to each other, every difference ruled on its page in a third reading. A kind is what a passage is about, not that the thing was done. Resting on the page's words, not the quoted words alone, row by row: {nw_list}.",
+ "foot": "Source: the {n_files} files usaid.gov posted as the USAID Files. The State Department's Global Engagement Center (GEC) of 2020 to 2024 in USAID's own files, word for word."
+}
