@@ -1,16 +1,17 @@
 path	sha256	what it is
-REPRODUCE.md	4902132ed3848b2a8fef69954de74700fd3b66f571056cbcdef44dbe421b6de5	how to make the pictures again and check every element
-RUN.txt	1a890d6495cc09d6f452ef4a7625492dc0431549ee23e507d3f34a5e7614995f	the trial of REPRODUCE.md on a copy of this pack alone
-build/EXPECTED.sha256	135d04e138f38e4219fbc730ebb700faf8f7338a21e31c51bf929030fbdbb1c5	the files the command must write, with their sha256
-build/INPUTS.tsv	d73fb5e44bf3d9b29a0c9a01e63fdcc5a5624d220bbeacddc848a18520f899aa	every input with its sha256
-build/build_cards.py	f77669aaf0fbeb50407996e9364c2927abf5d9607e3463621c50d917600fdcd2	draws the card
+REPRODUCE.md	aeaefa9c169c75a841d013a51e7b100fa46daa34c6adb50e7000ebcff7f2ad22	how to make the pictures again and check every element
+RUN.txt	827ed088db5e3d56d185959d9bea2392b5805b3e66371a37fe87b8f47f72d74b	the trial of REPRODUCE.md on a copy of this pack alone
+build/EXPECTED.sha256	231a8b5c4a233b37296c67883acc534297b17732a0bbd9f1069379800edf5334	the files the command must write, with their sha256
+build/INPUTS.tsv	bc15aca1f5d03ce11d40a5382e6e318898f0f88ce6747a380fedb808535282ed	every input with its sha256
+build/build_cards.py	0fab7e3e54f41e88f2c0ebb9bef3b8c19177c0b064e5ecc76b01348c6b7c7a10	draws the cards
 build/capture_cards.py	7517e1d69b4506dc505d3f081890117ac2b1776a8d7d64a948db6ca747608d7b	the browser capture
 build/power_style.py	5f22510a624210c0854bbe660d4113d4e8618fa879918650c77d32647cd263b8	the fonts
-check_figure.py	6e33c0ea3f6f16e2e16479db71c4476b5e4541df12f91bf0a068ad55eb956db5	checks every element
-claims.tsv	5c766df736a4c212a6f680ef5a60e310358c0453100907d28ae10452e32e641e	one line per claim
-data/card_words.tsv	b1cb110e6aece13682f5c27e20f5085d84ce29eb60bca9bf165c2943902b53a4	what the page says where the card uses its own words
-data/cards.json	3cbbcff2108a21980e39274d65ab58e43e77fa7a95a576cd78cd6ecc26a71ed8	the card's specification
+check_figure.py	4009d45929581bbb2a520357d41bf5fcf40ce6ba456e86ec06db3c90af9e5fc7	checks every element
+claims.tsv	3b4ed4bcb5395b165083beca30ae9e1c0ae9cd8af64fe5d2e8651dd6f6e08276	one line per claim
+data/card_words.tsv	6563181bf639ffa44804c211e508d3b0bc18ddc5e93e8d5d4509b36fee3103b1	what the page says where the card uses its own words
+data/cards.json	d416658ed7dea6131b1280d1b0f635ad3a37c198339856939fa748ae02b0e3bb	the card's specification
 data/dates.tsv	7d94c28aea15a635f2bb3ded78eb70e3eb31f4befe1194c4090644d57d37fe42	every date, as printed
+data/drawn_in_part.tsv	d0b992808988c74f5475a31db5a74039b898db19429399cba87015c800ad6056	the one passage a card draws in part (card 2, the draft), and the sentence it leaves out
 data/outside_sources.tsv	bb03e7744d3c18469cc48fafb86ae5eddb02ef06b22dd3da42ac6b4e97d4057b	the sources outside the USAID files: what each is, its address, its sha256 and the sentences or values the card rests on
 data/outside_sources/edgar_list_of_filings__submissions_CIK0001418091.json	f6e9ad9b9e8c9bd99e6971d9444bfcc57bce72b201348b3d9a88ed44f841f167	EDGAR's list of Twitter, Inc.'s filings, as saved: the day the Form 8-K was filed
 data/outside_sources/twitter_inc_form_8k_filed_20221031__accession_0001193125-22-272772__d411753d8k.htm	2edd5ce49d2e237a12d44c95e547a203a9e1d88e4410add76679762bdcf7fc3e	Twitter, Inc.'s Form 8-K, accession number 0001193125-22-272772, as saved from EDGAR
@@ -19,5 +20,6 @@ data/people.tsv	c271b1d578fa3e9d640e696af44317890da02904cf8f143130802be1275b7c27
 data/quotes.tsv	e2346d5a14cf6c87b01a7420b9c1f8f6ccb997edc640f0ed6c299fcf17d374eb	every quotation and its passage
 data/released_rows.tsv	4d51110f129ba1f182c299b504802a965e0f4f33453931a61c5ebed09f19cb85	rows of the published data release a card quotes (none here)
 data/rows.tsv	3f3ae754129cc9b2acff4f13f2dc4cdac92201563ba6755647cabe3b1644e464	the two checked passages the card quotes
-elements.tsv	5887a997e522bed82b3780373066ff9d3acae39931628860c0c29174beb670a2	every string drawn
-twitter_card_01.png	5f1191e0055b869d8ef52a058155dab50cc6689f71744e8c128083211c8af63e	the card
+elements.tsv	73cea27b1e428dbef2d03a955207199d4be80b35c17ae5e2683fee522812f846	every string drawn
+twitter_card_01.png	5f1191e0055b869d8ef52a058155dab50cc6689f71744e8c128083211c8af63e	card 1
+twitter_card_02.png	f6edea08c22d5ef415ea0ca225e9116589da16ad63f178502e1df65c0b20324b	card 2: the same two files, Google's remark first

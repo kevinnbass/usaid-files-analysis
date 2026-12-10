@@ -8,11 +8,11 @@ On this branch, until then:
 
 - `MANIFEST.sha256`, `README.md`, `POSTED.md`, `FIELDS.md`, `AGENTS.md` and `figures/README.md` do not name these folders or
   their files, and `CHANGES.md` has no entry for them;
-- `python3 -I -B method/scripts/match_posted.py` ends `MATCH FAIL 1893 failures`: it compares every PNG of the repository with
-  every picture served for a post, and `posted/match.tsv` has no pairs for the 57 pictures of the twelve folders yet (at release
+- `python3 -I -B method/scripts/match_posted.py` ends `MATCH FAIL 1926 failures`: it compares every PNG of the repository with
+  every picture served for a post, and `posted/match.tsv` has no pairs for the 58 pictures of the twelve folders yet (at release
   v1.12 it ends `MATCH PASS 33 pictures`; with this folder alone it ended `MATCH FAIL 366 failures`, with the first three
   `MATCH FAIL 432 failures`, with a set of ten in `posted/gdi_cards/` `MATCH FAIL 797 failures`, with the eleven
-  `MATCH FAIL 830 failures`, with the first five folders `MATCH FAIL 998 failures`, with six `MATCH FAIL 1163 failures`, with seven `MATCH FAIL 1330 failures`, with eight `MATCH FAIL 1496 failures`, with nine `MATCH FAIL 1530 failures`, with ten `MATCH FAIL 1695 failures`, with eleven `MATCH FAIL 1860 failures`); `sha256sum -c MANIFEST.sha256`,
+  `MATCH FAIL 830 failures`, with the first five folders `MATCH FAIL 998 failures`, with six `MATCH FAIL 1163 failures`, with seven `MATCH FAIL 1330 failures`, with eight `MATCH FAIL 1496 failures`, with nine `MATCH FAIL 1530 failures`, with ten `MATCH FAIL 1695 failures`, with eleven `MATCH FAIL 1860 failures`, with twelve and 57 pictures `MATCH FAIL 1893 failures`); `sha256sum -c MANIFEST.sha256`,
   `method/scripts/check_posted_lines.py` and `method/scripts/check_changes_entry.py` end as on `main`;
 - this note is not a line of `PACK.tsv`.
 

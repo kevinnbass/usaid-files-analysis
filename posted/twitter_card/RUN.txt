@@ -1,5 +1,5 @@
 RUN.txt: the trial of posted/twitter_card/ (paths: <trial> the trial folder, <data> the data repository, <python> a Python with playwright 1.62.0)
-started 2026-12-10T20:46:10Z; the command ended 2026-12-10T20:46:11Z; the checks ended 2026-12-10T20:46:12Z (clock: date -u)
+started 2026-12-10T21:31:30Z; the command ended 2026-12-10T21:31:32Z; the checks ended 2026-12-10T21:31:33Z (clock: date -u)
 <trial>/analysis: an otherwise empty folder holding a copy of this pack at posted/twitter_card/ (without RUN.txt, PACK.tsv and SHA256SUMS.txt), made read-only before the command
 <data>: the data repository, read-only use
 browser: Google Chrome 158.0.8127.88 
@@ -9,15 +9,19 @@ the command, as written in REPRODUCE.md ("## The command"), run with bash -e:
   python3 -I -B "$ANALYSIS/posted/twitter_card/build/build_cards.py" --data "$DATA" --out "$OUT/cards" --png --browser chrome
   (cd "$OUT" && sha256sum -c "$ANALYSIS/posted/twitter_card/build/EXPECTED.sha256")
   cp "$OUT/cards/card-1.png" "$OUT/twitter_card_01.png"
+  cp "$OUT/cards/card-2.png" "$OUT/twitter_card_02.png"
   cmp "$OUT/cards/card-1.png" "$ANALYSIS/posted/twitter_card/twitter_card_01.png"
+  cmp "$OUT/cards/card-2.png" "$ANALYSIS/posted/twitter_card/twitter_card_02.png"
 exit status 0
 its output:
-  cards 1; elements 36; claims 31
-  captured with google-chrome 158.0.8127.88: card-1.png 3000x3000
+  cards 2; elements 75; claims 34
+  captured with google-chrome 158.0.8127.88: card-1.png 3000x3000, card-2.png 3000x3000
   cards/card-1.html: OK
+  cards/card-2.html: OK
   cards/elements.tsv: OK
   cards/claims.tsv: OK
   cards/card-1.png: OK
+  cards/card-2.png: OK
 
 the check, as written in REPRODUCE.md ("## How to check every element"), run with bash -e:
   python3 -I -B "$ANALYSIS/posted/twitter_card/check_figure.py" --data "$DATA"
@@ -30,6 +34,8 @@ its output:
   Q3: ok
   Q4: ok
   W: ok
+  HQ: ok
+  C2: ok
   K: ok
   X: ok
   H: ok
@@ -41,12 +47,24 @@ its output:
   PR: ok
   U: ok
   O: ok
-  CHECK PASS 36 elements
-  reported by W: the condition cut from Google's remark (M-0454: its drawn quotations, joined in order, do not give the passage whole)
+  CHECK PASS 75 elements
+  reported by HQ: card 2's headline without its "If" clause (card 2: the headline quotes "there may be consideration" without "If Twitter takes" before it)
+  reported by HQ: card 2's headline with the consequence before its condition (card 2: the headline quotes "there may be consideration" without "If Twitter takes" before it)
+  reported by W: card 2 without its "If" quotation (the remark not whole on card 2) (card 2, M-0454: its drawn quotations, joined in page order, do not give the passage whole)
+  reported by C2: a new line of card 2's words with no page words behind it (c2.kicker02: a new line of the card's words with no page words behind it: 'A readout of a briefing b)
+  reported by C2: a new line of card 2's words that its card-words line does not hold (c2.kicker02: a new line of the card's words with no page words behind it: 'A readout of a meeting wi)
+  reported by C2: a quotation on card 2 that card 1 does not print (c2.planted: a quotation card 1 does not print (['Q:planted']))
+  reported by C2: a date on card 2 that card 1 does not draw (c2.date14: a date card 1 does not draw: 'December 8, 2022')
+  reported by C2: a line of card 1 changed on card 2 (the who-asked line) (c2.cardwords19: a new line of the card's words with no page words behind it: 'Who asked about Twitte)
+  reported by W: card 2 draws the draft's second sentence without its first (card 2, M-0049: drawn in part, but its drawn quotations do not give the passage whole but for the se)
+  reported by W: card 2's line of data/drawn_in_part.tsv taken out (the passage then not whole on card 2) (card 2, M-0049: its drawn quotations, joined in page order, do not give the passage whole)
+  reported by W: card 2 draws the sentence its line of data/drawn_in_part.tsv says it leaves out (card 2, M-0049: drawn in part, but its drawn quotations do not give the passage whole but for the se)
+  reported by W: the line of data/drawn_in_part.tsv names a sentence that is not the passage's last (card 2, M-0049: the line of data/drawn_in_part.tsv does not name the passage's last sentence and its)
+  reported by W: the condition cut from Google's remark (card 1, M-0454: its drawn quotations, joined in page order, do not give the passage whole)
   reported by X: the marking "(SBU)" drawn (c1.quote13: the marking "(SBU)", struck through on the page: '(SBU) "When asked about Twitter, speci)
   reported by X: a name put beside "new leadership" (Twitter's owner) (c1.quote25: a name beside "new leadership": ['Elon Musk'])
   reported by X: a name put beside "new leadership" in the headline (c1.headline03: a name beside "new leadership": ['Jack Dorsey'])
-  reported by W: the draft's second sentence without the first (M-0049: its drawn quotations, joined in order, do not give the passage whole)
+  reported by W: the draft's second sentence without the first (card 1, M-0049: its drawn quotations, joined in page order, do not give the passage whole)
   reported by X: a count on the card (c1.planted: a number that is no date and no page: 'The files hold 75 passages that name Twitter.')
   reported by X: a line that USAID asked Twitter for something (c1.planted: a line that USAID asked for something: 'USAID asked Twitter to restore its staff.')
   reported by X: a line that the government pressured Twitter (c1.planted: a word of threat or pressure: 'The government pressured Twitter.')
@@ -83,7 +101,7 @@ its output:
   reported by O: the filing named "Form 8-K of Oct. 31, 2022" in REPRODUCE.md (REPRODUCE.md: a filing named "Form 8-K of" a day it does not print (the day filed is named as "filed)
   reported by O: the day filed changed in the saved list of filings (os2: the saved file is not the sha256 the row gives)
   reported by O: the filing's row given a day filed that no saved list gives (os1: its day filed rests on no saved list of filings for its accession number)
-  CONTROL PASS: 41 of 41 changes reported
+  CONTROL PASS: 53 of 53 changes reported
 
-pictures of the pack written at the top of OUT, byte for byte: 1 of 1; lines of the table of expected outputs that hold: 4 of 4
+pictures of the pack written at the top of OUT, byte for byte: 2 of 2; lines of the table of expected outputs that hold: 6 of 6
 files written or changed in the analysis copy: 0

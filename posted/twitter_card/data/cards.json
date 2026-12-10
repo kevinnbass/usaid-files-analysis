@@ -1,5 +1,6 @@
 {
  "mast": "The USAID Files · Twitter in two of the files usaid.gov posted",
+ "page_numbers": false,
  "foot": "Source: the files usaid.gov posted as the USAID Files, quoted word for word.",
  "cards": [
   {
@@ -154,6 +155,242 @@
         [
          "q",
          "since"
+        ]
+       ]
+      ]
+     ],
+     "src": [
+      "batch-2-068",
+      "1 and 3"
+     ]
+    },
+    {
+     "label": "What the pages do not show",
+     "voice": "card",
+     "who": [],
+     "items": [
+      [
+       "k",
+       "nochange",
+       [
+        [
+         "No page of the files shows Google changing anything about Twitter.",
+         ""
+        ]
+       ]
+      ],
+      [
+       "k",
+       "notin",
+       [
+        [
+         "The draft's sentence on Twitter stands in no other file, and no page shows the draft approved. USAID's Agency Guidance on Information Integrity and Resilience, approved ",
+         ""
+        ],
+        [
+         "dappr",
+         "d"
+        ],
+        [
+         ", does not name Twitter.",
+         ""
+        ]
+       ]
+      ],
+      [
+       "k",
+       "noname",
+       [
+        [
+         "The files do not say who owns Twitter.",
+         ""
+        ]
+       ]
+      ],
+      [
+       "k",
+       "noask",
+       [
+        [
+         "No passage the files date after Oct. 27, 2022 shows USAID asking Twitter or X for anything.",
+         ""
+        ]
+       ]
+      ]
+     ],
+     "src": "K:eightk"
+    }
+   ]
+  },
+  {
+   "card": 2,
+   "form": "scene",
+   "big": true,
+   "kicker": "A readout of a briefing by Alphabet of {d:d1207}",
+   "kicker_k": "kick2",
+   "kicker_items": [
+    [
+     "k",
+     "room",
+     [
+      [
+       "Attendees, as p. 1 lists them: State; USAID, ",
+       ""
+      ],
+      [
+       "zakem",
+       "p"
+      ],
+      [
+       "; DHS; Alphabet.",
+       ""
+      ]
+     ]
+    ]
+   ],
+   "type_px": {
+    "headline": 32,
+    "quote": 20.5,
+    "cardwords": 16,
+    "who": 16,
+    "label": 14,
+    "source": 12.5
+   },
+   "tight": true,
+   "css": "body.scene h1 .hl{font-family:'Inter',system-ui,sans-serif;font-weight:600;font-size:21px;letter-spacing:0;color:#4A4843}body.scene h1 .hb{display:block;margin-bottom:5px;color:#9A3E20}body.scene .mid > .cw{font-size:16px;margin-top:3px}",
+   "headline_lead": "The readout of {d:d1207}, on what Google said:",
+   "headline_k": "hlead",
+   "headline_items": [
+    [
+     "q",
+     "if"
+    ],
+    [
+     "k",
+     "goes",
+     [
+      [
+       "it goes on,",
+       ""
+      ]
+     ]
+    ],
+    [
+     "q",
+     "may"
+    ]
+   ],
+   "boxes": [
+    {
+     "label": "December 7, 2022: a readout of a briefing by Alphabet; the file prints no writer",
+     "voice": "readout",
+     "who": [
+      [
+       "\"Alphabet Global Election Protection: Lessons Learned and Ongoing Efforts\"",
+       "W:head"
+      ],
+      [
+       " · ",
+       ""
+      ],
+      [
+       "d1207",
+       "d"
+      ]
+     ],
+     "items": [
+      [
+       "k",
+       "room",
+       [
+        [
+         "Attendees, as p. 1 lists them: State; USAID, ",
+         ""
+        ],
+        [
+         "zakem",
+         "p"
+        ],
+        [
+         "; DHS; Alphabet.",
+         ""
+        ]
+       ]
+      ],
+      [
+       "k",
+       "asker",
+       [
+        [
+         "Who asked about Twitter, the page does not say. It gives USAID no word on Twitter.",
+         ""
+        ]
+       ]
+      ],
+      [
+       "q",
+       "asked"
+      ],
+      [
+       "q",
+       "working"
+      ]
+     ],
+     "src": [
+      "publication-085",
+      "1 and 4"
+     ]
+    },
+    {
+     "label": "Undated: the words of a USAID draft about Twitter; no writer printed",
+     "label_k": "draftlab2",
+     "voice": "usaid",
+     "who": [
+      [
+       "batch-2-068",
+       "t"
+      ]
+     ],
+     "items": [
+      [
+       "il",
+       [
+        [
+         "k",
+         "clock",
+         [
+          [
+           "On p. 3 it speaks of",
+           ""
+          ]
+         ]
+        ],
+        [
+         "w",
+         "clock"
+        ]
+       ]
+      ],
+      [
+       "il",
+       [
+        [
+         "q",
+         "ex"
+        ],
+        [
+         "k",
+         "until",
+         [
+          [
+           "until",
+           ""
+          ]
+         ]
+        ],
+        [
+         "q",
+         "lead"
         ]
        ]
       ]

@@ -35,3 +35,42 @@ c1.cardwords33	1	cardwords	The files do not say who owns Twitter.	K:noname
 c1.cardwords34	1	cardwords	No passage the files date after Oct. 27, 2022 shows USAID asking Twitter or X for anything.	K:noask O:os1		
 c1.source35	1	source	Oct. 27, 2022 is the day Twitter's own Form 8-K, filed Oct. 31, 2022, gives for the close of its merger. It is not from the USAID files.	K:eightk O:os1		
 c1.foot36	1	foot	Source: the files usaid.gov posted as the USAID Files, quoted word for word.	F:Source_the_files_usaid_gov_posted_as_the		
+c2.mast01	2	mast	The USAID Files · Twitter in two of the files usaid.gov posted	F:The_USAID_Files_Twitter_in_two_of_the_fi		
+c2.kicker02	2	kicker	A readout of a briefing by Alphabet of December 7, 2022	D:d1207 K:kick2		
+c2.cardwords03	2	cardwords	Attendees, as p. 1 lists them: State; USAID, 	K:room		
+c2.name04	2	name	Vera Zakem,	N:zakem R:zakem		
+c2.role05	2	role	DDI/DRG: Senior Technology and Policy Advisor	R:zakem		
+c2.cardwords06	2	cardwords	; DHS; Alphabet.	K:room		
+c2.headline07	2	headline	The readout of December 7, 2022, on what Google said:	D:d1207 K:hlead		
+c2.quote08	2	quote	"""If Twitter takes internal moderation and reviews a ""different way"" for elections,"""	Q:if		readout
+c2.cardwords09	2	cardwords	it goes on,	K:goes		
+c2.quote10	2	quote	"""there may be consideration to revisit Twitter's inclusion in the Google search ""carousel"" updating process."""	Q:may		readout
+c2.label11	2	label	December 7, 2022: a readout of a briefing by Alphabet; the file prints no writer	Q:asked Q:working		readout
+c2.to12	2	to	"""Alphabet Global Election Protection: Lessons Learned and Ongoing Efforts"""	W:head		
+c2.who13	2	who	 · 	Q:asked Q:working		
+c2.date14	2	date	December 7, 2022	D:d1207		
+c2.cardwords15	2	cardwords	Attendees, as p. 1 lists them: State; USAID, 	K:room		
+c2.name16	2	name	Vera Zakem,	N:zakem R:zakem		
+c2.role17	2	role	DDI/DRG: Senior Technology and Policy Advisor	R:zakem		
+c2.cardwords18	2	cardwords	; DHS; Alphabet.	K:room		
+c2.cardwords19	2	cardwords	Who asked about Twitter, the page does not say. It gives USAID no word on Twitter.	K:asker		
+c2.quote20	2	quote	"""When asked about Twitter, specifically, Google stated they are working through what is actually happening vs. the noise."""	Q:asked		readout
+c2.quote21	2	quote	"""From their view, the product still seems to be working."""	Q:working		readout
+c2.source22	2	source	12072022 Alphabet Global Election Protection Efforts and Lessons Learned, pp. 1 and 4	T:publication-085		
+c2.label23	2	label	Undated: the words of a USAID draft about Twitter; no writer printed	Q:ex Q:lead K:draftlab2		usaid
+c2.title24	2	title	IIR Mission Guidance: Trust and Safety Section (Draft)	T:batch-2-068		
+c2.cardwords25	2	cardwords	On p. 3 it speaks of	K:clock		
+c2.quote_page26	2	quote_page	"""the Murthy v. Missouri case currently pending with the U.S. Supreme Court"""	W:clock		
+c2.quote27	2	quote	"""For example, Twitter had a reputation for being a relatively good performer among its social media peers on trust and safety issues"""	Q:ex		usaid_draft
+c2.cardwords28	2	cardwords	until	K:until		
+c2.quote29	2	quote	"""new leadership cut most of its trust and safety staff."""	Q:lead		usaid_draft
+c2.source30	2	source	IIR Mission Guidance: Trust and Safety Section (Draft), pp. 1 and 3	T:batch-2-068		
+c2.label31	2	label	What the pages do not show	K:nochange K:notin K:noname K:noask		card
+c2.cardwords32	2	cardwords	No page of the files shows Google changing anything about Twitter.	K:nochange		
+c2.cardwords33	2	cardwords	The draft's sentence on Twitter stands in no other file, and no page shows the draft approved. USAID's Agency Guidance on Information Integrity and Resilience, approved 	K:notin		
+c2.date34	2	date	May 9, 2024	D:dappr		
+c2.cardwords35	2	cardwords	, does not name Twitter.	K:notin		
+c2.cardwords36	2	cardwords	The files do not say who owns Twitter.	K:noname		
+c2.cardwords37	2	cardwords	No passage the files date after Oct. 27, 2022 shows USAID asking Twitter or X for anything.	K:noask O:os1		
+c2.source38	2	source	Oct. 27, 2022 is the day Twitter's own Form 8-K, filed Oct. 31, 2022, gives for the close of its merger. It is not from the USAID files.	K:eightk O:os1		
+c2.foot39	2	foot	Source: the files usaid.gov posted as the USAID Files, quoted word for word.	F:Source_the_files_usaid_gov_posted_as_the		

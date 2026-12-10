@@ -1,4 +1,4 @@
-"""check_figure.py: checks every element of this card against its claims, the checked passages and the pages. Python only.
+"""check_figure.py: checks every element of the cards against their claims, the checked passages and the pages. Python only.
 
   python3 -I -B check_figure.py --data DATA [--control] [--also FILE ...]
 
@@ -11,9 +11,17 @@ and data/ beside this file. One line per rule; the run ends "CHECK PASS <n> elem
   Q3 a quotation has at most 25 words
   Q4 every run in quotation marks in any element lies inside a quotation or page-words claim that element cites (a quotation
      may hold the page's own inner quotation marks: "different way", "carousel")
-  W  the drawn quotations of each passage, in page order, with the page's word "until" between two of them for the draft, give
-     the passage whole: Google's remark keeps its condition ("If Twitter takes", "there may be consideration"); the draft's second
-     sentence is never drawn without its first
+  W  on each card, the drawn quotations of each passage, taken in page order, with the page's word "until" between two of them for
+     the draft, give the passage whole: Google's remark keeps its condition ("If Twitter takes", "there may be consideration"); the
+     draft's second sentence is never drawn without its first. DRAWN IN PART, IN THE OPEN: where data/drawn_in_part.tsv has a line for a
+     card and a passage, that card gives the passage whole but for the one sentence the line names, which must be the passage's last
+     sentence, the quotation the line names, and not drawn on that card (card 2 leaves out the draft's next sentence, "Since then, ...")
+  HQ a headline (the headline element and the elements after it, before the card's first label) that quotes "there may be
+     consideration" holds "If Twitter takes" before it: the condition never leaves a headline
+  C2 card 2 repeats card 1: every quotation on it is a claim a card 1 element cites; every name, role, date, title, source line, mast
+     and foot is a card 1 element's text of the same kind; every other line (kicker, headline, label, the card's words) is a card 1
+     element's text of the same kind, or cites a card-words line of data/card_words.tsv marked new_for "card 2" whose drawn words are
+     the element's text and whose page words are given
   K  whose words: every quotation's whose_words is the column whose of its passage; a box's voice fits its words
   X  no number on the card but dates and page numbers; never drawn: "(SBU)"; a year, month or season on the undated draft; a name
      beside "new leadership"; Twitter's owner by name; a word that the government threatened, punished, pressed, pressured,
@@ -57,7 +65,7 @@ HERE = Path(__file__).resolve().parent
 PRON = r'\b(he|she|him|her|his|hers)\b'
 MONTHS = 'January February March April May June July August September October November December'.split()
 VOICE = {'readout': lambda w: w == 'readout', 'usaid': lambda w: w in ('usaid_draft',), 'card': lambda w: False}
-RULES = ('V', 'Q1', 'Q2', 'Q3', 'Q4', 'W', 'K', 'X', 'H', 'N', 'T', 'D', 'W2', 'KW', 'PR', 'U', 'O')
+RULES = ('V', 'Q1', 'Q2', 'Q3', 'Q4', 'W', 'HQ', 'C2', 'K', 'X', 'H', 'N', 'T', 'D', 'W2', 'KW', 'PR', 'U', 'O')
 
 
 def tsv(p):
@@ -95,6 +103,10 @@ class State:
         self.people = tsv(HERE / 'data' / 'people.tsv')
         self.elements = tsv(HERE / 'elements.tsv')
         self.claims = tsv(HERE / 'claims.tsv')
+        self.cardwords = tsv(HERE / 'data' / 'card_words.tsv')
+        dp = HERE / 'data' / 'drawn_in_part.tsv'
+        self.dip = {(r['card'], r['passage']): r for r in tsv(dp)} if dp.exists() else {}
+        self.quotes = {r['qid']: r for r in tsv(HERE / 'data' / 'quotes.tsv')}
         osp = HERE / 'data' / 'outside_sources.tsv'
         self.outside = tsv(osp) if osp.exists() else []
         self.ofiles = {r['file_in_pack']: (HERE / r['file_in_pack']).read_bytes() for r in self.outside if (HERE / r['file_in_pack']).is_file()}
@@ -335,24 +347,67 @@ def check(s):
             bad['PR'].append(f"{e['element']}: {m[0]!r}")
         if re.search(r'\b[EWQPM]-\d{3,4}\b|[A-Za-z]_[A-Za-z]', t):
             bad['U'].append(e['element'])
-    # W: each passage drawn whole, in page order; the condition kept; the second sentence with the first
-    drawn = ' '.join(fold(e['text']) for e in s.elements if e['kind'] in ('quote', 'cardwords') and e['card'] in ('1', 1))
-    for r in s.rows:
-        qs = [fold(e['text']).strip('"') for e in s.elements if e['kind'] == 'quote'
-              and any(cl.get(i, {}).get('passage') == r['uid'] for i in e['claims'].split())]
-        joined = re.sub(r'\s+', ' ', ' '.join(qs))
-        whole = fold(r['quote'])
-        if r['uid'] == 'M-0049':
-            joined = joined.replace('issues new leadership', 'issues until new leadership')
-        if whole not in joined:
-            bad['W'].append(f"{r['uid']}: its drawn quotations, joined in order, do not give the passage whole")
-        if r['uid'] == 'M-0454':
-            for e in s.elements:
-                v = fold(e['text'])
-                if 'may be consideration' in v and not any('If Twitter takes' in fold(x['text']) for x in s.elements if x['element'] != e['element'] and x['kind'] == 'quote') and 'If Twitter takes' not in v:
-                    bad['W'].append(f"{e['element']}: the consequence drawn without its condition")
-        if r['uid'] == 'M-0049' and 'Since then, civil society' in drawn and 'Twitter had a reputation' not in drawn:
-            bad['W'].append('M-0049: the second sentence drawn without the first')
+    # W: on each card, each passage drawn whole, in page order; the condition kept; the second sentence with the first
+    cards = sorted({str(e['card']) for e in s.elements})
+    for cd in cards:
+        els = [e for e in s.elements if str(e['card']) == cd]
+        drawn = ' '.join(fold(e['text']) for e in els if e['kind'] in ('quote', 'cardwords'))
+        for r in s.rows:
+            whole = fold(r['quote'])
+            qs = [fold(e['text']).strip('"') for e in els if e['kind'] == 'quote'
+                  and any(cl.get(i, {}).get('passage') == r['uid'] for i in e['claims'].split())]
+            qs.sort(key=lambda q: whole.find(q) if whole.find(q) >= 0 else len(whole))
+            joined = re.sub(r'\s+', ' ', ' '.join(qs))
+            if r['uid'] == 'M-0049':
+                joined = joined.replace('issues new leadership', 'issues until new leadership')
+            part = s.dip.get((cd, r['uid']))
+            if part:          # drawn in part, said in the data: whole but for the one sentence the line names, the passage's last
+                left = fold(part['sentence_left_out'])
+                qrow = s.quotes.get(part['qid_left_out'], {})
+                if not left or not whole.endswith(left) or fold(qrow.get('text', '')) != left or qrow.get('uid') != r['uid']:
+                    bad['W'].append(f"card {cd}, {r['uid']}: the line of data/drawn_in_part.tsv does not name the passage's last sentence and its quotation")
+                elif not qs or whole[:len(whole) - len(left)].strip() not in joined or left in joined:
+                    bad['W'].append(f"card {cd}, {r['uid']}: drawn in part, but its drawn quotations do not give the passage whole but for the sentence the line names")
+            elif qs and whole not in joined:
+                bad['W'].append(f"card {cd}, {r['uid']}: its drawn quotations, joined in page order, do not give the passage whole")
+            if r['uid'] == 'M-0454':
+                for e in els:
+                    v = fold(e['text'])
+                    if 'may be consideration' in v and not any('If Twitter takes' in fold(x['text']) for x in els if x['element'] != e['element'] and x['kind'] == 'quote') and 'If Twitter takes' not in v:
+                        bad['W'].append(f"{e['element']}: the consequence drawn without its condition")
+            if r['uid'] == 'M-0049' and 'Since then, civil society' in drawn and 'Twitter had a reputation' not in drawn:
+                bad['W'].append(f'card {cd}, M-0049: the second sentence drawn without the first')
+        # HQ: the headline run keeps the condition
+        hi = [i for i, e in enumerate(els) if e['kind'] == 'headline']
+        if hi:
+            run = []
+            for e in els[hi[0]:]:
+                if e['kind'] == 'label':
+                    break
+                run.append(fold(e['text']))
+            rt = ' '.join(run)
+            if 'may be consideration' in rt and ('If Twitter takes' not in rt or rt.index('If Twitter takes') > rt.index('may be consideration')):
+                bad['HQ'].append(f'card {cd}: the headline quotes "there may be consideration" without "If Twitter takes" before it')
+    # C2: card 2 repeats card 1
+    c1 = [e for e in s.elements if str(e['card']) == '1']
+    c1claims = {i for e in c1 for i in e['claims'].split()}
+    c1text = {(e['kind'], e['text']) for e in c1}
+    kw = {r['kid']: r for r in s.cardwords}
+    for e in s.elements:
+        if str(e['card']) == '1':
+            continue
+        ids, kind = e['claims'].split(), e['kind']
+        if kind in ('quote', 'quote_page'):
+            new = [i for i in ids if i[:2] in ('Q:', 'W:') and i not in c1claims]
+            if new or not ids:
+                bad['C2'].append(f"{e['element']}: a quotation card 1 does not print ({new})")
+        elif kind in ('name', 'role', 'date', 'title', 'to', 'who', 'source', 'mast', 'foot'):
+            if (kind, e['text']) not in c1text:
+                bad['C2'].append(f"{e['element']}: a {kind} card 1 does not draw: {e['text'][:60]!r}")
+        elif (kind, e['text']) not in c1text:
+            rows_ = [kw[i[2:]] for i in ids if i.startswith('K:') and i[2:] in kw and kw[i[2:]].get('new_for') == 'card 2']
+            if not any(r['drawn'] == e['text'] and r['what_the_page_says'].strip() and r['document'].strip() for r in rows_):
+                bad['C2'].append(f"{e['element']}: a new line of the card's words with no page words behind it: {e['text'][:60]!r}")
     # X, beside "new leadership": no name within the element that quotes it
     for e in s.elements:
         if 'new leadership' in e['text'] and re.search(r'\b[A-Z][a-z]+ [A-Z][a-z]+\b', bare(fold(e['text'])).replace('Twitter was', '')):
@@ -443,7 +498,47 @@ def plants(s0):
         e = el(s, 'label', 'Undated')
         e['text'] = 'Undated, from 2023: a USAID draft; no writer printed'
 
+    def c2(kind, has=''):
+        return lambda s: next(e for e in s.elements if str(e['card']) == '2' and e['kind'] == kind and has in e['text'])
+
+    def drop_hq(s):          # card 2's headline without its "If" clause
+        s.elements.remove(c2('quote', 'If Twitter takes')(s))
+
+    def hq_wrong_order(s):          # card 2's headline with the consequence first
+        e = c2('quote', 'If Twitter takes')(s); s.elements.remove(e)
+        i = s.elements.index(c2('quote', 'there may be consideration')(s)); s.elements.insert(i + 1, e)
+
+    def kw_empty(s):          # a new line of card 2 whose card-words row has no page words
+        for r in s.cardwords:
+            if r['kid'] == 'kick2':
+                r['what_the_page_says'] = ''
+
+    def second_alone(s):          # card 2 draws "Since then, ..." with its first sentence taken off
+        for e in [x for x in s.elements if str(x['card']) == '2' and (x['kind'] == 'quote' and ('For example, Twitter' in x['text'] or 'new leadership cut most' in x['text']) or (x['kind'] == 'cardwords' and x['text'] == 'until'))]:
+            s.elements.remove(e)
+        add_since(s)
+
+    def add_since(s):
+        s.elements.append({'element': 'c2.planted', 'card': '2', 'kind': 'quote', 'text': '"' + s.quotes['since']['text'] + '"', 'claims': 'Q:since', 'waiting': '', 'whose_words': 'usaid_draft'})
+
+    def c2_new_quote(s):          # a quotation on card 2 that card 1 does not print (the page's sentence before the remark)
+        t = 'When sites are not updated, Google will review and consider the appropriateness of its inclusion in the process.'
+        s.claims.append({'id': 'Q:planted', 'kind': 'quote', 'value': t, 'passage': 'M-0454', 'document': 'publication-085', 'page': '4', 'where': '', 'printed_as': '', 'basis': 'plant'})
+        s.elements.append({'element': 'c2.planted', 'card': '2', 'kind': 'quote', 'text': '"' + t + '"', 'claims': 'Q:planted', 'waiting': '', 'whose_words': 'readout'})
+
     return [
+        ('HQ', "card 2's headline without its \"If\" clause", drop_hq),
+        ('HQ', "card 2's headline with the consequence before its condition", hq_wrong_order),
+        ('W', "card 2 without its \"If\" quotation (the remark not whole on card 2)", drop_hq),
+        ('C2', "a new line of card 2's words with no page words behind it", kw_empty),
+        ('C2', "a new line of card 2's words that its card-words line does not hold", lambda s: c2('kicker')(s).update(text='A readout of a meeting with Google of December 7, 2022')),
+        ('C2', 'a quotation on card 2 that card 1 does not print', c2_new_quote),
+        ('C2', 'a date on card 2 that card 1 does not draw', lambda s: c2('date')(s).update(text='December 8, 2022')),
+        ('C2', "a line of card 1 changed on card 2 (the who-asked line)", lambda s: c2('cardwords', 'Who asked')(s).update(text='Who asked about Twitter, the page does not say.')),
+        ('W', "card 2 draws the draft's second sentence without its first", second_alone),
+        ('W', "card 2's line of data/drawn_in_part.tsv taken out (the passage then not whole on card 2)", lambda s: s.dip.clear()),
+        ('W', "card 2 draws the sentence its line of data/drawn_in_part.tsv says it leaves out", add_since),
+        ('W', "the line of data/drawn_in_part.tsv names a sentence that is not the passage's last", lambda s: next(iter(s.dip.values())).update(qid_left_out='ex', sentence_left_out=s.quotes['ex']['text'])),
         ('W', 'the condition cut from Google\'s remark', drop_cond),
         ('X', 'the marking "(SBU)" drawn', sbu),
         ('X', 'a name put beside "new leadership" (Twitter\'s owner)', name_lead),

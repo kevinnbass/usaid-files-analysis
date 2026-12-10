@@ -1,6 +1,9 @@
-"""build_cards.py: draws the card on Twitter in two files usaid.gov posted (a readout of a briefing of December 7, 2022 and an undated
-USAID draft), from ../data/ and the data repository. Copied from the platforms_cards pack; changed for a one-card pack: no page
-number in the mast, no count in the foot, a posted title in a who line (kind t), "pp." for pages joined by "and", the box voice readout.
+"""build_cards.py: draws the cards on Twitter in two of the files usaid.gov posted (a readout of a briefing of December 7, 2022 and an
+undated USAID draft), from ../data/ and the data repository. Copied from the platforms_cards pack; changed for this pack: no page number
+in the mast (cards.json "page_numbers": false), no count in the foot, a posted title in a who line (kind t), "pp." for pages joined by
+"and", the box voice readout. Card 2 (the same two files, Google's remark first): a kicker with a line under it ("kicker_items"), a
+headline made of a lead-in and quotations ("headline_lead", "headline_items"), a label resting on a card-words line ("label_k"), and its
+own style rules ("css"), which go into its page alone.
 
   python3 -I -B build_cards.py --data DATA --out OUT [--png] [--browser auto|chromium|chrome]
 
@@ -306,7 +309,7 @@ class Build:
         self.elements.append({'element': eid, 'card': self.card, 'kind': kind, 'text': text, 'claims': ' '.join(claims), 'waiting': waiting,
                               'whose_words': whose})
         t = html.escape(text)
-        if kind == 'cardwords':          # in the cards' own lines a date never breaks across lines
+        if kind == 'cardwords' or (self.card > 1 and kind in ('kicker', 'headline', 'label')):          # in the cards' own lines a date never breaks across lines
             t = re.sub(DATE_NB, lambda m: m.group(0).replace(' ', '&nbsp;'), t)
         return f'<{tag}{f" class={chr(34)}{cls}{chr(34)}" if cls else ""} data-el="{eid}">{t}</{tag}>'
 
@@ -338,7 +341,7 @@ class Build:
         return s
 
     def mast(self, N):
-        pn = self.el('pagenum', f'{self.card} / {N}', [self.cc('cards', N, 'cards.json: the number of cards')]) if N > 1 else ''          # one card: no page number (no count on the card)
+        pn = self.el('pagenum', f'{self.card} / {N}', [self.cc('cards', N, 'cards.json: the number of cards')]) if N > 1 and self.S.get('page_numbers', True) else ''          # no page number (no count on the card)
         return '<div class="mast">' + self.el('mast', self.S['mast'], [self.cf(self.S['mast'])]) + pn + '</div>'
 
     def foot(self, extra=''):
@@ -408,9 +411,22 @@ class Build:
     def scene(self, s, N):
         out = [self.mast(N), '<div class="mid">']
         kt, kc = self.fill(s['kicker'])
-        out.append(self.el('kicker', kt, kc + [self.cf(s['kicker'])], 'div', 'k'))
-        ht, hc = self.fill(s['headline'])
-        out.append(self.el('headline', ht, hc + [self.cf(s['headline'])], 'h1'))
+        out.append(self.el('kicker', kt, kc + ([self.ck(s['kicker_k'], kt)] if 'kicker_k' in s else [self.cf(s['kicker'])]), 'div', 'k'))
+        if 'kicker_items' in s:          # a line under the kicker in the card's words (card 2: who attended, as p. 1 lists them)
+            out.append(self.who_items(None, [], s['kicker_items'], [], [], False))
+        if 'headline_lead' in s:          # card 2: a lead-in in smaller type that says whose words follow, then quotations and the card's words between them
+            lt, lc = self.fill(s['headline_lead'])
+            h = [self.el('headline', lt, lc + [self.ck(s['headline_k'], lt)], cls='hl hb')]
+            for it in s['headline_items']:
+                if it[0] == 'q':
+                    h.append(self.el('quote', '"' + self.q[it[1]]['text'] + '"', [self.cq(it[1])], cls='hq', whose=self.q[it[1]]['whose']))
+                else:
+                    t = self.kfull(it[2])
+                    h.append(self.el('cardwords', t, [self.ck(it[1], t)], cls='hl'))
+            out.append('<h1>' + ' '.join(h) + '</h1>')
+        else:
+            ht, hc = self.fill(s['headline'])
+            out.append(self.el('headline', ht, hc + [self.cf(s['headline'])], 'h1'))
         for b in s['boxes']:
             its = [y for x in b['items'] + b.get('items2', []) + b.get('items3', []) for y in (x[1] if x[0] == 'il' else [x])]
             qc = [self.cq(x[1]) for x in its if x[0] == 'q']
@@ -418,6 +434,7 @@ class Build:
             kc_ = kc_ or [self.cw(w) for x in its if x[0] in ('w', 'wj') for w in ([x[1]] if x[0] == 'w' else x[1])]   # a box of page words only
             lw = [self.cw(w) for w in b.get('label_words', [])]          # page words the label quotes
             lw += [self.ck(k, self.k[k]['what_the_page_says']) for k in b.get('label_cards', [])]    # what the page says that the label states
+            lw += [self.ck(b['label_k'], b['label'])] if 'label_k' in b else []          # a label in new words of the card: its card-words line
             out.append(f'<div class="box {b["voice"]}">' + self.el('label', b['label'], (qc or kc_) + lw, 'div', 'sec', whose=b['voice']))
             for wkey, ikey in (('who', 'items'), ('who2', 'items2'), ('who3', 'items3')):
                 if ikey not in b:
@@ -536,7 +553,7 @@ class Build:
         room = ''.join(f'body.{s["form"]} {sel}{{{prop}:{room[k]}px}}' for k, sel, prop in (
             ('box', '.box', 'margin-top'), ('line', '.box .qt', 'margin-top'), ('source', '.box .qs', 'margin-top'),
             ('bar', '.yb', 'margin-top'), ('gap', '.oq', 'gap')) if k in room)
-        return ''.join(f'body.{s["form"]} {self.TYPE[k]}{{font-size:{v}px}}' for k, v in t.items()) + tight + room
+        return ''.join(f'body.{s["form"]} {self.TYPE[k]}{{font-size:{v}px}}' for k, v in t.items()) + tight + room + s.get('css', '')
 
     def run(self):
         N = len(self.S['cards'])
