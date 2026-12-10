@@ -1,0 +1,21 @@
+wid	text	document	page	where
+s140	RE: Slovakia / disinfo	publication-140	1	the thread's subject, at the head of the page
+to140	To: powersj@usaid.gov Samantha Power	publication-140	1	the To line of the e-mail of April 26, 2022, 3:54 PM
+g140	Samantha – I just finished your very helpful P trip note on Slovakia and Moldova.	publication-140	2	the first line of the e-mail of April 16, 2022
+s009	Re: Informal write-up of mis/dis/malinformation proposal	batch-2-009	1	the thread's subject, at the head of the page
+g009	Johnny / Vera,	batch-2-009	1	the first line of the e-mail of Aug. 26, 2022 (no To line is printed for it)
+s120b	Subject: RE: Follow-up: YouTube / NSC Sync on Russia	publication-120	2	the subject line of the e-mail of Oct. 4, 2022, 12:22 PM
+to120b	To: Maurer, Tim EOP/NSC <[REDACTED]@nsc.eop.gov>, [REDACTED]@google.com	publication-120	2	the To line of the e-mail of Oct. 4, 2022, 12:22 PM
+s120c	Subject: RE: [EXTERNAL] Fwd: Follow-up: YouTube / NSC Sync on Russia	publication-120	1	the subject line of the e-mail of Dec. 22, 2022, 6:06 AM
+to120c	To: Green, Eric F. EOP/NSC < @nsc.eop.gov>; Reynolds, Nate L. EOP/NSC	publication-120	1	the To line of the e-mail of Dec. 22, 2022, 6:06 AM
+s120d	Subject: FW: [EXTERNAL] Fwd: Follow-up: YouTube / NSC Sync on Russia	publication-120	1	the subject line of the forward of Dec. 22, 2022, 6:08 AM
+to120d	To: Samantha Power <powersj@usaid.gov>	publication-120	1	the To line of the forward of Dec. 22, 2022, 6:08 AM
+to120e	To: emckee@usaid.gov Erin McKee, msimakovsky@usaid.gov Mark Simakovsky	publication-120	1	the To line of Colin Thomas-Jensen's e-mail of 7:50 AM
+p2_120	mollifying/entertainment value with the Russian population.	publication-120	2	the first line of p. 2: the end of the sentence that p. 1 breaks off (read on the page image)
+rd168	Rob's director sent me	batch-2-168	3	"Colin Thomas-Jensen's line above the forwarded words: ""this is what Rob's director sent me:"""
+t110	White Paper for the NSC	batch-2-110	1	the paper's heading on p. 1 (no date is printed on either page)
+nx110	USAID's Next Steps	batch-2-110	2	"the heading on p. 2 above the paragraph the card draws (""USAID's Next Steps:"")"
+w110a	The Council will hold a senior level meeting (at AA/ DAA level) on a roughly monthly basis	batch-2-110	2	"under ""USAID's Next Steps:"", the sentence after ""This would not be a standing body ..."" (text layer)"
+w110b	will be led by Vera Zakem, USAID's Senior Advisor for Tech & Democracy, and Agency Coordinator for Information Resilience	batch-2-110	2	the end of the same sentence (text layer)
+adm184	Administrator Power	publication-184	1	the first line of the list of attendees in the e-mail of Apr 26, 2022 at 3:48 PM (OCR; read on the page image)
+rb184	Rob Berschinski, White House National Security Council staff	publication-184	1	the last line of the same list (OCR; read on the page image)

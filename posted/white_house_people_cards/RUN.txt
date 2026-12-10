@@ -1,0 +1,99 @@
+RUN.txt: the trial of posted/white_house_people_cards/ (paths: <trial> the trial folder, <data> the data repository, <python> a Python with playwright 1.62.0)
+started 2026-12-10T04:55:35Z; the command ended 2026-12-10T04:55:40Z; the checks ended 2026-12-10T04:55:40Z (clock: date -u)
+<trial>/analysis: an otherwise empty folder holding a copy of this pack at posted/white_house_people_cards/ (without RUN.txt, PACK.tsv and SHA256SUMS.txt), made read-only before the command
+<data>: the data repository, read-only use
+browser: Google Chrome 158.0.8127.88 
+environment of the shell (all of it): PATH=<python>/bin:/usr/bin:/bin HOME=<trial>/home TMPDIR=<trial>/tmp ANALYSIS=<trial>/analysis DATA=<data> OUT=<trial>/out
+
+the command, as written in REPRODUCE.md ("## The command"), run with bash -e:
+  python3 -I -B "$ANALYSIS/posted/white_house_people_cards/build/build_cards.py" --data "$DATA" --out "$OUT/cards" --png --browser chrome
+  (cd "$OUT" && sha256sum -c "$ANALYSIS/posted/white_house_people_cards/build/EXPECTED.sha256")
+  for i in 1 2 3 4 5; do cp "$OUT/cards/card-$i.png" "$OUT/white_house_people_card_0$i.png"; done
+  for i in 1 2 3 4 5; do cmp "$OUT/cards/card-$i.png" "$ANALYSIS/posted/white_house_people_cards/white_house_people_card_0$i.png"; done
+exit status 0
+its output:
+  cards 5; elements 273; claims 204
+  captured with google-chrome 158.0.8127.88: card-1.png 3000x3000, card-2.png 3000x3000, card-3.png 3000x3000, card-4.png 3000x3000, card-5.png 3000x3000
+  cards/card-1.html: OK
+  cards/card-2.html: OK
+  cards/card-3.html: OK
+  cards/card-4.html: OK
+  cards/card-5.html: OK
+  cards/elements.tsv: OK
+  cards/claims.tsv: OK
+  cards/card-1.png: OK
+  cards/card-2.png: OK
+  cards/card-3.png: OK
+  cards/card-4.png: OK
+  cards/card-5.png: OK
+
+the check, as written in REPRODUCE.md ("## How to check every element"), run with bash -e:
+  python3 -I -B "$ANALYSIS/posted/white_house_people_cards/check_figure.py" --data "$DATA"
+  python3 -I -B "$ANALYSIS/posted/white_house_people_cards/check_figure.py" --data "$DATA" --control
+exit status 0
+its output:
+  V: ok
+  Q1: ok
+  Q2: ok
+  Q3: ok
+  Q4: ok
+  S: ok
+  R: ok
+  K: ok
+  C: ok
+  H: ok
+  N: ok
+  TG: ok
+  T: ok
+  D: ok
+  W2: ok
+  KW: ok
+  PR: ok
+  P: ok
+  U: ok
+  CHECK PASS 273 elements
+  control Q1: a quotation from the page but outside its passage's quotation: reported (Q:m_take: not inside the quotation of the checked passage W-0728)
+  control Q1: one word of a quotation altered: reported (Q:y_same: not inside the quotation of the checked passage W-0714)
+  control Q1: a quotation pointed at another passage: reported (Q:m_down: not inside the quotation of the checked passage W-0560)
+  control Q2: a quotation pointed at another page: reported (Q:m_anne: not on publication-140 p. 1)
+  control Q3: a quotation run past 25 words: reported (Q:m_one: 29 words)
+  control Q4: words in quotation marks that no claim carries: reported (c3.cardwords28: 'the White House asked for it' has no quotation claim)
+  control S: a quotation that runs across a word the page prints struck through: reported (Q:b0416: not inside ONE piece of the drawn_as of W-0561 (a struck word or a join of pieces))
+  control R: a quotation that repeats words an earlier card draws: reported (Q:m_chat: repeats words of the earlier pack planted: "I had a chat with my usual contact on Meta's security team")
+  control K: a passage not of kind said drawn as an official's own e-mail: reported (c5.quote_usaid27: drawn as own_email, but W-0011 is of kind asked_of_her (not said))
+  control K: USAID's paper drawn as the NSC's own words: reported (c5.quote_usaid31: drawn as own_email, but W-0641 is of kind prepared_for_her (not said))
+  control K: a quotation without its whose_words: reported (c3.quote_nsc19: a quotation without whose_words (''))
+  control K: USAID's words under a label that says the NSC's own words: reported (c5.label22: 'The NSC, in its own words' over words not of kind said)
+  control C: a count made by rows instead of runs of words: reported (C:runs_maurer: 6, recount 5)
+  control C: a row not of kind said counted as a person's own words: reported (C:runs_michel: 3, recount 2)
+  control C: a count changed: reported (C:n_runs: 53, recount 52)
+  control C: a rank changed: reported (C:rank_maurer: 4, recount 3)
+  control C: a second passage of the same words, so that passages and runs differ under a foot that says passages: reported (C:n_pass: 52, recount 53)
+  control C: the headline printing another number: reported (c1.headline04: does not print 10)
+  control H: a headline with "the White House" and no year: reported (c4.headline04: no year)
+  control H: a headline without its year: reported (c2.headline04: no year)
+  control N: a name without its table line and without a flag: reported (N:power: no line of the names table and no waiting flag)
+  control N: a role altered on the card: reported (c1.role47: does not draw 'Special Advisor for Africa Strategy, National Security Council')
+  control N: a role no page gives: reported (R:michel: role part 'Deputy National Security Advisor' not on publication-150 p. 1)
+  control N: a name altered by one letter: reported (N:green: 'Grene, Eric F. EOP/NSC' not on publication-120 p. 1)
+  control N: a surname drawn outside a name element: reported (c3.cardwords28: Berschinski outside a name element and with no name claim)
+  control TG: a company tag the quoted words do not name: reported (c1.tag26: 'Meta' is in no quotation it cites)
+  control TG: a roster tag that cites another person's words: reported (c1.tag_body61: 'Twitter' drawn as tag_body, but it is a company)
+  control TG: a body of government drawn as a red company tag: reported (c1.tag_body29: 'GEC' drawn as tag, but it is not a company)
+  control TG: a company drawn as a pale tag: reported (c1.tag26: 'Twitter' drawn as tag_body, but it is a company)
+  control TG: a USAID tag: reported (c1.tag_body61: a USAID tag (every passage stands in USAID's files))
+  control TG: an NSC tag on an NSC staffer's row: reported (c1.tag_body61: a tag for the person's own office)
+  control T: a posted title shortened: reported (T:publication-140: not the posted title)
+  control D: a date changed by one day: reported (D:d0426: April 27, 2022 is not the printed Apr 26, 2022, at 3:38 PM)
+  control D: a date line no page prints: reported (D:d0906: 'Tue, Sep 6, 2022 at 11:09 AM' not on its page in its date line)
+  control W2: page words altered: reported (W:p2_120: not on publication-120 p. 2)
+  control KW: the card's words without their claim: reported (c3.cardwords28: the card's words without a card-words claim)
+  control PR: a pronoun for a person: reported (c3.cardwords28: 'He')
+  control P: the NSC said to have ordered it: reported (c3.label05: 'ordered')
+  control U: a row id drawn: reported (c3.cardwords28)
+  control U: a folder name drawn: reported (c1.legend80)
+  control V: an element without a claim: reported (c3.label05: no claim)
+  CONTROL PASS: 41 of 41 changes reported
+
+pictures of the pack written at the top of OUT, byte for byte: 5 of 5; lines of the table of expected outputs that hold: 12 of 12
+files written or changed in the analysis copy: 0

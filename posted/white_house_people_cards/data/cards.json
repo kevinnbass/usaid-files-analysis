@@ -1,0 +1,852 @@
+{
+ "mast": "The USAID Files · The White House, 2021 to 2024",
+ "foot": "Source: the {n_files} files usaid.gov posted as the USAID Files. The White House and National Security Council staff of 2021 to 2024, word for word, as the files print them.",
+ "cards": [
+  {
+   "card": 1,
+   "form": "ranking",
+   "kicker": "Who at the White House of 2021 to 2024 speaks in the checked passages of USAID's files",
+   "headline": "{n_persons} White House and NSC staff of 2021 to 2024 speak in USAID's files. One NSC official holds {top_runs} of the {n_runs} passages.",
+   "tags": {
+    "berschinski": [
+     [
+      "Meta",
+      "t_b_meta",
+      "co"
+     ],
+     [
+      "FB",
+      "t_b_fb",
+      "co"
+     ],
+     [
+      "YouTube",
+      "t_b_yt",
+      "co"
+     ],
+     [
+      "Google",
+      "t_b_google",
+      "co"
+     ]
+    ],
+    "dragseth": [
+     [
+      "IC",
+      "t_d_ic",
+      "body"
+     ],
+     [
+      "FIORG",
+      "t_d_fiorg",
+      "body"
+     ]
+    ],
+    "protentis": [],
+    "maurer": [
+     [
+      "Twitter",
+      "t_m_twitter",
+      "co"
+     ],
+     [
+      "Meduza",
+      "t_m_list",
+      "co"
+     ],
+     [
+      "TV Rain",
+      "t_m_list",
+      "co"
+     ],
+     [
+      "GEC",
+      "t_m_gec",
+      "body"
+     ]
+    ],
+    "devermont": [],
+    "michel": [
+     [
+      "ROK",
+      "t_r_rok",
+      "body"
+     ]
+    ],
+    "bagia": [],
+    "jeanpierre": [
+     [
+      "Supreme Court",
+      "t_k_court",
+      "body"
+     ]
+    ],
+    "droggitis": [],
+    "roberts": [
+     [
+      "DHS",
+      "t_j_dhs",
+      "body"
+     ],
+     [
+      "CISA",
+      "t_j_dhs",
+      "body"
+     ],
+     [
+      "NSF",
+      "t_j_dhs",
+      "body"
+     ]
+    ]
+   },
+   "role_of": {
+    "berschinski": "berschinski_t",
+    "maurer": "maurer120",
+    "protentis": "protentis086"
+   },
+   "legend": "Passages that give what the person wrote or said, each counted once, by how they reached the files: red, the person's own e-mail; striped, a note-taker's notes of a USAID meeting (not a transcript); grey, a press article's report.",
+   "legend_tags": "Tags: red, a company or platform the person's quoted words name; pale, a body of government they name.",
+   "foot2_words": [
+    "rd168"
+   ],
+   "foot2": "Counted: {n_persons} persons, {n_runs} passages, {n_docs} files. Role: the fullest title a page prints for the person; EOP/NSC where the pages print no title. Not ranked: {n_both} lines the notes give under both guests' names; {n_relayed} passages a USAID e-mail gives as what \"Rob's director sent me\" (no writer named); {n_gloss} glossary definitions citing the White House."
+  },
+  {
+   "card": 2,
+   "form": "roster",
+   "kicker": "One NSC official of 2022, e-mail by e-mail: {n_b_emails} e-mails in the checked passages of USAID's files",
+   "headline": "Robert G. Berschinski, National Security Council, 2022: from Slovakia and Meta to a call from YouTube",
+   "headline_claims": [
+    "m_head",
+    "y_head"
+   ],
+   "headline_names": [
+    "berschinski"
+   ],
+   "top": [
+    "berschinski_t"
+   ],
+   "legend": "One row per e-mail, dated by its own date line, each From line printing the official's name and EOP/NSC: the official's own words; in red, a company or body those words name; to whom (with no To line, the first line or where the e-mail stands) and the subject.",
+   "files": [
+    [
+     "publication-140",
+     "pp. 1-2",
+     "April"
+    ],
+    [
+     "batch-2-009",
+     "pp. 1-2",
+     "Aug. and Sept."
+    ],
+    [
+     "publication-120",
+     "pp. 1-2",
+     "Oct. and Dec."
+    ]
+   ],
+   "rows": [
+    {
+     "date": "d0416",
+     "who": "berschinski",
+     "to": [
+      [
+       "No To line printed: quoted in the reply of ",
+       "K:k140reply"
+      ],
+      [
+       "Samantha Power",
+       "N:power"
+      ]
+     ],
+     "subject": "s140",
+     "q": "b0416",
+     "tags": []
+    },
+    {
+     "date": "d0426",
+     "who": "berschinski",
+     "to": [
+      [
+       "No To line printed: quoted in the reply of ",
+       "K:k140reply"
+      ],
+      [
+       "Samantha Power",
+       "N:power"
+      ]
+     ],
+     "subject": "s140",
+     "q": "b0426",
+     "tags": [
+      "FB"
+     ]
+    },
+    {
+     "date": "d0426b",
+     "who": "berschinski",
+     "to": [
+      [
+       "To: ",
+       ""
+      ],
+      [
+       "Samantha Power",
+       "N:power"
+      ],
+      [
+       " (",
+       ""
+      ],
+      [
+       "usaid.gov",
+       "W:to140"
+      ],
+      [
+       ")",
+       ""
+      ]
+     ],
+     "subject": "s140",
+     "q": "b0426b",
+     "tags": []
+    },
+    {
+     "date": "d0826",
+     "who": "berschinski009",
+     "to": [
+      [
+       "Opens: ",
+       ""
+      ],
+      [
+       "Johnny / Vera,",
+       "W:g009"
+      ]
+     ],
+     "subject": "s009",
+     "q": "b0826",
+     "tags": []
+    },
+    {
+     "date": "d0906",
+     "who": "berschinski009",
+     "to": [
+      [
+       "No To line printed: quoted in the reply of ",
+       "K:k009att"
+      ],
+      [
+       "Johnny Walsh",
+       "N:walsh"
+      ]
+     ],
+     "subject": "s009",
+     "q": "b0906",
+     "tags": []
+    },
+    {
+     "date": "d1004",
+     "who": "berschinski_t",
+     "to": [
+      [
+       "To: ",
+       ""
+      ],
+      [
+       "Tim Maurer",
+       "N:maurer"
+      ],
+      [
+       " and ",
+       ""
+      ],
+      [
+       "google.com",
+       "W:to120b"
+      ],
+      [
+       " addresses",
+       ""
+      ]
+     ],
+     "subject": "s120b",
+     "q": "b1004",
+     "tags": []
+    },
+    {
+     "date": "d1222",
+     "who": "berschinski120",
+     "to": [
+      [
+       "To: ",
+       ""
+      ],
+      [
+       "Eric F. Green",
+       "N:green"
+      ],
+      [
+       ", ",
+       ""
+      ],
+      [
+       "Nate L. Reynolds",
+       "N:reynolds"
+      ],
+      [
+       " (",
+       ""
+      ],
+      [
+       "EOP/NSC",
+       "W:to120c"
+      ],
+      [
+       ")",
+       ""
+      ]
+     ],
+     "subject": "s120c",
+     "q": "b1222",
+     "tags": [
+      "Google/YouTube"
+     ]
+    },
+    {
+     "date": "d1222f",
+     "who": "berschinski120",
+     "to": [
+      [
+       "To: ",
+       ""
+      ],
+      [
+       "Samantha Power",
+       "N:power"
+      ],
+      [
+       " (",
+       ""
+      ],
+      [
+       "usaid.gov",
+       "W:to120d"
+      ],
+      [
+       ")",
+       ""
+      ]
+     ],
+     "subject": "s120d",
+     "q": "b1222f",
+     "tags": []
+    }
+   ]
+  },
+  {
+   "card": 3,
+   "form": "scene",
+   "big": true,
+   "type_px": {
+    "headline": 36,
+    "quote": 22.5
+   },
+   "kicker": "Two e-mails of a National Security Council official, each kept in a reply from a usaid.gov address, {d:d0416} and {d:d0426}",
+   "headline": "April 2022, the NSC official to USAID: a chat with {q:m_head}",
+   "boxes": [
+    {
+     "label": "The NSC, in its own words",
+     "voice": "nsc",
+     "who": [
+      [
+       "berschinski",
+       "p"
+      ],
+      [
+       " · ",
+       ""
+      ],
+      [
+       "d0416",
+       "d"
+      ],
+      [
+       " · quoted in the reply of ",
+       ""
+      ],
+      [
+       "power",
+       "p"
+      ]
+     ],
+     "items": [
+      [
+       "q",
+       "m_clegg"
+      ],
+      [
+       "q",
+       "m_anne"
+      ]
+     ],
+     "src": [
+      "publication-140",
+      2
+     ]
+    },
+    {
+     "label": "Ten days later, in its own words",
+     "voice": "nsc",
+     "who": [
+      [
+       "berschinski",
+       "p2"
+      ],
+      [
+       " · ",
+       ""
+      ],
+      [
+       "d0426",
+       "d"
+      ]
+     ],
+     "items": [
+      [
+       "q",
+       "m_chat"
+      ]
+     ],
+     "src": [
+      "publication-140",
+      1
+     ]
+    },
+    {
+     "label": "FB's first change, as the same e-mail quotes it, then the second",
+     "voice": "nsc",
+     "who": [],
+     "items": [
+      [
+       "q",
+       "m_one"
+      ],
+      [
+       "q",
+       "m_one2"
+      ],
+      [
+       "q",
+       "m_take"
+      ],
+      [
+       "q",
+       "m_down"
+      ]
+     ],
+     "src": [
+      "publication-140",
+      1
+     ]
+    },
+    {
+     "label": "What the file shows next: the card's words",
+     "voice": "card",
+     "who": [],
+     "items": [
+      [
+       "k",
+       "k184",
+       [
+        [
+         "The file ends with the e-mail of April 16. ",
+         "K:k140end"
+        ],
+        [
+         "Another file, the meeting-request thread with fb.com addresses, has USAID's list of its attendees for the meeting of April 27, 2022 with ",
+         ""
+        ],
+        [
+         "clegg",
+         "p2"
+        ],
+        [
+         ": beside ",
+         ""
+        ],
+        [
+         "Administrator Power",
+         "W:adm184"
+        ],
+        [
+         " and three USAID officials it names ",
+         ""
+        ],
+        [
+         "\"Rob Berschinski, White House National Security Council staff\"",
+         "W:rb184"
+        ],
+        [
+         ".",
+         ""
+        ]
+       ]
+      ]
+     ],
+     "src": [
+      [
+       "publication-140",
+       2
+      ],
+      [
+       "publication-184",
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "card": 4,
+   "form": "scene",
+   "big": true,
+   "type_px": {
+    "headline": 34,
+    "quote": 22
+   },
+   "kicker": "A National Security Council official's account of a call from YouTube, {d:d1222}, and its forward to a usaid.gov address",
+   "headline": "Dec. 2022, the NSC official on a call from YouTube: {q:y_head}",
+   "boxes": [
+    {
+     "label": "The NSC, in its own words",
+     "voice": "nsc",
+     "who": [
+      [
+       "berschinski120",
+       "p"
+      ],
+      [
+       " · ",
+       ""
+      ],
+      [
+       "d1222",
+       "d"
+      ],
+      [
+       " · to ",
+       ""
+      ],
+      [
+       "green",
+       "p"
+      ],
+      [
+       ", ",
+       ""
+      ],
+      [
+       "reynolds",
+       "p"
+      ]
+     ],
+     "items": [
+      [
+       "k",
+       "k120call",
+       [
+        [
+         "A call from YouTube the day before, ",
+         ""
+        ]
+       ]
+      ],
+      [
+       "q",
+       "y_q"
+      ],
+      [
+       "q",
+       "y_raised"
+      ],
+      [
+       "q",
+       "y_volk"
+      ],
+      [
+       "q",
+       "y_big"
+      ],
+      [
+       "w",
+       "p2_120"
+      ],
+      [
+       "q",
+       "y_same"
+      ]
+     ],
+     "src": [
+      "publication-120",
+      "1-2"
+     ]
+    },
+    {
+     "label": "Two minutes later, to USAID, in its own words",
+     "voice": "nsc",
+     "who": [
+      [
+       "berschinski120",
+       "p2"
+      ],
+      [
+       " · ",
+       ""
+      ],
+      [
+       "d1222f",
+       "d"
+      ],
+      [
+       " · to ",
+       ""
+      ],
+      [
+       "power",
+       "p"
+      ]
+     ],
+     "items": [
+      [
+       "k",
+       "k120same",
+       [
+        [
+         "The e-mail it sends on reports, as the caller indicated, a newly signed agreement under which Google funding will soon enable grants to Russian independent outlets.",
+         ""
+        ]
+       ]
+      ],
+      [
+       "q",
+       "y_fund"
+      ]
+     ],
+     "src": [
+      "publication-120",
+      1
+     ]
+    },
+    {
+     "label": "USAID, the same morning",
+     "voice": "usaid",
+     "who": [
+      [
+       "thomasjensen",
+       "p"
+      ],
+      [
+       " · ",
+       ""
+      ],
+      [
+       "d1222c",
+       "d"
+      ],
+      [
+       " · to ",
+       ""
+      ],
+      [
+       "mckee",
+       "p"
+      ],
+      [
+       ", ",
+       ""
+      ],
+      [
+       "simakovsky",
+       "p"
+      ]
+     ],
+     "items": [
+      [
+       "q",
+       "y_ctj"
+      ]
+     ],
+     "src": [
+      "publication-120",
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "card": 5,
+   "form": "scene",
+   "type_px": {
+    "headline": 29,
+    "quote": 18.5,
+    "who": 15.5,
+    "cardwords": 15.5,
+    "label": 13
+   },
+   "kicker": "A National Security Council official's questions and edits to USAID's paper on an Information Resilience Council, {d:d0826}",
+   "headline": "Aug. 2022, the NSC official asks USAID for edits to its paper and offers wording {q:n_along}",
+   "boxes": [
+    {
+     "label": "The NSC, in its own words",
+     "voice": "nsc",
+     "who": [
+      [
+       "berschinski009",
+       "p"
+      ],
+      [
+       " · ",
+       ""
+      ],
+      [
+       "d0826",
+       "d"
+      ],
+      [
+       " · ",
+       ""
+      ],
+      [
+       "g009",
+       "w"
+      ]
+     ],
+     "items": [
+      [
+       "q",
+       "n_work"
+      ],
+      [
+       "k",
+       "k009att",
+       [
+        [
+         "A phrase it suggests: ",
+         ""
+        ]
+       ]
+      ],
+      [
+       "q",
+       "n_stand"
+      ],
+      [
+       "q",
+       "n_below"
+      ]
+     ],
+     "src": [
+      "batch-2-009",
+      1
+     ]
+    },
+    {
+     "label": "The paragraph below it, in the same e-mail: the brackets are its prompts",
+     "voice": "nsc",
+     "who": [],
+     "items": [
+      [
+       "q",
+       "n_informal"
+      ],
+      [
+       "q",
+       "n_mgmt"
+      ],
+      [
+       "q",
+       "n_meet"
+      ]
+     ],
+     "src": [
+      "batch-2-009",
+      2
+     ]
+    },
+    {
+     "label": "USAID's answer, four days later",
+     "voice": "usaid",
+     "who": [
+      [
+       "walsh",
+       "p"
+      ],
+      [
+       " · ",
+       ""
+      ],
+      [
+       "d0830",
+       "d"
+      ]
+     ],
+     "items": [
+      [
+       "q",
+       "n_tweak"
+      ],
+      [
+       "q",
+       "n_good"
+      ]
+     ],
+     "src": [
+      "batch-2-009",
+      1
+     ]
+    },
+    {
+     "label": "USAID's White Paper for the NSC, under \"USAID's Next Steps\"",
+     "label_words": [
+      "nx110"
+     ],
+     "voice": "usaid",
+     "who": [],
+     "items": [
+      [
+       "q",
+       "n_paper2"
+      ],
+      [
+       "w",
+       "w110a"
+      ],
+      [
+       "w",
+       "w110b"
+      ],
+      [
+       "k",
+       "k009paper",
+       [
+        [
+         "The paper prints no date of its own. ",
+         "K:k110date"
+        ],
+        [
+         "The paper attached to the e-mails is not printed in their file.",
+         ""
+        ]
+       ]
+      ]
+     ],
+     "src": [
+      "batch-2-110",
+      2
+     ]
+    }
+   ]
+  }
+ ]
+}

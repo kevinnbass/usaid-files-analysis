@@ -1,0 +1,274 @@
+element	card	kind	text	claims	waiting	whose_words
+c1.mast01	1	mast	The USAID Files · The White House, 2021 to 2024	F:The_USAID_Files_The_White_House_2021_to		
+c1.pagenum02	1	pagenum	1 / 5	C:cards		
+c1.kicker03	1	kicker	Who at the White House of 2021 to 2024 speaks in the checked passages of USAID's files	F:Who_at_the_White_House_of_2021_to_2024_s		
+c1.headline04	1	headline	10 White House and NSC staff of 2021 to 2024 speak in USAID's files. One NSC official holds 25 of the 52 passages.	C:n_persons C:top_runs C:n_runs F:n_persons_White_House_and_NSC_staff_of		
+c1.rank05	1	rank	1	C:rank_berschinski		
+c1.name06	1	name	Robert G. Berschinski,	N:berschinski		
+c1.role07	1	role	Special Assistant to the President and Senior Director for Democracy and Human Rights, National Security Council	R:berschinski_t		
+c1.tag08	1	tag	Meta	Q:t_b_meta		
+c1.tag09	1	tag	FB	Q:t_b_fb		
+c1.tag10	1	tag	YouTube	Q:t_b_yt		
+c1.tag11	1	tag	Google	Q:t_b_google		
+c1.count12	1	count	25	C:runs_berschinski		
+c1.form_count13	1	form_count	e-mail 25	C:form_berschinski_e		
+c1.span14	1	span	April 16, 2022 to Dec. 22, 2022	D:r_W-0374 D:r_W-0714		
+c1.rank15	1	rank	2	C:rank_dragseth		
+c1.name16	1	name	John Dragseth,	N:dragseth R:dragseth		
+c1.role17	1	role	Resilience Response Director, Information Integrity, FMI, and Democracy	R:dragseth		
+c1.tag_body18	1	tag_body	IC	Q:t_d_ic		
+c1.tag_body19	1	tag_body	FIORG	Q:t_d_fiorg		
+c1.count20	1	count	7	C:runs_dragseth		
+c1.form_count21	1	form_count	e-mail 1 · notes 6	C:form_dragseth_e C:form_dragseth_n		
+c1.span22	1	span	July 7, 2022 to May 24, 2023	D:r_W-0258 D:r_W-0183		
+c1.rank23	1	rank	3	C:rank_maurer		
+c1.name24	1	name	Tim Maurer,	N:maurer		
+c1.role25	1	role	Director for Technology and Democracy, Democracy and Human Rights Directorate, National Security Council, The White House	R:maurer120		
+c1.tag26	1	tag	Twitter	Q:t_m_twitter		
+c1.tag27	1	tag	Meduza	Q:t_m_list		
+c1.tag28	1	tag	TV Rain	Q:t_m_list		
+c1.tag_body29	1	tag_body	GEC	Q:t_m_gec		
+c1.count30	1	count	5	C:runs_maurer		
+c1.form_count31	1	form_count	e-mail 5	C:form_maurer_e		
+c1.span32	1	span	Sept. 12, 2022 to Oct. 4, 2022	D:r_W-0403 D:r_W-0716		
+c1.rank33	1	rank	4	C:rank_protentis		
+c1.name34	1	name	Lauren Protentis,	N:protentis		
+c1.role35	1	role	Director for Countering Malign Influence, National Security Council | The White House	R:protentis086		
+c1.count36	1	count	5	C:runs_protentis		
+c1.form_count37	1	form_count	e-mail 1 · notes 4	C:form_protentis_e C:form_protentis_n		
+c1.span38	1	span	May 24, 2023 to Jan. 11, 2024	D:r_W-0172 D:r_W-0098		
+c1.rank39	1	rank	5	C:rank_bagia		
+c1.name40	1	name	Amrit B. Bagia,	N:bagia R:bagia		
+c1.role41	1	role	EOP/NSC	R:bagia		
+c1.count42	1	count	2	C:runs_bagia		
+c1.form_count43	1	form_count	e-mail 2	C:form_bagia_e		
+c1.span44	1	span	July 18, 2022 to Oct. 29, 2022	D:r_W-0267 D:r_W-0272		
+c1.rank45	1	rank	6	C:rank_devermont		
+c1.name46	1	name	Judd Devermont,	N:devermont R:devermont		
+c1.role47	1	role	Special Advisor for Africa Strategy, National Security Council	R:devermont		
+c1.count48	1	count	2	C:runs_devermont		
+c1.form_count49	1	form_count	e-mail 2	C:form_devermont_e		
+c1.span50	1	span	Nov. 12, 2021	D:r_W-0387 D:r_W-0388		
+c1.rank51	1	rank	7	C:rank_jeanpierre		
+c1.name52	1	name	Karine Jean-Pierre,	N:jeanpierre R:jeanpierre		
+c1.role53	1	role	White House press secretary	R:jeanpierre		
+c1.tag_body54	1	tag_body	Supreme Court	Q:t_k_court		
+c1.count55	1	count	2	C:runs_jeanpierre		
+c1.form_count56	1	form_count	press article 2	C:form_jeanpierre_p		
+c1.span57	1	span	June 26, 2024	D:r_W-0057 D:r_W-0432		
+c1.rank58	1	rank	8	C:rank_michel		
+c1.name59	1	name	Randi B. Michel,	N:michel R:michel		
+c1.role60	1	role	EOP/NSC	R:michel		
+c1.tag_body61	1	tag_body	ROK	Q:t_r_rok		
+c1.count62	1	count	2	C:runs_michel		
+c1.form_count63	1	form_count	e-mail 2	C:form_michel_e		
+c1.span64	1	span	Feb. 8, 2024	D:r_W-0379 D:r_W-0380		
+c1.rank65	1	rank	9	C:rank_droggitis		
+c1.name66	1	name	Christina S. Droggitis,	N:droggitis R:droggitis		
+c1.role67	1	role	EOP/NSC	R:droggitis		
+c1.count68	1	count	1	C:runs_droggitis		
+c1.form_count69	1	form_count	e-mail 1	C:form_droggitis_e		
+c1.span70	1	span	Jan. 17, 2023	D:r_W-0327		
+c1.rank71	1	rank	10	C:rank_roberts		
+c1.name72	1	name	Jennifer Roberts, Ph.D.,	N:roberts R:roberts		
+c1.role73	1	role	Assistant Director for Health Technologies, White House Office of Science and Technology Policy	R:roberts		
+c1.tag_body74	1	tag_body	DHS	Q:t_j_dhs		
+c1.tag_body75	1	tag_body	CISA	Q:t_j_dhs		
+c1.tag_body76	1	tag_body	NSF	Q:t_j_dhs		
+c1.count77	1	count	1	C:runs_roberts		
+c1.form_count78	1	form_count	e-mail 1	C:form_roberts_e		
+c1.span79	1	span	Oct. 6, 2022	D:r_W-0236		
+c1.legend80	1	legend	Passages that give what the person wrote or said, each counted once, by how they reached the files: red, the person's own e-mail; striped, a note-taker's notes of a USAID meeting (not a transcript); grey, a press article's report.	F:Passages_that_give_what_the_person_wrote		
+c1.legend81	1	legend	Tags: red, a company or platform the person's quoted words name; pale, a body of government they name.	F:Tags_red_a_company_or_platform_the_perso		
+c1.count_foot82	1	count_foot	"Counted: 10 persons, 52 passages, 12 files. Role: the fullest title a page prints for the person; EOP/NSC where the pages print no title. Not ranked: 6 lines the notes give under both guests' names; 2 passages a USAID e-mail gives as what ""Rob's director sent me"" (no writer named); 3 glossary definitions citing the White House."	C:n_persons C:n_runs C:n_docs C:n_both C:n_relayed C:n_gloss F:Counted_n_persons_persons_n_runs_passage W:rd168		
+c1.foot83	1	foot	Source: the 459 files usaid.gov posted as the USAID Files. The White House and National Security Council staff of 2021 to 2024, word for word, as the files print them.	C:n_files F:Source_the_n_files_files_usaid_gov_poste		
+c2.mast01	2	mast	The USAID Files · The White House, 2021 to 2024	F:The_USAID_Files_The_White_House_2021_to		
+c2.pagenum02	2	pagenum	2 / 5	C:cards		
+c2.kicker03	2	kicker	One NSC official of 2022, e-mail by e-mail: 8 e-mails in the checked passages of USAID's files	C:n_b_emails F:One_NSC_official_of_2022_e_mail_by_e_mai		
+c2.headline04	2	headline	Robert G. Berschinski, National Security Council, 2022: from Slovakia and Meta to a call from YouTube	Q:m_head Q:y_head F:Robert_G_Berschinski_National_Security_C N:berschinski R:berschinski		
+c2.who05	2	who	Signature: 	F:Signature		
+c2.name06	2	name	Rob Berschinski,	N:berschinski_t R:berschinski_t		
+c2.role07	2	role	Special Assistant to the President and Senior Director for Democracy and Human Rights, National Security Council	R:berschinski_t		
+c2.date08	2	date	April 16, 2022	D:d0416		
+c2.quote_nsc09	2	quote	"""I'll jump on both the issue of Russian disinfo in Slovakia"""	Q:b0416		own_email
+c2.cardwords10	2	cardwords	No To line printed: quoted in the reply of 	K:k140reply		
+c2.to_name11	2	to_name	Samantha Power	N:power		
+c2.subject12	2	subject	Thread: RE: Slovakia / disinfo	W:s140		
+c2.date13	2	date	April 26, 2022	D:d0426		
+c2.tag14	2	tag	FB	Q:b0426		
+c2.quote_nsc15	2	quote	"""yesterday FB made two significant changes to policy that have global reach and impact"""	Q:b0426		own_email
+c2.cardwords16	2	cardwords	No To line printed: quoted in the reply of 	K:k140reply		
+c2.to_name17	2	to_name	Samantha Power	N:power		
+c2.subject18	2	subject	Thread: RE: Slovakia / disinfo	W:s140		
+c2.date19	2	date	April 26, 2022	D:d0426b		
+c2.quote_nsc20	2	quote	"""the DSA hasn't yet formally passed"""	Q:b0426b		own_email
+c2.to21	2	to	To: 	W:to140		
+c2.to_name22	2	to_name	Samantha Power	N:power		
+c2.to23	2	to	 (	W:to140		
+c2.to24	2	to	usaid.gov	W:to140		
+c2.to25	2	to	)	W:to140		
+c2.subject26	2	subject	Thread: RE: Slovakia / disinfo	W:s140		
+c2.date27	2	date	Aug. 26, 2022	D:d0826		
+c2.quote_nsc28	2	quote	"""I have a couple of questions / request for edits to the memo"""	Q:b0826		own_email
+c2.to29	2	to	Opens: 	W:g009		
+c2.to30	2	to	Johnny / Vera,	W:g009		
+c2.subject31	2	subject	Thread: Re: Informal write-up of mis/dis/malinformation proposal	W:s009		
+c2.date32	2	date	Sept. 6, 2022	D:d0906		
+c2.quote_nsc33	2	quote	"""Johnny, can we do one more quick call on this?"""	Q:b0906		own_email
+c2.cardwords34	2	cardwords	No To line printed: quoted in the reply of 	K:k009att		
+c2.to_name35	2	to_name	Johnny Walsh	N:walsh		
+c2.subject36	2	subject	Thread: Re: Informal write-up of mis/dis/malinformation proposal	W:s009		
+c2.date37	2	date	Oct. 4, 2022	D:d1004		
+c2.quote_nsc38	2	quote	"""there are differences in these two groups funding models, with the former more reliant on advertising revenue and the latter less so"""	Q:b1004		own_email
+c2.to39	2	to	To: 	W:to120b		
+c2.to_name40	2	to_name	Tim Maurer	N:maurer		
+c2.to41	2	to	 and 	W:to120b		
+c2.to42	2	to	google.com	W:to120b		
+c2.to43	2	to	 addresses	W:to120b		
+c2.subject44	2	subject	Subject: RE: Follow-up: YouTube / NSC Sync on Russia	W:s120b		
+c2.date45	2	date	Dec. 22, 2022	D:d1222		
+c2.tag46	2	tag	Google/YouTube	Q:b1222		
+c2.quote_nsc47	2	quote	"""Josh relayed that for some time Google/YouTube has funded Ukrainian media outlets"""	Q:b1222		own_email
+c2.to48	2	to	To: 	W:to120c		
+c2.to_name49	2	to_name	Eric F. Green	N:green		
+c2.to50	2	to	, 	W:to120c		
+c2.to_name51	2	to_name	Nate L. Reynolds	N:reynolds		
+c2.to52	2	to	 (	W:to120c		
+c2.to53	2	to	EOP/NSC	W:to120c		
+c2.to54	2	to	)	W:to120c		
+c2.subject55	2	subject	Subject: RE: [EXTERNAL] Fwd: Follow-up: YouTube / NSC Sync on Russia	W:s120c		
+c2.date56	2	date	Dec. 22, 2022	D:d1222f		
+c2.quote_nsc57	2	quote	"""FYSA on the below, as Josh Blumenfeld indicated that the two of you had discussed this recently"""	Q:b1222f		own_email
+c2.to58	2	to	To: 	W:to120d		
+c2.to_name59	2	to_name	Samantha Power	N:power		
+c2.to60	2	to	 (	W:to120d		
+c2.to61	2	to	usaid.gov	W:to120d		
+c2.to62	2	to	)	W:to120d		
+c2.subject63	2	subject	Subject: FW: [EXTERNAL] Fwd: Follow-up: YouTube / NSC Sync on Russia	W:s120d		
+c2.legend64	2	legend	One row per e-mail, dated by its own date line, each From line printing the official's name and EOP/NSC: the official's own words; in red, a company or body those words name; to whom (with no To line, the first line or where the e-mail stands) and the subject.	F:One_row_per_e_mail_dated_by_its_own_date		
+c2.cardwords65	2	cardwords	Files: 	F:Files		
+c2.source66	2	source	Re: Slovakia disinfo	T:publication-140		
+c2.source_pages67	2	source_pages	, pp. 1-2 (April); 	T:publication-140 F:April		
+c2.source68	2	source	Informal Write-up of Mis/Dis/Malinformation Proposal	T:batch-2-009		
+c2.source_pages69	2	source_pages	, pp. 1-2 (Aug. and Sept.); 	T:batch-2-009 F:Aug_and_Sept		
+c2.source70	2	source	Fwd: [EXTERNAL] Fwd Follow-up YouTube NSC Sync on Russia	T:publication-120		
+c2.source_pages71	2	source_pages	, pp. 1-2 (Oct. and Dec.)	T:publication-120 F:Oct_and_Dec		
+c2.foot72	2	foot	Source: the 459 files usaid.gov posted as the USAID Files. The White House and National Security Council staff of 2021 to 2024, word for word, as the files print them.	C:n_files F:Source_the_n_files_files_usaid_gov_poste		
+c3.mast01	3	mast	The USAID Files · The White House, 2021 to 2024	F:The_USAID_Files_The_White_House_2021_to		
+c3.pagenum02	3	pagenum	3 / 5	C:cards		
+c3.kicker03	3	kicker	Two e-mails of a National Security Council official, each kept in a reply from a usaid.gov address, April 16, 2022 and April 26, 2022	D:d0416 D:d0426		
+c3.headline04	3	headline	"April 2022, the NSC official to USAID: a chat with ""my usual contact on Meta's security team"""	Q:m_head		
+c3.label05	3	label	The NSC, in its own words	Q:m_clegg Q:m_anne		
+c3.name06	3	name	Robert G. Berschinski,	N:berschinski R:berschinski		
+c3.role07	3	role	EOP/NSC	R:berschinski		
+c3.who08	3	who	 · 	Q:m_clegg Q:m_anne		
+c3.date09	3	date	April 16, 2022	D:d0416		
+c3.who10	3	who	 · quoted in the reply of 	Q:m_clegg Q:m_anne		
+c3.name11	3	name	Samantha Power	N:power		
+c3.quote_nsc12	3	quote	"""I'll double-track your outreach to Nick Clegg in the coming week"""	Q:m_clegg		own_email
+c3.quote_nsc13	3	quote	"""Anne Neuberger and I met with their head of security policy last week on all things Russia-Ukraine"""	Q:m_anne		own_email
+c3.source14	3	source	Re: Slovakia disinfo, p. 2	T:publication-140		
+c3.label15	3	label	Ten days later, in its own words	Q:m_chat		
+c3.name16	3	name	Robert G. Berschinski	N:berschinski R:berschinski		
+c3.who17	3	who	 · 	Q:m_chat		
+c3.date18	3	date	April 26, 2022	D:d0426		
+c3.quote_nsc19	3	quote	"""I had a chat with my usual contact on Meta's security team to make sure tomorrow's call is as productive as possible"""	Q:m_chat		own_email
+c3.source20	3	source	Re: Slovakia disinfo, p. 1	T:publication-140		
+c3.label21	3	label	FB's first change, as the same e-mail quotes it, then the second	Q:m_one Q:m_one2 Q:m_take Q:m_down		
+c3.quote_nsc22	3	quote	"""won't allow governments that have instituted sustained blocks of social media to use their official departments, agencies, and embassies"""	Q:m_one		own_email
+c3.quote_nsc23	3	quote	"""to deny the use of force or violent events in the context of an attack against the territorial integrity of another state"""	Q:m_one2		own_email
+c3.quote_nsc24	3	quote	"""In other words this content is subject to take-down."""	Q:m_take		own_email
+c3.quote_nsc25	3	quote	"""FB is now downranking content exempt from #1 above generated by Russian embassies."""	Q:m_down		own_email
+c3.source26	3	source	Re: Slovakia disinfo, p. 1	T:publication-140		
+c3.label27	3	label	What the file shows next: the card's words	K:k184		
+c3.cardwords28	3	cardwords	The file ends with the e-mail of April 16. 	K:k140end		
+c3.cardwords29	3	cardwords	Another file, the meeting-request thread with fb.com addresses, has USAID's list of its attendees for the meeting of April 27, 2022 with 	K:k184		
+c3.name30	3	name	Nick Clegg	N:clegg		
+c3.cardwords31	3	cardwords	: beside 	K:k184		
+c3.to32	3	to	Administrator Power	W:adm184		
+c3.cardwords33	3	cardwords	 and three USAID officials it names 	K:k184		
+c3.to34	3	to	"""Rob Berschinski, White House National Security Council staff"""	W:rb184		
+c3.cardwords35	3	cardwords	.	K:k184		
+c3.source36	3	source	Re: Slovakia disinfo, p. 2 · Re: Meeting Request USAID Administrator Samantha Power Nick Clegg, p. 1	T:publication-140 T:publication-184		
+c3.foot37	3	foot	Source: the 459 files usaid.gov posted as the USAID Files. The White House and National Security Council staff of 2021 to 2024, word for word, as the files print them.	C:n_files F:Source_the_n_files_files_usaid_gov_poste		
+c4.mast01	4	mast	The USAID Files · The White House, 2021 to 2024	F:The_USAID_Files_The_White_House_2021_to		
+c4.pagenum02	4	pagenum	4 / 5	C:cards		
+c4.kicker03	4	kicker	A National Security Council official's account of a call from YouTube, Dec. 22, 2022, and its forward to a usaid.gov address	D:d1222		
+c4.headline04	4	headline	"Dec. 2022, the NSC official on a call from YouTube: ""I relayed Volkov's view that YouTube is too big to fail in Russia"""	Q:y_head		
+c4.label05	4	label	The NSC, in its own words	Q:y_q Q:y_raised Q:y_volk Q:y_big Q:y_same		
+c4.name06	4	name	Rob G. Berschinski,	N:berschinski120 R:berschinski120		
+c4.role07	4	role	EOP/NSC	R:berschinski120		
+c4.who08	4	who	 · 	Q:y_q Q:y_raised Q:y_volk Q:y_big Q:y_same		
+c4.date09	4	date	Dec. 22, 2022	D:d1222		
+c4.who10	4	who	 · to 	Q:y_q Q:y_raised Q:y_volk Q:y_big Q:y_same		
+c4.name11	4	name	Eric F. Green,	N:green R:green		
+c4.role12	4	role	EOP/NSC	R:green		
+c4.who13	4	who	, 	Q:y_q Q:y_raised Q:y_volk Q:y_big Q:y_same		
+c4.name14	4	name	Nate L. Reynolds,	N:reynolds R:reynolds		
+c4.role15	4	role	EOP/NSC	R:reynolds		
+c4.cardwords16	4	cardwords	A call from YouTube the day before, 	K:k120call		
+c4.quote_nsc17	4	quote	"""on the question of their policy of demonetizing Russian accounts and not allowing ads in Russia"""	Q:y_q		own_email
+c4.quote_nsc18	4	quote	"""I also raised the message"""	Q:y_raised		own_email
+c4.quote_nsc19	4	quote	"""I heard from Volkov in Vilnius that lack of ability to advertise in Russia is hurting Team Navalny's ability to attract new Russian viewers"""	Q:y_volk		own_email
+c4.quote_nsc20	4	quote	"""I relayed Volkov's view that YouTube is too big to fail in Russia not for its propaganda value, but because of its"""	Q:y_big		own_email
+c4.quote_page21	4	quote_page	"""mollifying/entertainment value with the Russian population."""	W:p2_120		
+c4.quote_nsc22	4	quote	"""Josh indicated that that's essential YouTube's view as well."""	Q:y_same		own_email
+c4.source23	4	source	Fwd: [EXTERNAL] Fwd Follow-up YouTube NSC Sync on Russia, pp. 1-2	T:publication-120		
+c4.label24	4	label	Two minutes later, to USAID, in its own words	Q:y_fund		
+c4.name25	4	name	Rob G. Berschinski	N:berschinski120 R:berschinski120		
+c4.who26	4	who	 · 	Q:y_fund		
+c4.date27	4	date	Dec. 22, 2022	D:d1222f		
+c4.who28	4	who	 · to 	Q:y_fund		
+c4.name29	4	name	Samantha Power	N:power		
+c4.cardwords30	4	cardwords	The e-mail it sends on reports, as the caller indicated, a newly signed agreement under which Google funding will soon enable grants to Russian independent outlets.	K:k120same		
+c4.quote_nsc31	4	quote	"""New funding should help a bit, though not a full fix for other revenue loss."""	Q:y_fund		own_email
+c4.source32	4	source	Fwd: [EXTERNAL] Fwd Follow-up YouTube NSC Sync on Russia, p. 1	T:publication-120		
+c4.label33	4	label	USAID, the same morning	Q:y_ctj		
+c4.name34	4	name	Colin Thomas-Jensen,	N:thomasjensen R:thomasjensen		
+c4.role35	4	role	National Security Director, Office of the USAID Administrator	R:thomasjensen		
+c4.who36	4	who	 · 	Q:y_ctj		
+c4.date37	4	date	Dec. 22, 2022	D:d1222c		
+c4.who38	4	who	 · to 	Q:y_ctj		
+c4.name39	4	name	Erin McKee	N:mckee		
+c4.who40	4	who	, 	Q:y_ctj		
+c4.name41	4	name	Mark Simakovsky	N:simakovsky		
+c4.quote_usaid42	4	quote	"""Erin and Mark - Backstory below for what Vera looped you into last night."""	Q:y_ctj		usaid
+c4.source43	4	source	Fwd: [EXTERNAL] Fwd Follow-up YouTube NSC Sync on Russia, p. 1	T:publication-120		
+c4.foot44	4	foot	Source: the 459 files usaid.gov posted as the USAID Files. The White House and National Security Council staff of 2021 to 2024, word for word, as the files print them.	C:n_files F:Source_the_n_files_files_usaid_gov_poste		
+c5.mast01	5	mast	The USAID Files · The White House, 2021 to 2024	F:The_USAID_Files_The_White_House_2021_to		
+c5.pagenum02	5	pagenum	5 / 5	C:cards		
+c5.kicker03	5	kicker	A National Security Council official's questions and edits to USAID's paper on an Information Resilience Council, Aug. 26, 2022	D:d0826		
+c5.headline04	5	headline	"Aug. 2022, the NSC official asks USAID for edits to its paper and offers wording ""along the lines of the below"""	Q:n_along		
+c5.label05	5	label	The NSC, in its own words	Q:n_work Q:n_stand Q:n_below		
+c5.name06	5	name	Robert G. Berschinski,	N:berschinski009 R:berschinski009		
+c5.role07	5	role	EOP/NSC	R:berschinski009		
+c5.who08	5	who	 · 	Q:n_work Q:n_stand Q:n_below		
+c5.date09	5	date	Aug. 26, 2022	D:d0826		
+c5.who10	5	who	 · 	Q:n_work Q:n_stand Q:n_below		
+c5.subject11	5	subject	Johnny / Vera,	W:g009		
+c5.quote_nsc12	5	quote	"""I understand the imperatives for both halves of that equation, but will they actually work in practice?"""	Q:n_work		own_email
+c5.cardwords13	5	cardwords	A phrase it suggests: 	K:k009att		
+c5.quote_nsc14	5	quote	"""the IRC is not intended to be a standing body with a dedicated staff"""	Q:n_stand		own_email
+c5.quote_nsc15	5	quote	"""Something along the lines of the below, but feel free to go beyond my prompts."""	Q:n_below		own_email
+c5.source16	5	source	Informal Write-up of Mis/Dis/Malinformation Proposal, p. 1	T:batch-2-009		
+c5.label17	5	label	The paragraph below it, in the same e-mail: the brackets are its prompts	Q:n_informal Q:n_mgmt Q:n_meet		
+c5.quote_nsc18	5	quote	"""This would be a fundamentally informal effort; it would not have full-time staff or a specific place on an org chart."""	Q:n_informal		own_email
+c5.quote_nsc19	5	quote	"""Management of the IR Council would reside with [Johnny and/or Vera's title?]."""	Q:n_mgmt		own_email
+c5.quote_nsc20	5	quote	"""It would meet [quarterly / as necessary] to [provide recommendations / tee up decisions / X]."""	Q:n_meet		own_email
+c5.source21	5	source	Informal Write-up of Mis/Dis/Malinformation Proposal, p. 2	T:batch-2-009		
+c5.label22	5	label	USAID's answer, four days later	Q:n_tweak Q:n_good		
+c5.name23	5	name	Johnny Walsh,	N:walsh R:walsh		
+c5.role24	5	role	Deputy Assistant Administrator for Democracy, Human Rights, and Governance, U.S. Agency for International Development	R:walsh		
+c5.who25	5	who	 · 	Q:n_tweak Q:n_good		
+c5.date26	5	date	Aug. 30, 2022	D:d0830		
+c5.quote_usaid27	5	quote	"""here's a tweaked version of the paper"""	Q:n_tweak		usaid
+c5.quote_usaid28	5	quote	"""We're good with all you suggested"""	Q:n_good		usaid
+c5.source29	5	source	Informal Write-up of Mis/Dis/Malinformation Proposal, p. 1	T:batch-2-009		
+c5.label30	5	label	"USAID's White Paper for the NSC, under ""USAID's Next Steps"""	Q:n_paper2 W:nx110		
+c5.quote_usaid31	5	quote	"""This would not be a standing body and would not have full-time staff"""	Q:n_paper2		usaid
+c5.quote_page32	5	quote_page	"""The Council will hold a senior level meeting (at AA/ DAA level) on a roughly monthly basis"""	W:w110a		
+c5.quote_page33	5	quote_page	"""will be led by Vera Zakem, USAID's Senior Advisor for Tech & Democracy, and Agency Coordinator for Information Resilience"""	W:w110b		
+c5.cardwords34	5	cardwords	The paper prints no date of its own. 	K:k110date		
+c5.cardwords35	5	cardwords	The paper attached to the e-mails is not printed in their file.	K:k009paper		
+c5.source36	5	source	White Paper for the NSC: USAID’s Efforts and Activities to Address MDM, p. 2	T:batch-2-110		
+c5.foot37	5	foot	Source: the 459 files usaid.gov posted as the USAID Files. The White House and National Security Council staff of 2021 to 2024, word for word, as the files print them.	C:n_files F:Source_the_n_files_files_usaid_gov_poste		

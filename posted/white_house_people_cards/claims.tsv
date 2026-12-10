@@ -1,0 +1,205 @@
+id	kind	value	passage	document	page	where	printed_as	basis
+C:n_persons	count	10						persons with passages of their own words in data/rows.tsv (kind said; form e-mail, notes of a meeting or press article)
+C:n_runs	count	52						their runs of words (column run), each counted once
+C:n_pass	count	52						their passages (column passage)
+C:n_docs	count	12						the files those rows stand in
+C:top_runs	count	25						the runs of words of the top row
+C:n_relayed	count	2						"runs of words of form ""relayed, writer not named"""
+C:n_gloss	count	3						"runs of words of form ""glossary definition"""
+C:n_both	count	6						"runs of words of form ""notes, under both guests"""
+C:n_b_emails	count	8						e-mails of the top row (one per file and sent line)
+F:The_USAID_Files_The_White_House_2021_to	fixed	The USAID Files · The White House, 2021 to 2024						cards.json
+C:cards	count	5						cards.json: the number of cards
+F:Who_at_the_White_House_of_2021_to_2024_s	fixed	Who at the White House of 2021 to 2024 speaks in the checked passages of USAID's files						cards.json
+F:n_persons_White_House_and_NSC_staff_of	fixed	{n_persons} White House and NSC staff of 2021 to 2024 speak in USAID's files. One NSC official holds {top_runs} of the {n_runs} passages.						cards.json
+C:runs_berschinski	count	25						runs of words of berschinski (column run), each counted once
+C:rank_berschinski	count	1						the place in the ranking by runs of words, then by the column person
+N:berschinski	name	Robert G. Berschinski		publication-140	1	the From line of the e-mail of April 26, 2022, 3:54 PM	Berschinski, Robert G. EOP/NSC	NAMES line 167: Berschinski, Robert G. | EOP/NSC | publication-140 p. 1
+R:berschinski	role	EOP/NSC		publication-140	1	the From line of the e-mail of April 26, 2022, 3:54 PM	Berschinski, Robert G. EOP/NSC	NAMES line 167: Berschinski, Robert G. | EOP/NSC | publication-140 p. 1
+N:berschinski_t	name	Rob Berschinski		publication-120	2	signature of the e-mail of Oct. 4, 2022, 12:22 PM (read on the page image)	Rob Berschinski	NAMES line 155: Rob Berschinski | Special Assistant to the President and Senior Director for Democracy and Human Rights National Security Council | publication-120 p. 2
+R:berschinski_t	role	Special Assistant to the President and Senior Director for Democracy and Human Rights, National Security Council		publication-120	2	signature of the e-mail of Oct. 4, 2022, 12:22 PM (read on the page image)	Special Assistant to the President and Senior Director for Democracy and Human Rights National Security Council	NAMES line 155: Rob Berschinski | Special Assistant to the President and Senior Director for Democracy and Human Rights National Security Council | publication-120 p. 2
+C:form_berschinski_e	count	25						runs of words of berschinski of form e-mail
+D:r_W-0374	date	April 16, 2022		publication-140	2	On Apr 16, 2022, at 4:59 PM, Berschinski, Robert G. EOP/NSC	Apr 16, 2022, at 4:59 PM	the row's date line, as the page prints it
+D:r_W-0714	date	Dec. 22, 2022		publication-120	1	Sent: Thursday, December 22, 2022 6:06 AM	Thursday, December 22, 2022 6:06 AM	the row's date line, as the page prints it
+Q:t_b_meta	quote	my usual contact on Meta's security team	W-0560	publication-140	1	said		word for word inside this checked passage's quotation (data/rows.tsv) and on its page (DATA table pages)
+Q:t_b_fb	quote	FB is now downranking content	W-0729	publication-140	1	said		word for word inside this checked passage's quotation (data/rows.tsv) and on its page (DATA table pages)
+Q:t_b_yt	quote	that's essential YouTube's view as well	W-0714	publication-120	2	said		word for word inside this checked passage's quotation (data/rows.tsv) and on its page (DATA table pages)
+Q:t_b_google	quote	Google/YouTube has funded Ukrainian media outlets	W-0552	publication-120	1	said		word for word inside this checked passage's quotation (data/rows.tsv) and on its page (DATA table pages)
+C:runs_dragseth	count	7						runs of words of dragseth (column run), each counted once
+C:rank_dragseth	count	2						the place in the ranking by runs of words, then by the column person
+N:dragseth	name	John Dragseth		batch-2-195	3	"the notes, under ""White House/ NSC Conversation with:"""	John Dragseth	NAMES line 85: John Dragseth | Resilience Response Director, Information Integrity, FMI, and Democracy | batch-2-195 p. 3
+R:dragseth	role	Resilience Response Director, Information Integrity, FMI, and Democracy		batch-2-195	3	"the notes, under ""White House/ NSC Conversation with:"""	Resilience Response Director, Information Integrity, FMI, and Democracy	NAMES line 85: John Dragseth | Resilience Response Director, Information Integrity, FMI, and Democracy | batch-2-195 p. 3
+C:form_dragseth_e	count	1						runs of words of dragseth of form e-mail
+C:form_dragseth_n	count	6						runs of words of dragseth of form notes of a meeting
+D:r_W-0258	date	July 7, 2022		publication-044	1	Thursday, July 7, 2022 at 10:23:54 AM Eastern Daylight	Thursday, July 7, 2022 at 10:23:54 AM	the row's date line, as the page prints it
+D:r_W-0183	date	May 24, 2023		batch-2-195	1	IRC Senior Leadership Meeting May 24, 2023	May 24, 2023	the row's date line, as the page prints it
+Q:t_d_ic	quote	having the IC get the true scope and depth of the issues	W-0177	batch-2-195	4	said		word for word inside this checked passage's quotation (data/rows.tsv) and on its page (DATA table pages)
+Q:t_d_fiorg	quote	FIORG- way for all agencies to come together	W-0178	batch-2-195	4	said		word for word inside this checked passage's quotation (data/rows.tsv) and on its page (DATA table pages)
+C:runs_maurer	count	5						runs of words of maurer (column run), each counted once
+C:rank_maurer	count	3						the place in the ranking by runs of words, then by the column person
+N:maurer	name	Tim Maurer		publication-234	1	the lines above both e-mails of Sept. 12, 2022	Maurer, Tim EOP/NSC	NAMES line 195: Maurer, Tim | EOP/NSC | publication-234 p. 1
+R:maurer	role	EOP/NSC		publication-234	1	the lines above both e-mails of Sept. 12, 2022	Maurer, Tim EOP/NSC	NAMES line 195: Maurer, Tim | EOP/NSC | publication-234 p. 1
+N:maurer120	name	Dr. Tim Maurer		publication-120	3	signature of the e-mail of Oct. 4, 2022, 12:05 PM	Dr. Tim Maurer	NAMES line 161: Dr. Tim Maurer | Director for Technology and Democracy Democracy and Human Rights Directorate National Security Council, The White House | publication-120 p. 3
+R:maurer120	role	Director for Technology and Democracy, Democracy and Human Rights Directorate, National Security Council, The White House		publication-120	3	signature of the e-mail of Oct. 4, 2022, 12:05 PM	Director for Technology and Democracy Democracy and Human Rights Directorate National Security Council, The White House	NAMES line 161: Dr. Tim Maurer | Director for Technology and Democracy Democracy and Human Rights Directorate National Security Council, The White House | publication-120 p. 3
+C:form_maurer_e	count	5						runs of words of maurer of form e-mail
+D:r_W-0403	date	Sept. 12, 2022		publication-234	1	On Mon, Sep 12, 2022 at 12:00 PM Maurer, Tim EOP/NSC	Mon, Sep 12, 2022 at 12:00 PM	the row's date line, as the page prints it
+D:r_W-0716	date	Oct. 4, 2022		publication-120	2	Sent: Tuesday, October 4, 2022 12:05 PM	Tuesday, October 4, 2022 12:05 PM	the row's date line, as the page prints it
+Q:t_m_twitter	quote	the Northern triangle task force meeting with Twitter	W-0405	publication-234	1	said		word for word inside this checked passage's quotation (data/rows.tsv) and on its page (DATA table pages)
+Q:t_m_list	quote	Meduza TV Rain Team Navalny	W-0353	publication-120	3	said		word for word inside this checked passage's quotation (data/rows.tsv) and on its page (DATA table pages)
+Q:t_m_gec	quote	We have asked GEC et al to do the same.	W-0404	publication-234	1	said		word for word inside this checked passage's quotation (data/rows.tsv) and on its page (DATA table pages)
+C:runs_protentis	count	5						runs of words of protentis (column run), each counted once
+C:rank_protentis	count	4						the place in the ranking by runs of words, then by the column person
+N:protentis	name	Lauren Protentis		batch-2-195	3	"the notes, under ""White House/ NSC Conversation with:"""	Lauren Protentis	NAMES line 86: Lauren Protentis | Democracy and Human Rights Directorate at NSC | batch-2-195 p. 3
+R:protentis	role	Democracy and Human Rights Directorate at NSC		batch-2-195	3	"the notes, under ""White House/ NSC Conversation with:"""	Democracy and Human Rights Directorate at NSC	NAMES line 86: Lauren Protentis | Democracy and Human Rights Directorate at NSC | batch-2-195 p. 3
+N:protentis086	name	Lauren Protentis		batch-2-086	2	signature of the e-mail of Jan. 11, 2024	Lauren Protentis	NAMES line 59: Lauren Protentis | Director for Countering Malign Influence National Security Council | batch-2-086 p. 2
+R:protentis086	role	Director for Countering Malign Influence, National Security Council | The White House		batch-2-086	2	signature of the e-mail of Jan. 11, 2024	Director for Countering Malign Influence National Security Council | The White House	NAMES line 59: Lauren Protentis | Director for Countering Malign Influence National Security Council | batch-2-086 p. 2
+C:form_protentis_e	count	1						runs of words of protentis of form e-mail
+C:form_protentis_n	count	4						runs of words of protentis of form notes of a meeting
+D:r_W-0172	date	May 24, 2023		batch-2-195	1	IRC Senior Leadership Meeting May 24, 2023	May 24, 2023	the row's date line, as the page prints it
+D:r_W-0098	date	Jan. 11, 2024		batch-2-086	1	Date: Thu, Jan 11, 2024 at 1:34 PM	Thu, Jan 11, 2024 at 1:34 PM	the row's date line, as the page prints it
+C:runs_bagia	count	2						runs of words of bagia (column run), each counted once
+C:rank_bagia	count	5						the place in the ranking by runs of words, then by the column person
+N:bagia	name	Amrit B. Bagia		publication-044	1	"the Cc line of the e-mail of July 7, 2022 (pp. 7 and 9 print ""Amrit B. EOP/NSC"" above the two e-mails)"	Bagia, Amrit B. EOP/NSC	NAMES line 11: Bagia, Amrit B. EOP/NSC | not printed | batch-2-009
+R:bagia	role	EOP/NSC		publication-044	1	"the Cc line of the e-mail of July 7, 2022 (pp. 7 and 9 print ""Amrit B. EOP/NSC"" above the two e-mails)"	Bagia, Amrit B. EOP/NSC	NAMES line 11: Bagia, Amrit B. EOP/NSC | not printed | batch-2-009
+C:form_bagia_e	count	2						runs of words of bagia of form e-mail
+D:r_W-0267	date	July 18, 2022		publication-044	7	Monday, July 18, 2022 at 6:16:29 AM Eastern Daylight Time	Monday, July 18, 2022 at 6:16:29 AM	the row's date line, as the page prints it
+D:r_W-0272	date	Oct. 29, 2022		publication-044	9	Saturday, October 29, 2022 at 9:23:20 AM Eastern	Saturday, October 29, 2022 at 9:23:20 AM	the row's date line, as the page prints it
+C:runs_devermont	count	2						runs of words of devermont (column run), each counted once
+C:rank_devermont	count	6						the place in the ranking by runs of words, then by the column person
+N:devermont	name	Judd Devermont		publication-177	2	signature of the e-mail of Nov. 12, 2021	Judd Devermont	NAMES line 185: Judd Devermont | Special Advisor for Africa Strategy National Security Council | publication-177 p. 2
+R:devermont	role	Special Advisor for Africa Strategy, National Security Council		publication-177	2	signature of the e-mail of Nov. 12, 2021	Special Advisor for Africa Strategy National Security Council	NAMES line 185: Judd Devermont | Special Advisor for Africa Strategy National Security Council | publication-177 p. 2
+C:form_devermont_e	count	2						runs of words of devermont of form e-mail
+D:r_W-0387	date	Nov. 12, 2021		publication-177	2	Date: Friday, November 12, 2021 at 3:35 PM	Friday, November 12, 2021 at 3:35 PM	the row's date line, as the page prints it
+D:r_W-0388	date	Nov. 12, 2021		publication-177	2	Date: Friday, November 12, 2021 at 3:35 PM	Friday, November 12, 2021 at 3:35 PM	the row's date line, as the page prints it
+C:runs_jeanpierre	count	2						runs of words of jeanpierre (column run), each counted once
+C:rank_jeanpierre	count	7						the place in the ranking by runs of words, then by the column person
+N:jeanpierre	name	Karine Jean-Pierre		batch-2-033	13	the press article carried on p. 13	Karine Jean-Pierre	NAMES line 44: Karine Jean-Pierre | White House press secretary | batch-2-033 p. 13
+R:jeanpierre	role	White House press secretary		batch-2-033	13	the press article carried on p. 13	White House press secretary	NAMES line 44: Karine Jean-Pierre | White House press secretary | batch-2-033 p. 13
+C:form_jeanpierre_p	count	2						runs of words of jeanpierre of form press article
+D:r_W-0057	date	June 26, 2024		batch-2-033	12	By Melissa Quinn June 26, 2024	June 26, 2024	the row's date line, as the page prints it
+D:r_W-0432	date	June 26, 2024		batch-2-033	12	By Melissa Quinn June 26, 2024	June 26, 2024	the row's date line, as the page prints it
+Q:t_k_court	quote	The Supreme Court's decision today ensures this work can continue	W-0057	batch-2-033	13	said		word for word inside this checked passage's quotation (data/rows.tsv) and on its page (DATA table pages)
+C:runs_michel	count	2						runs of words of michel (column run), each counted once
+C:rank_michel	count	8						the place in the ranking by runs of words, then by the column person
+N:michel	name	Randi B. Michel		publication-150	1	the line above the e-mail of Feb. 8, 2024, 3:33 PM	Michel, Randi B. EOP/NSC	NAMES line 175: Michel, Randi B. | EOP/NSC | publication-150 p. 1
+R:michel	role	EOP/NSC		publication-150	1	the line above the e-mail of Feb. 8, 2024, 3:33 PM	Michel, Randi B. EOP/NSC	NAMES line 175: Michel, Randi B. | EOP/NSC | publication-150 p. 1
+C:form_michel_e	count	2						runs of words of michel of form e-mail
+D:r_W-0379	date	Feb. 8, 2024		publication-150	1	On Thu, Feb 8, 2024 at 3:33 PM Michel, Randi B. EOP/NSC	Thu, Feb 8, 2024 at 3:33 PM	the row's date line, as the page prints it
+D:r_W-0380	date	Feb. 8, 2024		publication-150	1	On Thu, Feb 8, 2024 at 3:33 PM Michel, Randi B. EOP/NSC	Thu, Feb 8, 2024 at 3:33 PM	the row's date line, as the page prints it
+Q:t_r_rok	quote	we are helping make the connection for ROK	W-0380	publication-150	1	said		word for word inside this checked passage's quotation (data/rows.tsv) and on its page (DATA table pages)
+C:runs_droggitis	count	1						runs of words of droggitis (column run), each counted once
+C:rank_droggitis	count	9						the place in the ranking by runs of words, then by the column person
+N:droggitis	name	Christina S. Droggitis		publication-050	2	the line above the e-mail of Jan. 17, 2023	Droggitis, Christina S. EOP/NSC	NAMES line 145: Droggitis, Christina S. EOP/NSC | not printed | publication-050
+R:droggitis	role	EOP/NSC		publication-050	2	the line above the e-mail of Jan. 17, 2023	Droggitis, Christina S. EOP/NSC	NAMES line 145: Droggitis, Christina S. EOP/NSC | not printed | publication-050
+C:form_droggitis_e	count	1						runs of words of droggitis of form e-mail
+D:r_W-0327	date	Jan. 17, 2023		publication-050	2	Droggitis, Christina S. EOP/NSC Tuesday, January 17, 2023 at 3:57:22 PM	Tuesday, January 17, 2023 at 3:57:22 PM	the row's date line, as the page prints it
+C:runs_roberts	count	1						runs of words of roberts (column run), each counted once
+C:rank_roberts	count	10						the place in the ranking by runs of words, then by the column person
+N:roberts	name	Jennifer Roberts, Ph.D.		publication-038	1	signature of the e-mail of Oct. 6, 2022	Jennifer Roberts, Ph.D.	NAMES line 121: Jennifer Roberts, Ph.D. | Assistant Director for Health Technologies White House Office of Science and Technology Policy | publication-038 p. 1
+R:roberts	role	Assistant Director for Health Technologies, White House Office of Science and Technology Policy		publication-038	1	signature of the e-mail of Oct. 6, 2022	Assistant Director for Health Technologies White House Office of Science and Technology Policy	NAMES line 121: Jennifer Roberts, Ph.D. | Assistant Director for Health Technologies White House Office of Science and Technology Policy | publication-038 p. 1
+C:form_roberts_e	count	1						runs of words of roberts of form e-mail
+D:r_W-0236	date	Oct. 6, 2022		publication-038	1	Date: Thu, Oct 6, 2022 at 8:49 PM	Thu, Oct 6, 2022 at 8:49 PM	the row's date line, as the page prints it
+Q:t_j_dhs	quote	DHS, CISA, and NSF projects on misinformation correction	W-0236	publication-038	1	said		word for word inside this checked passage's quotation (data/rows.tsv) and on its page (DATA table pages)
+F:Passages_that_give_what_the_person_wrote	fixed	Passages that give what the person wrote or said, each counted once, by how they reached the files: red, the person's own e-mail; striped, a note-taker's notes of a USAID meeting (not a transcript); grey, a press article's report.						cards.json
+F:Tags_red_a_company_or_platform_the_perso	fixed	Tags: red, a company or platform the person's quoted words name; pale, a body of government they name.						cards.json
+F:Counted_n_persons_persons_n_runs_passage	fixed	"Counted: {n_persons} persons, {n_runs} passages, {n_docs} files. Role: the fullest title a page prints for the person; EOP/NSC where the pages print no title. Not ranked: {n_both} lines the notes give under both guests' names; {n_relayed} passages a USAID e-mail gives as what ""Rob's director sent me"" (no writer named); {n_gloss} glossary definitions citing the White House."						cards.json
+W:rd168	page	Rob's director sent me		batch-2-168	3	"Colin Thomas-Jensen's line above the forwarded words: ""this is what Rob's director sent me:"""		word for word from the page (DATA table pages); in no checked passage
+C:n_files	count	459						DATA table documents
+F:Source_the_n_files_files_usaid_gov_poste	fixed	Source: the {n_files} files usaid.gov posted as the USAID Files. The White House and National Security Council staff of 2021 to 2024, word for word, as the files print them.						cards.json
+F:One_NSC_official_of_2022_e_mail_by_e_mai	fixed	One NSC official of 2022, e-mail by e-mail: {n_b_emails} e-mails in the checked passages of USAID's files						cards.json
+Q:m_head	quote	my usual contact on Meta's security team	W-0560	publication-140	1	said		word for word inside this checked passage's quotation (data/rows.tsv) and on its page (DATA table pages)
+Q:y_head	quote	I relayed Volkov's view that YouTube is too big to fail in Russia	W-0713	publication-120	1	said		word for word inside this checked passage's quotation (data/rows.tsv) and on its page (DATA table pages)
+F:Robert_G_Berschinski_National_Security_C	fixed	Robert G. Berschinski, National Security Council, 2022: from Slovakia and Meta to a call from YouTube						cards.json
+F:Signature	fixed	Signature: 						cards.json
+D:d0416	date	April 16, 2022		publication-140	2	On Apr 16, 2022, at 4:59 PM, Berschinski, Robert G. EOP/NSC	Apr 16, 2022, at 4:59 PM	the date line as the page prints it
+Q:b0416	quote	I'll jump on both the issue of Russian disinfo in Slovakia	W-0561	publication-140	2	said		word for word inside this checked passage's quotation (data/rows.tsv) and on its page (DATA table pages)
+K:k140reply	card	No To line printed: quoted in the reply of 		publication-140	1-2	"the e-mail of 3:38 PM stands only inside Samantha Power's reply of 3:47 PM (""On Apr 26, 2022, at 3:38 PM, Berschinski, Robert G. EOP/NSC ... wrote:""); the e-mail of April 16 stands inside her reply of 5:04 PM (""On Apr 16, 2022, at 4:59 PM, Berschinski, Robert G. EOP/NSC""); neither prints a To line"		the card's own words: what the page says where no checked passage carries the line
+N:power	name	Samantha Power		publication-140	1	the To line of the e-mail of April 26, 2022, 3:54 PM	Samantha Power	NAMES line 168: Samantha Power | not printed | publication-140
+W:s140	page	RE: Slovakia / disinfo		publication-140	1	the thread's subject, at the head of the page		word for word from the page (DATA table pages); in no checked passage
+D:d0426	date	April 26, 2022		publication-140	1	On Apr 26, 2022, at 3:38 PM, Berschinski, Robert G. EOP/NSC	Apr 26, 2022, at 3:38 PM	the date line as the page prints it
+Q:b0426	quote	yesterday FB made two significant changes to policy that have global reach and impact	W-0369	publication-140	1	said		word for word inside this checked passage's quotation (data/rows.tsv) and on its page (DATA table pages)
+D:d0426b	date	April 26, 2022		publication-140	1	Tuesday, April 26, 2022 at 3:54:22 PM Eastern	Tuesday, April 26, 2022 at 3:54:22 PM	the date line as the page prints it
+Q:b0426b	quote	the DSA hasn't yet formally passed	W-0366	publication-140	1	said		word for word inside this checked passage's quotation (data/rows.tsv) and on its page (DATA table pages)
+W:to140	page	To: powersj@usaid.gov Samantha Power		publication-140	1	the To line of the e-mail of April 26, 2022, 3:54 PM		word for word from the page (DATA table pages); in no checked passage
+D:d0826	date	Aug. 26, 2022		batch-2-009	1	On Fri, Aug 26, 2022 at 1:11 PM Berschinski, Robert G. EOP/NSC	Fri, Aug 26, 2022 at 1:11 PM	the date line as the page prints it
+Q:b0826	quote	I have a couple of questions / request for edits to the memo	W-0422	batch-2-009	1	said		word for word inside this checked passage's quotation (data/rows.tsv) and on its page (DATA table pages)
+W:g009	page	Johnny / Vera,		batch-2-009	1	the first line of the e-mail of Aug. 26, 2022 (no To line is printed for it)		word for word from the page (DATA table pages); in no checked passage
+W:s009	page	Re: Informal write-up of mis/dis/malinformation proposal		batch-2-009	1	the thread's subject, at the head of the page		word for word from the page (DATA table pages); in no checked passage
+D:d0906	date	Sept. 6, 2022		batch-2-009	1	On Tue, Sep 6, 2022 at 11:09 AM Berschinski, Robert G. EOP/NSC	Tue, Sep 6, 2022 at 11:09 AM	the date line as the page prints it
+Q:b0906	quote	Johnny, can we do one more quick call on this?	W-0009	batch-2-009	1	said		word for word inside this checked passage's quotation (data/rows.tsv) and on its page (DATA table pages)
+K:k009att	card	No To line printed: quoted in the reply of 		batch-2-009	2	"p. 2: the e-mail of Aug. 23, 2022, 10:06 PM, from Johnny Walsh (""here's a non-paper of sorts"") is the one the e-mail of Aug. 26 answers; the non-paper itself is not printed in the file"		the card's own words: what the page says where no checked passage carries the line
+N:walsh	name	Johnny Walsh		batch-2-009	2	signature of the e-mail of Aug. 23, 2022	Johnny Walsh	NAMES line 17: Johnny Walsh | Deputy Assistant Administrator for Democracy, Human Rights, and Governance | batch-2-009 p. 2
+R:walsh	role	Deputy Assistant Administrator for Democracy, Human Rights, and Governance, U.S. Agency for International Development		batch-2-009	2	signature of the e-mail of Aug. 23, 2022	Deputy Assistant Administrator for Democracy, Human Rights, and Governance U.S. Agency for International Development	NAMES line 17: Johnny Walsh | Deputy Assistant Administrator for Democracy, Human Rights, and Governance | batch-2-009 p. 2
+D:d1004	date	Oct. 4, 2022		publication-120	2	Date: Tue, Oct 4, 2022 at 12:22 PM	Tue, Oct 4, 2022 at 12:22 PM	the date line as the page prints it
+Q:b1004	quote	there are differences in these two groups funding models, with the former more reliant on advertising revenue and the latter less so	W-0352	publication-120	2	said		word for word inside this checked passage's quotation (data/rows.tsv) and on its page (DATA table pages)
+W:to120b	page	To: Maurer, Tim EOP/NSC <[REDACTED]@nsc.eop.gov>, [REDACTED]@google.com		publication-120	2	the To line of the e-mail of Oct. 4, 2022, 12:22 PM		word for word from the page (DATA table pages); in no checked passage
+W:s120b	page	Subject: RE: Follow-up: YouTube / NSC Sync on Russia		publication-120	2	the subject line of the e-mail of Oct. 4, 2022, 12:22 PM		word for word from the page (DATA table pages); in no checked passage
+D:d1222	date	Dec. 22, 2022		publication-120	1	Sent: Thursday, December 22, 2022 6:06 AM	Thursday, December 22, 2022 6:06 AM	the date line as the page prints it
+Q:b1222	quote	Josh relayed that for some time Google/YouTube has funded Ukrainian media outlets	W-0552	publication-120	1	said		word for word inside this checked passage's quotation (data/rows.tsv) and on its page (DATA table pages)
+W:to120c	page	To: Green, Eric F. EOP/NSC < @nsc.eop.gov>; Reynolds, Nate L. EOP/NSC		publication-120	1	the To line of the e-mail of Dec. 22, 2022, 6:06 AM		word for word from the page (DATA table pages); in no checked passage
+N:green	name	Eric F. Green		publication-120	1	the To line of the e-mail of Dec. 22, 2022, 6:06 AM	Green, Eric F. EOP/NSC	NAMES line 260: Green, Eric F. EOP/NSC | not printed | publication-120
+R:green	role	EOP/NSC		publication-120	1	the To line of the e-mail of Dec. 22, 2022, 6:06 AM	Green, Eric F. EOP/NSC	NAMES line 260: Green, Eric F. EOP/NSC | not printed | publication-120
+N:reynolds	name	Nate L. Reynolds		publication-120	1	the To line of the e-mail of Dec. 22, 2022, 6:06 AM	Reynolds, Nate L. EOP/NSC	NAMES line 261: Reynolds, Nate L. EOP/NSC | not printed | publication-120
+R:reynolds	role	EOP/NSC		publication-120	1	the To line of the e-mail of Dec. 22, 2022, 6:06 AM	Reynolds, Nate L. EOP/NSC	NAMES line 261: Reynolds, Nate L. EOP/NSC | not printed | publication-120
+W:s120c	page	Subject: RE: [EXTERNAL] Fwd: Follow-up: YouTube / NSC Sync on Russia		publication-120	1	the subject line of the e-mail of Dec. 22, 2022, 6:06 AM		word for word from the page (DATA table pages); in no checked passage
+D:d1222f	date	Dec. 22, 2022		publication-120	1	Date: December 22, 2022 at 6:08:36 AM EST	December 22, 2022 at 6:08:36 AM EST	the date line as the page prints it
+Q:b1222f	quote	FYSA on the below, as Josh Blumenfeld indicated that the two of you had discussed this recently	W-0548	publication-120	1	said		word for word inside this checked passage's quotation (data/rows.tsv) and on its page (DATA table pages)
+W:to120d	page	To: Samantha Power <powersj@usaid.gov>		publication-120	1	the To line of the forward of Dec. 22, 2022, 6:08 AM		word for word from the page (DATA table pages); in no checked passage
+W:s120d	page	Subject: FW: [EXTERNAL] Fwd: Follow-up: YouTube / NSC Sync on Russia		publication-120	1	the subject line of the forward of Dec. 22, 2022, 6:08 AM		word for word from the page (DATA table pages); in no checked passage
+F:One_row_per_e_mail_dated_by_its_own_date	fixed	One row per e-mail, dated by its own date line, each From line printing the official's name and EOP/NSC: the official's own words; in red, a company or body those words name; to whom (with no To line, the first line or where the e-mail stands) and the subject.						cards.json
+F:Files	fixed	Files: 						cards.json
+T:publication-140	title	Re: Slovakia disinfo		publication-140				documents.title_on_usaid_gov
+F:April	fixed	April						cards.json
+T:batch-2-009	title	Informal Write-up of Mis/Dis/Malinformation Proposal		batch-2-009				documents.title_on_usaid_gov
+F:Aug_and_Sept	fixed	Aug. and Sept.						cards.json
+T:publication-120	title	Fwd: [EXTERNAL] Fwd Follow-up YouTube NSC Sync on Russia		publication-120				documents.title_on_usaid_gov
+F:Oct_and_Dec	fixed	Oct. and Dec.						cards.json
+Q:m_clegg	quote	I'll double-track your outreach to Nick Clegg in the coming week	W-0374	publication-140	2	said		word for word inside this checked passage's quotation (data/rows.tsv) and on its page (DATA table pages)
+Q:m_anne	quote	Anne Neuberger and I met with their head of security policy last week on all things Russia-Ukraine	W-0563	publication-140	2	said		word for word inside this checked passage's quotation (data/rows.tsv) and on its page (DATA table pages)
+Q:m_chat	quote	I had a chat with my usual contact on Meta's security team to make sure tomorrow's call is as productive as possible	W-0560	publication-140	1	said		word for word inside this checked passage's quotation (data/rows.tsv) and on its page (DATA table pages)
+Q:m_one	quote	won't allow governments that have instituted sustained blocks of social media to use their official departments, agencies, and embassies	W-0728	publication-140	1	said		word for word inside this checked passage's quotation (data/rows.tsv) and on its page (DATA table pages)
+Q:m_one2	quote	to deny the use of force or violent events in the context of an attack against the territorial integrity of another state	W-0728	publication-140	1	said		word for word inside this checked passage's quotation (data/rows.tsv) and on its page (DATA table pages)
+Q:m_take	quote	In other words this content is subject to take-down.	W-0728	publication-140	1	said		word for word inside this checked passage's quotation (data/rows.tsv) and on its page (DATA table pages)
+Q:m_down	quote	FB is now downranking content exempt from #1 above generated by Russian embassies.	W-0729	publication-140	1	said		word for word inside this checked passage's quotation (data/rows.tsv) and on its page (DATA table pages)
+K:k184	card	"Another file, the meeting-request thread with fb.com addresses, has USAID's list of its attendees for the meeting of April 27, 2022 with Nick Clegg: beside Administrator Power and three USAID officials it names ""Rob Berschinski, White House National Security Council staff""."		publication-184	1	"p. 1 (OCR; read on the page image): ""On Tue, Apr 26, 2022 at 3:48 PM"" Amol Shalia of USAID writes to an fb.com address ""I wanted to follow up on attendees for tomorrow's meeting."" and lists ""Administrator Power"", ""Isobel Coleman, Deputy Administrator for Policy and Programing"", ""Adam Siegel, Special Advisor, Office of the Administrator"", ""Johnny Walsh, Deputy Assistant Administrator, Bureau for Development, Democracy, and Innovation"" and ""Rob Berschinski, White House National Security Council staff""; the reply of ""Wednesday, April 27, 2022 at 11:57:21 AM"": ""Nick will be staffed by the following:"" and three names; the page is a list of who was to come: no page of the file says who attended or that the meeting was held"		the card's own words: what the page says where no checked passage carries the line
+K:k140end	card	The file ends with the e-mail of April 16.		publication-140	2	"the file has two pages; p. 2 ends with the e-mail of April 16, 2022 (""Thanks, Rob""); no page of it reports the call of April 27"		the card's own words: what the page says where no checked passage carries the line
+N:clegg	name	Nick Clegg		publication-140	2	"inside the e-mail of April 16, 2022; publication-184 prints ""Nick Clegg"" in its subject line"	Nick Clegg	NAMES line 172: Nick Clegg | not printed | publication-140
+W:adm184	page	Administrator Power		publication-184	1	the first line of the list of attendees in the e-mail of Apr 26, 2022 at 3:48 PM (OCR; read on the page image)		word for word from the page (DATA table pages); in no checked passage
+W:rb184	page	Rob Berschinski, White House National Security Council staff		publication-184	1	the last line of the same list (OCR; read on the page image)		word for word from the page (DATA table pages); in no checked passage
+T:publication-184	title	Re: Meeting Request USAID Administrator Samantha Power Nick Clegg		publication-184				documents.title_on_usaid_gov
+Q:y_q	quote	on the question of their policy of demonetizing Russian accounts and not allowing ads in Russia	W-0551	publication-120	1	said		word for word inside this checked passage's quotation (data/rows.tsv) and on its page (DATA table pages)
+Q:y_raised	quote	I also raised the message	W-0555	publication-120	1	said		word for word inside this checked passage's quotation (data/rows.tsv) and on its page (DATA table pages)
+Q:y_volk	quote	I heard from Volkov in Vilnius that lack of ability to advertise in Russia is hurting Team Navalny's ability to attract new Russian viewers	W-0555	publication-120	1	said		word for word inside this checked passage's quotation (data/rows.tsv) and on its page (DATA table pages)
+Q:y_big	quote	I relayed Volkov's view that YouTube is too big to fail in Russia not for its propaganda value, but because of its	W-0713	publication-120	1	said		word for word inside this checked passage's quotation (data/rows.tsv) and on its page (DATA table pages)
+Q:y_same	quote	Josh indicated that that's essential YouTube's view as well.	W-0714	publication-120	2	said		word for word inside this checked passage's quotation (data/rows.tsv) and on its page (DATA table pages)
+K:k120call	card	A call from YouTube the day before, 		publication-120	1	"p. 1: ""Yesterday I took a follow-up call from Josh Blumenfeld at YouTube"""		the card's own words: what the page says where no checked passage carries the line
+N:berschinski120	name	Rob G. Berschinski		publication-120	1	the From lines of the e-mail of Dec. 22, 2022, 6:06 AM and its forward of 6:08 AM	Berschinski, Rob G. EOP/NSC	NAMES line 257: Berschinski, Rob G. | EOP/NSC | publication-120 p. 1
+R:berschinski120	role	EOP/NSC		publication-120	1	the From lines of the e-mail of Dec. 22, 2022, 6:06 AM and its forward of 6:08 AM	Berschinski, Rob G. EOP/NSC	NAMES line 257: Berschinski, Rob G. | EOP/NSC | publication-120 p. 1
+W:p2_120	page	mollifying/entertainment value with the Russian population.		publication-120	2	the first line of p. 2: the end of the sentence that p. 1 breaks off (read on the page image)		word for word from the page (DATA table pages); in no checked passage
+Q:y_fund	quote	New funding should help a bit, though not a full fix for other revenue loss.	W-0548	publication-120	1	said		word for word inside this checked passage's quotation (data/rows.tsv) and on its page (DATA table pages)
+K:k120same	card	The e-mail it sends on reports, as the caller indicated, a newly signed agreement under which Google funding will soon enable grants to Russian independent outlets.		publication-120	1	"the e-mail of 6:06 AM is the one the forward of 6:08 AM sends on (""Samantha, FYSA on the below""); it reports: ""Josh indicated that under a newly signed agreement with EJC, Google funding will soon begin to enable grants to Russian independent outlets."""		the card's own words: what the page says where no checked passage carries the line
+Q:y_ctj	quote	Erin and Mark - Backstory below for what Vera looped you into last night.	W-0547	publication-120	1	said_of_her		word for word inside this checked passage's quotation (data/rows.tsv) and on its page (DATA table pages)
+N:thomasjensen	name	Colin Thomas-Jensen		batch-2-168	2	his signature block on batch-2-168 p. 2; the From line of the e-mail of Dec. 22, 2022, 7:50 AM (publication-120 p. 1)	Colin Thomas-Jensen	NAMES line 78: Colin Thomas-Jensen | National Security Director Office of the USAID Administrator | batch-2-168 p. 2
+R:thomasjensen	role	National Security Director, Office of the USAID Administrator		batch-2-168	2	his signature block on batch-2-168 p. 2; the From line of the e-mail of Dec. 22, 2022, 7:50 AM (publication-120 p. 1)	National Security Director Office of the USAID Administrator	NAMES line 78: Colin Thomas-Jensen | National Security Director Office of the USAID Administrator | batch-2-168 p. 2
+D:d1222c	date	Dec. 22, 2022		publication-120	1	Colin Thomas-Jensen        Thursday, December 22, 2022 at 7:50:27 AM	Thursday, December 22, 2022 at 7:50:27 AM	the date line as the page prints it
+N:mckee	name	Erin McKee		publication-120	1	the To line of Colin Thomas-Jensen's e-mail of 7:50 AM	Erin McKee	NAMES line 255: Erin McKee | not printed | publication-120
+N:simakovsky	name	Mark Simakovsky		publication-120	1	the To line of Colin Thomas-Jensen's e-mail of 7:50 AM	Mark Simakovsky	NAMES line 256: Mark Simakovsky | not printed | publication-120
+Q:n_along	quote	along the lines of the below	W-0582	batch-2-009	1	said		word for word inside this checked passage's quotation (data/rows.tsv) and on its page (DATA table pages)
+Q:n_work	quote	I understand the imperatives for both halves of that equation, but will they actually work in practice?	W-0422	batch-2-009	1	said		word for word inside this checked passage's quotation (data/rows.tsv) and on its page (DATA table pages)
+Q:n_stand	quote	the IRC is not intended to be a standing body with a dedicated staff	W-0581	batch-2-009	1	said		word for word inside this checked passage's quotation (data/rows.tsv) and on its page (DATA table pages)
+Q:n_below	quote	Something along the lines of the below, but feel free to go beyond my prompts.	W-0582	batch-2-009	1	said		word for word inside this checked passage's quotation (data/rows.tsv) and on its page (DATA table pages)
+N:berschinski009	name	Robert G. Berschinski		batch-2-009	1	the line above the e-mail of Aug. 26, 2022	Berschinski, Robert G. EOP/NSC	NAMES line 9: Berschinski, Robert G. EOP/NSC | not printed | batch-2-009
+R:berschinski009	role	EOP/NSC		batch-2-009	1	the line above the e-mail of Aug. 26, 2022	Berschinski, Robert G. EOP/NSC	NAMES line 9: Berschinski, Robert G. EOP/NSC | not printed | batch-2-009
+Q:n_informal	quote	This would be a fundamentally informal effort; it would not have full-time staff or a specific place on an org chart.	W-0424	batch-2-009	2	said		word for word inside this checked passage's quotation (data/rows.tsv) and on its page (DATA table pages)
+Q:n_mgmt	quote	Management of the IR Council would reside with [Johnny and/or Vera's title?].	W-0425	batch-2-009	2	said		word for word inside this checked passage's quotation (data/rows.tsv) and on its page (DATA table pages)
+Q:n_meet	quote	It would meet [quarterly / as necessary] to [provide recommendations / tee up decisions / X].	W-0425	batch-2-009	2	said		word for word inside this checked passage's quotation (data/rows.tsv) and on its page (DATA table pages)
+Q:n_tweak	quote	here's a tweaked version of the paper	W-0011	batch-2-009	1	asked_of_her		word for word inside this checked passage's quotation (data/rows.tsv) and on its page (DATA table pages)
+Q:n_good	quote	We're good with all you suggested	W-0012	batch-2-009	1	said_of_her		word for word inside this checked passage's quotation (data/rows.tsv) and on its page (DATA table pages)
+D:d0830	date	Aug. 30, 2022		batch-2-009	1	Sent: Tuesday, August 30, 2022 4:09 PM	Tuesday, August 30, 2022 4:09 PM	the date line as the page prints it
+Q:n_paper2	quote	This would not be a standing body and would not have full-time staff	W-0641	batch-2-110	2	prepared_for_her		word for word inside this checked passage's quotation (data/rows.tsv) and on its page (DATA table pages)
+K:k009paper	card	The paper attached to the e-mails is not printed in their file.		batch-2-009	1-2	"p. 1: the e-mail of Aug. 26, 2022 opens ""The attached is very helpful""; the e-mail of Aug. 30, 2022 sends ""a tweaked version of the paper""; p. 2: the e-mail of Aug. 23, 2022 sends ""a non-paper of sorts""; no page of the file prints the paper"		the card's own words: what the page says where no checked passage carries the line
+W:nx110	page	USAID's Next Steps		batch-2-110	2	"the heading on p. 2 above the paragraph the card draws (""USAID's Next Steps:"")"		word for word from the page (DATA table pages); in no checked passage
+W:w110a	page	The Council will hold a senior level meeting (at AA/ DAA level) on a roughly monthly basis		batch-2-110	2	"under ""USAID's Next Steps:"", the sentence after ""This would not be a standing body ..."" (text layer)"		word for word from the page (DATA table pages); in no checked passage
+W:w110b	page	will be led by Vera Zakem, USAID's Senior Advisor for Tech & Democracy, and Agency Coordinator for Information Resilience		batch-2-110	2	the end of the same sentence (text layer)		word for word from the page (DATA table pages); in no checked passage
+K:k110date	card	The paper prints no date of its own.		batch-2-110	1-2	"the White Paper for the NSC prints no date on either of its two pages (""White Paper for the NSC""; ""USAID's Next Steps:"")"		the card's own words: what the page says where no checked passage carries the line
+T:batch-2-110	title	White Paper for the NSC: USAID’s Efforts and Activities to Address MDM		batch-2-110				documents.title_on_usaid_gov
