@@ -1,0 +1,89 @@
+RUN.txt: the trial of posted/white_house_cards/ (paths: <trial> the trial folder, <data> the data repository, <python> a Python with playwright 1.62.0)
+started 2026-12-10T01:11:36Z; the command ended 2026-12-10T01:11:40Z; the checks ended 2026-12-10T01:11:41Z (clock: date -u)
+<trial>/analysis: an otherwise empty folder holding a copy of this pack at posted/white_house_cards/ (without RUN.txt, PACK.tsv and SHA256SUMS.txt), made read-only before the command
+<data>: the data repository at release data-v1.2, read-only use
+browser: Google Chrome 158.0.8127.88 
+environment of the shell (all of it): PATH=<python>/bin:/usr/bin:/bin HOME=<trial>/home TMPDIR=<trial>/tmp ANALYSIS=<trial>/analysis DATA=<data> OUT=<trial>/out
+
+the command, as written in REPRODUCE.md ("## The command"), run with bash -e:
+  python3 -I -B "$ANALYSIS/posted/white_house_cards/build/build_cards.py" --data "$DATA" --out "$OUT/cards" --png --browser chrome
+  (cd "$OUT" && sha256sum -c "$ANALYSIS/posted/white_house_cards/build/EXPECTED.sha256")
+  for i in 1 2 3 4 5; do cp "$OUT/cards/card-$i.png" "$OUT/white_house_card_0$i.png"; done
+  for i in 1 2 3 4 5; do cmp "$OUT/cards/card-$i.png" "$ANALYSIS/posted/white_house_cards/white_house_card_0$i.png"; done
+exit status 0
+its output:
+  cards 5; elements 157; claims 114
+  captured with google-chrome 158.0.8127.88: card-1.png 3000x3000, card-2.png 3000x3000, card-3.png 3000x3000, card-4.png 3000x3000, card-5.png 3000x3000
+  cards/card-1.html: OK
+  cards/card-2.html: OK
+  cards/card-3.html: OK
+  cards/card-4.html: OK
+  cards/card-5.html: OK
+  cards/elements.tsv: OK
+  cards/claims.tsv: OK
+  cards/card-1.png: OK
+  cards/card-2.png: OK
+  cards/card-3.png: OK
+  cards/card-4.png: OK
+  cards/card-5.png: OK
+
+the check, as written in REPRODUCE.md ("## How to check every element"), run with bash -e:
+  python3 -I -B "$ANALYSIS/posted/white_house_cards/check_figure.py" --data "$DATA"
+  python3 -I -B "$ANALYSIS/posted/white_house_cards/check_figure.py" --data "$DATA" --control
+exit status 0
+its output:
+  V: ok
+  Q1: ok
+  Q2: ok
+  Q3: ok
+  Q4: ok
+  G: ok
+  P: ok
+  W: ok
+  T: ok
+  D: ok
+  N: ok
+  PR: ok
+  B: ok
+  W2: ok
+  C: ok
+  U: ok
+  CHECK PASS 157 elements
+  control Q1: a quotation from the page but outside its row's quotation: reported (Q:fringe_s: not inside the quotation of row r1_25-001)
+  control Q1: one word of a quotation altered: reported (Q:incl_us: not inside the quotation of row x2_03-a015)
+  control Q1: a quotation pointed at another row: reported (Q:policy: not inside the quotation of row x1_24-072)
+  control Q2: a quotation pointed at another page: reported (Q:organic: not on batch-2-066 p. 10)
+  control Q3: a quotation run past 25 words: reported (Q:decide: 29 words)
+  control Q4: words in quotation marks that no quotation claim carries: reported (c1.lead34: 'the White House ordered it' has no quotation claim)
+  control G: a proposed row drawn as done (the mark): reported (c1.mark14: 'done', but the row's grade is proposed)
+  control G: a proposed row drawn as done (the grade line): reported (c3.grade15: 'In the record: done.', but the row's grade is proposed)
+  control G: a grade claim changed: reported (G:x1_10-086: the row's grade is D_discussed)
+  control G: a grade line taken off a card: reported (card 3: words of r1_25-001 without a grade)
+  control P: a proposal worded as carried out: reported (c4.limit28: 'agreed')
+  control P: a headline that says the thing was adopted: reported (c2.headline04: 'adopted')
+  control P: the White House said to have ordered: reported (c1.headline04: 'ordered')
+  control W: USAID's words called the White House's: reported (c5.label05: "In USAID's notes of a meeting. The White House said")
+  control T: a posted title shortened: reported (T:batch-2-066: not the posted title)
+  control T: a posted title shortened on the card only: reported (c3.source14: 'Summary of Conclusions: Information Integrity and Resilience IPC, USAID Response' not drawn whole)
+  control D: a date changed by one day: reported (D:mar1: March 2, 2022 is not the printed March 1, 2022, 2:30-4:00 PM ET)
+  control D: a date no page prints: reported (D:feb7: no printed form)
+  control N: a role altered on the card: reported (c4.name22: does not draw 'Division Chief, Democracy/Governance and Peace/Security (DGPS) Division, USAID Asia Bureau')
+  control Q1: a quotation pointed at no row: reported (Q:vision: not inside the quotation of row )
+  control Q2: words of the later paper altered: reported (Q:suite: not on publication-024 p. 1)
+  control N: a name drawn in another line: reported (c3.limit16: Zakem outside a name element)
+  control N: a name altered by one letter: reported (N:willis: 'Garth Wills' not on publication-046 p. 13)
+  control N: a role no page gives: reported (R:coleman: 'Administrator of everything' not on batch-2-066 p. 1)
+  control PR: a pronoun for a person: reported (c4.limit28: 'She')
+  control B: a body misspelled: reported (c1.body10: Deputy Committee in no words it cites)
+  control B: a body that no cited words name: reported (c1.body43: National Security Council in no words it cites)
+  control W2: page words altered: reported (W:responses: not on publication-043 p. 1)
+  control W2: page words pointed at another page: reported (W:wh_nsc: not on batch-2-195 p. 2)
+  control C: a count changed: reported (C:n_docs: 13, recount 12)
+  control C: the count of quotations changed on the card: reported (c1.kicker03: does not print 12)
+  control U: a row id drawn: reported (c3.limit16)
+  control U: a folder name drawn: reported (c1.lead61)
+  control V: an element without a claim: reported (c2.label05: no claim)
+  CONTROL PASS: 34 of 34 changes reported
+
+pictures of the pack written at the top of OUT, byte for byte: 5 of 5; lines of the table of expected outputs that hold: 12 of 12
+files written or changed in the analysis copy: 0
