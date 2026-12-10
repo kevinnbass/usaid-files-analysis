@@ -1,0 +1,124 @@
+RUN.txt: the trial of posted/security_cards/ (paths: <trial> the trial folder, <data> the data repository, <python> a Python with playwright 1.62.0)
+started 2026-12-10T20:30:00Z; the command ended 2026-12-10T20:30:05Z; the checks ended 2026-12-10T20:30:06Z (clock: date -u)
+<trial>/analysis: an otherwise empty folder holding a copy of this pack at posted/security_cards/ (without RUN.txt, PACK.tsv and SHA256SUMS.txt), made read-only before the command
+<data>: the data repository, read-only use
+browser: Google Chrome 158.0.8127.88 
+environment of the shell (all of it): PATH=<python>/bin:/usr/bin:/bin HOME=<trial>/home TMPDIR=<trial>/tmp ANALYSIS=<trial>/analysis DATA=<data> OUT=<trial>/out
+
+the command, as written in REPRODUCE.md ("## The command"), run with bash -e:
+  python3 -I -B "$ANALYSIS/posted/security_cards/build/build_cards.py" --data "$DATA" --out "$OUT/cards" --png --browser chrome
+  (cd "$OUT" && sha256sum -c "$ANALYSIS/posted/security_cards/build/EXPECTED.sha256")
+  for i in 1 2 3 4 5; do cp "$OUT/cards/card-$i.png" "$OUT/security_card_0$i.png"; done
+  for i in 1 2 3 4 5; do cmp "$OUT/cards/card-$i.png" "$ANALYSIS/posted/security_cards/security_card_0$i.png"; done
+exit status 0
+its output:
+  cards 5; elements 217; claims 133
+  captured with google-chrome 158.0.8127.88: card-1.png 3000x3000, card-2.png 3000x3000, card-3.png 3000x3000, card-4.png 3000x3000, card-5.png 3000x3000
+  cards/card-1.html: OK
+  cards/card-2.html: OK
+  cards/card-3.html: OK
+  cards/card-4.html: OK
+  cards/card-5.html: OK
+  cards/elements.tsv: OK
+  cards/claims.tsv: OK
+  cards/card-1.png: OK
+  cards/card-2.png: OK
+  cards/card-3.png: OK
+  cards/card-4.png: OK
+  cards/card-5.png: OK
+
+the check, as written in REPRODUCE.md ("## How to check every element"), run with bash -e:
+  python3 -I -B "$ANALYSIS/posted/security_cards/check_figure.py" --data "$DATA"
+  python3 -I -B "$ANALYSIS/posted/security_cards/check_figure.py" --data "$DATA" --control
+exit status 0
+its output:
+  V: ok
+  Q1: ok
+  Q2: ok
+  Q3: ok
+  Q4: ok
+  S: ok
+  R: ok
+  K: ok
+  X: ok
+  C: ok
+  HW: ok
+  IC: ok
+  DEF: ok
+  H: ok
+  N: ok
+  T: ok
+  D: ok
+  W2: ok
+  KW: ok
+  PR: ok
+  P: ok
+  U: ok
+  OC: ok
+  CHECK PASS 217 elements
+  control Q1: words from the page but outside the passage's quotation: reported (Q:caps: not inside the quotation of the checked passage N-0166)
+  control Q1: one word of a quotation altered: reported (Q:fate: not inside the quotation of the checked passage N-0009)
+  control Q1: a quotation pointed at another passage: reported (Q:combo: not inside the quotation of the checked passage N-0215)
+  control Q1: page words without their reading: reported (W:agran: a quotation in no row that is not a page-words line with its whose words)
+  control Q2: a quotation pointed at another page: reported (Q:nscic: not on batch-2-195 p. 3)
+  control Q2: page words pointed at another page: reported (W:friend: not on publication-138 p. 2)
+  control Q3: a quotation run past 25 words: reported (Q:benefit: 32 words)
+  control Q4: words in quotation marks that no claim carries: reported (c2.cardwords13: 'bring in the IC' has no quotation claim)
+  control R: a quotation that repeats words an earlier card draws: reported (Q:briefings: repeats words of the earlier pack planted: 'we did have a number of classified briefings')
+  control K: the ODNI writer's words drawn as USAID's: reported (c3.quote30: drawn as usaid_email, but N-0249 is 'odni_email')
+  control K: notes drawn as an e-mail: reported (c5.quote22: drawn as usaid_email, but N-0086 is 'usaid_notes')
+  control K: a quotation without its whose_words: reported (c4.quote14: a quotation without whose_words)
+  control K: the notes in a box of a USAID official's own words: reported (c5.label13: a box of the voice usaid over words that are ['usaid_notes'])
+  control K: talking points drawn as an e-mail: reported (c1.quote35: drawn as usaid_email, but N-0027 is 'usaid_tp')
+  control C: the number of files changed: reported (C:n_files: 460, recount 459)
+  control X: a count by agency among the claims: reported (C:n_odni: a count that is not the number of cards or of files)
+  control X: a share: reported (c2.cardwords13: ' had written to those coming to a meeting with DA Coleman on')
+  control X: a number of rows drawn: reported (c1.cardwords13: a number drawn: 'Of a briefing on the Information Resilience Council: 44 pass')
+  control HW: a held row named: reported (c2.cardwords13: names N-0247, a row held)
+  control HW: a quotation resting on a held row: reported (Q:lens: rests on N-0173, a row held)
+  control HW: a row waiting for its page image drawn: reported (Q:fiorg: rests on N-0304, a row waiting)
+  control IC: "IC" glossed on a line whose page lacks the words: reported (c3.cardwords06: IC glossed, and no page it cites prints "intelligence community")
+  control IC: "IC" glossed beside the analyst e-mail (publication-060 p. 12 lacks the words): reported (c1.quote08: IC glossed, and no page it cites prints "intelligence community")
+  control DEF: the Department of Defense drawn: reported (c5.cardwords10: 'DoD')
+  control DEF: the CIA drawn: reported (c3.cardwords06: 'CIA')
+  control H: a headline without its year: reported (c5.headline04: no year)
+  control N: a name without its table line: reported (N:zakem006: no line of the names table and no waiting flag)
+  control N: a role altered on the card: reported (c2.role07: does not draw 'USAID, Director of Security')
+  control N: a role no page gives: reported (R:runyan: role part 'Asia Bureau' not on batch-2-195 p. 4)
+  control N: a name altered by one letter: reported (N:maguire: 'Shannon Mcguire' not on batch-2-090 p. 1)
+  control N: a surname drawn outside a name element: reported (c3.cardwords06: Voorhees outside a name element and with no name claim)
+  control T: a posted title shortened: reported (T:publication-138: not the posted title)
+  control D: a date changed by one day: reported (D:d0912: Sept. 13, 2022 is not the printed Monday, September 12, 2022 at 5:14:25 PM)
+  control D: a date line no page prints: reported (D:d0818: 'Thu, Aug 18, 2022 at 4:59 PM' not on its page in its date line)
+  control D: a date in figures moved by one day: reported (D:d1031: Oct. 30, 2022 is not the printed DATE: 10/31/2022)
+  control D: a date in figures the page does not print: reported (D:d1031: '10/30/2022' not on its page)
+  control KW: the card's words without their claim: reported (c4.cardwords06: the card's words without a card-words claim)
+  control PR: a pronoun for a person: reported (c2.cardwords13: 'He')
+  control P: USAID said to have directed it: reported (c3.label05: 'directed')
+  control U: a row id drawn: reported (c3.cardwords06)
+  control U: a folder name drawn: reported (c1.cardwords13)
+  control V: an element without a claim: reported (c4.label05: no claim)
+  control R: the allowed quotation drawn against another earlier pack: reported (Q:summit: repeats words of the earlier pack planted: 'this will need to wait until after the Summit for Democracy')
+  control OC: change 1, card 1: the wording of the first build drawn again: reported (change 1: card 1 does not draw 'The USAID Files · USAID, the intelligence community and DHS, 2022 to 2024')
+  control OC: change 1, card 2: the wording of the first build drawn again: reported (change 1: card 2 draws the replaced wording 'The USAID Files · USAID and the intelligence community, 2022 to 2024')
+  control OC: change 1, card 3: the wording of the first build drawn again: reported (change 1: card 3 draws the replaced wording 'The USAID Files · USAID and the intelligence community, 2022 to 2024')
+  control OC: change 1, card 4: the wording of the first build drawn again: reported (change 1: card 4 draws the replaced wording 'The USAID Files · USAID and the intelligence community, 2022 to 2024')
+  control OC: change 1, card 5: the wording of the first build drawn again: reported (change 1: card 5 draws the replaced wording 'The USAID Files · USAID and the intelligence community, 2022 to 2024')
+  control OC: change 2, card 1: the wording of the first build drawn again: reported (change 2: card 1 does not draw "USAID's files on the intelligence community and DHS, in the order written, 2022 to 2024")
+  control OC: change 3, card 1: the wording of the first build drawn again: reported (change 3: card 1 does not draw 'A writer whose name is blacked out, signing  | "Office of the Director of National Intelli')
+  control OC: change 4, card 2: the wording of the first build drawn again: reported (change 4: card 2 does not draw "Vera Zakem |  had written to those coming to a meeting with DA Coleman on the Agency's eff")
+  control OC: change 5, card 2: the wording of the first build drawn again: reported (change 5: card 2 does not draw 'Feb. 2023: topline notes of a call | Sent by  | Shannon Maguire, | Senior Media Advisor, E')
+  control OC: change 6, card 3: the wording of the first build drawn again: reported (change 6: card 3 does not draw 'The signature: a blacked-out name and two blacked-out lines, then | "Office of the Directo')
+  control OC: change 7, card 3: the wording of the first build drawn again: reported (change 7: card 3 does not draw 'June 2022: the same signature line, an introduction to the Global Disinformation Index')
+  control OC: change 8, card 3: the wording of the first build drawn again: reported (change 8: card 3 does not draw 'Aug. 2, 2022 | the Global Disinformation Index writes to both of a recent call and sends a')
+  control OC: change 9, card 4: the wording of the first build drawn again: reported (change 9: card 4 does not draw "USAID's Information Resilience Council, 2022: a memo, an e-mail on a chat, an e-mail threa")
+  control OC: change 10, card 4: the wording of the first build drawn again: reported (change 10: card 4 does not draw "July 2022: an information memo for the Administrator, a USAID paper's own words")
+  control OC: change 11, card 4: the wording of the first build drawn again: reported (change 11: card 4 does not draw 'From  | Johnny Walsh, | DDI/DAA |  · dated  | July 11, 2022 |  · on setting up a USAID bod')
+  control OC: change 11, card 4: the wording of the first build drawn again: reported (change 11: card 4 does not draw 'Briefer: Information Resilience Council Agency Kick-Off Meeting (Final), Tab 1, pp. 11, 14')
+  control OC: change 12, card 4: the wording of the first build drawn again: reported (change 12: card 4 does not draw 'writes of the Administrator\'s note | "regarding a potential presentation on the Informatio')
+  control OC: D1: a held row (N-0247) back in data/rows.tsv: reported (D1: data/rows.tsv holds N-0247, held by the keepers for its agency)
+  control OC: D1: a held row (N-0173) back in data/rows.tsv: reported (D1: data/rows.tsv holds N-0173, held by the keepers for its agency)
+  CONTROL PASS: 62 of 62 changes reported
+
+pictures of the pack written at the top of OUT, byte for byte: 5 of 5; lines of the table of expected outputs that hold: 12 of 12
+files written or changed in the analysis copy: 0

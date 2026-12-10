@@ -1,0 +1,1032 @@
+{
+ "mast": "The USAID Files · USAID, the intelligence community and DHS, 2022 to 2024",
+ "foot": "Source: the {n_files} files usaid.gov posted as the USAID Files. USAID of 2022 to 2024 in its own files, quoted word for word.",
+ "cards": [
+  {
+   "card": 1,
+   "form": "timeline",
+   "kicker": "USAID's files on the intelligence community and DHS, in the order written, 2022 to 2024",
+   "headline": "In 2022 USAID's Director of Security wrote of bringing on an analyst {q:ich}",
+   "rows": [
+    {
+     "d": "d0818",
+     "who": [
+      [
+       "voorhees",
+       "p"
+      ]
+     ],
+     "q": "analyst",
+     "src": [
+      "publication-060",
+      "12-13"
+     ]
+    },
+    {
+     "d": "d1005w",
+     "who": [
+      [
+       "walsh006",
+       "p"
+      ]
+     ],
+     "q": "nonpublic",
+     "pre": [
+      "k",
+      "ask",
+      [
+       [
+        "Of a briefing on the Information Resilience Council:",
+        ""
+       ]
+      ]
+     ],
+     "src": [
+      "publication-006",
+      1
+     ]
+    },
+    {
+     "d": "d1031",
+     "who": [
+      [
+       "The paper answering the Administrator's questions; drafter",
+       "K:paper",
+       "The paper answering the Administrator's questions; drafter "
+      ],
+      [
+       "zakem024",
+       "p2"
+      ]
+     ],
+     "q": "caps",
+     "src": [
+      "publication-024",
+      "1, 5"
+     ]
+    },
+    {
+     "d": "d1110",
+     "who": [
+      [
+       "A writer whose name is blacked out, signing",
+       "K:intro",
+       "A writer whose name is blacked out, signing "
+      ],
+      [
+       "sig",
+       "w"
+      ],
+      [
+       ", to a Meta director about two USAID officials",
+       "K:intro",
+       ", to a Meta director about two USAID officials"
+      ]
+     ],
+     "q": "benefit",
+     "src": [
+      "publication-138",
+      "1-2"
+     ]
+    },
+    {
+     "d": "d0201",
+     "who": [
+      [
+       "Topline notes of a call, sent by",
+       "K:call",
+       "Topline notes of a call, sent by "
+      ],
+      [
+       "maguire",
+       "p2"
+      ]
+     ],
+     "q": "odnidoc",
+     "src": [
+      "batch-2-090",
+      1
+     ]
+    },
+    {
+     "d": "d0913",
+     "dpre": "For",
+     "who": [
+      [
+       "Talking points prepared for a meeting at State set for that day",
+       "K:tp"
+      ]
+     ],
+     "q": "connected",
+     "src": [
+      "batch-2-046",
+      "1-2"
+     ]
+    },
+    {
+     "d": "d1122",
+     "dpre": "Due",
+     "who": [
+      [
+       "Content drafted for the Administrator, due that day",
+       "K:due"
+      ]
+     ],
+     "q": "declass",
+     "src": [
+      "publication-107",
+      "2, 24"
+     ]
+    }
+   ],
+   "key": "Notes, talking points and drafted content are drawn as what they are: notes, words prepared, words drafted. The letters IC stand as each page prints them."
+  },
+  {
+   "card": 2,
+   "form": "scene",
+   "kicker": "The Director of Security's analyst, Aug. 2022; the paper for the Administrator, Oct. 2022; notes of a call, Feb. 2023",
+   "headline": "2022, USAID's Director of Security: {q:analysth}",
+   "type_px": {
+    "headline": 34,
+    "quote": 19.5,
+    "cardwords": 15.5,
+    "who": 15.5,
+    "label": 13.5
+   },
+   "boxes": [
+    {
+     "label": "Aug. 2022: a USAID official's own words",
+     "voice": "usaid",
+     "who": [
+      [
+       "voorhees",
+       "p"
+      ],
+      [
+       " · ",
+       ""
+      ],
+      [
+       "d0818",
+       "d"
+      ],
+      [
+       " · to ",
+       ""
+      ],
+      [
+       "zakem060",
+       "p2"
+      ]
+     ],
+     "items": [
+      [
+       "k",
+       "inv",
+       [
+        [
+         "zakem060",
+         "p2"
+        ],
+        [
+         " had written to those coming to a meeting with DA Coleman on the Agency's efforts to address disinformation. The answer from Security:",
+         ""
+        ]
+       ]
+      ],
+      [
+       "il",
+       [
+        [
+         "k",
+         "inv",
+         [
+          [
+           "Also,",
+           ""
+          ]
+         ]
+        ],
+        [
+         "q",
+         "analyst"
+        ]
+       ]
+      ],
+      [
+       "q",
+       "quickly"
+      ]
+     ],
+     "src": [
+      "publication-060",
+      "12-13"
+     ]
+    },
+    {
+     "label": "Oct. 2022: a USAID paper's own words, answering the Administrator",
+     "voice": "usaid",
+     "who": [
+      [
+       "zakem024",
+       "p"
+      ],
+      [
+       " (drafter) · ",
+       ""
+      ],
+      [
+       "d1031",
+       "d"
+      ]
+     ],
+     "items": [
+      [
+       "k",
+       "paper",
+       [
+        [
+         "Asked what the rest of the U.S. government does, the paper answers:",
+         ""
+        ]
+       ]
+      ],
+      [
+       "q",
+       "caps"
+      ],
+      [
+       "il",
+       [
+        [
+         "q",
+         "met"
+        ],
+        [
+         "k",
+         "paper",
+         [
+          [
+           "and",
+           ""
+          ]
+         ]
+        ],
+        [
+         "q",
+         "align"
+        ]
+       ]
+      ],
+      [
+       "il",
+       [
+        [
+         "k",
+         "box",
+         [
+          [
+           "As a next step, someone whose name is blacked out",
+           ""
+          ]
+         ]
+        ],
+        [
+         "q",
+         "offer"
+        ]
+       ]
+      ],
+      [
+       "k",
+       "gloss",
+       [
+        [
+         "IC: the intelligence community, as the same page prints it.",
+         ""
+        ]
+       ]
+      ]
+     ],
+     "src": [
+      "publication-024",
+      "1, 3, 5"
+     ]
+    },
+    {
+     "label": "Feb. 2023: topline notes of a call",
+     "voice": "notes",
+     "who": [
+      [
+       "Sent by",
+       "K:call",
+       "Sent by "
+      ],
+      [
+       "maguire",
+       "p"
+      ],
+      [
+       " · ",
+       ""
+      ],
+      [
+       "d0201",
+       "d"
+      ]
+     ],
+     "items": [
+      [
+       "q",
+       "odnidoc"
+      ],
+      [
+       "il",
+       [
+        [
+         "k",
+         "call",
+         [
+          [
+           "Two black boxes, then:",
+           ""
+          ]
+         ]
+        ],
+        [
+         "w",
+         "seeing"
+        ]
+       ]
+      ]
+     ],
+     "src": [
+      "batch-2-090",
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "card": 3,
+   "form": "scene",
+   "kicker": "Two introductions of 2022 signed {w:sig}, the name above it blacked out",
+   "headline": "2022: an e-mail signed {w:sig} introduces Meta's Director for Global Threat Disruption to two USAID officials",
+   "type_px": {
+    "headline": 34,
+    "quote": 19.5,
+    "cardwords": 15.5,
+    "who": 15.5,
+    "label": 13.5
+   },
+   "boxes": [
+    {
+     "label": "Nov. 2022: the introduction",
+     "voice": "odni",
+     "who": [
+      [
+       "A writer whose name is blacked out, to ",
+       "K:intro",
+       "A writer whose name is blacked out, to "
+      ],
+      [
+       "walsh138",
+       "p2"
+      ],
+      [
+       " and ",
+       ""
+      ],
+      [
+       "zakem138",
+       "p2"
+      ],
+      [
+       " · ",
+       ""
+      ],
+      [
+       "d1110",
+       "d"
+      ]
+     ],
+     "items": [
+      [
+       "w",
+       "agran"
+      ],
+      [
+       "il",
+       [
+        [
+         "k",
+         "intro",
+         [
+          [
+           "Then, addressing the Meta director:",
+           ""
+          ]
+         ]
+        ],
+        [
+         "q",
+         "benefit"
+        ]
+       ]
+      ],
+      [
+       "il",
+       [
+        [
+         "k",
+         "intro",
+         [
+          [
+           "The signature: a blacked-out name and two blacked-out lines, then",
+           ""
+          ]
+         ]
+        ],
+        [
+         "w",
+         "sig"
+        ]
+       ]
+      ]
+     ],
+     "src": [
+      "publication-138",
+      "1-2"
+     ]
+    },
+    {
+     "label": "The same day: the replies",
+     "voice": "usaid",
+     "who": [
+      [
+       "zakem138",
+       "p"
+      ],
+      [
+       " · ",
+       ""
+      ],
+      [
+       "d1110z",
+       "d"
+      ]
+     ],
+     "items": [
+      [
+       "w",
+       "friend"
+      ],
+      [
+       "il",
+       [
+        [
+         "k",
+         "intro",
+         [
+          [
+           "A sender whose name is blacked out:",
+           ""
+          ]
+         ]
+        ],
+        [
+         "w",
+         "easy"
+        ]
+       ]
+      ]
+     ],
+     "src": [
+      "publication-138",
+      "1-2"
+     ]
+    },
+    {
+     "label": "June 2022: the same signature line, an introduction to the Global Disinformation Index",
+     "voice": "odni",
+     "who": [
+      [
+       "A writer whose name is blacked out · ",
+       "K:gdi",
+       "A writer whose name is blacked out · "
+      ],
+      [
+       "d0610",
+       "d"
+      ]
+     ],
+     "items": [
+      [
+       "q",
+       "useful"
+      ]
+     ],
+     "src": [
+      "publication-063",
+      3
+     ]
+    },
+    {
+     "label": "Three days later: a USAID official's own words, and what came of it",
+     "voice": "usaid",
+     "who": [
+      [
+       "walsh063",
+       "p2"
+      ],
+      [
+       " · ",
+       ""
+      ],
+      [
+       "d0613",
+       "d"
+      ],
+      [
+       ", to ",
+       "K:gdi",
+       ", to "
+      ],
+      [
+       "zakem063",
+       "p2"
+      ]
+     ],
+     "items": [
+      [
+       "q",
+       "combo"
+      ],
+      [
+       "il",
+       [
+        [
+         "d",
+         "d0802"
+        ],
+        [
+         "k",
+         "gdiend",
+         [
+          [
+           "the Global Disinformation Index writes to both of a recent call and sends a concept note.",
+           ""
+          ]
+         ]
+        ]
+       ]
+      ],
+      [
+       "il",
+       [
+        [
+         "k",
+         "gdinote",
+         [
+          [
+           "d0926",
+           "d"
+          ],
+          [
+           ", ",
+           ""
+          ],
+          [
+           "zakem063n",
+           "p2"
+          ],
+          [
+           " to ",
+           ""
+          ],
+          [
+           "walsh063n",
+           "p2"
+          ],
+          [
+           " on the note:",
+           ""
+          ]
+         ]
+        ],
+        [
+         "w",
+         "notwhat"
+        ]
+       ]
+      ],
+      [
+       "il",
+       [
+        [
+         "k",
+         "gdisummit",
+         [
+          [
+           "d0213",
+           "d"
+          ],
+          [
+           ", to the Index:",
+           ""
+          ]
+         ]
+        ],
+        [
+         "q",
+         "summit"
+        ]
+       ]
+      ]
+     ],
+     "src": [
+      "publication-063",
+      "1, 14, 25, 42"
+     ]
+    }
+   ]
+  },
+  {
+   "card": 4,
+   "form": "scene",
+   "kicker": "USAID's Information Resilience Council, 2022: a memo, an e-mail on a chat, an e-mail thread",
+   "headline": "2022, a USAID deputy assistant administrator: {q:nonpublic}",
+   "type_px": {
+    "headline": 32,
+    "quote": 19.5,
+    "cardwords": 15,
+    "who": 15,
+    "label": 13.5
+   },
+   "tight": 1,
+   "boxes": [
+    {
+     "label": "July 2022: an information memo for the Administrator, a USAID paper's own words",
+     "voice": "usaid",
+     "who": [
+      [
+       "From",
+       "K:memo",
+       "From "
+      ],
+      [
+       "walsh002",
+       "p"
+      ],
+      [
+       " · dated",
+       "K:memo",
+       " · dated "
+      ],
+      [
+       "d0711",
+       "d"
+      ],
+      [
+       " · on setting up a USAID body to lead on disinformation",
+       "K:memo",
+       " · on setting up a USAID body to lead on disinformation"
+      ]
+     ],
+     "items": [
+      [
+       "q",
+       "sensitive"
+      ],
+      [
+       "k",
+       "briefer",
+       [
+        [
+         "The reason it gives: the recent backlash against DHS' Disinformation Governance Board. Against any similar backlash, it says:",
+         ""
+        ]
+       ]
+      ],
+      [
+       "q",
+       "guard"
+      ]
+     ],
+     "src": [
+      "publication-002",
+      "Tab 1, pp. 11, 14"
+     ]
+    },
+    {
+     "label": "Sept. 2022: a USAID official's own words, on a chat",
+     "voice": "usaid",
+     "who": [
+      [
+       "walsh022",
+       "p"
+      ],
+      [
+       " · ",
+       ""
+      ],
+      [
+       "d0912",
+       "d"
+      ]
+     ],
+     "items": [
+      [
+       "il",
+       [
+        [
+         "k",
+         "chat",
+         [
+          [
+           "Subject line",
+           ""
+          ]
+         ]
+        ],
+        [
+         "w",
+         "isobel"
+        ]
+       ]
+      ],
+      [
+       "k",
+       "chat",
+       [
+        [
+         "Among the key bits of it, the e-mail says:",
+         ""
+        ]
+       ]
+      ],
+      [
+       "q",
+       "fate"
+      ],
+      [
+       "q",
+       "answered"
+      ]
+     ],
+     "src": [
+      "batch-2-022",
+      1
+     ]
+    },
+    {
+     "label": "Oct. 2022: USAID officials' own words, on a briefing for an advisory committee",
+     "voice": "usaid",
+     "who": [
+      [
+       "lajaunie",
+       "p"
+      ],
+      [
+       " · ",
+       ""
+      ],
+      [
+       "d1005s",
+       "d"
+      ]
+     ],
+     "items": [
+      [
+       "il",
+       [
+        [
+         "k",
+         "ask",
+         [
+          [
+           "writes of the Administrator's note",
+           ""
+          ]
+         ]
+        ],
+        [
+         "w",
+         "acvfa"
+        ]
+       ]
+      ]
+     ],
+     "who2": [
+      [
+       "walsh006",
+       "p2"
+      ],
+      [
+       " · ",
+       ""
+      ],
+      [
+       "d1005w",
+       "d"
+      ]
+     ],
+     "items2": [
+      [
+       "q",
+       "nonpublic"
+      ]
+     ],
+     "who3": [
+      [
+       "lajaunie",
+       "p2"
+      ],
+      [
+       " · ",
+       ""
+      ],
+      [
+       "d1005l",
+       "d"
+      ]
+     ],
+     "items3": [
+      [
+       "w",
+       "noted"
+      ]
+     ],
+     "who4": [
+      [
+       "zakem006",
+       "p"
+      ],
+      [
+       " · ",
+       ""
+      ],
+      [
+       "d1005z",
+       "d"
+      ]
+     ],
+     "items4": [
+      [
+       "q",
+       "golive"
+      ]
+     ],
+     "src": [
+      "publication-006",
+      "1-4"
+     ]
+    }
+   ]
+  },
+  {
+   "card": 5,
+   "form": "scene",
+   "kicker": "Notes of USAID's Information Resilience Council senior leadership meeting, May 24, 2023, with two White House guests",
+   "headline": "2023, a USAID official to two White House guests, in the notes: {q:nscic}",
+   "type_px": {
+    "headline": 35,
+    "quote": 23,
+    "cardwords": 18,
+    "who": 17,
+    "label": 14.5
+   },
+   "boxes": [
+    {
+     "label": "The guests, in the notes",
+     "voice": "notes",
+     "who": [
+      [
+       "dragseth",
+       "p"
+      ]
+     ],
+     "who2": [
+      [
+       "protentis",
+       "p"
+      ]
+     ],
+     "items": [],
+     "items2": [
+      [
+       "il",
+       [
+        [
+         "k",
+         "notes",
+         [
+          [
+           "Both",
+           ""
+          ]
+         ]
+        ],
+        [
+         "w",
+         "guests"
+        ]
+       ]
+      ]
+     ],
+     "src": [
+      "batch-2-195",
+      "1, 3"
+     ]
+    },
+    {
+     "label": "Before the guests spoke, in the notes",
+     "voice": "notes",
+     "who": [
+      [
+       "zakem195",
+       "p2"
+      ],
+      [
+       ", answering the question ",
+       "K:notes",
+       ", answering the question "
+      ],
+      [
+       "phoenix",
+       "w"
+      ]
+     ],
+     "items": [
+      [
+       "q",
+       "briefings"
+      ]
+     ],
+     "src": [
+      "batch-2-195",
+      3
+     ]
+    },
+    {
+     "label": "A question to the guests, and what was said, in the notes",
+     "voice": "notes",
+     "who": [
+      [
+       "runyan",
+       "p"
+      ]
+     ],
+     "items": [
+      [
+       "q",
+       "nscic"
+      ]
+     ],
+     "who2": [
+      [
+       "dragseth",
+       "p2"
+      ],
+      [
+       ", answering",
+       "K:notes",
+       ", answering"
+      ]
+     ],
+     "items2": [
+      [
+       "q",
+       "fiorg"
+      ],
+      [
+       "q",
+       "bring"
+      ]
+     ],
+     "who3": [
+      [
+       "green",
+       "p"
+      ],
+      [
+       ", on the policy the guests presented",
+       "K:policy",
+       ", on the policy the guests presented"
+      ]
+     ],
+     "items3": [
+      [
+       "q",
+       "lens"
+      ]
+     ],
+     "src": [
+      "batch-2-195",
+      "3-4"
+     ]
+    }
+   ]
+  }
+ ]
+}

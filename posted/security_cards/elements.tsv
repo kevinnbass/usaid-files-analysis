@@ -1,0 +1,218 @@
+element	card	kind	text	claims	waiting	whose_words
+c1.mast01	1	mast	The USAID Files · USAID, the intelligence community and DHS, 2022 to 2024	F:The_USAID_Files_USAID_the_intelligence_c		
+c1.pagenum02	1	pagenum	1 / 5	C:cards		
+c1.kicker03	1	kicker	USAID's files on the intelligence community and DHS, in the order written, 2022 to 2024	F:USAID_s_files_on_the_intelligence_commun		
+c1.headline04	1	headline	"In 2022 USAID's Director of Security wrote of bringing on an analyst ""to help bring in IC products/information into the Agency"""	Q:ich F:In_2022_USAID_s_Director_of_Security_wro		
+c1.date05	1	date	Aug. 18, 2022	D:d0818		
+c1.name06	1	name	John Voorhees,	N:voorhees R:voorhees		
+c1.role07	1	role	USAID, Director of Security	R:voorhees		
+c1.quote08	1	quote	"""we are in the process of bringing on a specialized contract disinformation Intel analyst to help bring in IC products/information into the Agency"""	Q:analyst		usaid_email
+c1.source09	1	source	Upcoming Meeting with DA Coleman on Disinformation, pp. 12-13	T:publication-060		
+c1.date10	1	date	Oct. 5, 2022	D:d1005w		
+c1.name11	1	name	Johnny Walsh,	N:walsh006 R:walsh006		
+c1.role12	1	role	Deputy Assistant Administrator for Democracy, Human Rights, and Governance	R:walsh006		
+c1.cardwords13	1	cardwords	Of a briefing on the Information Resilience Council:	K:ask		
+c1.quote14	1	quote	"""we're under instructions to keep that extremely non-public (due to a PR disaster that DHS experienced over a similar body)"""	Q:nonpublic		usaid_email
+c1.source15	1	source	ACVFA and Dis/Misinformation, p. 1	T:publication-006		
+c1.date16	1	date	Oct. 31, 2022	D:d1031		
+c1.cardwords17	1	cardwords	The paper answering the Administrator's questions; drafter 	K:paper		
+c1.name18	1	name	Vera Zakem	N:zakem024 R:zakem024		
+c1.quote19	1	quote	"""The intelligence community has its own capabilities here, which are best discussed in other formats"""	Q:caps		usaid_memo
+c1.source20	1	source	MDM Response to February 2022 Disinformation Memo, pp. 1, 5	T:publication-024		
+c1.date21	1	date	Nov. 10, 2022	D:d1110		
+c1.cardwords22	1	cardwords	A writer whose name is blacked out, signing 	K:intro		
+c1.quote23	1	quote	"""Office of the Director of National Intelligence"""	W:sig		odni_email
+c1.cardwords24	1	cardwords	, to a Meta director about two USAID officials	K:intro		
+c1.quote25	1	quote	"""They could definitely benefit from hearing the perspective and outlook you shared."""	Q:benefit		odni_email
+c1.source26	1	source	Re: Introduction re industry support to fact checking and grass roots efforts to counter disinformation and malign influence around the world, pp. 1-2	T:publication-138		
+c1.date27	1	date	Feb. 1, 2023	D:d0201		
+c1.cardwords28	1	cardwords	Topline notes of a call, sent by 	K:call		
+c1.name29	1	name	Shannon Maguire	N:maguire R:maguire		
+c1.quote30	1	quote	"""IRC has had some engagement with the IC, had a meeting with ODNI and they will put together doc"""	Q:odnidoc		usaid_notes
+c1.source31	1	source	Information Resilience Council Communications Working Group Update, p. 1	T:batch-2-090		
+c1.cardwords32	1	cardwords	For	K:tp		
+c1.date33	1	date	Sept. 13, 2023	D:d0913		
+c1.cardwords34	1	cardwords	Talking points prepared for a meeting at State set for that day	K:tp		
+c1.quote35	1	quote	"""We are connected with the intelligence community, FMIC, and NSC to describe those situations and when we need support from others."""	Q:connected		usaid_tp
+c1.source36	1	source	BCL: Vera Zakem Meeting with Special Envoy Rubin, GEC, pp. 1-2	T:batch-2-046		
+c1.cardwords37	1	cardwords	Due	K:due		
+c1.date38	1	date	Nov. 22, 2024	D:d1122		
+c1.cardwords39	1	cardwords	Content drafted for the Administrator, due that day	K:due		
+c1.quote40	1	quote	"""we should push to expose foreign information manipulation and declassify intelligence in order to put foreign malign state actors on notice."""	Q:declass		usaid_draft
+c1.source41	1	source	FMI engagement content A/AID, pp. 2, 24	T:publication-107		
+c1.key42	1	key	Notes, talking points and drafted content are drawn as what they are: notes, words prepared, words drafted. The letters IC stand as each page prints them.	F:Notes_talking_points_and_drafted_content		
+c1.foot43	1	foot	Source: the 459 files usaid.gov posted as the USAID Files. USAID of 2022 to 2024 in its own files, quoted word for word.	C:n_files F:Source_the_n_files_files_usaid_gov_poste		
+c2.mast01	2	mast	The USAID Files · USAID, the intelligence community and DHS, 2022 to 2024	F:The_USAID_Files_USAID_the_intelligence_c		
+c2.pagenum02	2	pagenum	2 / 5	C:cards		
+c2.kicker03	2	kicker	The Director of Security's analyst, Aug. 2022; the paper for the Administrator, Oct. 2022; notes of a call, Feb. 2023	F:The_Director_of_Security_s_analyst_Aug_2		
+c2.headline04	2	headline	"2022, USAID's Director of Security: ""we are in the process of bringing on a specialized contract disinformation Intel analyst"""	Q:analysth F:2022_USAID_s_Director_of_Security_q_anal		
+c2.label05	2	label	Aug. 2022: a USAID official's own words	Q:analyst Q:quickly		usaid
+c2.name06	2	name	John Voorhees,	N:voorhees R:voorhees		
+c2.role07	2	role	USAID, Director of Security	R:voorhees		
+c2.who08	2	who	 · 	Q:analyst Q:quickly		
+c2.date09	2	date	Aug. 18, 2022	D:d0818		
+c2.who10	2	who	 · to 	Q:analyst Q:quickly		
+c2.name11	2	name	Vera Zakem	N:zakem060		
+c2.name12	2	name	Vera Zakem	N:zakem060		
+c2.cardwords13	2	cardwords	 had written to those coming to a meeting with DA Coleman on the Agency's efforts to address disinformation. The answer from Security:	K:inv		
+c2.cardwords14	2	cardwords	Also,	K:inv		
+c2.quote15	2	quote	"""we are in the process of bringing on a specialized contract disinformation Intel analyst to help bring in IC products/information into the Agency"""	Q:analyst		usaid_email
+c2.quote16	2	quote	"""I hope to do this quickly -- before the end of next month, but OCT at the latest."""	Q:quickly		usaid_email
+c2.source17	2	source	Upcoming Meeting with DA Coleman on Disinformation, pp. 12-13	T:publication-060		
+c2.label18	2	label	Oct. 2022: a USAID paper's own words, answering the Administrator	Q:caps Q:met Q:align Q:offer		usaid
+c2.name19	2	name	Vera Zakem,	N:zakem024 R:zakem024		
+c2.role20	2	role	USAID head of Information Resilience and DRG Senior Advisor	R:zakem024		
+c2.who21	2	who	 (drafter) · 	Q:caps Q:met Q:align Q:offer		
+c2.date22	2	date	Oct. 31, 2022	D:d1031		
+c2.cardwords23	2	cardwords	Asked what the rest of the U.S. government does, the paper answers:	K:paper		
+c2.quote24	2	quote	"""The intelligence community has its own capabilities here, which are best discussed in other formats"""	Q:caps		usaid_memo
+c2.quote25	2	quote	"""Johnny and others have met with the key counterparts"""	Q:met		usaid_memo
+c2.cardwords26	2	cardwords	and	K:paper		
+c2.quote27	2	quote	"""are interested in aligning (or at least deconflicting) our efforts better than AID and the IC sometimes do."""	Q:align		usaid_memo
+c2.cardwords28	2	cardwords	As a next step, someone whose name is blacked out	K:box		
+c2.quote29	2	quote	"""has offered to help Vera and team to put together a meeting with key IC representatives on MDM for increased information sharing on threat assessments."""	Q:offer		usaid_memo
+c2.cardwords30	2	cardwords	IC: the intelligence community, as the same page prints it.	K:gloss		
+c2.source31	2	source	MDM Response to February 2022 Disinformation Memo, pp. 1, 3, 5	T:publication-024		
+c2.label32	2	label	Feb. 2023: topline notes of a call	Q:odnidoc		notes
+c2.cardwords33	2	cardwords	Sent by 	K:call		
+c2.name34	2	name	Shannon Maguire,	N:maguire R:maguire		
+c2.role35	2	role	Senior Media Advisor, Europe & Eurasia Bureau	R:maguire		
+c2.who36	2	who	 · 	Q:odnidoc		
+c2.date37	2	date	Feb. 1, 2023	D:d0201		
+c2.quote38	2	quote	"""IRC has had some engagement with the IC, had a meeting with ODNI and they will put together doc"""	Q:odnidoc		usaid_notes
+c2.cardwords39	2	cardwords	Two black boxes, then:	K:call		
+c2.quote40	2	quote	"""so USAID can see what they are seeing that impacts USAID programming from certain actors"""	W:seeing		usaid_notes
+c2.source41	2	source	Information Resilience Council Communications Working Group Update, p. 1	T:batch-2-090		
+c2.foot42	2	foot	Source: the 459 files usaid.gov posted as the USAID Files. USAID of 2022 to 2024 in its own files, quoted word for word.	C:n_files F:Source_the_n_files_files_usaid_gov_poste		
+c3.mast01	3	mast	The USAID Files · USAID, the intelligence community and DHS, 2022 to 2024	F:The_USAID_Files_USAID_the_intelligence_c		
+c3.pagenum02	3	pagenum	3 / 5	C:cards		
+c3.kicker03	3	kicker	"Two introductions of 2022 signed ""Office of the Director of National Intelligence"", the name above it blacked out"	W:sig F:Two_introductions_of_2022_signed_w_sig_t		
+c3.headline04	3	headline	"2022: an e-mail signed ""Office of the Director of National Intelligence"" introduces Meta's Director for Global Threat Disruption to two USAID officials"	W:sig F:2022_an_e_mail_signed_w_sig_introduces_M		
+c3.label05	3	label	Nov. 2022: the introduction	Q:benefit		odni
+c3.cardwords06	3	cardwords	A writer whose name is blacked out, to 	K:intro		
+c3.name07	3	name	Johnny Walsh	N:walsh138		
+c3.who08	3	who	 and 	Q:benefit		
+c3.name09	3	name	Vera Zakem	N:zakem138 R:zakem138		
+c3.who10	3	who	 · 	Q:benefit		
+c3.date11	3	date	Nov. 10, 2022	D:d1110		
+c3.quote12	3	quote	"""I'm writing to introduce you to David Agranovich, Meta's Director for Global Threat Disruption."""	W:agran		odni_email
+c3.cardwords13	3	cardwords	Then, addressing the Meta director:	K:intro		
+c3.quote14	3	quote	"""They could definitely benefit from hearing the perspective and outlook you shared."""	Q:benefit		odni_email
+c3.cardwords15	3	cardwords	The signature: a blacked-out name and two blacked-out lines, then	K:intro		
+c3.quote16	3	quote	"""Office of the Director of National Intelligence"""	W:sig		odni_email
+c3.source17	3	source	Re: Introduction re industry support to fact checking and grass roots efforts to counter disinformation and malign influence around the world, pp. 1-2	T:publication-138		
+c3.label18	3	label	The same day: the replies	K:intro		usaid
+c3.name19	3	name	Vera Zakem,	N:zakem138 R:zakem138		
+c3.role20	3	role	Senior Technology and Democracy Advisor	R:zakem138		
+c3.who21	3	who	 · 	K:intro		
+c3.date22	3	date	Nov. 10, 2022	D:d1110z		
+c3.quote23	3	quote	"""Actually, David is a very dear and close friend of mine, so I'll connect with him!"""	W:friend		usaid_email
+c3.cardwords24	3	cardwords	A sender whose name is blacked out:	K:intro		
+c3.quote25	3	quote	"""Well that was easy...."""	W:easy		unnamed_email
+c3.source26	3	source	Re: Introduction re industry support to fact checking and grass roots efforts to counter disinformation and malign influence around the world, pp. 1-2	T:publication-138		
+c3.label27	3	label	June 2022: the same signature line, an introduction to the Global Disinformation Index	Q:useful		odni
+c3.cardwords28	3	cardwords	A writer whose name is blacked out · 	K:gdi		
+c3.date29	3	date	June 10, 2022	D:d0610		
+c3.quote30	3	quote	"""it would be incredibly useful for them to get a bit of a lay-of-the-land on how commercial interests are driving the spread of disinformation."""	Q:useful		odni_email
+c3.source31	3	source	Introduction at USAID on Democracy, p. 3	T:publication-063		
+c3.label32	3	label	Three days later: a USAID official's own words, and what came of it	Q:combo Q:summit		usaid
+c3.name33	3	name	Johnny Walsh	N:walsh063 R:walsh063		
+c3.who34	3	who	 · 	Q:combo Q:summit		
+c3.date35	3	date	June 13, 2022	D:d0613		
+c3.cardwords36	3	cardwords	, to 	K:gdi		
+c3.name37	3	name	Vera Zakem	N:zakem063		
+c3.quote38	3	quote	"""think some combo of us should meet with them anyway?"""	Q:combo		usaid_email
+c3.date39	3	date	Aug. 2, 2022	D:d0802		
+c3.cardwords40	3	cardwords	the Global Disinformation Index writes to both of a recent call and sends a concept note.	K:gdiend		
+c3.date41	3	date	Sept. 26, 2022	D:d0926		
+c3.cardwords42	3	cardwords	, 	K:gdinote		
+c3.name43	3	name	Vera Zakem	N:zakem063n		
+c3.cardwords44	3	cardwords	 to 	K:gdinote		
+c3.name45	3	name	Johnny Walsh	N:walsh063n		
+c3.cardwords46	3	cardwords	 on the note:	K:gdinote		
+c3.quote_page47	3	quote_page	"""This is not what we need right now at all."""	W:notwhat		
+c3.date48	3	date	Feb. 13, 2023	D:d0213		
+c3.cardwords49	3	cardwords	, to the Index:	K:gdisummit		
+c3.quote50	3	quote	"""this will need to wait until after the Summit for Democracy"""	Q:summit		usaid_email
+c3.source51	3	source	Introduction at USAID on Democracy, pp. 1, 14, 25, 42	T:publication-063		
+c3.foot52	3	foot	Source: the 459 files usaid.gov posted as the USAID Files. USAID of 2022 to 2024 in its own files, quoted word for word.	C:n_files F:Source_the_n_files_files_usaid_gov_poste		
+c4.mast01	4	mast	The USAID Files · USAID, the intelligence community and DHS, 2022 to 2024	F:The_USAID_Files_USAID_the_intelligence_c		
+c4.pagenum02	4	pagenum	4 / 5	C:cards		
+c4.kicker03	4	kicker	USAID's Information Resilience Council, 2022: a memo, an e-mail on a chat, an e-mail thread	F:USAID_s_Information_Resilience_Council_2		
+c4.headline04	4	headline	"2022, a USAID deputy assistant administrator: ""we're under instructions to keep that extremely non-public (due to a PR disaster that DHS experienced over a similar body)"""	Q:nonpublic F:2022_a_USAID_deputy_assistant_administra		
+c4.label05	4	label	July 2022: an information memo for the Administrator, a USAID paper's own words	Q:sensitive Q:guard		usaid
+c4.cardwords06	4	cardwords	From 	K:memo		
+c4.name07	4	name	Johnny Walsh,	N:walsh002 R:walsh002		
+c4.role08	4	role	DDI/DAA	R:walsh002		
+c4.cardwords09	4	cardwords	 · dated 	K:memo		
+c4.date10	4	date	July 11, 2022	D:d0711		
+c4.cardwords11	4	cardwords	 · on setting up a USAID body to lead on disinformation	K:memo		
+c4.quote12	4	quote	"""Even such an internal body is sensitive right now"""	Q:sensitive		usaid_memo
+c4.cardwords13	4	cardwords	The reason it gives: the recent backlash against DHS' Disinformation Governance Board. Against any similar backlash, it says:	K:briefer		
+c4.quote14	4	quote	"""we will work closely and transparently with the NSC, State, and others to ensure we are avoiding all foreseeable pitfalls."""	Q:guard		usaid_memo
+c4.source15	4	source	Briefer: Information Resilience Council Agency Kick-Off Meeting (Final), Tab 1, pp. 11, 14	T:publication-002		
+c4.label16	4	label	Sept. 2022: a USAID official's own words, on a chat	Q:fate Q:answered		usaid
+c4.name17	4	name	Johnny Walsh,	N:walsh022 R:walsh022		
+c4.role18	4	role	Deputy Assistant Administrator for Democracy, Human Rights, and Governance	R:walsh022		
+c4.who19	4	who	 · 	Q:fate Q:answered		
+c4.date20	4	date	Sept. 12, 2022	D:d0912		
+c4.cardwords21	4	cardwords	Subject line	K:chat		
+c4.quote22	4	quote	"""Isobel chat..."""	W:isobel		usaid_email
+c4.cardwords23	4	cardwords	Among the key bits of it, the e-mail says:	K:chat		
+c4.quote24	4	quote	"""Only real concern was about avoiding DHS' fate at all costs"""	Q:fate		usaid_email
+c4.quote25	4	quote	"""I answered how we're trying to avoid that fate."""	Q:answered		usaid_email
+c4.source26	4	source	Isobel Chat, p. 1	T:batch-2-022		
+c4.label27	4	label	Oct. 2022: USAID officials' own words, on a briefing for an advisory committee	Q:nonpublic Q:golive		usaid
+c4.name28	4	name	Sophia Lajaunie,	N:lajaunie R:lajaunie		
+c4.role29	4	role	Executive Director of the Advisory Committee on Voluntary Foreign Aid (ACVFA)	R:lajaunie		
+c4.who30	4	who	 · 	Q:nonpublic Q:golive		
+c4.date31	4	date	Oct. 5, 2022	D:d1005s		
+c4.cardwords32	4	cardwords	writes of the Administrator's note	K:ask		
+c4.quote33	4	quote	"""regarding a potential presentation on the Information Resilience Council at the next ACVFA meeting"""	W:acvfa		usaid_email
+c4.name34	4	name	Johnny Walsh	N:walsh006 R:walsh006		
+c4.who35	4	who	 · 	Q:nonpublic Q:golive		
+c4.date36	4	date	Oct. 5, 2022	D:d1005w		
+c4.quote37	4	quote	"""we're under instructions to keep that extremely non-public (due to a PR disaster that DHS experienced over a similar body)"""	Q:nonpublic		usaid_email
+c4.name38	4	name	Sophia Lajaunie	N:lajaunie R:lajaunie		
+c4.who39	4	who	 · 	Q:nonpublic Q:golive		
+c4.date40	4	date	Oct. 5, 2022	D:d1005l		
+c4.quote41	4	quote	"""Noted on the IRC point - makes sense."""	W:noted		usaid_email
+c4.name42	4	name	Vera Zakem,	N:zakem006 R:zakem006		
+c4.role43	4	role	Senior Technology and Policy Advisor	R:zakem006		
+c4.who44	4	who	 · 	Q:nonpublic Q:golive		
+c4.date45	4	date	Oct. 5, 2022	D:d1005z		
+c4.quote46	4	quote	"""For right now, we don't have plans to go public with the Council"""	Q:golive		usaid_email
+c4.source47	4	source	ACVFA and Dis/Misinformation, pp. 1-4	T:publication-006		
+c4.foot48	4	foot	Source: the 459 files usaid.gov posted as the USAID Files. USAID of 2022 to 2024 in its own files, quoted word for word.	C:n_files F:Source_the_n_files_files_usaid_gov_poste		
+c5.mast01	5	mast	The USAID Files · USAID, the intelligence community and DHS, 2022 to 2024	F:The_USAID_Files_USAID_the_intelligence_c		
+c5.pagenum02	5	pagenum	5 / 5	C:cards		
+c5.kicker03	5	kicker	Notes of USAID's Information Resilience Council senior leadership meeting, May 24, 2023, with two White House guests	F:Notes_of_USAID_s_Information_Resilience		
+c5.headline04	5	headline	"2023, a USAID official to two White House guests, in the notes: ""where would you have us use NSC/IC support to protect NS efforts and protect our reputation?"""	Q:nscic F:2023_a_USAID_official_to_two_White_House		
+c5.label05	5	label	The guests, in the notes	K:notes		notes
+c5.name06	5	name	John Dragseth,	N:dragseth R:dragseth		
+c5.role07	5	role	Resilience Response Director, Information Integrity, FMI, and Democracy	R:dragseth		
+c5.name08	5	name	Lauren Protentis,	N:protentis R:protentis		
+c5.role09	5	role	Democracy and Human Rights Directorate at NSC	R:protentis		
+c5.cardwords10	5	cardwords	Both	K:notes		
+c5.quote11	5	quote	"""leading information resilience work from the interagency at the White House"""	W:guests		usaid_notes
+c5.source12	5	source	IRC Senior Leadership Meeting, pp. 1, 3	T:batch-2-195		
+c5.label13	5	label	Before the guests spoke, in the notes	Q:briefings		notes
+c5.name14	5	name	Vera Zakem	N:zakem195		
+c5.cardwords15	5	cardwords	, answering the question 	K:notes		
+c5.quote16	5	quote	"""did you talk to anyone in Jordan about Operation Down Phoenix?"""	W:phoenix		usaid_notes
+c5.quote17	5	quote	"""we did have a number of classified briefings, and can read out later"""	Q:briefings		usaid_notes
+c5.source18	5	source	IRC Senior Leadership Meeting, p. 3	T:batch-2-195		
+c5.label19	5	label	A question to the guests, and what was said, in the notes	Q:nscic Q:fiorg Q:bring Q:lens		notes
+c5.name20	5	name	Chris Runyan,	N:runyan R:runyan		
+c5.role21	5	role	Africa Bureau	R:runyan		
+c5.quote22	5	quote	"""where would you have us use NSC/IC support to protect NS efforts and protect our reputation?"""	Q:nscic		usaid_notes
+c5.name23	5	name	John Dragseth	N:dragseth R:dragseth		
+c5.cardwords24	5	cardwords	, answering	K:notes		
+c5.quote25	5	quote	"""The ask for prioritization is the FIORG"""	Q:fiorg		usaid_notes
+c5.quote26	5	quote	"""As we see information operations, even if they don't fit perfectly within the FIORG, still bring it forward."""	Q:bring		usaid_notes
+c5.name27	5	name	Shannon Green,	N:green R:green		
+c5.role28	5	role	Senior Advisor to the Administrator	R:green		
+c5.cardwords29	5	cardwords	, on the policy the guests presented	K:policy		
+c5.quote30	5	quote	"""the focus of the policy is threat based and has the IC lens."""	Q:lens		usaid_notes
+c5.source31	5	source	IRC Senior Leadership Meeting, pp. 3-4	T:batch-2-195		
+c5.foot32	5	foot	Source: the 459 files usaid.gov posted as the USAID Files. USAID of 2022 to 2024 in its own files, quoted word for word.	C:n_files F:Source_the_n_files_files_usaid_gov_poste		
