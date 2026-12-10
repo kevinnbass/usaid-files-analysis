@@ -1,0 +1,199 @@
+element	card	kind	text	claims	waiting	whose_words
+c1.mast01	1	mast	The USAID Files · USAID and the Defense Department, 2021 to 2024	F:The_USAID_Files_USAID_and_the_Defense_De		
+c1.pagenum02	1	pagenum	1 / 5	C:cards		
+c1.kicker03	1	kicker	USAID's files on the Defense Department, in the order written, 2021 to 2024	F:USAID_s_files_on_the_Defense_Department		
+c1.headline04	1	headline	"In 2022 USAID's CMC Director wrote to a new colleague: ""We run the USAID relationship with DOD"""	Q:run F:In_2022_USAID_s_CMC_Director_wrote_to_a		
+c1.date05	1	date	Dec. 17, 2021	D:d1217		
+c1.name06	1	name	Meral Karan	N:karan055		
+c1.cardwords07	1	cardwords	 to 	K:chat055		
+c1.name08	1	name	Johnny Walsh	N:walsh055		
+c1.cardwords09	1	cardwords	, in a chat	K:chat055		
+c1.quote10	1	quote	"""SP apparently will go to SOCOM in Feb/March and wants a memo on our mis/dis/mal info work"""	Q:socom		usaid_chat
+c1.source11	1	source	Staff Chat Log, p. 1	T:publication-055		
+c1.date12	1	date	March 29, 2022	D:d0329c		
+c1.name13	1	name	Diana Parzik	N:parzik079b		
+c1.cardwords14	1	cardwords	 to 	K:chat079		
+c1.name15	1	name	Meral Karan	N:karan079		
+c1.cardwords16	1	cardwords	, in a chat	K:chat079		
+c1.quote17	1	quote	"""I have reservations with given the DoD carte blanch to do what they're doing"""	Q:carte		usaid_chat
+c1.cardwords18	1	cardwords	The next message:	K:chat079		
+c1.quote19	1	quote	"""giving*"""	W:giving		usaid_chat
+c1.source20	1	source	Staff Chat Log, p. 4	T:publication-079		
+c1.date21	1	date	May 11, 2022	D:d0511		
+c1.name22	1	name	Ciara Knudsen,	N:knudsen030 R:knudsen030		
+c1.role23	1	role	CMC Director	R:knudsen030		
+c1.cardwords24	1	cardwords	, welcoming a new colleague	K:welcome		
+c1.quote25	1	quote	"""We run the USAID relationship with DOD"""	Q:run		usaid_email
+c1.cardwords26	1	cardwords	(the sentence goes on)	K:goes		
+c1.source27	1	source	New Senior Advisor for Technology and Democracy, p. 1	T:publication-030		
+c1.date28	1	date	Oct. 21, 2022	D:d1021		
+c1.cardwords29	1	cardwords	A goal brainstorm of the IR Council: Communications Working Group; an idea	K:brain		
+c1.quote30	1	quote	"""Obtain tools or support that will provide DOCS an actionable assessment of current local mis/disinformation"""	Q:obtain		usaid_brainstorm
+c1.quote31	1	quote	"""(consolidation of intelligence summaries or resources from DOS, DOD, etc; commercial tools like Dataminr; etc)"""	Q:consol		usaid_brainstorm
+c1.source32	1	source	IRC Communications Working Group Goals Brainstorm, pp. 1, 6	T:batch-2-107		
+c1.date33	1	date	Oct. 31, 2022	D:d1031		
+c1.cardwords34	1	cardwords	The paper answering the Administrator's questions; drafter 	K:paper		
+c1.name35	1	name	Vera Zakem	N:zakem024 R:zakem024		
+c1.quote36	1	quote	"""On October 20th, Vera Zakem attended and presented at the 11th Annual Information Operations Conference at INDOPACOM and built relationships with DOD"""	Q:indo		usaid_memo
+c1.quote37	1	quote	"""to see how we can collaborate in this space."""	Q:collab		usaid_memo
+c1.source38	1	source	MDM Response to February 2022 Disinformation Memo, pp. 1, 4	T:publication-024		
+c1.date39	1	date	Jan. 18, 2024	D:d0118		
+c1.name40	1	name	Ciara Knudsen	N:knudsen073		
+c1.cardwords41	1	cardwords	, answering a forward of the announcement of 	K:conf		
+c1.quote_page42	1	quote_page	"""the 2024 DoD Global Information Conference"""	W:conf		
+c1.quote43	1	quote	"""we support USAID participation - are trying to figure out if a technical panel or one that highlights USAID innovations makes the most sense"""	Q:participate		usaid_email
+c1.quote44	1	quote	"""or trying for a more senior speaking role."""	Q:senior		usaid_email
+c1.source45	1	source	FYI: 2023 DOD Global Information Conference, p. 1	T:batch-2-073		
+c1.cardwords46	1	cardwords	Travel	K:trip		
+c1.date47	1	date	March 11–May 18, 2024	D:d0311		
+c1.cardwords48	1	cardwords	A trip report of 	K:trip		
+c1.name49	1	name	Vera Zakem,	N:zakem190 R:zakem190		
+c1.role50	1	role	Chief Digital Democracy and Rights Officer	R:zakem190		
+c1.cardwords51	1	cardwords	; a due-out	K:trip		
+c1.quote52	1	quote	"""Connect the Kosovo Mission with the U.S. European Command/Russian Information Group (RIG) on the monitoring and detection of foreign information manipulation."""	Q:rig		usaid_report
+c1.source53	1	source	CDDRO Balkans Trip Report, pp. 1, 7	T:batch-2-190		
+c1.cardwords54	1	cardwords	Due	K:due		
+c1.date55	1	date	Nov. 22, 2024	D:d1122		
+c1.cardwords56	1	cardwords	Content drafted for the Administrator, due that day	K:due		
+c1.quote57	1	quote	"""USAID is often referenced in false narratives alongside DTRA (falsely accused of bio weapons labs globally) and CDC,"""	Q:false		usaid_draft
+c1.quote58	1	quote	"""and we have created a good working relationship with DTRA and their new Office of Information Resilience."""	Q:dtra		usaid_draft
+c1.source59	1	source	FMI engagement content A/AID, pp. 2-3	T:publication-107		
+c1.key60	1	key	Each drawn as what it is: chats, e-mails, a brainstorm, a paper, a due-out, drafted content. Letters as each page prints them.	F:Each_drawn_as_what_it_is_chats_e_mails_a		
+c1.foot61	1	foot	Source: the 459 files usaid.gov posted as the USAID Files. USAID of 2021 to 2024 in its own files, quoted word for word.	C:n_files F:Source_the_n_files_files_usaid_gov_poste		
+c2.mast01	2	mast	The USAID Files · USAID and the Defense Department, 2021 to 2024	F:The_USAID_Files_USAID_and_the_Defense_De		
+c2.pagenum02	2	pagenum	2 / 5	C:cards		
+c2.kicker03	2	kicker	An e-mail of welcome to a new USAID colleague, May 11, 2022	D:d0511 F:An_e_mail_of_welcome_to_a_new_USAID_coll		
+c2.headline04	2	headline	"2022, USAID's CMC Director to a new colleague: ""We run the USAID relationship with DOD and our folks in DC, the Pentagon, and at each of the COCOMs are working on USAID and DOD interests in this disinformation/technology/security/governance space every day."""	W:whole F:2022_USAID_s_CMC_Director_to_a_new_colle		
+c2.label05	2	label	May 11, 2022: a USAID official's own words, a welcome and an introduction	Q:crew		usaid
+c2.name06	2	name	Ciara Knudsen,	N:knudsen030 R:knudsen030		
+c2.role07	2	role	CMC Director	R:knudsen030		
+c2.who08	2	who	 · 	Q:crew		
+c2.date09	2	date	May 11, 2022	D:d0511		
+c2.who10	2	who	 · to 	Q:crew		
+c2.name11	2	name	Vera Zakem	N:zakem030		
+c2.quote12	2	quote	"""In addition to the welcome from broader CPS,"""	W:welcome		usaid_email
+c2.quote13	2	quote	"""I wanted to introduce you to the crew working on Disinformation in the Office of Civilian Military Cooperation (CMC)."""	Q:crew		usaid_email
+c2.cardwords14	2	cardwords	Then a list of eight items, blacked out.	K:welcome		
+c2.quote15	2	quote	"""Each of these team members are working on these issues every day --"""	W:each		usaid_email
+c2.quote16	2	quote	"""and supporting the USAID teams at the combatant commands who are focused on civ-mil efforts in the field."""	W:support		usaid_email
+c2.quote17	2	quote	"""Our EUCOM team in particular right now is highly focused on this set of issues"""	W:eucom1		usaid_email
+c2.quote18	2	quote	"""as they engage in planning for next steps in Eastern Europe."""	W:eucom2		usaid_email
+c2.quote19	2	quote	"""Ciara (CMC Director)"""	W:sig		usaid_email
+c2.source20	2	source	New Senior Advisor for Technology and Democracy, p. 1	T:publication-030		
+c2.label21	2	label	The same day: the forward	W:cmc		usaid
+c2.name22	2	name	Vera Zakem	N:zakem030f		
+c2.who23	2	who	 · 	W:cmc		
+c2.date24	2	date	May 11, 2022	D:d0511f		
+c2.who25	2	who	 · to 	W:cmc		
+c2.name26	2	name	Johnny Walsh	N:walsh030		
+c2.who27	2	who	, 	W:cmc		
+c2.name28	2	name	Meral Karan	N:karan030		
+c2.who29	2	who	 and 	W:cmc		
+c2.name30	2	name	Rosarie Tucci	N:tucci030		
+c2.quote31	2	quote	"""On CMC - I've worked a ton with COCOMs in my prior life and SOF, so a bit of a familiar territory."""	W:cmc		usaid_email
+c2.source32	2	source	New Senior Advisor for Technology and Democracy, p. 1	T:publication-030		
+c2.label33	2	label	What the pages do not show	K:welcome		card
+c2.cardwords34	2	cardwords	The list of the crew is blacked out. The e-mail's occasion is a welcome to a new colleague.	K:welcome		
+c2.source35	2	source	New Senior Advisor for Technology and Democracy, p. 1	T:publication-030		
+c2.foot36	2	foot	Source: the 459 files usaid.gov posted as the USAID Files. USAID of 2021 to 2024 in its own files, quoted word for word.	C:n_files F:Source_the_n_files_files_usaid_gov_poste		
+c3.mast01	3	mast	The USAID Files · USAID and the Defense Department, 2021 to 2024	F:The_USAID_Files_USAID_and_the_Defense_De		
+c3.pagenum02	3	pagenum	3 / 5	C:cards		
+c3.kicker03	3	kicker	A chat between two USAID officials, Dec. 17, 2021	D:d1217 F:A_chat_between_two_USAID_officials_d_d12		
+c3.headline04	3	headline	"2021, in a chat between two USAID officials: ""SP apparently will go to SOCOM in Feb/March and wants a memo on our mis/dis/mal info work"""	Q:socom F:2021_in_a_chat_between_two_USAID_officia		
+c3.label05	3	label	Dec. 17, 2021: USAID officials' own words, in a chat	Q:fyi Q:socom Q:brief		usaid
+c3.name06	3	name	Meral Karan	N:karan055		
+c3.who07	3	who	 · 	Q:fyi Q:socom Q:brief		
+c3.date08	3	date	Dec. 17, 2021	D:d1217a		
+c3.who09	3	who	 · to 	Q:fyi Q:socom Q:brief		
+c3.name10	3	name	Johnny Walsh	N:walsh055		
+c3.quote11	3	quote	"""we won't be able to do a presentation on our information work this week"""	W:nopres		usaid_chat
+c3.quote12	3	quote	"""we're trying to break the cycle of direct NSC emails to staff."""	W:cycle		usaid_chat
+c3.quote13	3	quote	"""FYI, I'm about to email you a broader email on this subject as"""	Q:fyi		usaid_chat
+c3.quote14	3	quote	"""SP apparently will go to SOCOM in Feb/March and wants a memo on our mis/dis/mal info work"""	Q:socom		usaid_chat
+c3.quote15	3	quote	"""So we are working on that too - but might be good to give SP a briefing on it too?"""	Q:brief		usaid_chat
+c3.name16	3	name	Johnny Walsh	N:walsh055b		
+c3.who17	3	who	 · 	Q:fyi Q:socom Q:brief		
+c3.date18	3	date	Dec. 17, 2021	D:d1217w		
+c3.quote19	3	quote	"""let's definitely talk re: SP/tampa/briefing"""	W:hook1		usaid_chat
+c3.quote20	3	quote	"""hadn't heard about that trip but could be a great hook for walking SP through our media work generally"""	W:hook		usaid_chat
+c3.name21	3	name	Meral Karan	N:karan055b		
+c3.who22	3	who	 · 	Q:fyi Q:socom Q:brief		
+c3.date23	3	date	Dec. 17, 2021	D:d1217k		
+c3.quote24	3	quote	"""We heard about it through the civ-mil coordination team"""	W:civmil		usaid_chat
+c3.source25	3	source	Staff Chat Log, pp. 1-2	T:publication-055		
+c3.label26	3	label	What the pages do not show	K:memo003 K:neg055		card
+c3.cardwords27	3	cardwords	Neither page ties the letters SP to a name, and neither says whether the trip or the briefing took place. 	K:neg055		
+c3.cardwords30	3	cardwords	Another file is an information memo for Administrator Power on USAID's response to disinformation, dated 	K:memo003		
+c3.date31	3	date	February 22, 2022	D:d0222		
+c3.cardwords32	3	cardwords	. It opens 	K:memo003		
+c3.to33	3	to	"""In response to your request"""	W:resp		
+c3.cardwords34	3	cardwords	, it does not name SOCOM, and no page says it is the memo of this chat.	K:memo003		
+c3.source28	3	source	Staff Chat Log, pp. 1-2 · Information Memo: USAID’s Response to Disinformation Across Bureaus, p. 1	T:publication-055 T:publication-003		
+c3.foot29	3	foot	Source: the 459 files usaid.gov posted as the USAID Files. USAID of 2021 to 2024 in its own files, quoted word for word.	C:n_files F:Source_the_n_files_files_usaid_gov_poste		
+c4.mast01	4	mast	The USAID Files · USAID and the Defense Department, 2021 to 2024	F:The_USAID_Files_USAID_and_the_Defense_De		
+c4.pagenum02	4	pagenum	4 / 5	C:cards		
+c4.kicker03	4	kicker	A chat between two USAID officials, March 29, 2022, message by message	D:d0329c F:A_chat_between_two_USAID_officials_d_d03		
+c4.headline04	4	headline	"2022, in a chat between two USAID officials: ""I have reservations with given the DoD carte blanch to do what they're doing"", then ""giving*"""	Q:carte W:giving F:2022_in_a_chat_between_two_USAID_officia		
+c4.label05	4	label	March 29, 2022: USAID officials' own words, in a chat	Q:solic Q:centcom Q:thursday Q:bringup Q:impress Q:carte Q:free Q:talk		usaid
+c4.name06	4	name	Diana Parzik	N:parzik079		
+c4.who07	4	who	 · 	Q:solic Q:centcom Q:thursday Q:bringup Q:impress Q:carte Q:free Q:talk		
+c4.date08	4	date	March 29, 2022	D:d0329p		
+c4.who09	4	who	 · to 	Q:solic Q:centcom Q:thursday Q:bringup Q:impress Q:carte Q:free Q:talk		
+c4.name10	4	name	Meral Karan	N:karan079t		
+c4.quote11	4	quote	"""okay, maybe I'll send you a SIPR email, I fly out on Thursday"""	W:sipr		usaid_chat
+c4.quote12	4	quote	"""they want to focus the next OSD SOLIC conversation on disinformation"""	Q:solic		usaid_chat
+c4.quote13	4	quote	"""and I think we need to think through our approach coming off the CENTCOM conversation"""	Q:centcom		usaid_chat
+c4.name14	4	name	Meral Karan	N:karan079		
+c4.who15	4	who	 · 	Q:solic Q:centcom Q:thursday Q:bringup Q:impress Q:carte Q:free Q:talk		
+c4.date16	4	date	March 29, 2022	D:d0329k		
+c4.quote17	4	quote	"""Agreed"""	W:agreed		usaid_chat
+c4.quote18	4	quote	"""I have a discussion with Johnny on Thursday"""	Q:thursday		usaid_chat
+c4.quote19	4	quote	"""Should I bring this up with him too?"""	Q:bringup		usaid_chat
+c4.quote20	4	quote	"""To get his impressions of those meetings?"""	Q:impress		usaid_chat
+c4.name21	4	name	Diana Parzik	N:parzik079b		
+c4.who22	4	who	 · 	Q:solic Q:centcom Q:thursday Q:bringup Q:impress Q:carte Q:free Q:talk		
+c4.date23	4	date	March 29, 2022	D:d0329p2		
+c4.quote24	4	quote	"""yes probably"""	W:yesprob		usaid_chat
+c4.quote25	4	quote	"""I have reservations with given the DoD carte blanch to do what they're doing"""	Q:carte		usaid_chat
+c4.cardwords26	4	cardwords	The next message:	K:chat079		
+c4.quote27	4	quote	"""giving*"""	W:giving		usaid_chat
+c4.name28	4	name	Meral Karan	N:karan079		
+c4.who29	4	who	 · 	Q:solic Q:centcom Q:thursday Q:bringup Q:impress Q:carte Q:free Q:talk		
+c4.date30	4	date	March 29, 2022	D:d0329k2		
+c4.quote31	4	quote	"""I hear you"""	W:hear		usaid_chat
+c4.quote32	4	quote	"""Feel free to email me on"""	Q:free		usaid_chat
+c4.cardwords33	4	cardwords	a black box,	K:box079		
+c4.quote34	4	quote	"""and then I can also talk with Johnny"""	Q:talk		usaid_chat
+c4.source35	4	source	Staff Chat Log, pp. 3-4	T:publication-079		
+c4.label36	4	label	What the pages do not show	K:neg079		card
+c4.cardwords37	4	cardwords	No other file says what the OSD SOLIC or the CENTCOM conversation was, who they are, or what the DoD was doing.	K:neg079		
+c4.source38	4	source	Staff Chat Log, pp. 3-4	T:publication-079		
+c4.foot39	4	foot	Source: the 459 files usaid.gov posted as the USAID Files. USAID of 2021 to 2024 in its own files, quoted word for word.	C:n_files F:Source_the_n_files_files_usaid_gov_poste		
+c5.mast01	5	mast	The USAID Files · USAID and the Defense Department, 2021 to 2024	F:The_USAID_Files_USAID_and_the_Defense_De		
+c5.pagenum02	5	pagenum	5 / 5	C:cards		
+c5.kicker03	5	kicker	A USAID paper answering the Administrator's questions, dated Oct. 31, 2022	D:d1031 F:A_USAID_paper_answering_the_Administrato		
+c5.headline04	5	headline	"2022, a USAID paper for the Administrator: ""Vera is planning to visit USSOCOM in the new year to best synergize our efforts"""	Q:ussocom F:2022_a_USAID_paper_for_the_Administrator		
+c5.label05	5	label	Oct. 2022: a USAID paper's own words, answering the Administrator	Q:core Q:miso Q:indo Q:collab Q:ussocom		usaid
+c5.name06	5	name	Vera Zakem,	N:zakem024 R:zakem024		
+c5.role07	5	role	USAID head of Information Resilience and DRG Senior Advisor	R:zakem024		
+c5.who08	5	who	 (drafter) · 	Q:core Q:miso Q:indo Q:collab Q:ussocom		
+c5.date09	5	date	Oct. 31, 2022	D:d1031		
+c5.cardwords10	5	cardwords	Asked what the rest of the U.S. government does, the paper answers:	K:paper		
+c5.quote11	5	quote	"""The core agencies that do counter messaging are DOD and State through the GEC and GPA."""	Q:core		usaid_memo
+c5.quote12	5	quote	"""DOD has a comprehensive counter messaging program through the U.S. Special Operations Command and Military Information Support Operations (MISO)."""	Q:miso		usaid_memo
+c5.quote13	5	quote	"""On October 20th, Vera Zakem attended and presented at the 11th Annual Information Operations Conference at INDOPACOM and built relationships with DOD"""	Q:indo		usaid_memo
+c5.quote14	5	quote	"""to see how we can collaborate in this space."""	Q:collab		usaid_memo
+c5.quote15	5	quote	"""Vera is planning to visit USSOCOM in the new year to best synergize our efforts"""	Q:ussocom		usaid_memo
+c5.cardwords16	5	cardwords	and the sentence goes on:	K:semi		
+c5.quote17	5	quote	"""she and others from DRG have also coordinated with OSD and other combatant commands on each one's individual efforts."""	W:others		usaid_memo
+c5.source18	5	source	MDM Response to February 2022 Disinformation Memo, pp. 1, 3-4	T:publication-024		
+c5.label19	5	label	What the pages do not show	K:tampa		card
+c5.cardwords20	5	cardwords	The paper gives the visit as a plan. Two later files speak of a trip to Tampa.	K:tampa		
+c5.cardwords21	5	cardwords	Notes of an IRC working group meeting,	K:tampa		
+c5.date22	5	date	March 6, 2023	D:d0306		
+c5.quote23	5	quote	"""Mentioned Vera, Stan, trip to Tampa"""	W:tampa1		usaid_notes
+c5.cardwords24	5	cardwords	Talking points for an MDM seminar:	K:tampa		
+c5.quote25	5	quote	"""partnerships with the interagency ( just got back from a trip to Tampa with the Counselor)"""	W:tampa2		usaid_tp
+c5.cardwords26	5	cardwords	Neither page says what was in Tampa. No page shows that the visit of the paper took place.	K:tampa		
+c5.source27	5	source	IRC Technical Working Group Meeting Notes, p. 1 · Talking Points: MDM Webinar, p. 3	T:batch-2-203 T:batch-2-202		
+c5.foot28	5	foot	Source: the 459 files usaid.gov posted as the USAID Files. USAID of 2021 to 2024 in its own files, quoted word for word.	C:n_files F:Source_the_n_files_files_usaid_gov_poste		

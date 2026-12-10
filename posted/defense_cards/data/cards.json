@@ -1,0 +1,1008 @@
+{
+ "mast": "The USAID Files · USAID and the Defense Department, 2021 to 2024",
+ "foot": "Source: the {n_files} files usaid.gov posted as the USAID Files. USAID of 2021 to 2024 in its own files, quoted word for word.",
+ "cards": [
+  {
+   "card": 1,
+   "form": "timeline",
+   "kicker": "USAID's files on the Defense Department, in the order written, 2021 to 2024",
+   "headline": "In 2022 USAID's CMC Director wrote to a new colleague: {q:run}",
+   "rows": [
+    {
+     "d": "d1217",
+     "who": [
+      [
+       "karan055",
+       "p2"
+      ],
+      [
+       " to ",
+       "K:chat055",
+       " to "
+      ],
+      [
+       "walsh055",
+       "p2"
+      ],
+      [
+       ", in a chat",
+       "K:chat055",
+       ", in a chat"
+      ]
+     ],
+     "line": [
+      [
+       "q",
+       "socom"
+      ]
+     ],
+     "src": [
+      "publication-055",
+      1
+     ]
+    },
+    {
+     "d": "d0329c",
+     "who": [
+      [
+       "parzik079b",
+       "p2"
+      ],
+      [
+       " to ",
+       "K:chat079",
+       " to "
+      ],
+      [
+       "karan079",
+       "p2"
+      ],
+      [
+       ", in a chat",
+       "K:chat079",
+       ", in a chat"
+      ]
+     ],
+     "line": [
+      [
+       "q",
+       "carte"
+      ],
+      [
+       "k",
+       "chat079",
+       [
+        [
+         "The next message:",
+         ""
+        ]
+       ]
+      ],
+      [
+       "w",
+       "giving"
+      ]
+     ],
+     "src": [
+      "publication-079",
+      4
+     ]
+    },
+    {
+     "d": "d0511",
+     "who": [
+      [
+       "knudsen030",
+       "p"
+      ],
+      [
+       ", welcoming a new colleague",
+       "K:welcome",
+       ", welcoming a new colleague"
+      ]
+     ],
+     "line": [
+      [
+       "q",
+       "run"
+      ],
+      [
+       "k",
+       "goes",
+       [
+        [
+         "(the sentence goes on)",
+         ""
+        ]
+       ]
+      ]
+     ],
+     "src": [
+      "publication-030",
+      1
+     ]
+    },
+    {
+     "d": "d1021",
+     "who": [
+      [
+       "A goal brainstorm of the IR Council: Communications Working Group; an idea",
+       "K:brain"
+      ]
+     ],
+     "line": [
+      [
+       "q",
+       "obtain"
+      ],
+      [
+       "q",
+       "consol"
+      ]
+     ],
+     "src": [
+      "batch-2-107",
+      "1, 6"
+     ]
+    },
+    {
+     "d": "d1031",
+     "who": [
+      [
+       "The paper answering the Administrator's questions; drafter",
+       "K:paper",
+       "The paper answering the Administrator's questions; drafter "
+      ],
+      [
+       "zakem024",
+       "p2"
+      ]
+     ],
+     "line": [
+      [
+       "q",
+       "indo"
+      ],
+      [
+       "q",
+       "collab"
+      ]
+     ],
+     "src": [
+      "publication-024",
+      "1, 4"
+     ]
+    },
+    {
+     "d": "d0118",
+     "who": [
+      [
+       "knudsen073",
+       "p2"
+      ],
+      [
+       ", answering a forward of the announcement of",
+       "K:conf",
+       ", answering a forward of the announcement of "
+      ],
+      [
+       "conf",
+       "w"
+      ]
+     ],
+     "line": [
+      [
+       "q",
+       "participate"
+      ],
+      [
+       "q",
+       "senior"
+      ]
+     ],
+     "src": [
+      "batch-2-073",
+      1
+     ]
+    },
+    {
+     "d": "d0311",
+     "dpre": "Travel",
+     "who": [
+      [
+       "A trip report of",
+       "K:trip",
+       "A trip report of "
+      ],
+      [
+       "zakem190",
+       "p"
+      ],
+      [
+       "; a due-out",
+       "K:trip",
+       "; a due-out"
+      ]
+     ],
+     "line": [
+      [
+       "q",
+       "rig"
+      ]
+     ],
+     "src": [
+      "batch-2-190",
+      "1, 7"
+     ]
+    },
+    {
+     "d": "d1122",
+     "dpre": "Due",
+     "who": [
+      [
+       "Content drafted for the Administrator, due that day",
+       "K:due"
+      ]
+     ],
+     "line": [
+      [
+       "q",
+       "false"
+      ],
+      [
+       "q",
+       "dtra"
+      ]
+     ],
+     "src": [
+      "publication-107",
+      "2-3"
+     ]
+    }
+   ],
+   "key": "Each drawn as what it is: chats, e-mails, a brainstorm, a paper, a due-out, drafted content. Letters as each page prints them."
+  },
+  {
+   "card": 2,
+   "form": "scene",
+   "kicker": "An e-mail of welcome to a new USAID colleague, {d:d0511}",
+   "headline": "2022, USAID's CMC Director to a new colleague: {w:whole}",
+   "type_px": {
+    "headline": 31,
+    "quote": 21,
+    "cardwords": 17,
+    "who": 16.5,
+    "label": 14
+   },
+   "boxes": [
+    {
+     "label": "May 11, 2022: a USAID official's own words, a welcome and an introduction",
+     "voice": "usaid",
+     "who": [
+      [
+       "knudsen030",
+       "p"
+      ],
+      [
+       " · ",
+       ""
+      ],
+      [
+       "d0511",
+       "d"
+      ],
+      [
+       " · to ",
+       ""
+      ],
+      [
+       "zakem030",
+       "p2"
+      ]
+     ],
+     "items": [
+      [
+       "il",
+       [
+        [
+         "w",
+         "welcome"
+        ],
+        [
+         "q",
+         "crew"
+        ]
+       ]
+      ],
+      [
+       "k",
+       "welcome",
+       [
+        [
+         "Then a list of eight items, blacked out.",
+         ""
+        ]
+       ]
+      ],
+      [
+       "il",
+       [
+        [
+         "w",
+         "each"
+        ],
+        [
+         "w",
+         "support"
+        ]
+       ]
+      ],
+      [
+       "il",
+       [
+        [
+         "w",
+         "eucom1"
+        ],
+        [
+         "w",
+         "eucom2"
+        ]
+       ]
+      ],
+      [
+       "w",
+       "sig"
+      ]
+     ],
+     "src": [
+      "publication-030",
+      1
+     ]
+    },
+    {
+     "label": "The same day: the forward",
+     "voice": "usaid",
+     "who": [
+      [
+       "zakem030f",
+       "p2"
+      ],
+      [
+       " · ",
+       ""
+      ],
+      [
+       "d0511f",
+       "d"
+      ],
+      [
+       " · to ",
+       ""
+      ],
+      [
+       "walsh030",
+       "p2"
+      ],
+      [
+       ", ",
+       ""
+      ],
+      [
+       "karan030",
+       "p2"
+      ],
+      [
+       " and ",
+       ""
+      ],
+      [
+       "tucci030",
+       "p2"
+      ]
+     ],
+     "items": [
+      [
+       "w",
+       "cmc"
+      ]
+     ],
+     "src": [
+      "publication-030",
+      1
+     ]
+    },
+    {
+     "label": "What the pages do not show",
+     "voice": "card",
+     "who": [],
+     "items": [
+      [
+       "k",
+       "welcome",
+       [
+        [
+         "The list of the crew is blacked out. The e-mail's occasion is a welcome to a new colleague.",
+         ""
+        ]
+       ]
+      ]
+     ],
+     "src": [
+      "publication-030",
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "card": 3,
+   "form": "scene",
+   "kicker": "A chat between two USAID officials, {d:d1217}",
+   "headline": "2021, in a chat between two USAID officials: {q:socom}",
+   "type_px": {
+    "headline": 39,
+    "quote": 24,
+    "cardwords": 19,
+    "who": 18,
+    "label": 15
+   },
+   "boxes": [
+    {
+     "label": "Dec. 17, 2021: USAID officials' own words, in a chat",
+     "voice": "usaid",
+     "who": [
+      [
+       "karan055",
+       "p2"
+      ],
+      [
+       " · ",
+       ""
+      ],
+      [
+       "d1217a",
+       "d"
+      ],
+      [
+       " · to ",
+       ""
+      ],
+      [
+       "walsh055",
+       "p2"
+      ]
+     ],
+     "items": [
+      [
+       "w",
+       "nopres"
+      ],
+      [
+       "w",
+       "cycle"
+      ],
+      [
+       "il",
+       [
+        [
+         "q",
+         "fyi"
+        ],
+        [
+         "q",
+         "socom"
+        ]
+       ]
+      ],
+      [
+       "q",
+       "brief"
+      ]
+     ],
+     "who2": [
+      [
+       "walsh055b",
+       "p2"
+      ],
+      [
+       " · ",
+       ""
+      ],
+      [
+       "d1217w",
+       "d"
+      ]
+     ],
+     "items2": [
+      [
+       "w",
+       "hook1"
+      ],
+      [
+       "w",
+       "hook"
+      ]
+     ],
+     "who3": [
+      [
+       "karan055b",
+       "p2"
+      ],
+      [
+       " · ",
+       ""
+      ],
+      [
+       "d1217k",
+       "d"
+      ]
+     ],
+     "items3": [
+      [
+       "w",
+       "civmil"
+      ]
+     ],
+     "src": [
+      "publication-055",
+      "1-2"
+     ]
+    },
+    {
+     "label": "What the pages do not show",
+     "voice": "card",
+     "who": [],
+     "items": [
+      [
+       "k",
+       "memo003",
+       [
+        [
+         "Neither page ties the letters SP to a name, and neither says whether the trip or the briefing took place. ",
+         "K:neg055"
+        ],
+        [
+         "Another file is an information memo for Administrator Power on USAID's response to disinformation, dated ",
+         ""
+        ],
+        [
+         "d0222",
+         "d"
+        ],
+        [
+         ". It opens ",
+         ""
+        ],
+        [
+         "\"In response to your request\"",
+         "W:resp"
+        ],
+        [
+         ", it does not name SOCOM, and no page says it is the memo of this chat.",
+         ""
+        ]
+       ]
+      ]
+     ],
+     "src": [
+      [
+       "publication-055",
+       "1-2"
+      ],
+      [
+       "publication-003",
+       1
+      ]
+     ]
+    }
+   ],
+   "element_ids": [
+    "c3.mast01",
+    "c3.pagenum02",
+    "c3.kicker03",
+    "c3.headline04",
+    "c3.label05",
+    "c3.name06",
+    "c3.who07",
+    "c3.date08",
+    "c3.who09",
+    "c3.name10",
+    "c3.quote11",
+    "c3.quote12",
+    "c3.quote13",
+    "c3.quote14",
+    "c3.quote15",
+    "c3.name16",
+    "c3.who17",
+    "c3.date18",
+    "c3.quote19",
+    "c3.quote20",
+    "c3.name21",
+    "c3.who22",
+    "c3.date23",
+    "c3.quote24",
+    "c3.source25",
+    "c3.label26",
+    "c3.cardwords27",
+    "c3.cardwords30",
+    "c3.date31",
+    "c3.cardwords32",
+    "c3.to33",
+    "c3.cardwords34",
+    "c3.source28",
+    "c3.foot29"
+   ]
+  },
+  {
+   "card": 4,
+   "form": "scene",
+   "kicker": "A chat between two USAID officials, {d:d0329c}, message by message",
+   "headline": "2022, in a chat between two USAID officials: {q:carte}, then {w:giving}",
+   "type_px": {
+    "headline": 37,
+    "quote": 22,
+    "cardwords": 17.5,
+    "who": 17,
+    "label": 14.5
+   },
+   "boxes": [
+    {
+     "label": "March 29, 2022: USAID officials' own words, in a chat",
+     "voice": "usaid",
+     "who": [
+      [
+       "parzik079",
+       "p2"
+      ],
+      [
+       " · ",
+       ""
+      ],
+      [
+       "d0329p",
+       "d"
+      ],
+      [
+       " · to ",
+       ""
+      ],
+      [
+       "karan079t",
+       "p2"
+      ]
+     ],
+     "items": [
+      [
+       "w",
+       "sipr"
+      ],
+      [
+       "q",
+       "solic"
+      ],
+      [
+       "q",
+       "centcom"
+      ]
+     ],
+     "who2": [
+      [
+       "karan079",
+       "p2"
+      ],
+      [
+       " · ",
+       ""
+      ],
+      [
+       "d0329k",
+       "d"
+      ]
+     ],
+     "items2": [
+      [
+       "w",
+       "agreed"
+      ],
+      [
+       "q",
+       "thursday"
+      ],
+      [
+       "q",
+       "bringup"
+      ],
+      [
+       "q",
+       "impress"
+      ]
+     ],
+     "who3": [
+      [
+       "parzik079b",
+       "p2"
+      ],
+      [
+       " · ",
+       ""
+      ],
+      [
+       "d0329p2",
+       "d"
+      ]
+     ],
+     "items3": [
+      [
+       "w",
+       "yesprob"
+      ],
+      [
+       "q",
+       "carte"
+      ],
+      [
+       "il",
+       [
+        [
+         "k",
+         "chat079",
+         [
+          [
+           "The next message:",
+           ""
+          ]
+         ]
+        ],
+        [
+         "w",
+         "giving"
+        ]
+       ]
+      ]
+     ],
+     "who4": [
+      [
+       "karan079",
+       "p2"
+      ],
+      [
+       " · ",
+       ""
+      ],
+      [
+       "d0329k2",
+       "d"
+      ]
+     ],
+     "items4": [
+      [
+       "w",
+       "hear"
+      ],
+      [
+       "il",
+       [
+        [
+         "q",
+         "free"
+        ],
+        [
+         "k",
+         "box079",
+         [
+          [
+           "a black box,",
+           ""
+          ]
+         ]
+        ],
+        [
+         "q",
+         "talk"
+        ]
+       ]
+      ]
+     ],
+     "src": [
+      "publication-079",
+      "3-4"
+     ]
+    },
+    {
+     "label": "What the pages do not show",
+     "voice": "card",
+     "who": [],
+     "items": [
+      [
+       "k",
+       "neg079",
+       [
+        [
+         "No other file says what the OSD SOLIC or the CENTCOM conversation was, who they are, or what the DoD was doing.",
+         ""
+        ]
+       ]
+      ]
+     ],
+     "src": [
+      "publication-079",
+      "3-4"
+     ]
+    }
+   ]
+  },
+  {
+   "card": 5,
+   "form": "scene",
+   "kicker": "A USAID paper answering the Administrator's questions, dated {d:d1031}",
+   "headline": "2022, a USAID paper for the Administrator: {q:ussocom}",
+   "type_px": {
+    "headline": 38,
+    "quote": 22.5,
+    "cardwords": 18,
+    "who": 17,
+    "label": 14.5
+   },
+   "boxes": [
+    {
+     "label": "Oct. 2022: a USAID paper's own words, answering the Administrator",
+     "voice": "usaid",
+     "who": [
+      [
+       "zakem024",
+       "p"
+      ],
+      [
+       " (drafter) · ",
+       ""
+      ],
+      [
+       "d1031",
+       "d"
+      ]
+     ],
+     "items": [
+      [
+       "k",
+       "paper",
+       [
+        [
+         "Asked what the rest of the U.S. government does, the paper answers:",
+         ""
+        ]
+       ]
+      ],
+      [
+       "q",
+       "core"
+      ],
+      [
+       "q",
+       "miso"
+      ],
+      [
+       "il",
+       [
+        [
+         "q",
+         "indo"
+        ],
+        [
+         "q",
+         "collab"
+        ]
+       ]
+      ],
+      [
+       "il",
+       [
+        [
+         "q",
+         "ussocom"
+        ],
+        [
+         "k",
+         "semi",
+         [
+          [
+           "and the sentence goes on:",
+           ""
+          ]
+         ]
+        ],
+        [
+         "w",
+         "others"
+        ]
+       ]
+      ]
+     ],
+     "src": [
+      "publication-024",
+      "1, 3-4"
+     ]
+    },
+    {
+     "label": "What the pages do not show",
+     "voice": "card",
+     "who": [],
+     "items": [
+      [
+       "k",
+       "tampa",
+       [
+        [
+         "The paper gives the visit as a plan. Two later files speak of a trip to Tampa.",
+         ""
+        ]
+       ]
+      ],
+      [
+       "il",
+       [
+        [
+         "k",
+         "tampa",
+         [
+          [
+           "Notes of an IRC working group meeting,",
+           ""
+          ]
+         ]
+        ],
+        [
+         "d",
+         "d0306"
+        ],
+        [
+         "w",
+         "tampa1"
+        ]
+       ]
+      ],
+      [
+       "il",
+       [
+        [
+         "k",
+         "tampa",
+         [
+          [
+           "Talking points for an MDM seminar:",
+           ""
+          ]
+         ]
+        ],
+        [
+         "w",
+         "tampa2"
+        ]
+       ]
+      ],
+      [
+       "k",
+       "tampa",
+       [
+        [
+         "Neither page says what was in Tampa. No page shows that the visit of the paper took place.",
+         ""
+        ]
+       ]
+      ]
+     ],
+     "src": [
+      [
+       "batch-2-203",
+       1
+      ],
+      [
+       "batch-2-202",
+       3
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

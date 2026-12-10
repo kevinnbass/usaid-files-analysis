@@ -1,0 +1,18 @@
+pid	name	surname	role	document	page	name_as_printed	role_as_printed	where	table_line	waiting
+karan055	Meral Karan	Karan		publication-055	1	Meral Karan		the sender line of each message	ROW N-0184, column actor_printed: Meral Karan	
+walsh055	Johnny Walsh	Walsh		publication-055	1	Johnny Walsh		the To line; no title on this file	NAMES line 210: Johnny Walsh | not printed | publication-055 p. -	
+karan055b	Meral Karan	Karan		publication-055	2	Meral Karan		the sender line of the message	"PAGE: publication-055 p. 2 prints ""mkaran@usaid.gov Meral Karan"" over the message of 10:54:55 AM"	
+walsh055b	Johnny Walsh	Walsh		publication-055	1	Johnny Walsh		the sender line of the messages	NAMES line 210: Johnny Walsh | not printed | publication-055 p. -	
+parzik079	Diana Parzik	Parzik		publication-079	3	Diana Parzik		the sender line of each message	ROW N-0251, column actor_printed: Diana Parzik	
+karan079	Meral Karan	Karan		publication-079	4	Meral Karan		the sender line of each message	ROW N-0202, column actor_printed: Meral Karan	
+karan079t	Meral Karan	Karan		publication-079	3	Meral Karan		the To line	ROW N-0251, column people_named: Meral Karan	
+parzik079b	Diana Parzik	Parzik		publication-079	4	Diana Parzik		the sender line of each message	ROW N-0201, column actor_printed: Diana Parzik	
+knudsen030	Ciara Knudsen	Knudsen	CMC Director	publication-030	1	Ciara Knudsen	CMC Director	"the From line and the signature ""Ciara (CMC Director)"""	NAMES line 144: Ciara Knudsen | CMC Director | publication-030 p. 1	
+zakem030	Vera Zakem	Zakem		publication-030	1	Vera Zakem		the To line of the e-mail	"PAGE: publication-030 p. 1 prints ""To: Vera Zakem <vzakem@usaid.gov>"""	
+zakem030f	Vera Zakem	Zakem		publication-030	1	Vera Zakem		the sender line of the forward	"PAGE: publication-030 p. 1 prints ""vzakem@usaid.gov Vera Zakem"" and ""To: jowalsh@usaid.gov Johnny Walsh, mkaran@usaid.gov Meral Karan, rtucci@usaid.gov Rosarie Tucci"" over the forward"	
+walsh030	Johnny Walsh	Walsh		publication-030	1	Johnny Walsh		the To line of the forward	"PAGE: publication-030 p. 1 prints ""vzakem@usaid.gov Vera Zakem"" and ""To: jowalsh@usaid.gov Johnny Walsh, mkaran@usaid.gov Meral Karan, rtucci@usaid.gov Rosarie Tucci"" over the forward"	
+karan030	Meral Karan	Karan		publication-030	1	Meral Karan		the To line of the forward	"PAGE: publication-030 p. 1 prints ""vzakem@usaid.gov Vera Zakem"" and ""To: jowalsh@usaid.gov Johnny Walsh, mkaran@usaid.gov Meral Karan, rtucci@usaid.gov Rosarie Tucci"" over the forward"	
+tucci030	Rosarie Tucci	Tucci		publication-030	1	Rosarie Tucci		the To line of the forward	"PAGE: publication-030 p. 1 prints ""vzakem@usaid.gov Vera Zakem"" and ""To: jowalsh@usaid.gov Johnny Walsh, mkaran@usaid.gov Meral Karan, rtucci@usaid.gov Rosarie Tucci"" over the forward"	
+zakem024	Vera Zakem	Zakem	USAID head of Information Resilience and DRG Senior Advisor	publication-024	1	Vera Zakem	USAID head of Information Resilience and DRG Senior Advisor	the Drafter line	NAMES line 136: Vera Zakem | USAID head of Information Resilience and DRG Senior Advisor | publication-024 p. 1	
+knudsen073	Ciara Knudsen	Knudsen		batch-2-073	1	Ciara Knudsen		"the sender line; the message is signed ""Ciara"""	ROW N-0043, column actor_printed: Ciara Knudsen	
+zakem190	Vera Zakem	Zakem	Chief Digital Democracy and Rights Officer	batch-2-190	1	Vera Zakem	Chief Digital Democracy and Rights Officer	the heading of the trip report	ROW N-0079, column actor_printed: Vera Zakem | Chief Digital Democracy and Rights Officer	

@@ -1,0 +1,132 @@
+RUN.txt: the trial of posted/defense_cards/ (paths: <trial> the trial folder, <data> the data repository, <python> a Python with playwright 1.62.0)
+started 2026-12-10T21:59:42Z; the command ended 2026-12-10T21:59:47Z; the checks ended 2026-12-10T21:59:48Z (clock: date -u)
+<trial>/analysis: an otherwise empty folder holding a copy of this pack at posted/defense_cards/ (without RUN.txt, PACK.tsv and SHA256SUMS.txt), made read-only before the command
+<data>: the data repository, read-only use
+browser: Google Chrome 158.0.8127.88 
+environment of the shell (all of it): PATH=<python>/bin:/usr/bin:/bin HOME=<trial>/home TMPDIR=<trial>/tmp ANALYSIS=<trial>/analysis DATA=<data> OUT=<trial>/out
+
+the command, as written in REPRODUCE.md ("## The command"), run with bash -e:
+  python3 -I -B "$ANALYSIS/posted/defense_cards/build/build_cards.py" --data "$DATA" --out "$OUT/cards" --png --browser chrome
+  (cd "$OUT" && sha256sum -c "$ANALYSIS/posted/defense_cards/build/EXPECTED.sha256")
+  for i in 1 2 3 4 5; do cp "$OUT/cards/card-$i.png" "$OUT/defense_card_0$i.png"; done
+  for i in 1 2 3 4 5; do cmp "$OUT/cards/card-$i.png" "$ANALYSIS/posted/defense_cards/defense_card_0$i.png"; done
+exit status 0
+its output:
+  cards 5; elements 198; claims 127
+  captured with google-chrome 158.0.8127.88: card-1.png 3000x3000, card-2.png 3000x3000, card-3.png 3000x3000, card-4.png 3000x3000, card-5.png 3000x3000
+  cards/card-1.html: OK
+  cards/card-2.html: OK
+  cards/card-3.html: OK
+  cards/card-4.html: OK
+  cards/card-5.html: OK
+  cards/elements.tsv: OK
+  cards/claims.tsv: OK
+  cards/card-1.png: OK
+  cards/card-2.png: OK
+  cards/card-3.png: OK
+  cards/card-4.png: OK
+  cards/card-5.png: OK
+
+the check, as written in REPRODUCE.md ("## How to check every element"), run with bash -e:
+  python3 -I -B "$ANALYSIS/posted/defense_cards/check_figure.py" --data "$DATA"
+  python3 -I -B "$ANALYSIS/posted/defense_cards/check_figure.py" --data "$DATA" --control
+exit status 0
+its output:
+  V: ok
+  Q1: ok
+  Q2: ok
+  Q3: ok
+  Q4: ok
+  S: ok
+  R: ok
+  K: ok
+  X: ok
+  C: ok
+  HW: ok
+  IC: ok
+  C3: ok
+  GL: ok
+  TP: ok
+  YR: ok
+  H: ok
+  N: ok
+  T: ok
+  D: ok
+  W2: ok
+  KW: ok
+  PR: ok
+  P: ok
+  U: ok
+  D1: ok
+  OC: ok
+  note W:whole: found with a line break after a slash joined (publication-030 p. 1)
+  CHECK PASS 198 elements
+  control Q1: words from the page but outside the passage's quotation: reported (Q:ussocom: not inside the quotation of the checked passage N-0164)
+  control Q1: one word of a quotation altered: reported (Q:carte: not inside the quotation of the checked passage N-0201)
+  control Q1: a quotation pointed at another passage: reported (Q:solic: not inside the quotation of the checked passage N-0199)
+  control Q1: page words without their reading: reported (W:cmc: a quotation in no row that is not a page-words line with its whose words)
+  control Q2: a quotation pointed at another page: reported (Q:carte: not on publication-079 p. 3)
+  control Q2: page words pointed at another page: reported (W:hook: not on publication-055 p. 1)
+  control Q3: a quotation run past 25 words: reported (Q:miso: 29 words)
+  control Q4: words in quotation marks that no claim carries: reported (c2.cardwords14: 'run the relationship' has no quotation claim)
+  control S: a quotation of N-0307 run across its black box: reported (Q:free: not inside ONE piece of the drawn_as of N-0307 (a struck word or a join of pieces))
+  control R: a quotation that repeats words an earlier card draws: reported (Q:solic: repeats words of the earlier pack planted: 'they want to focus the next OSD SOLIC conversation')
+  control K: a chat drawn as a paper: reported (c4.quote12: drawn as usaid_memo, but N-0251 is 'usaid_chat')
+  control K: a quotation without its whose_words: reported (c5.quote12: a quotation without whose_words)
+  control K: drafted content drawn as an official's e-mail: reported (c1.quote58: drawn as usaid_email, but N-0206 is 'usaid_draft')
+  control K: the e-mail in a box of notes: reported (c2.label05: a box of the voice notes over words that are ['usaid_email'])
+  control C: the number of files changed: reported (C:n_files: 460, recount 459)
+  control X: a count by agency among the claims: reported (C:n_dod: a count that is not the number of cards or of files)
+  control X: a share: reported (c2.cardwords14: 'Then a list of eight items, blacked out., 62%')
+  control X: a count by agency drawn: reported (c1.cardwords07: a number drawn: ' to  31 passages name the DoD.')
+  control HW: a held row named: reported (c2.cardwords14: names N-0247, a row held)
+  control HW: a quotation resting on a held row: reported (Q:solic: rests on N-0173, a row held)
+  control HW: a row waiting for its page image drawn: reported (Q:centcom: rests on N-0304, a row waiting)
+  control HW: the other waiting row drawn: reported (Q:brief: rests on N-0191, a row held)
+  control IC: "IC" glossed on a line whose page lacks the words: reported (c3.cardwords27: IC glossed, and no page it cites prints "intelligence community")
+  control C3: the row's words ending "in this" drawn: reported (Q:run: a quotation that ends "in this")
+  control W2: the sentence whole with one word turned (the slash join finds the true words only): reported (W:whole: not on publication-030 p. 1)
+  control Q2: a row's quotation is never looked for with the slash join: reported (Q:run: not on publication-030 p. 1)
+  control C3: a card line quoting words that end "in this": reported (c2.cardwords14: draws words ending "in this")
+  control GL: SOLIC glossed: reported (c4.cardwords26: 'SOLIC:')
+  control GL: DTRA glossed: reported (c1.cardwords07: 'DTRA (')
+  control GL: SP glossed: reported (c3.cardwords27: 'SP (')
+  control GL: RIG glossed: reported (c1.cardwords07: 'RIG:')
+  control TP: the Tampa trip said to be SOCOM: reported (c5.cardwords10: Tampa beside SOCOM: 'The trip to Tampa was the visit to USSOCOM.')
+  control TP: the visit said to have taken place: reported (c5.cardwords10: the visit said done: 'The visit took place early in 2023.')
+  control TP: the visit said done in one word: reported (c5.cardwords10: the visit said done: 'Vera Zakem visited.')
+  control YR: the conference year printed against the correction: reported (c1.cardwords07: the conference printed as 2023 outside a quotation of the subject)
+  control YR: a quotation cut from the subject to give the year: reported (c1.cardwords07: a quotation that gives the conference as 2023 and is not the subject as it stands)
+  control H: a headline without its year: reported (c5.headline04: no year)
+  control N: a name without its table line: reported (N:knudsen030: no line of the names table and no waiting flag)
+  control N: a role altered on the card: reported (c2.role07: does not draw 'CMC Director')
+  control N: a role no page gives: reported (R:zakem190: role part 'Chief Information Officer' not on batch-2-190 p. 1)
+  control N: a name altered by one letter: reported (N:parzik079: 'Diana Parzick' not on publication-079 p. 3)
+  control N: a surname drawn outside a name element: reported (c3.cardwords27: Karan outside a name element and with no name claim)
+  control T: a posted title shortened: reported (T:publication-079: not the posted title)
+  control T: the conference file given another title: reported (T:batch-2-073: not the posted title)
+  control D: a date changed by one day: reported (D:d0511: May 12, 2022 is not the printed Wed, May 11, 2022 at 2:08 PM)
+  control D: a date line no page prints: reported (D:d1217: 'Friday, December 17, 2021 at 10:14:12 AM' not on its page in its date line)
+  control D: a date in figures moved by one day: reported (D:d1031: Oct. 30, 2022 is not the printed DATE: 10/31/2022)
+  control D: a date in figures the page does not print: reported (D:d0306: '3/7/2023' not on its page)
+  control KW: the card's words without their claim: reported (c4.cardwords26: the card's words without a card-words claim)
+  control PR: a pronoun for a person: reported (c2.cardwords14: 'She')
+  control PR: a pronoun for the drafter: reported (c5.cardwords10: 'His')
+  control P: USAID said to have directed it: reported (c3.label05: 'directed')
+  control U: a row id drawn: reported (c3.cardwords27)
+  control U: a folder name drawn: reported (c1.cardwords07)
+  control V: an element without a claim: reported (c4.label05: no claim)
+  control D1: a held row (N-0247) back in data/rows.tsv: reported (data/rows.tsv holds N-0247, a row of the keepers' held table)
+  control D1: a held row (N-0173) back in data/rows.tsv: reported (data/rows.tsv holds N-0173, a row of the keepers' held table)
+  control OC: change 1, card 3: the earlier wording drawn again: reported (change 1: card 3 does not draw 'Neither page ties the letters SP to a name, and neither says whether the trip or')
+  control OC: change 2, card 2: the earlier wording drawn again: reported (change 2: card 2 does not draw 'Then a list of eight items, blacked out.')
+  control OC: change 3, card 2: the earlier wording drawn again: reported (change 3: card 2 does not draw "The list of the crew is blacked out. The e-mail's occasion is a welcome to a new")
+  control OC: change 1: one word of the after words turned: reported (change 1: card 3 does not draw 'Neither page ties the letters SP to a name, and neither says whether the trip or')
+  control OC: change 1: the source line without the memo: reported (change 1: card 3 does not draw 'Neither page ties the letters SP to a name, and neither says whether the trip or')
+  control OC: the words taken back, in another line: reported (c4.cardwords26: holds words the keepers took back: 'No page shows the trip')
+  control OC: SP said to be the Administrator: reported (change 1: card 3 does not draw 'Neither page ties the letters SP to a name, and neither says whether the trip or')
+  control OC: the memo of February 22, 2022 said to be the memo of the chat: reported (change 1: card 3 does not draw 'Neither page ties the letters SP to a name, and neither says whether the trip or')
+  CONTROL PASS: 65 of 65 changes reported
+
+pictures of the pack written at the top of OUT, byte for byte: 5 of 5; lines of the table of expected outputs that hold: 12 of 12
+files written or changed in the analysis copy: 0
