@@ -1,0 +1,225 @@
+{
+ "mast": "The USAID Files · Twitter in two of the files usaid.gov posted",
+ "foot": "Source: the files usaid.gov posted as the USAID Files, quoted word for word.",
+ "cards": [
+  {
+   "card": 1,
+   "form": "scene",
+   "big": true,
+   "kicker": "Twitter in a readout of a briefing of {d:d1207}, and in an undated USAID draft",
+   "type_px": {
+    "headline": 35,
+    "quote": 20.5,
+    "cardwords": 16,
+    "who": 16,
+    "label": 14,
+    "source": 12.5
+   },
+   "tight": true,
+   "headline": "An undated USAID draft: Twitter was seen as a relatively good performer on trust and safety {q:leadh}",
+   "boxes": [
+    {
+     "label": "December 7, 2022: a readout of a briefing by Alphabet; the file prints no writer",
+     "voice": "readout",
+     "who": [
+      [
+       "\"Alphabet Global Election Protection: Lessons Learned and Ongoing Efforts\"",
+       "W:head"
+      ],
+      [
+       " · ",
+       ""
+      ],
+      [
+       "d1207",
+       "d"
+      ]
+     ],
+     "items": [
+      [
+       "k",
+       "room",
+       [
+        [
+         "Attendees, as p. 1 lists them: State; USAID, ",
+         ""
+        ],
+        [
+         "zakem",
+         "p"
+        ],
+        [
+         "; DHS; Alphabet.",
+         ""
+        ]
+       ]
+      ],
+      [
+       "k",
+       "asker",
+       [
+        [
+         "Who asked about Twitter, the page does not say. It gives USAID no word on Twitter.",
+         ""
+        ]
+       ]
+      ],
+      [
+       "q",
+       "asked"
+      ],
+      [
+       "q",
+       "working"
+      ],
+      [
+       "il",
+       [
+        [
+         "q",
+         "if"
+        ],
+        [
+         "k",
+         "goes",
+         [
+          [
+           "it goes on,",
+           ""
+          ]
+         ]
+        ],
+        [
+         "q",
+         "may"
+        ]
+       ]
+      ]
+     ],
+     "src": [
+      "publication-085",
+      "1 and 4"
+     ]
+    },
+    {
+     "label": "Undated: a USAID draft; no writer printed",
+     "voice": "usaid",
+     "who": [
+      [
+       "batch-2-068",
+       "t"
+      ]
+     ],
+     "items": [
+      [
+       "il",
+       [
+        [
+         "k",
+         "clock",
+         [
+          [
+           "On p. 3 it speaks of",
+           ""
+          ]
+         ]
+        ],
+        [
+         "w",
+         "clock"
+        ]
+       ]
+      ],
+      [
+       "il",
+       [
+        [
+         "q",
+         "ex"
+        ],
+        [
+         "k",
+         "until",
+         [
+          [
+           "until",
+           ""
+          ]
+         ]
+        ],
+        [
+         "q",
+         "lead"
+        ],
+        [
+         "q",
+         "since"
+        ]
+       ]
+      ]
+     ],
+     "src": [
+      "batch-2-068",
+      "1 and 3"
+     ]
+    },
+    {
+     "label": "What the pages do not show",
+     "voice": "card",
+     "who": [],
+     "items": [
+      [
+       "k",
+       "nochange",
+       [
+        [
+         "No page of the files shows Google changing anything about Twitter.",
+         ""
+        ]
+       ]
+      ],
+      [
+       "k",
+       "notin",
+       [
+        [
+         "The draft's sentence on Twitter stands in no other file, and no page shows the draft approved. USAID's Agency Guidance on Information Integrity and Resilience, approved ",
+         ""
+        ],
+        [
+         "dappr",
+         "d"
+        ],
+        [
+         ", does not name Twitter.",
+         ""
+        ]
+       ]
+      ],
+      [
+       "k",
+       "noname",
+       [
+        [
+         "The files do not say who owns Twitter.",
+         ""
+        ]
+       ]
+      ],
+      [
+       "k",
+       "noask",
+       [
+        [
+         "No passage the files date after Oct. 27, 2022 shows USAID asking Twitter or X for anything.",
+         ""
+        ]
+       ]
+      ]
+     ],
+     "src": "K:eightk"
+    }
+   ]
+  }
+ ]
+}

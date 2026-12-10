@@ -1,0 +1,37 @@
+element	card	kind	text	claims	waiting	whose_words
+c1.mast01	1	mast	The USAID Files · Twitter in two of the files usaid.gov posted	F:The_USAID_Files_Twitter_in_two_of_the_fi		
+c1.kicker02	1	kicker	Twitter in a readout of a briefing of December 7, 2022, and in an undated USAID draft	D:d1207 F:Twitter_in_a_readout_of_a_briefing_of_d		
+c1.headline03	1	headline	"An undated USAID draft: Twitter was seen as a relatively good performer on trust and safety ""until new leadership cut most of its trust and safety staff."""	Q:leadh F:An_undated_USAID_draft_Twitter_was_seen		
+c1.label04	1	label	December 7, 2022: a readout of a briefing by Alphabet; the file prints no writer	Q:asked Q:working Q:if Q:may		readout
+c1.to05	1	to	"""Alphabet Global Election Protection: Lessons Learned and Ongoing Efforts"""	W:head		
+c1.who06	1	who	 · 	Q:asked Q:working Q:if Q:may		
+c1.date07	1	date	December 7, 2022	D:d1207		
+c1.cardwords08	1	cardwords	Attendees, as p. 1 lists them: State; USAID, 	K:room		
+c1.name09	1	name	Vera Zakem,	N:zakem R:zakem		
+c1.role10	1	role	DDI/DRG: Senior Technology and Policy Advisor	R:zakem		
+c1.cardwords11	1	cardwords	; DHS; Alphabet.	K:room		
+c1.cardwords12	1	cardwords	Who asked about Twitter, the page does not say. It gives USAID no word on Twitter.	K:asker		
+c1.quote13	1	quote	"""When asked about Twitter, specifically, Google stated they are working through what is actually happening vs. the noise."""	Q:asked		readout
+c1.quote14	1	quote	"""From their view, the product still seems to be working."""	Q:working		readout
+c1.quote15	1	quote	"""If Twitter takes internal moderation and reviews a ""different way"" for elections,"""	Q:if		readout
+c1.cardwords16	1	cardwords	it goes on,	K:goes		
+c1.quote17	1	quote	"""there may be consideration to revisit Twitter's inclusion in the Google search ""carousel"" updating process."""	Q:may		readout
+c1.source18	1	source	12072022 Alphabet Global Election Protection Efforts and Lessons Learned, pp. 1 and 4	T:publication-085		
+c1.label19	1	label	Undated: a USAID draft; no writer printed	Q:ex Q:lead Q:since		usaid
+c1.title20	1	title	IIR Mission Guidance: Trust and Safety Section (Draft)	T:batch-2-068		
+c1.cardwords21	1	cardwords	On p. 3 it speaks of	K:clock		
+c1.quote_page22	1	quote_page	"""the Murthy v. Missouri case currently pending with the U.S. Supreme Court"""	W:clock		
+c1.quote23	1	quote	"""For example, Twitter had a reputation for being a relatively good performer among its social media peers on trust and safety issues"""	Q:ex		usaid_draft
+c1.cardwords24	1	cardwords	until	K:until		
+c1.quote25	1	quote	"""new leadership cut most of its trust and safety staff."""	Q:lead		usaid_draft
+c1.quote26	1	quote	"""Since then, civil society groups have documented a significant increase in hate speech and information integrity issues on the platform."""	Q:since		usaid_draft
+c1.source27	1	source	IIR Mission Guidance: Trust and Safety Section (Draft), pp. 1 and 3	T:batch-2-068		
+c1.label28	1	label	What the pages do not show	K:nochange K:notin K:noname K:noask		card
+c1.cardwords29	1	cardwords	No page of the files shows Google changing anything about Twitter.	K:nochange		
+c1.cardwords30	1	cardwords	The draft's sentence on Twitter stands in no other file, and no page shows the draft approved. USAID's Agency Guidance on Information Integrity and Resilience, approved 	K:notin		
+c1.date31	1	date	May 9, 2024	D:dappr		
+c1.cardwords32	1	cardwords	, does not name Twitter.	K:notin		
+c1.cardwords33	1	cardwords	The files do not say who owns Twitter.	K:noname		
+c1.cardwords34	1	cardwords	No passage the files date after Oct. 27, 2022 shows USAID asking Twitter or X for anything.	K:noask O:os1		
+c1.source35	1	source	Oct. 27, 2022 is the day Twitter's own Form 8-K, filed Oct. 31, 2022, gives for the close of its merger. It is not from the USAID files.	K:eightk O:os1		
+c1.foot36	1	foot	Source: the files usaid.gov posted as the USAID Files, quoted word for word.	F:Source_the_files_usaid_gov_posted_as_the		

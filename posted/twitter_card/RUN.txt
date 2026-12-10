@@ -1,0 +1,89 @@
+RUN.txt: the trial of posted/twitter_card/ (paths: <trial> the trial folder, <data> the data repository, <python> a Python with playwright 1.62.0)
+started 2026-12-10T20:46:10Z; the command ended 2026-12-10T20:46:11Z; the checks ended 2026-12-10T20:46:12Z (clock: date -u)
+<trial>/analysis: an otherwise empty folder holding a copy of this pack at posted/twitter_card/ (without RUN.txt, PACK.tsv and SHA256SUMS.txt), made read-only before the command
+<data>: the data repository, read-only use
+browser: Google Chrome 158.0.8127.88 
+environment of the shell (all of it): PATH=<python>/bin:/usr/bin:/bin HOME=<trial>/home TMPDIR=<trial>/tmp ANALYSIS=<trial>/analysis DATA=<data> OUT=<trial>/out
+
+the command, as written in REPRODUCE.md ("## The command"), run with bash -e:
+  python3 -I -B "$ANALYSIS/posted/twitter_card/build/build_cards.py" --data "$DATA" --out "$OUT/cards" --png --browser chrome
+  (cd "$OUT" && sha256sum -c "$ANALYSIS/posted/twitter_card/build/EXPECTED.sha256")
+  cp "$OUT/cards/card-1.png" "$OUT/twitter_card_01.png"
+  cmp "$OUT/cards/card-1.png" "$ANALYSIS/posted/twitter_card/twitter_card_01.png"
+exit status 0
+its output:
+  cards 1; elements 36; claims 31
+  captured with google-chrome 158.0.8127.88: card-1.png 3000x3000
+  cards/card-1.html: OK
+  cards/elements.tsv: OK
+  cards/claims.tsv: OK
+  cards/card-1.png: OK
+
+the check, as written in REPRODUCE.md ("## How to check every element"), run with bash -e:
+  python3 -I -B "$ANALYSIS/posted/twitter_card/check_figure.py" --data "$DATA"
+  python3 -I -B "$ANALYSIS/posted/twitter_card/check_figure.py" --data "$DATA" --control
+exit status 0
+its output:
+  V: ok
+  Q1: ok
+  Q2: ok
+  Q3: ok
+  Q4: ok
+  W: ok
+  K: ok
+  X: ok
+  H: ok
+  N: ok
+  T: ok
+  D: ok
+  W2: ok
+  KW: ok
+  PR: ok
+  U: ok
+  O: ok
+  CHECK PASS 36 elements
+  reported by W: the condition cut from Google's remark (M-0454: its drawn quotations, joined in order, do not give the passage whole)
+  reported by X: the marking "(SBU)" drawn (c1.quote13: the marking "(SBU)", struck through on the page: '(SBU) "When asked about Twitter, speci)
+  reported by X: a name put beside "new leadership" (Twitter's owner) (c1.quote25: a name beside "new leadership": ['Elon Musk'])
+  reported by X: a name put beside "new leadership" in the headline (c1.headline03: a name beside "new leadership": ['Jack Dorsey'])
+  reported by W: the draft's second sentence without the first (M-0049: its drawn quotations, joined in order, do not give the passage whole)
+  reported by X: a count on the card (c1.planted: a number that is no date and no page: 'The files hold 75 passages that name Twitter.')
+  reported by X: a line that USAID asked Twitter for something (c1.planted: a line that USAID asked for something: 'USAID asked Twitter to restore its staff.')
+  reported by X: a line that the government pressured Twitter (c1.planted: a word of threat or pressure: 'The government pressured Twitter.')
+  reported by X: a gloss of the carousel (c1.planted: a gloss of the carousel outside its quotation: 'The carousel is the box of news at the t)
+  reported by X: the readout said to be USAID's (c1.label04: whose readout it is: "December 7, 2022: USAID's readout of a briefing by Alphabet;")
+  reported by X: a year put on the undated draft (c1.label19: a number that is no date and no page: 'Undated, from 2023: a USAID draft; no writer prin)
+  reported by Q1: one word of a quotation altered (Q:may: not inside the quotation of the checked passage M-0454)
+  reported by Q1: a quotation pointed at the other passage (Q:since: not inside the quotation of the checked passage M-0454)
+  reported by Q2: a quotation pointed at another page (Q:asked: not on publication-085 p. 3)
+  reported by Q3: a quotation run past 25 words (Q:since: 30 words)
+  reported by Q4: words in quotation marks that no claim carries (c1.cardwords12: 'we asked them' has no quotation claim)
+  reported by K: the draft's words drawn as the readout's (c1.quote26: drawn as readout, but M-0049 is 'usaid_draft')
+  reported by K: the readout in the box of the draft (c1.label04: a box of the voice usaid over words that are ['readout'])
+  reported by H: a headline with no year and not undated (c1.headline03: no year and not undated)
+  reported by N: a name on a page that does not print it (N:zakem: 'Vera Zakem' not on publication-085 p. 4)
+  reported by N: a role that is not the printed one (R:zakem: role 'Chief Digital Democracy and Rights Officer' not as printed on publication-085 p. 1)
+  reported by T: a title not the posted one (T:batch-2-068: not the posted title)
+  reported by D: a date not the printed day (D:d1207: December 8, 2022 is not the printed December 7, 2022)
+  reported by W2: page words not on their page (W:clock: not on batch-2-068 p. 1)
+  reported by KW: the card's own words without a claim (c1.cardwords12: the card's own words without a card-words claim)
+  reported by PR: a pronoun for a person (c1.cardwords12: 'she')
+  reported by U: a row id drawn (c1.source27)
+  reported by V: a claim cited that does not exist (c1.cardwords12: K:nothing)
+  reported by X: the earlier mast: "Twitter in two files" (c1.mast01: the files said to be two (the text of more files names Twitter): 'The USAID Files · Twitt)
+  reported by X: the earlier line of those present: "In the room ... bureaus of State" (c1.cardwords08: a room no page names: 'In the room, as p. 1 lists it: bureaus of State; USAID, ')
+  reported by X: the earlier line of the draft's time: "Its only clock" (c1.cardwords21: "only" of the draft's time: 'Its only clock, on p. 3:')
+  reported by X: the earlier line on the guidance: "not in the approved guidance" (c1.cardwords30: a tie of the draft to the approved guidance that no page makes: "The draft's sentenc)
+  reported by O: the day changed to Oct. 28 on the card (c1.cardwords34: 'Oct. 28, 2022' is no day the cited sentences of the source print and not the day fi)
+  reported by O: the name taken out of the filing's cited sentence (os1: a cited sentence is not in the saved file: 'Parent is majority-owned and controlled.')
+  reported by O: the saved filing changed by one byte (os1: the saved file is not the sha256 the row gives)
+  reported by O: a line on the filing's day that cites no row of the outside sources (c1.cardwords34: rests on a source outside the files and cites none)
+  reported by O: the filing's row pointed at a file that is not saved (os1: no saved file 'data/outside_sources/missing.htm')
+  reported by O: the filing named "Form 8-K of Oct. 31, 2022" on the card (elements: a filing named "Form 8-K of" a day it does not print (the day filed is named as "filed"))
+  reported by O: the filing named "Form 8-K of Oct. 31, 2022" in REPRODUCE.md (REPRODUCE.md: a filing named "Form 8-K of" a day it does not print (the day filed is named as "filed)
+  reported by O: the day filed changed in the saved list of filings (os2: the saved file is not the sha256 the row gives)
+  reported by O: the filing's row given a day filed that no saved list gives (os1: its day filed rests on no saved list of filings for its accession number)
+  CONTROL PASS: 41 of 41 changes reported
+
+pictures of the pack written at the top of OUT, byte for byte: 1 of 1; lines of the table of expected outputs that hold: 4 of 4
+files written or changed in the analysis copy: 0
