@@ -1,0 +1,732 @@
+{
+ "mast": "The USAID Files · USAID and the tech platforms, 2013 to 2024",
+ "foot": "Source: the {n_files} files usaid.gov posted as the USAID Files. USAID of 2013 to 2024 in its own files, quoted word for word.",
+ "cards": [
+  {
+   "card": 1,
+   "form": "overview",
+   "kicker": "The checked passages of USAID's files on Meta, Google, Twitter and Microsoft, {y0} to {y1}",
+   "headline": "In 2024 USAID wrote its own staff a rule: they {q:ruleh}",
+   "totals": [
+    [
+     "n_pass",
+     "checked passages"
+    ],
+    [
+     "n_runs",
+     "distinct runs of words"
+    ],
+    [
+     "n_docs",
+     "files"
+    ]
+   ],
+   "co_label": "The passages, by the company they name",
+   "bar_label": "The passages, by the year their file prints for them",
+   "quotes": [
+    {
+     "heading": "May 2013: Facebook, if another Arab Spring came",
+     "q": "arab",
+     "p": "parker",
+     "d": "d13p"
+    },
+    {
+     "heading": "April 2023: notes of a U.S. government call with YouTube",
+     "q": "examples",
+     "d": "d0823"
+    },
+    {
+     "heading": "April 2024: the rule in the guidance, approved on May 9",
+     "q": "rule",
+     "d": "dmemo"
+    }
+   ],
+   "foot2": "Counted: {n_pass} passages (each place the words stand, once). A passage can name several companies, or none of these four. Google counts YouTube, Meta counts Facebook. Year: the year the file prints for the passage, on its page or another."
+  },
+  {
+   "card": 2,
+   "form": "scene",
+   "kicker": "Requests to Facebook in 2013 and 2022, and USAID's lawyers' rule as it stood in Sept. 2024",
+   "headline": "In 2013 a USAID team sent Facebook a list of {q:offh}",
+   "type_px": {
+    "headline": 37,
+    "quote": 21.5,
+    "cardwords": 16.5,
+    "who": 16,
+    "label": 14
+   },
+   "boxes": [
+    {
+     "label": "Sri Lanka, 2013: a USAID official's own words",
+     "voice": "usaid",
+     "who": [
+      [
+       "mcspedon",
+       "p"
+      ],
+      [
+       ", USAID · ",
+       ""
+      ],
+      [
+       "d13",
+       "d"
+      ],
+      [
+       " · to ",
+       ""
+      ],
+      [
+       "parker",
+       "p"
+      ]
+     ],
+     "items": [
+      [
+       "il",
+       [
+        [
+         "k",
+         "lanka",
+         [
+          [
+           "The first talk was on",
+           ""
+          ]
+         ]
+        ],
+        [
+         "q",
+         "hate"
+        ]
+       ]
+      ],
+      [
+       "il",
+       [
+        [
+         "k",
+         "lanka",
+         [
+          [
+           "The Sri Lanka team has sent Facebook",
+           ""
+          ]
+         ]
+        ],
+        [
+         "q",
+         "off"
+        ]
+       ]
+      ],
+      [
+       "q",
+       "counter"
+      ],
+      [
+       "k",
+       "lanka0",
+       [
+        [
+         "No page of the files says what Facebook did with the list.",
+         ""
+        ]
+       ]
+      ]
+     ],
+     "src": [
+      "publication-174",
+      "1-2"
+     ]
+    },
+    {
+     "label": "Sudan, 2022: a USAID official's own words to Facebook",
+     "voice": "usaid",
+     "who": [
+      [
+       "nealon",
+       "p"
+      ],
+      [
+       " · ",
+       ""
+      ],
+      [
+       "dsud",
+       "d"
+      ]
+     ],
+     "items": [
+      [
+       "k",
+       "sud",
+       [
+        [
+         "The e-mail says a Facebook post had named 38 staff of USAID's partner Chemonics, with a picture, falsely accusing them of being CIA operatives, and that this put them in danger:",
+         ""
+        ]
+       ]
+      ],
+      [
+       "q",
+       "down"
+      ],
+      [
+       "q",
+       "russ"
+      ],
+      [
+       "k",
+       "sudend",
+       [
+        [
+         "What became of it: by Aug. 19, 2022 the post was down. Who took it down was unclear, the USAID update says; Facebook had it under review.",
+         ""
+        ]
+       ]
+      ]
+     ],
+     "src": [
+      [
+       "publication-240",
+       1
+      ],
+      [
+       "publication-181",
+       1
+      ]
+     ]
+    },
+    {
+     "label": "The rule by Sept. 27, 2024: USAID's lawyers (GC)",
+     "voice": "counsel",
+     "who": [],
+     "items": [
+      [
+       "q",
+       "only"
+      ],
+      [
+       "q",
+       "clear"
+      ]
+     ],
+     "src": [
+      "publication-105",
+      4
+     ]
+    }
+   ]
+  },
+  {
+   "card": 3,
+   "form": "scene",
+   "big": true,
+   "kicker": "Who flags posts to Meta and YouTube: two e-mail threads of 2022",
+   "type_px": {
+    "headline": 40,
+    "quote": 23,
+    "cardwords": 18,
+    "who": 17,
+    "label": 15
+   },
+   "headline": "2022, an adviser at Internews to USAID: {q:sure}",
+   "boxes": [
+    {
+     "label": "March 2022, to USAID: Facebook's own words",
+     "voice": "company",
+     "who": [
+      [
+       "luff",
+       "p2"
+      ],
+      [
+       " of Facebook · ",
+       "K:luffwho"
+      ],
+      [
+       "dluff",
+       "d"
+      ]
+     ],
+     "items": [
+      [
+       "k",
+       "tp",
+       [
+        [
+         "Trusted Partners are outside groups with a faster channel for reporting posts to Facebook.",
+         ""
+        ]
+       ]
+      ],
+      [
+       "q",
+       "four"
+      ],
+      [
+       "q",
+       "many"
+      ]
+     ],
+     "src": [
+      "publication-211",
+      "5-6"
+     ]
+    },
+    {
+     "label": "August 2022: a USAID official on YouTube",
+     "voice": "usaid",
+     "who": [
+      [
+       "machleder",
+       "pr:machleder3"
+      ],
+      [
+       ", USAID",
+       ""
+      ]
+     ],
+     "items": [
+      [
+       "il",
+       [
+        [
+         "k",
+         "mach",
+         [
+          [
+           "YouTube said, of local groups to serve as its flaggers, that",
+           ""
+          ]
+         ]
+        ],
+        [
+         "q",
+         "list"
+        ]
+       ]
+      ]
+     ],
+     "src": [
+      "publication-141",
+      "2-3"
+     ]
+    },
+    {
+     "label": "The answer: an Internews adviser's own words",
+     "voice": "partner",
+     "who": [
+      [
+       "copeland",
+       "p"
+      ],
+      [
+       ", Internews · ",
+       "K:cop",
+       ", Internews · "
+      ],
+      [
+       "dcop",
+       "d"
+      ]
+     ],
+     "items": [
+      [
+       "k",
+       "intpart",
+       [
+        [
+         "Internews was the implementer of USAID's Media Program in Ukraine, set for 2018 to 2023.",
+         ""
+        ]
+       ]
+      ],
+      [
+       "q",
+       "mon"
+      ],
+      [
+       "q",
+       "suref"
+      ],
+      [
+       "k",
+       "copend",
+       [
+        [
+         "What became of it: Internews was not ready to send YouTube the contacts.",
+         ""
+        ]
+       ]
+      ],
+      [
+       "k",
+       "copend2",
+       [
+        [
+         "Its report then faulted Meta's program. Meta cut its ties with Internews, a USAID adviser wrote in April 2024.",
+         ""
+        ]
+       ]
+      ]
+     ],
+     "src": [
+      [
+       "publication-141",
+       1
+      ],
+      [
+       "publication-003",
+       33
+      ],
+      [
+       "publication-172",
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "card": 4,
+   "form": "scene",
+   "big": true,
+   "kicker": "A draft agenda for a meeting with Meta on Burma and Bangladesh, set for {d:d1304}",
+   "type_px": {
+    "headline": 38,
+    "quote": 23,
+    "cardwords": 18,
+    "who": 17,
+    "label": 15
+   },
+   "headline": "2023, USAID's lawyers: if it goes to Meta, this question implies the aim is {q:pressh} their rules",
+   "boxes": [
+    {
+     "label": "The draft's question",
+     "voice": "usaid",
+     "who": [
+      [
+       "From the Burma team of USAID and State",
+       "K:draft",
+       "From the Burma team of USAID and State"
+      ]
+     ],
+     "items": [
+      [
+       "q",
+       "incent"
+      ],
+      [
+       "k",
+       "draft",
+       [
+        [
+         "It is for cases with no FCC regulation or federal statute. The draft lists it among its internal questions.",
+         ""
+        ]
+       ]
+      ]
+     ],
+     "src": [
+      "publication-103",
+      6
+     ]
+    },
+    {
+     "label": "The comment beside it, for USAID's lawyers",
+     "voice": "counsel",
+     "who": [
+      [
+       "USAID/GC, the Office of the General Counsel; no writer or date printed",
+       "K:com",
+       "USAID/GC, the Office of the General Counsel; no writer or date printed"
+      ]
+     ],
+     "items": [
+      [
+       "k",
+       "com",
+       [
+        [
+         "Is the question internal, or for Meta? If for Meta, serious concerns:",
+         ""
+        ]
+       ]
+      ],
+      [
+       "il",
+       [
+        [
+         "k",
+         "com3",
+         [
+          [
+           "it implies that the purpose",
+           ""
+          ]
+         ]
+        ],
+        [
+         "q",
+         "press"
+        ],
+        [
+         "k",
+         "com3",
+         [
+          [
+           "their community standards and fair use policies.",
+           ""
+          ]
+         ]
+        ]
+       ]
+      ],
+      [
+       "k",
+       "com2",
+       [
+        [
+         "Its last clause, the comment says, implies an end run around the usual regulatory process.",
+         ""
+        ]
+       ]
+      ]
+     ],
+     "src": [
+      "publication-103",
+      6
+     ]
+    },
+    {
+     "label": "One week later, the same pilot: notes of a call with YouTube",
+     "voice": "usaid",
+     "who": [
+      [
+       "d0823",
+       "d"
+      ]
+     ],
+     "items": [
+      [
+       "k",
+       "yt2",
+       [
+        [
+         "After a call with Meta, State and USAID asked YouTube how it makes its decisions. No question there asks it to change its rules. The notes say:",
+         ""
+        ]
+       ]
+      ],
+      [
+       "q",
+       "examples"
+      ],
+      [
+       "k",
+       "yt3",
+       [
+        [
+         "The next line, on examples from the NCTC, urges care that this not be read as the U.S. government asking for removals.",
+         ""
+        ]
+       ]
+      ]
+     ],
+     "src": [
+      "publication-130",
+      "1-8"
+     ]
+    }
+   ]
+  },
+  {
+   "card": 5,
+   "form": "scene",
+   "big": true,
+   "kicker": "USAID e-mails of April and May 2024 on Meta's Trusted Partners Program (TPP)",
+   "type_px": {
+    "headline": 38,
+    "quote": 22.5,
+    "cardwords": 17.5,
+    "who": 17,
+    "label": 15
+   },
+   "headline": "2024, a USAID lawyer: {q:coer}",
+   "boxes": [
+    {
+     "label": "What the staff wanted: a USAID official's own words",
+     "voice": "usaid",
+     "who": [
+      [
+       "burgi",
+       "pr:burgi3"
+      ],
+      [
+       " · ",
+       ""
+      ],
+      [
+       "d2404",
+       "d"
+      ]
+     ],
+     "items": [
+      [
+       "k",
+       "ask",
+       [
+        [
+         "Internews had faulted the program that lets chosen groups report posts to Meta. On April 9, 2024 USAID staff asked Meta about it.",
+         ""
+        ]
+       ]
+      ],
+      [
+       "k",
+       "ask2",
+       [
+        [
+         "The answer was a bit unsatisfactory, the e-mail says. Once they knew more:",
+         ""
+        ]
+       ]
+      ],
+      [
+       "q",
+       "longer"
+      ]
+     ],
+     "src": [
+      [
+       "publication-205",
+       "1-3"
+      ],
+      [
+       "publication-172",
+       3
+      ]
+     ]
+    },
+    {
+     "label": "The warning: a USAID lawyer's own words",
+     "voice": "counsel",
+     "who": [
+      [
+       "ayogu",
+       "p"
+      ],
+      [
+       " · ",
+       ""
+      ],
+      [
+       "d3004",
+       "d"
+      ]
+     ],
+     "items": [
+      [
+       "il",
+       [
+        [
+         "k",
+         "risk",
+         [
+          [
+           "USAID needs to",
+           ""
+          ]
+         ]
+        ],
+        [
+         "q",
+         "tread"
+        ]
+       ]
+      ],
+      [
+       "il",
+       [
+        [
+         "k",
+         "risk",
+         [
+          [
+           "If USAID asks nothing new, the risk is that",
+           ""
+          ]
+         ]
+        ],
+        [
+         "q",
+         "coer"
+        ]
+       ]
+      ]
+     ],
+     "src": [
+      "publication-172",
+      1
+     ]
+    },
+    {
+     "label": "What became of it: USAID officials' own words",
+     "voice": "usaid",
+     "who": [
+      [
+       "zakem",
+       "pr:zakem7"
+      ],
+      [
+       " · ",
+       ""
+      ],
+      [
+       "d3004z",
+       "d"
+      ]
+     ],
+     "items": [
+      [
+       "q",
+       "comf"
+      ]
+     ],
+     "who2": [
+      [
+       "burgi",
+       "p2"
+      ],
+      [
+       " · ",
+       ""
+      ],
+      [
+       "d0305",
+       "d"
+      ]
+     ],
+     "items2": [
+      [
+       "q",
+       "room"
+      ]
+     ],
+     "src": [
+      [
+       "publication-172",
+       1
+      ],
+      [
+       "publication-205",
+       1
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,152 @@
+id	kind	value	passage	document	page	where	printed_as	basis
+C:n_pass	count	1675						passages of data/rows.tsv (column passage), each counted once
+C:n_runs	count	1586						distinct runs of words (column run) of those passages
+C:n_docs	count	206						the files those rows stand in
+C:y0	count	2013						the first year a passage's rows print (column date_printed)
+C:y1	count	2024						the last year a passage prints
+F:The_USAID_Files_USAID_and_the_tech_platf	fixed	The USAID Files · USAID and the tech platforms, 2013 to 2024						cards.json
+C:cards	count	5						cards.json: the number of cards
+F:The_checked_passages_of_USAID_s_files_on	fixed	The checked passages of USAID's files on Meta, Google, Twitter and Microsoft, {y0} to {y1}						cards.json
+Q:ruleh	quote	cannot publicly or privately pressure a social media company	M-0025	batch-2-030	8			word for word inside this checked passage's quotation (data/rows.tsv) and on its page (DATA table pages)
+F:In_2024_USAID_wrote_its_own_staff_a_rule	fixed	In 2024 USAID wrote its own staff a rule: they {q:ruleh}						cards.json
+F:checked_passages	fixed	checked passages						cards.json
+F:distinct_runs_of_words	fixed	distinct runs of words						cards.json
+F:files	fixed	files						cards.json
+F:The_passages_by_the_company_they_name	fixed	The passages, by the company they name						cards.json
+C:co_Meta	count	1040						passages any row of which names Meta (column company)
+F:Meta	fixed	Meta						cards.json
+C:co_Google	count	549						passages any row of which names Google (column company)
+F:Google	fixed	Google						cards.json
+C:co_Twitter	count	75						passages any row of which names Twitter (column company)
+F:Twitter	fixed	Twitter						cards.json
+C:co_Microsoft	count	32						passages any row of which names Microsoft (column company)
+F:Microsoft	fixed	Microsoft						cards.json
+F:The_passages_by_the_year_their_file_prin	fixed	The passages, by the year their file prints for them						cards.json
+C:y_all_2013	count	22						passages whose rows all print the one year 2013
+F:13	fixed	'13						cards.json
+C:y_all_2014	count	0						passages whose rows all print the one year 2014
+F:14	fixed	'14						cards.json
+C:y_all_2015	count	0						passages whose rows all print the one year 2015
+F:15	fixed	'15						cards.json
+C:y_all_2016	count	1						passages whose rows all print the one year 2016
+F:16	fixed	'16						cards.json
+C:y_all_2017	count	1						passages whose rows all print the one year 2017
+F:17	fixed	'17						cards.json
+C:y_all_2018	count	5						passages whose rows all print the one year 2018
+F:18	fixed	'18						cards.json
+C:y_all_2019	count	2						passages whose rows all print the one year 2019
+F:19	fixed	'19						cards.json
+C:y_all_2020	count	9						passages whose rows all print the one year 2020
+F:20	fixed	'20						cards.json
+C:y_all_2021	count	255						passages whose rows all print the one year 2021
+F:21	fixed	'21						cards.json
+C:y_all_2022	count	677						passages whose rows all print the one year 2022
+F:22	fixed	'22						cards.json
+C:y_all_2023	count	196						passages whose rows all print the one year 2023
+F:23	fixed	'23						cards.json
+C:y_all_2024	count	142						passages whose rows all print the one year 2024
+F:24	fixed	'24						cards.json
+C:y_all_none	count	365						passages whose rows print no one year
+F:no_one_year	fixed	no one year						cards.json
+F:May_2013_Facebook_if_another_Arab_Spring	fixed	May 2013: Facebook, if another Arab Spring came						cards.json
+Q:arab	quote	an excellent relationship if we should find ourselves in anything like another arab spring.	M-1311	publication-174	1			word for word inside this checked passage's quotation (data/rows.tsv) and on its page (DATA table pages)
+N:parker	name	Nealin Parker		publication-174	1	the signature of the e-mail of May 1, 2013	Nealin Parker	NAMES line 496: Nealin Parker | Director (Acting) | publication-174 p. 1
+R:parker	role	Director (Acting), Office of Transition Initiatives		publication-174	1	the signature of the e-mail of May 1, 2013	Director (Acting)	NAMES line 496: Nealin Parker | Director (Acting) | publication-174 p. 1
+D:d13p	date	May 1, 2013		publication-174	1	On Wed, May 1, 2013 at 8:58 PM, Nealin Parker	Wed, May 1, 2013 at 8:58 PM	the date line as the page prints it
+T:publication-174	title	Re: Fw Facebook communication		publication-174				documents.title_on_usaid_gov
+F:April_2023_notes_of_a_U_S_government_cal	fixed	April 2023: notes of a U.S. government call with YouTube						cards.json
+Q:examples	quote	It's useful for YouTube to have concrete examples (e.g. channels / content) of what State / USAID finds most problematic	M-0967	publication-130	8			word for word inside this checked passage's quotation (data/rows.tsv) and on its page (DATA table pages)
+D:d0823	date	April 20, 2023		publication-130	1	April 20, 2023	April 20, 2023	the date line as the page prints it
+T:publication-130	title	Notes from YouTube Call on Violence and Atrocity Prevention (April 20, 2023)		publication-130				documents.title_on_usaid_gov
+F:April_2024_the_rule_in_the_guidance_appr	fixed	April 2024: the rule in the guidance, approved on May 9						cards.json
+Q:rule	quote	USAID staff cannot publicly or privately pressure a social media company into a specific course of action	M-0025	batch-2-030	8			word for word inside this checked passage's quotation (data/rows.tsv) and on its page (DATA table pages)
+D:dmemo	date	April 10, 2024		batch-2-030	8	[April 10, 2024] 8	April 10, 2024	the date line as the page prints it
+T:batch-2-030	title	Action Memo: Agency Information Integrity and Resilience Guidance (Approved)		batch-2-030				documents.title_on_usaid_gov
+F:Counted_n_pass_passages_each_place_the_w	fixed	Counted: {n_pass} passages (each place the words stand, once). A passage can name several companies, or none of these four. Google counts YouTube, Meta counts Facebook. Year: the year the file prints for the passage, on its page or another.						cards.json
+C:n_files	count	459						DATA table documents
+F:Source_the_n_files_files_usaid_gov_poste	fixed	Source: the {n_files} files usaid.gov posted as the USAID Files. USAID of 2013 to 2024 in its own files, quoted word for word.						cards.json
+F:Requests_to_Facebook_in_2013_and_2022_an	fixed	Requests to Facebook in 2013 and 2022, and USAID's lawyers' rule as it stood in Sept. 2024						cards.json
+Q:offh	quote	offenders for Facebook to remove	M-2623	publication-174	2			word for word inside this checked passage's quotation (data/rows.tsv) and on its page (DATA table pages)
+F:In_2013_a_USAID_team_sent_Facebook_a_lis	fixed	In 2013 a USAID team sent Facebook a list of {q:offh}						cards.json
+Q:hate	quote	the use of Facebook to spread anti-Muslim hate speech.	M-2622	publication-174	2			word for word inside this checked passage's quotation (data/rows.tsv) and on its page (DATA table pages)
+Q:off	quote	a list (in most egregious order) of offenders for Facebook to remove after it is determined that the content violates their terms of use.	M-2623	publication-174	2			word for word inside this checked passage's quotation (data/rows.tsv) and on its page (DATA table pages)
+Q:counter	quote	we are hoping to get to a second stage, utilizing Facebook to create counter narratives.	M-1316	publication-174	2			word for word inside this checked passage's quotation (data/rows.tsv) and on its page (DATA table pages)
+K:lanka	card	The first talk was on		publication-174	2	"The page prints: ""The Sri Lanka team has sent Facebook"", then the words quoted"		the card's own words: what the page says where no checked passage carries the line
+K:lanka0	card	No page of the files says what Facebook did with the list.		publication-174	2	"The page prints the Sri Lanka line once; the e-mail of May 1, 2013 gives no reply from Facebook. Searched: ""sri lanka"" beside facebook, remove or offender in the text of all the files: this page alone (and one caption on another subject); control: ""meta"" is found in 96 files"		the card's own words: what the page says where no checked passage carries the line
+N:mcspedon	name	Joseph McSpedon		publication-174	1	the From line; no title printed	From: McSpedon, Joseph	NAMES line 498: McSpedon, Joseph | not printed | publication-174 p. -
+D:d13	date	May 1, 2013		publication-174	1	Sent: Wednesday, May 01, 2013 03:45 PM	Wednesday, May 01, 2013 03:45 PM	the date line as the page prints it
+Q:down	quote	we are requesting assistance in getting the post taken down immediately	M-1990	publication-240	1			word for word inside this checked passage's quotation (data/rows.tsv) and on its page (DATA table pages)
+Q:russ	quote	It appears to be a Russian disinformation page, but we don't have confirmation yet.	M-1990	publication-240	1			word for word inside this checked passage's quotation (data/rows.tsv) and on its page (DATA table pages)
+K:sud	card	The e-mail says a Facebook post had named 38 staff of USAID's partner Chemonics, with a picture, falsely accusing them of being CIA operatives, and that this put them in danger:		publication-240	1	"The page prints: ""someone in Sudan just published a Facebook post (link below) with the full names, and a picture, of 38 of USAID's implementing partner (Chemonics) staff in Sudan, falsely accusing them of being CIA operatives due to their affiliation with USAID""; ""This accusation put our staff in immediate danger""; To: two fb.com addresses"		the card's own words: what the page says where no checked passage carries the line
+K:sudend	card	What became of it: by Aug. 19, 2022 the post was down. Who took it down was unclear, the USAID update says; Facebook had it under review.		publication-181	1	"The page prints, Fri, Aug 19, 2022: ""the facebook post was thankfully taken down! It's unclear who took it down, but we know that it was under review by facebook."""		the card's own words: what the page says where no checked passage carries the line
+N:nealon	name	Maureen Nealon		publication-240	1	the signature	Maureen Nealon	NAMES line 729: Maureen Nealon | Program Manager for Sudan | publication-240 p. 1
+R:nealon	role	Program Manager for Sudan, Office of Transition Initiatives		publication-240	1	the signature	Program Manager for Sudan | Office of Transition Initiatives	NAMES line 729: Maureen Nealon | Program Manager for Sudan | publication-240 p. 1
+D:dsud	date	Aug. 16, 2022		publication-240	1	Tuesday, August 16, 2022 at 4:05:21 PM Eastern Daylight Time	Tuesday, August 16, 2022 at 4:05:21 PM	the date line as the page prints it
+T:publication-240	title	Sudan Facebook Post-Removal Request		publication-240				documents.title_on_usaid_gov
+T:publication-181	title	Re: Looking for a PoC		publication-181				documents.title_on_usaid_gov
+Q:only	quote	USAID employees and contractors may only contact social media companies to request removal of content that violates the social media company's terms of service/use.	M-0706	publication-105	4			word for word inside this checked passage's quotation (data/rows.tsv) and on its page (DATA table pages)
+Q:clear	quote	The request for removal must be cleared by GC/RLO.	M-2469	publication-105	4			word for word inside this checked passage's quotation (data/rows.tsv) and on its page (DATA table pages)
+T:publication-105	title	FAQ on Communications with Social Media Companies		publication-105				documents.title_on_usaid_gov
+F:Who_flags_posts_to_Meta_and_YouTube_two	fixed	Who flags posts to Meta and YouTube: two e-mail threads of 2022						cards.json
+Q:sure	quote	I am pretty sure USAID is currently funding a lot of staff around the world to flag issues to the platforms	M-1045	publication-141	1			word for word inside this checked passage's quotation (data/rows.tsv) and on its page (DATA table pages)
+F:2022_an_adviser_at_Internews_to_USAID_q	fixed	2022, an adviser at Internews to USAID: {q:sure}						cards.json
+Q:four	quote	We work with over 400 trusted partners in 113 countries around the globe.	M-1697	publication-211	5			word for word inside this checked passage's quotation (data/rows.tsv) and on its page (DATA table pages)
+Q:many	quote	many USAID civil society partners are likely already part of the program	M-2751	publication-211	5			word for word inside this checked passage's quotation (data/rows.tsv) and on its page (DATA table pages)
+K:tp	card	Trusted Partners are outside groups with a faster channel for reporting posts to Facebook.		publication-211	5-6	"The pages print Meta's one-pager on the program: partners give ""on-the-ground context to aid in our content moderation""; the channel gives partners ""an expedited way of reporting this content to Facebook"""		the card's own words: what the page says where no checked passage carries the line
+N:luff	name	Sandra Luff		publication-211	5	the line above the message of March 15, 2022; no title on that page	Sandra Luff	ROW M-1695, column actor_printed: Sandra Luff
+K:luffwho	card	of Facebook ·		publication-211	5	Sandra Luff writes from an fb.com address		the card's own words: what the page says where no checked passage carries the line
+D:dluff	date	March 15, 2022		publication-211	5	On Tue, Mar 15, 2022 at 5:36 AM Sandra Luff	Tue, Mar 15, 2022 at 5:36 AM	the date line as the page prints it
+T:publication-211	title	Re: Trusted Partners		publication-211				documents.title_on_usaid_gov
+Q:list	quote	we should send over a list of potential organizations for consideration	M-1048	publication-141	2			word for word inside this checked passage's quotation (data/rows.tsv) and on its page (DATA table pages)
+K:mach	card	YouTube said, of local groups to serve as its flaggers, that		publication-141	2	"The page prints: ""Our contacts at YouTube said that if there are local groups that would be recommended to serve as """"Trusted Flaggers"""" that"", then the words quoted"		the card's own words: what the page says where no checked passage carries the line
+N:machleder	name	Joshua Machleder		publication-141	1	the To line	Joshua Machleder	ROW M-1048, column actor_printed: Joshua Machleder | Senior Media and Internet Freedom Advisor
+N:machleder3	name	Josh Machleder		publication-141	3	the signature, p. 3	Josh Machleder	ROW M-1048, column actor_printed: Joshua Machleder | Senior Media and Internet Freedom Advisor
+R:machleder3	role	Senior Media and Internet Freedom Advisor		publication-141	3	the signature, p. 3	Senior Media and Internet Freedom Advisor	ROW M-1048, column actor_printed: Joshua Machleder | Senior Media and Internet Freedom Advisor
+T:publication-141	title	Re: YouTube Trusted Flagger Program		publication-141				documents.title_on_usaid_gov
+Q:mon	quote	We have social media monitors already operating in about 20 countries, so it would be a good fit.	M-1043	publication-141	1			word for word inside this checked passage's quotation (data/rows.tsv) and on its page (DATA table pages)
+Q:suref	quote	I am pretty sure USAID is currently funding a lot of staff around the world to flag issues to the platforms through these trusted programs.	M-1045	publication-141	1			word for word inside this checked passage's quotation (data/rows.tsv) and on its page (DATA table pages)
+K:intpart	card	Internews was the implementer of USAID's Media Program in Ukraine, set for 2018 to 2023.		publication-003	33	"The page is the program's own sheet, written at its start: ""The new USAID-funded Media Program in Ukraine will empower local media""; ""This project, implemented by Internews from 2018-2023"""		the card's own words: what the page says where no checked passage carries the line
+K:copend	card	What became of it: Internews was not ready to send YouTube the contacts.		publication-141	1	"The page prints: ""Sending over a list of potential partners' contacts is not something we would be prepared to do at this stage."""		the card's own words: what the page says where no checked passage carries the line
+K:copend2	card	Its report then faulted Meta's program. Meta cut its ties with Internews, a USAID adviser wrote in April 2024.		publication-172	1	"The page prints, April 30, 2024: ""Meta broke its ties with Internews when this report was published""; no page dates the report: publication-172 p. 3 and publication-205 p. 1 date the call on it (August 2023); publication-141 p. 2 (Aug. 5, 2022) says the review should finish ""around October"""		the card's own words: what the page says where no checked passage carries the line
+N:copeland	name	Rafiq Copeland		publication-141	1	the signature	Rafiq Copeland	NAMES line 331: Rafiq Copeland | Senior Advisor - Platform Accountability | publication-141 p. 1
+R:copeland	role	Senior Advisor - Platform Accountability		publication-141	1	the signature	Senior Advisor - Platform Accountability	NAMES line 331: Rafiq Copeland | Senior Advisor - Platform Accountability | publication-141 p. 1
+K:cop	card	, Internews ·		publication-141	1	Rafiq Copeland signs for INTERNEWS and writes to jmachleder@usaid.gov		the card's own words: what the page says where no checked passage carries the line
+D:dcop	date	Aug. 17, 2022		publication-141	1	Wednesday, August 17, 2022 at 10:41:07 PM Eastern Daylight	Wednesday, August 17, 2022 at 10:41:07 PM	the date line as the page prints it
+T:publication-003	title	Information Memo: USAID’s Response to Disinformation Across Bureaus		publication-003				documents.title_on_usaid_gov
+T:publication-172	title	Re: Follow-up on Meta TPP Internews Report		publication-172				documents.title_on_usaid_gov
+D:d1304	date	April 13, 2023		publication-103	1	Thursday April 13, 2023 at 1130am	Thursday April 13, 2023	the date line as the page prints it
+F:A_draft_agenda_for_a_meeting_with_Meta_o	fixed	A draft agenda for a meeting with Meta on Burma and Bangladesh, set for {d:d1304}						cards.json
+Q:pressh	quote	to pressure companies to change	M-2468	publication-103	6			word for word inside this checked passage's quotation (data/rows.tsv) and on its page (DATA table pages)
+F:2023_USAID_s_lawyers_if_it_goes_to_Meta	fixed	2023, USAID's lawyers: if it goes to Meta, this question implies the aim is {q:pressh} their rules						cards.json
+Q:incent	quote	how can the USG incentivize companies to modify their community standards and fair use policies when it is in a U.S. foreign policy interest	M-0697	publication-103	6			word for word inside this checked passage's quotation (data/rows.tsv) and on its page (DATA table pages)
+K:draft	card	It is for cases with no FCC regulation or federal statute. The draft lists it among its internal questions.		publication-103	1-6	"The file is a draft agenda with comments: ""Roundtable discussion on Burma and Bangladesh with Meta, Thursday April 13, 2023""; the question stands on p. 6 in the section ""Other (relevant internal questions and issues for USG)"", marked ""From Burma team (USAID and State Pol/Econ)""; it ends ""absent FCC regulations or federal statutes?""; the comments print no date"		the card's own words: what the page says where no checked passage carries the line
+T:publication-103	title	Roundtable Discussion on Burma and Bangladesh with Meta		publication-103				documents.title_on_usaid_gov
+Q:press	quote	of this meeting is to pressure companies to change	M-2468	publication-103	6			word for word inside this checked passage's quotation (data/rows.tsv) and on its page (DATA table pages)
+K:com	card	Is the question internal, or for Meta? If for Meta, serious concerns:		publication-103	6	"The comment asks: ""Is this question internal to the USG or for Meta? If it is for Meta then USAID/GC has serious concerns about this question."" No writer's name is printed on it"		the card's own words: what the page says where no checked passage carries the line
+K:com3	card	it implies that the purpose		publication-103	6	"The comment prints: ""If it is for Meta, this question implies that the purpose(s) of this meeting is to pressure companies to change their community standards and fair use policies."" (the text layer runs the page's body between the lines of the comment, so only the words of one line are quoted)"		the card's own words: what the page says where no checked passage carries the line
+K:com2	card	Its last clause, the comment says, implies an end run around the usual regulatory process.		publication-103	6	"The comment goes on: the last clause ""implies that the USG is seeking to do an end run around the typical regulatory processes."""		the card's own words: what the page says where no checked passage carries the line
+K:yt2	card	After a call with Meta, State and USAID asked YouTube how it makes its decisions. No question there asks it to change its rules. The notes say:		publication-130	1-8	"Page 1: the State, USAID and NSC background ""Recapped the same toplines from Meta call"". The State / USAID questions on pp. 6 to 8 are about how YouTube decides, responds and shares; none asks it to change its rules"		the card's own words: what the page says where no checked passage carries the line
+K:yt3	card	The next line, on examples from the NCTC, urges care that this not be read as the U.S. government asking for removals.		publication-130	8	"The page goes on: ""For example, YouTube will get examples of VE content from NCTC and will respond to it - need to be careful this is not construed as USG-requested content removal"""		the card's own words: what the page says where no checked passage carries the line
+F:USAID_e_mails_of_April_and_May_2024_on_M	fixed	USAID e-mails of April and May 2024 on Meta's Trusted Partners Program (TPP)						cards.json
+Q:coer	quote	USAID's repeated pointed questions about the same program may be viewed as coercive.	M-1296	publication-172	1			word for word inside this checked passage's quotation (data/rows.tsv) and on its page (DATA table pages)
+F:2024_a_USAID_lawyer_q_coer	fixed	2024, a USAID lawyer: {q:coer}						cards.json
+Q:longer	quote	we'd like to have a longer conversation with them.	M-2725	publication-205	1			word for word inside this checked passage's quotation (data/rows.tsv) and on its page (DATA table pages)
+K:ask	card	Internews had faulted the program that lets chosen groups report posts to Meta. On April 9, 2024 USAID staff asked Meta about it.		publication-172	1-5	The thread: LAC staff and Vera Zakem met Meta's Sandra Luff on April 9, 2024 and asked how Meta had answered the Internews report's challenges on the Trusted Partners Program; a USAID call on the report was held on Aug. 15, 2023		the card's own words: what the page says where no checked passage carries the line
+K:ask2	card	The answer was a bit unsatisfactory, the e-mail says. Once they knew more:		publication-205	1	"The page prints that Meta's answer on the Internews report was ""a bit unsatisfactory so when we have more information"", then the words quoted"		the card's own words: what the page says where no checked passage carries the line
+N:burgi	name	Daniella Burgi-Palomino		publication-205	1	the From line	Daniella Burgi-Palomino	NAMES line 902: Daniella Burgi-Palomino | Democracy, Human Rights and Governance Specialist | publication-205 p. 3
+N:burgi3	name	Daniella Burgi-Palomino		publication-205	3	the signature, p. 3	dburgipalomino@usaid.gov	NAMES line 902: Daniella Burgi-Palomino | Democracy, Human Rights and Governance Specialist | publication-205 p. 3
+R:burgi3	role	Democracy, Human Rights and Governance Specialist		publication-205	3	the signature, p. 3	Democracy, Human Rights and Governance Specialist	NAMES line 902: Daniella Burgi-Palomino | Democracy, Human Rights and Governance Specialist | publication-205 p. 3
+D:d2404	date	April 24, 2024		publication-205	1	On Wed, Apr 24, 2024 at 2:42 PM Daniella Burgi-Palomino	Wed, Apr 24, 2024 at 2:42 PM	the date line as the page prints it
+T:publication-205	title	Re: TPP Response		publication-205				documents.title_on_usaid_gov
+Q:tread	quote	ensure that it is not and is not perceived to be putting pressure on them to change policies.	M-1295	publication-172	1			word for word inside this checked passage's quotation (data/rows.tsv) and on its page (DATA table pages)
+K:risk	card	USAID needs to		publication-172	1	"The page prints: ""If USAID is not asking new questions or presenting new undiscussed issues the risk that"", then the words quoted"		the card's own words: what the page says where no checked passage carries the line
+N:ayogu	name	Chioma Ayogu		publication-172	1	the signature	Chioma Ayogu	ROW M-1295, column actor_printed: Chioma Ayogu | Senior Counsel
+R:ayogu	role	Senior Counsel, Office of the General Counsel		publication-172	1	the signature	Senior Counsel	ROW M-1295, column actor_printed: Chioma Ayogu | Senior Counsel
+D:d3004	date	April 30, 2024		publication-172	1	On Tue, Apr 30, 2024 at 6:39 PM Chioma Ayogu	Tue, Apr 30, 2024 at 6:39 PM	the date line as the page prints it
+Q:comf	quote	Just from Agency perspective, I am not comfortable in pressing on this further at this time.	M-1294	publication-172	1			word for word inside this checked passage's quotation (data/rows.tsv) and on its page (DATA table pages)
+Q:room	quote	it does not appear that we have the room to engage with Meta on TPP at this time, despite legitimate concerns about under-resourcing	M-2723	publication-205	1			word for word inside this checked passage's quotation (data/rows.tsv) and on its page (DATA table pages)
+N:zakem	name	Vera Zakem		publication-172	1	the From line	Vera Zakem	ROW M-1294, column actor_printed: Vera Zakem | Chief Digital Democracy and Rights Officer
+N:zakem7	name	Vera Zakem		publication-172	7	the signature, p. 7	Vera Zakem	ROW M-1294, column actor_printed: Vera Zakem | Chief Digital Democracy and Rights Officer
+R:zakem7	role	Chief Digital Democracy and Rights Officer		publication-172	7	the signature, p. 7	Chief Digital Democracy and Rights Officer	ROW M-1294, column actor_printed: Vera Zakem | Chief Digital Democracy and Rights Officer
+D:d3004z	date	April 30, 2024		publication-172	1	On Tue, Apr 30, 2024 at 8:52 PM Vera Zakem	Tue, Apr 30, 2024 at 8:52 PM	the date line as the page prints it
+D:d0305	date	May 3, 2024		publication-205	1	Friday, May 3, 2024 at 8:00:00 AM Eastern Daylight	Friday, May 3, 2024 at 8:00:00 AM	the date line as the page prints it

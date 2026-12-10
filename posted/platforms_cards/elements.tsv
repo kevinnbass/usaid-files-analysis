@@ -1,0 +1,186 @@
+element	card	kind	text	claims	waiting	whose_words
+c1.mast01	1	mast	The USAID Files · USAID and the tech platforms, 2013 to 2024	F:The_USAID_Files_USAID_and_the_tech_platf		
+c1.pagenum02	1	pagenum	1 / 5	C:cards		
+c1.kicker03	1	kicker	The checked passages of USAID's files on Meta, Google, Twitter and Microsoft, 2013 to 2024	C:y0 C:y1 F:The_checked_passages_of_USAID_s_files_on		
+c1.headline04	1	headline	"In 2024 USAID wrote its own staff a rule: they ""cannot publicly or privately pressure a social media company"""	Q:ruleh F:In_2024_USAID_wrote_its_own_staff_a_rule		
+c1.count05	1	count	1,675	C:n_pass		
+c1.total_label06	1	total_label	checked passages	F:checked_passages		
+c1.count07	1	count	1,586	C:n_runs		
+c1.total_label08	1	total_label	distinct runs of words	F:distinct_runs_of_words		
+c1.count09	1	count	206	C:n_docs		
+c1.total_label10	1	total_label	files	F:files		
+c1.bar_label11	1	bar_label	The passages, by the company they name	F:The_passages_by_the_company_they_name		
+c1.company12	1	company	Meta	F:Meta		
+c1.co_count13	1	co_count	1,040	C:co_Meta		
+c1.company14	1	company	Google	F:Google		
+c1.co_count15	1	co_count	549	C:co_Google		
+c1.company16	1	company	Twitter	F:Twitter		
+c1.co_count17	1	co_count	75	C:co_Twitter		
+c1.company18	1	company	Microsoft	F:Microsoft		
+c1.co_count19	1	co_count	32	C:co_Microsoft		
+c1.bar_label20	1	bar_label	The passages, by the year their file prints for them	F:The_passages_by_the_year_their_file_prin		
+c1.year_count21	1	year_count	22	C:y_all_2013		
+c1.year22	1	year	'13	F:13		
+c1.year_count23	1	year_count	0	C:y_all_2014		
+c1.year24	1	year	'14	F:14		
+c1.year_count25	1	year_count	0	C:y_all_2015		
+c1.year26	1	year	'15	F:15		
+c1.year_count27	1	year_count	1	C:y_all_2016		
+c1.year28	1	year	'16	F:16		
+c1.year_count29	1	year_count	1	C:y_all_2017		
+c1.year30	1	year	'17	F:17		
+c1.year_count31	1	year_count	5	C:y_all_2018		
+c1.year32	1	year	'18	F:18		
+c1.year_count33	1	year_count	2	C:y_all_2019		
+c1.year34	1	year	'19	F:19		
+c1.year_count35	1	year_count	9	C:y_all_2020		
+c1.year36	1	year	'20	F:20		
+c1.year_count37	1	year_count	255	C:y_all_2021		
+c1.year38	1	year	'21	F:21		
+c1.year_count39	1	year_count	677	C:y_all_2022		
+c1.year40	1	year	'22	F:22		
+c1.year_count41	1	year_count	196	C:y_all_2023		
+c1.year42	1	year	'23	F:23		
+c1.year_count43	1	year_count	142	C:y_all_2024		
+c1.year44	1	year	'24	F:24		
+c1.year_count45	1	year_count	365	C:y_all_none		
+c1.year46	1	year	no one year	F:no_one_year		
+c1.heading47	1	heading	May 2013: Facebook, if another Arab Spring came	F:May_2013_Facebook_if_another_Arab_Spring		
+c1.quote48	1	quote	"""an excellent relationship if we should find ourselves in anything like another arab spring."""	Q:arab		usaid_email
+c1.name49	1	name	Nealin Parker,	N:parker R:parker		
+c1.role50	1	role	Director (Acting), Office of Transition Initiatives	R:parker		
+c1.date51	1	date	May 1, 2013	D:d13p		
+c1.source52	1	source	Re: Fw Facebook communication, p. 1	T:publication-174		
+c1.heading53	1	heading	April 2023: notes of a U.S. government call with YouTube	F:April_2023_notes_of_a_U_S_government_cal		
+c1.quote54	1	quote	"""It's useful for YouTube to have concrete examples (e.g. channels / content) of what State / USAID finds most problematic"""	Q:examples		usaid_notes
+c1.date55	1	date	April 20, 2023	D:d0823		
+c1.source56	1	source	Notes from YouTube Call on Violence and Atrocity Prevention (April 20, 2023), p. 8	T:publication-130		
+c1.heading57	1	heading	April 2024: the rule in the guidance, approved on May 9	F:April_2024_the_rule_in_the_guidance_appr		
+c1.quote58	1	quote	"""USAID staff cannot publicly or privately pressure a social media company into a specific course of action"""	Q:rule		usaid_memo
+c1.date59	1	date	April 10, 2024	D:dmemo		
+c1.source60	1	source	Action Memo: Agency Information Integrity and Resilience Guidance (Approved), p. 8	T:batch-2-030		
+c1.count_foot61	1	count_foot	Counted: 1,675 passages (each place the words stand, once). A passage can name several companies, or none of these four. Google counts YouTube, Meta counts Facebook. Year: the year the file prints for the passage, on its page or another.	C:n_pass F:Counted_n_pass_passages_each_place_the_w		
+c1.foot62	1	foot	Source: the 459 files usaid.gov posted as the USAID Files. USAID of 2013 to 2024 in its own files, quoted word for word.	C:n_files F:Source_the_n_files_files_usaid_gov_poste		
+c2.mast01	2	mast	The USAID Files · USAID and the tech platforms, 2013 to 2024	F:The_USAID_Files_USAID_and_the_tech_platf		
+c2.pagenum02	2	pagenum	2 / 5	C:cards		
+c2.kicker03	2	kicker	Requests to Facebook in 2013 and 2022, and USAID's lawyers' rule as it stood in Sept. 2024	F:Requests_to_Facebook_in_2013_and_2022_an		
+c2.headline04	2	headline	"In 2013 a USAID team sent Facebook a list of ""offenders for Facebook to remove"""	Q:offh F:In_2013_a_USAID_team_sent_Facebook_a_lis		
+c2.label05	2	label	Sri Lanka, 2013: a USAID official's own words	Q:hate Q:off Q:counter		usaid
+c2.name06	2	name	Joseph McSpedon	N:mcspedon		
+c2.who07	2	who	, USAID · 	Q:hate Q:off Q:counter		
+c2.date08	2	date	May 1, 2013	D:d13		
+c2.who09	2	who	 · to 	Q:hate Q:off Q:counter		
+c2.name10	2	name	Nealin Parker,	N:parker R:parker		
+c2.role11	2	role	Director (Acting), Office of Transition Initiatives	R:parker		
+c2.cardwords12	2	cardwords	The first talk was on	K:lanka		
+c2.quote13	2	quote	"""the use of Facebook to spread anti-Muslim hate speech."""	Q:hate		usaid_email
+c2.cardwords14	2	cardwords	The Sri Lanka team has sent Facebook	K:lanka		
+c2.quote15	2	quote	"""a list (in most egregious order) of offenders for Facebook to remove after it is determined that the content violates their terms of use."""	Q:off		usaid_email
+c2.quote16	2	quote	"""we are hoping to get to a second stage, utilizing Facebook to create counter narratives."""	Q:counter		usaid_email
+c2.cardwords17	2	cardwords	No page of the files says what Facebook did with the list.	K:lanka0		
+c2.source18	2	source	Re: Fw Facebook communication, pp. 1-2	T:publication-174		
+c2.label19	2	label	Sudan, 2022: a USAID official's own words to Facebook	Q:down Q:russ		usaid
+c2.name20	2	name	Maureen Nealon,	N:nealon R:nealon		
+c2.role21	2	role	Program Manager for Sudan, Office of Transition Initiatives	R:nealon		
+c2.who22	2	who	 · 	Q:down Q:russ		
+c2.date23	2	date	Aug. 16, 2022	D:dsud		
+c2.cardwords24	2	cardwords	The e-mail says a Facebook post had named 38 staff of USAID's partner Chemonics, with a picture, falsely accusing them of being CIA operatives, and that this put them in danger:	K:sud		
+c2.quote25	2	quote	"""we are requesting assistance in getting the post taken down immediately"""	Q:down		usaid_email
+c2.quote26	2	quote	"""It appears to be a Russian disinformation page, but we don't have confirmation yet."""	Q:russ		usaid_email
+c2.cardwords27	2	cardwords	What became of it: by Aug. 19, 2022 the post was down. Who took it down was unclear, the USAID update says; Facebook had it under review.	K:sudend		
+c2.source28	2	source	Sudan Facebook Post-Removal Request, p. 1 · Re: Looking for a PoC, p. 1	T:publication-240 T:publication-181		
+c2.label29	2	label	The rule by Sept. 27, 2024: USAID's lawyers (GC)	Q:only Q:clear		counsel
+c2.quote30	2	quote	"""USAID employees and contractors may only contact social media companies to request removal of content that violates the social media company's terms of service/use."""	Q:only		usaid_counsel
+c2.quote31	2	quote	"""The request for removal must be cleared by GC/RLO."""	Q:clear		usaid_counsel
+c2.source32	2	source	FAQ on Communications with Social Media Companies, p. 4	T:publication-105		
+c2.foot33	2	foot	Source: the 459 files usaid.gov posted as the USAID Files. USAID of 2013 to 2024 in its own files, quoted word for word.	C:n_files F:Source_the_n_files_files_usaid_gov_poste		
+c3.mast01	3	mast	The USAID Files · USAID and the tech platforms, 2013 to 2024	F:The_USAID_Files_USAID_and_the_tech_platf		
+c3.pagenum02	3	pagenum	3 / 5	C:cards		
+c3.kicker03	3	kicker	Who flags posts to Meta and YouTube: two e-mail threads of 2022	F:Who_flags_posts_to_Meta_and_YouTube_two		
+c3.headline04	3	headline	"2022, an adviser at Internews to USAID: ""I am pretty sure USAID is currently funding a lot of staff around the world to flag issues to the platforms"""	Q:sure F:2022_an_adviser_at_Internews_to_USAID_q		
+c3.label05	3	label	March 2022, to USAID: Facebook's own words	Q:four Q:many		company
+c3.name06	3	name	Sandra Luff	N:luff		
+c3.cardwords07	3	cardwords	 of Facebook · 	K:luffwho		
+c3.date08	3	date	March 15, 2022	D:dluff		
+c3.cardwords09	3	cardwords	Trusted Partners are outside groups with a faster channel for reporting posts to Facebook.	K:tp		
+c3.quote10	3	quote	"""We work with over 400 trusted partners in 113 countries around the globe."""	Q:four		company_email
+c3.quote11	3	quote	"""many USAID civil society partners are likely already part of the program"""	Q:many		company_email
+c3.source12	3	source	Re: Trusted Partners, pp. 5-6	T:publication-211		
+c3.label13	3	label	August 2022: a USAID official on YouTube	Q:list		usaid
+c3.name14	3	name	Joshua Machleder,	N:machleder		
+c3.role15	3	role	Senior Media and Internet Freedom Advisor	R:machleder3		
+c3.who16	3	who	, USAID	Q:list		
+c3.cardwords17	3	cardwords	YouTube said, of local groups to serve as its flaggers, that	K:mach		
+c3.quote18	3	quote	"""we should send over a list of potential organizations for consideration"""	Q:list		usaid_email
+c3.source19	3	source	Re: YouTube Trusted Flagger Program, pp. 2-3	T:publication-141		
+c3.label20	3	label	The answer: an Internews adviser's own words	Q:mon Q:suref		partner
+c3.name21	3	name	Rafiq Copeland,	N:copeland R:copeland		
+c3.role22	3	role	Senior Advisor - Platform Accountability	R:copeland		
+c3.cardwords23	3	cardwords	, Internews · 	K:cop		
+c3.date24	3	date	Aug. 17, 2022	D:dcop		
+c3.cardwords25	3	cardwords	Internews was the implementer of USAID's Media Program in Ukraine, set for 2018 to 2023.	K:intpart		
+c3.quote26	3	quote	"""We have social media monitors already operating in about 20 countries, so it would be a good fit."""	Q:mon		partner_email
+c3.quote27	3	quote	"""I am pretty sure USAID is currently funding a lot of staff around the world to flag issues to the platforms through these trusted programs."""	Q:suref		partner_email
+c3.cardwords28	3	cardwords	What became of it: Internews was not ready to send YouTube the contacts.	K:copend		
+c3.cardwords29	3	cardwords	Its report then faulted Meta's program. Meta cut its ties with Internews, a USAID adviser wrote in April 2024.	K:copend2		
+c3.source30	3	source	Re: YouTube Trusted Flagger Program, p. 1 · Information Memo: USAID’s Response to Disinformation Across Bureaus, p. 33 · Re: Follow-up on Meta TPP Internews Report, p. 1	T:publication-141 T:publication-003 T:publication-172		
+c3.foot31	3	foot	Source: the 459 files usaid.gov posted as the USAID Files. USAID of 2013 to 2024 in its own files, quoted word for word.	C:n_files F:Source_the_n_files_files_usaid_gov_poste		
+c4.mast01	4	mast	The USAID Files · USAID and the tech platforms, 2013 to 2024	F:The_USAID_Files_USAID_and_the_tech_platf		
+c4.pagenum02	4	pagenum	4 / 5	C:cards		
+c4.kicker03	4	kicker	A draft agenda for a meeting with Meta on Burma and Bangladesh, set for April 13, 2023	D:d1304 F:A_draft_agenda_for_a_meeting_with_Meta_o		
+c4.headline04	4	headline	"2023, USAID's lawyers: if it goes to Meta, this question implies the aim is ""to pressure companies to change"" their rules"	Q:pressh F:2023_USAID_s_lawyers_if_it_goes_to_Meta		
+c4.label05	4	label	The draft's question	Q:incent		usaid
+c4.cardwords06	4	cardwords	From the Burma team of USAID and State	K:draft		
+c4.quote07	4	quote	"""how can the USG incentivize companies to modify their community standards and fair use policies when it is in a U.S. foreign policy interest"""	Q:incent		usaid_draft
+c4.cardwords08	4	cardwords	It is for cases with no FCC regulation or federal statute. The draft lists it among its internal questions.	K:draft		
+c4.source09	4	source	Roundtable Discussion on Burma and Bangladesh with Meta, p. 6	T:publication-103		
+c4.label10	4	label	The comment beside it, for USAID's lawyers	Q:press		counsel
+c4.cardwords11	4	cardwords	USAID/GC, the Office of the General Counsel; no writer or date printed	K:com		
+c4.cardwords12	4	cardwords	Is the question internal, or for Meta? If for Meta, serious concerns:	K:com		
+c4.cardwords13	4	cardwords	it implies that the purpose	K:com3		
+c4.quote14	4	quote	"""of this meeting is to pressure companies to change"""	Q:press		usaid_counsel
+c4.cardwords15	4	cardwords	their community standards and fair use policies.	K:com3		
+c4.cardwords16	4	cardwords	Its last clause, the comment says, implies an end run around the usual regulatory process.	K:com2		
+c4.source17	4	source	Roundtable Discussion on Burma and Bangladesh with Meta, p. 6	T:publication-103		
+c4.label18	4	label	One week later, the same pilot: notes of a call with YouTube	Q:examples		usaid
+c4.date19	4	date	April 20, 2023	D:d0823		
+c4.cardwords20	4	cardwords	After a call with Meta, State and USAID asked YouTube how it makes its decisions. No question there asks it to change its rules. The notes say:	K:yt2		
+c4.quote21	4	quote	"""It's useful for YouTube to have concrete examples (e.g. channels / content) of what State / USAID finds most problematic"""	Q:examples		usaid_notes
+c4.cardwords22	4	cardwords	The next line, on examples from the NCTC, urges care that this not be read as the U.S. government asking for removals.	K:yt3		
+c4.source23	4	source	Notes from YouTube Call on Violence and Atrocity Prevention (April 20, 2023), pp. 1-8	T:publication-130		
+c4.foot24	4	foot	Source: the 459 files usaid.gov posted as the USAID Files. USAID of 2013 to 2024 in its own files, quoted word for word.	C:n_files F:Source_the_n_files_files_usaid_gov_poste		
+c5.mast01	5	mast	The USAID Files · USAID and the tech platforms, 2013 to 2024	F:The_USAID_Files_USAID_and_the_tech_platf		
+c5.pagenum02	5	pagenum	5 / 5	C:cards		
+c5.kicker03	5	kicker	USAID e-mails of April and May 2024 on Meta's Trusted Partners Program (TPP)	F:USAID_e_mails_of_April_and_May_2024_on_M		
+c5.headline04	5	headline	"2024, a USAID lawyer: ""USAID's repeated pointed questions about the same program may be viewed as coercive."""	Q:coer F:2024_a_USAID_lawyer_q_coer		
+c5.label05	5	label	What the staff wanted: a USAID official's own words	Q:longer		usaid
+c5.name06	5	name	Daniella Burgi-Palomino,	N:burgi		
+c5.role07	5	role	Democracy, Human Rights and Governance Specialist	R:burgi3		
+c5.who08	5	who	 · 	Q:longer		
+c5.date09	5	date	April 24, 2024	D:d2404		
+c5.cardwords10	5	cardwords	Internews had faulted the program that lets chosen groups report posts to Meta. On April 9, 2024 USAID staff asked Meta about it.	K:ask		
+c5.cardwords11	5	cardwords	The answer was a bit unsatisfactory, the e-mail says. Once they knew more:	K:ask2		
+c5.quote12	5	quote	"""we'd like to have a longer conversation with them."""	Q:longer		usaid_email
+c5.source13	5	source	Re: TPP Response, pp. 1-3 · Re: Follow-up on Meta TPP Internews Report, p. 3	T:publication-205 T:publication-172		
+c5.label14	5	label	The warning: a USAID lawyer's own words	Q:tread Q:coer		counsel
+c5.name15	5	name	Chioma Ayogu,	N:ayogu R:ayogu		
+c5.role16	5	role	Senior Counsel, Office of the General Counsel	R:ayogu		
+c5.who17	5	who	 · 	Q:tread Q:coer		
+c5.date18	5	date	April 30, 2024	D:d3004		
+c5.cardwords19	5	cardwords	USAID needs to	K:risk		
+c5.quote20	5	quote	"""ensure that it is not and is not perceived to be putting pressure on them to change policies."""	Q:tread		usaid_counsel
+c5.cardwords21	5	cardwords	If USAID asks nothing new, the risk is that	K:risk		
+c5.quote22	5	quote	"""USAID's repeated pointed questions about the same program may be viewed as coercive."""	Q:coer		usaid_counsel
+c5.source23	5	source	Re: Follow-up on Meta TPP Internews Report, p. 1	T:publication-172		
+c5.label24	5	label	What became of it: USAID officials' own words	Q:comf Q:room		usaid
+c5.name25	5	name	Vera Zakem,	N:zakem		
+c5.role26	5	role	Chief Digital Democracy and Rights Officer	R:zakem7		
+c5.who27	5	who	 · 	Q:comf Q:room		
+c5.date28	5	date	April 30, 2024	D:d3004z		
+c5.quote29	5	quote	"""Just from Agency perspective, I am not comfortable in pressing on this further at this time."""	Q:comf		usaid_email
+c5.name30	5	name	Daniella Burgi-Palomino	N:burgi		
+c5.who31	5	who	 · 	Q:comf Q:room		
+c5.date32	5	date	May 3, 2024	D:d0305		
+c5.quote33	5	quote	"""it does not appear that we have the room to engage with Meta on TPP at this time, despite legitimate concerns about under-resourcing"""	Q:room		usaid_email
+c5.source34	5	source	Re: Follow-up on Meta TPP Internews Report, p. 1 · Re: TPP Response, p. 1	T:publication-172 T:publication-205		
+c5.foot35	5	foot	Source: the 459 files usaid.gov posted as the USAID Files. USAID of 2013 to 2024 in its own files, quoted word for word.	C:n_files F:Source_the_n_files_files_usaid_gov_poste		

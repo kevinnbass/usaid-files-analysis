@@ -1,0 +1,102 @@
+RUN.txt: the trial of posted/platforms_cards/ (paths: <trial> the trial folder, <data> the data repository, <python> a Python with playwright 1.62.0)
+started 2026-12-10T19:16:26Z; the command ended 2026-12-10T19:16:32Z; the checks ended 2026-12-10T19:16:33Z (clock: date -u)
+<trial>/analysis: an otherwise empty folder holding a copy of this pack at posted/platforms_cards/ (without RUN.txt, PACK.tsv and SHA256SUMS.txt), made read-only before the command
+<data>: the data repository, read-only use
+browser: Google Chrome 158.0.8127.88 
+environment of the shell (all of it): PATH=<python>/bin:/usr/bin:/bin HOME=<trial>/home TMPDIR=<trial>/tmp ANALYSIS=<trial>/analysis DATA=<data> OUT=<trial>/out
+
+the command, as written in REPRODUCE.md ("## The command"), run with bash -e:
+  python3 -I -B "$ANALYSIS/posted/platforms_cards/build/build_cards.py" --data "$DATA" --out "$OUT/cards" --png --browser chrome
+  (cd "$OUT" && sha256sum -c "$ANALYSIS/posted/platforms_cards/build/EXPECTED.sha256")
+  for i in 1 2 3 4 5; do cp "$OUT/cards/card-$i.png" "$OUT/platforms_card_0$i.png"; done
+  for i in 1 2 3 4 5; do cmp "$OUT/cards/card-$i.png" "$ANALYSIS/posted/platforms_cards/platforms_card_0$i.png"; done
+exit status 0
+its output:
+  cards 5; elements 185; claims 151
+  captured with google-chrome 158.0.8127.88: card-1.png 3000x3000, card-2.png 3000x3000, card-3.png 3000x3000, card-4.png 3000x3000, card-5.png 3000x3000
+  cards/card-1.html: OK
+  cards/card-2.html: OK
+  cards/card-3.html: OK
+  cards/card-4.html: OK
+  cards/card-5.html: OK
+  cards/elements.tsv: OK
+  cards/claims.tsv: OK
+  cards/card-1.png: OK
+  cards/card-2.png: OK
+  cards/card-3.png: OK
+  cards/card-4.png: OK
+  cards/card-5.png: OK
+
+the check, as written in REPRODUCE.md ("## How to check every element"), run with bash -e:
+  python3 -I -B "$ANALYSIS/posted/platforms_cards/check_figure.py" --data "$DATA"
+  python3 -I -B "$ANALYSIS/posted/platforms_cards/check_figure.py" --data "$DATA" --control
+exit status 0
+its output:
+  V: ok
+  Q1: ok
+  Q2: ok
+  Q3: ok
+  Q4: ok
+  S: ok
+  R: ok
+  K: ok
+  X: ok
+  C: ok
+  H: ok
+  N: ok
+  T: ok
+  D: ok
+  W2: ok
+  KW: ok
+  PR: ok
+  P: ok
+  U: ok
+  CHECK PASS 185 elements
+  control Q1: words from the page but outside the passage's quotation: reported (Q:room: not inside the quotation of the checked passage M-2723)
+  control Q1: one word of a quotation altered: reported (Q:coer: not inside the quotation of the checked passage M-1296)
+  control Q1: a quotation pointed at another passage: reported (Q:comf: not inside the quotation of the checked passage M-1295)
+  control Q2: a quotation pointed at another page: reported (Q:rule: not on batch-2-030 p. 3)
+  control S: a quotation that joins the pieces of a page read in pieces: reported (Q:press: not inside ONE piece of the drawn_as of M-2468 (a struck word or a join of pieces))
+  control Q3: a quotation run past 25 words: reported (Q:room: 33 words)
+  control Q4: words in quotation marks that no claim carries: reported (c2.cardwords12: 'take it down now' has no quotation claim)
+  control R: a quotation that repeats words an earlier card draws: reported (Q:sure: repeats words of the earlier pack planted: 'a lot of staff around the world to flag issues to the platfo')
+  control K: Facebook's words drawn as USAID's: reported (c3.quote10: drawn as usaid_email, but M-1697 is 'company_email')
+  control K: a quotation without its whose_words: reported (c5.quote20: a quotation without whose_words)
+  control K: a USAID lawyer's words in the box of a company: reported (c5.label14: a box of the voice company over words that are ['usaid_counsel'])
+  control C: a row's printed year changed: reported (C:y_all_2021: 255, recount 256)
+  control C: a company changed in one row: reported (C:co_Meta: 1040, recount 1039)
+  control C: a year left out of the chart: reported (C:y_gone: a count with no recount)
+  control C: a count changed: reported (C:n_runs: 1904, recount 1586)
+  control C: the passages drawn as the rows: reported (c1.count05: does not print 1675)
+  control C: a count of a year changed: reported (C:y_all_2022: 679, recount 677)
+  control X: a count by kind among the claims: reported (C:n_takedowns: a count that is neither a total, a company nor a year)
+  control X: a company said to act because USAID asked: reported (c2.cardwords12: 'The first talk was on Facebook did it because USAID asked.')
+  control X: a share: reported (c1.bar_label11: 'The passages, by the company they name, 62%')
+  control H: a headline without its year: reported (c5.headline04: no year)
+  control N: a name without its table line: reported (N:zakem: no line of the names table and no waiting flag)
+  control N: a role altered on the card: reported (c5.role16: does not draw 'Senior Counsel, Office of the General Counsel')
+  control N: a role no page gives: reported (R:nealon: role part 'Director for Sudan' not on publication-240 p. 1)
+  control N: a name altered by one letter: reported (N:luff: 'Sandra Luft' not on publication-211 p. 5)
+  control N: a surname drawn outside a name element: reported (c3.cardwords07: Copeland outside a name element and with no name claim)
+  control T: a posted title shortened: reported (T:publication-105: not the posted title)
+  control D: a date changed by one day: reported (D:dsud: Aug. 17, 2022 is not the printed Tuesday, August 16, 2022 at 4:05:21 PM)
+  control D: a date line no page prints: reported (D:d0305: 'Friday, May 3, 2024 at 8:00:00 AM' not on its page in its date line)
+  control KW: the card's words without their claim: reported (c3.cardwords07: the card's words without a card-words claim)
+  control PR: a pronoun for a person: reported (c2.cardwords12: 'She')
+  control P: USAID said to have directed it: reported (c3.label05: 'directed')
+  control U: a row id drawn: reported (c3.cardwords07)
+  control U: a folder name drawn: reported (c1.bar_label11)
+  control V: an element without a claim: reported (c4.label05: no claim)
+  control X: card 1: the second quotation's old heading drawn again: reported (c1.heading53: drawn again, card 1: whose notes (the file is headed "Notes from USG Meeting with YouTube"; no page says whose): "April 2023: USAID's notes of a call with YouTube")
+  control X: card 2: the old kicker drawn again: reported (c2.kicker03: drawn again, card 2: the rule dated to 2024 (drafted October 2023, light edits September 2024): "Requests to Facebook in 2013 and 2022, and USAID's lawyers' ")
+  control X: card 2: the old label of the third box drawn again: reported (c2.label29: drawn again, card 2: the label (GC/RLO) over the FAQ, which is GC's: "The rule by Sept. 27, 2024: USAID's lawyers (GC/RLO)")
+  control X: card 2: the old Sudan line drawn again: reported (c2.cardwords24: drawn again, card 2: the Sudan line not in the e-mail's words: "A Facebook post had named 38 staff of USAID's partner Chemon")
+  control X: card 3: the old source line of the first box drawn again: reported (c3.source12: drawn again, card 3: the source line without p. 6, on which the box's line rests: 'Re: Trusted Partners, p. 5')
+  control X: card 3: the old line on the Ukraine program drawn again: reported (c3.cardwords25: drawn again, card 3: the program's sheet, written at its start, said as what was done: 'Internews carried out a USAID media program in Ukraine from ')
+  control X: card 3: the report's old year drawn again: reported (c3.cardwords29: drawn again, card 3: a year for the report, which no page gives: "Its 2023 report then faulted Meta's program. Meta cut its ti")
+  control X: card 5: the old first line of the first box drawn again: reported (c5.cardwords10: drawn again, card 5: Internews called a media group, which no page of the files does: 'Internews, a media group, had faulted the program that lets ')
+  control X: card 5: the old line before the warning drawn again: reported (c5.cardwords21: drawn again, card 5: the conditional of the page said as a fact: 'With nothing new to ask, the risk is that')
+  CONTROL PASS: 44 of 44 changes reported
+
+pictures of the pack written at the top of OUT, byte for byte: 5 of 5; lines of the table of expected outputs that hold: 12 of 12
+files written or changed in the analysis copy: 0
