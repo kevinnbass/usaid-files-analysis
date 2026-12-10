@@ -1,0 +1,769 @@
+{
+ "mast": "The USAID Files · In the agency's own files",
+ "foot": "Source: the {n_files} files usaid.gov posted as the USAID Files. The National Security Council staff of 2021 to 2024, word for word, as the files print them.",
+ "cards": [
+  {
+   "card": 1,
+   "form": "roster",
+   "kicker": "{n_emails} e-mails of {n_writers} NSC staff in the checked passages, {first} to {last} · {n_shown} shown",
+   "headline": "National Security Council staff, 2021 to 2024, in their own e-mails: Ethiopia, Twitter, YouTube, Anthropic",
+   "headline_claims": [
+    "q177",
+    "q234tw",
+    "W:s120a",
+    "W:s150"
+   ],
+   "legend": "One row per e-mail, dated by its sent line: the writer and the role the page prints; the writer's own words; in red, a company or body those words name; to whom (company staff by e-mail domain; with no To line, the first line), the subject, the file.",
+   "rows": [
+    {
+     "date": "d177",
+     "who": "devermont",
+     "to": [
+      [
+       "To: an ",
+       ""
+      ],
+      [
+       "fb.com",
+       "W:to177"
+      ],
+      [
+       " address; ",
+       ""
+      ],
+      [
+       "Colin Thomas-Jensen",
+       "N:thomasjensen"
+      ],
+      [
+       " (",
+       ""
+      ],
+      [
+       "usaid.gov",
+       "W:to177"
+      ],
+      [
+       ")",
+       ""
+      ]
+     ],
+     "subject": "s177",
+     "q": "q177",
+     "tags": []
+    },
+    {
+     "date": "d009",
+     "who": "berschinski009",
+     "to": [
+      [
+       "Opens: ",
+       ""
+      ],
+      [
+       "Johnny / Vera,",
+       "W:g009"
+      ]
+     ],
+     "subject": "s009",
+     "q": "q009",
+     "tags": []
+    },
+    {
+     "date": "d234a",
+     "who": "maurer234",
+     "to": [
+      [
+       "Opens: ",
+       ""
+      ],
+      [
+       "Hi Vera,",
+       "W:g234"
+      ]
+     ],
+     "subject": "s234",
+     "q": "q234tw",
+     "tags": [
+      "Twitter"
+     ]
+    },
+    {
+     "date": "d120a",
+     "who": "maurer120",
+     "to": [
+      [
+       "To: ",
+       ""
+      ],
+      [
+       "google.com",
+       "W:to120a"
+      ],
+      [
+       " addresses",
+       ""
+      ]
+     ],
+     "subject": "s120a",
+     "q": "q120ov",
+     "tags": []
+    },
+    {
+     "date": "d120b",
+     "who": "berschinski120",
+     "to": [
+      [
+       "To: ",
+       ""
+      ],
+      [
+       "Tim Maurer",
+       "N:maurer120to"
+      ],
+      [
+       " and ",
+       ""
+      ],
+      [
+       "google.com",
+       "W:to120b"
+      ],
+      [
+       " addresses",
+       ""
+      ]
+     ],
+     "subject": "s120b",
+     "q": "q120med",
+     "tags": [
+      "Meduza",
+      "Rain",
+      "FRF",
+      "Golos"
+     ]
+    },
+    {
+     "date": "d086",
+     "who": "protentis086",
+     "to": [
+      [
+       "To: ",
+       ""
+      ],
+      [
+       "Vera Zakem",
+       "N:zakem086"
+      ],
+      [
+       ", ",
+       ""
+      ],
+      [
+       "Christopher Runyan",
+       "N:runyan086"
+      ],
+      [
+       " (",
+       ""
+      ],
+      [
+       "usaid.gov",
+       "W:to086"
+      ],
+      [
+       ")",
+       ""
+      ]
+     ],
+     "subject": "s086",
+     "q": "q086",
+     "tags": []
+    },
+    {
+     "date": "d150",
+     "who": "michel",
+     "to": [
+      [
+       "No To line printed: a reply in the thread",
+       "K:k150to"
+      ]
+     ],
+     "subject": "s150",
+     "q": "q150ov",
+     "tags": [
+      "ROK"
+     ]
+    }
+   ],
+   "foot2": "Counted: {n_runs} passages of their words, each counted once. Not shown: {n_posted} e-mails of April 2022 on Slovakia (on the cards on USAID's Administrator) and {n_other} more. Not e-mails, so not here: USAID's notes of a meeting of May 24, 2023 (card 4) and a press article of June 26, 2024."
+  },
+  {
+   "card": 2,
+   "form": "scene",
+   "big": true,
+   "kicker": "Two e-mails of the National Security Council staff, {d:d234a}",
+   "headline": "Sept. 2022, a National Security Council staffer to USAID: {q:q234inc}. {q:q234gec}",
+   "boxes": [
+    {
+     "label": "The NSC, in its own words",
+     "voice": "nsc",
+     "who": [
+      [
+       "maurer234",
+       "p"
+      ],
+      [
+       " · ",
+       ""
+      ],
+      [
+       "d234a",
+       "d"
+      ],
+      [
+       " · ",
+       ""
+      ],
+      [
+       "g234",
+       "w"
+      ]
+     ],
+     "items": [
+      [
+       "q",
+       "q234tw"
+      ]
+     ],
+     "src": [
+      "publication-234",
+      1
+     ]
+    },
+    {
+     "label": "USAID's next e-mail in the thread",
+     "voice": "usaid",
+     "who": [
+      [
+       "zakem234",
+       "p"
+      ],
+      [
+       " · ",
+       ""
+      ],
+      [
+       "d234z",
+       "d"
+      ],
+      [
+       " · ",
+       ""
+      ],
+      [
+       "s234",
+       "w"
+      ]
+     ],
+     "items": [
+      [
+       "q",
+       "q234jig"
+      ]
+     ],
+     "src": [
+      "publication-234",
+      1
+     ]
+    },
+    {
+     "label": "The NSC answers, in its own words",
+     "voice": "nsc",
+     "who": [
+      [
+       "maurer234",
+       "p2"
+      ],
+      [
+       " · ",
+       ""
+      ],
+      [
+       "d234b",
+       "d"
+      ]
+     ],
+     "items": [
+      [
+       "q",
+       "q234inc"
+      ],
+      [
+       "q",
+       "q234ab"
+      ],
+      [
+       "q",
+       "q234gec"
+      ]
+     ],
+     "src": [
+      "publication-234",
+      1
+     ]
+    },
+    {
+     "label": "USAID's answer",
+     "voice": "usaid",
+     "who": [
+      [
+       "zakem234",
+       "p2"
+      ],
+      [
+       " · ",
+       ""
+      ],
+      [
+       "d234y",
+       "d"
+      ]
+     ],
+     "items": [
+      [
+       "q",
+       "q234bil"
+      ]
+     ],
+     "src": [
+      "publication-234",
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "card": 3,
+   "form": "scene",
+   "type_px": {
+    "headline": 34,
+    "quote": 19,
+    "cardwords": 15
+   },
+   "kicker": "Two e-mails of the National Security Council staff, {d:d120a}",
+   "headline": "Oct. 2022: National Security Council staff send google.com addresses {q:q120ov}",
+   "boxes": [
+    {
+     "label": "The meeting before",
+     "voice": "invite",
+     "who": [
+      [
+       "An invitation from ",
+       ""
+      ],
+      [
+       "bucci",
+       "p"
+      ],
+      [
+       ", for ",
+       ""
+      ],
+      [
+       "d120m",
+       "d"
+      ]
+     ],
+     "items": [
+      [
+       "q",
+       "q120inv"
+      ]
+     ],
+     "src": [
+      "publication-120",
+      3
+     ]
+    },
+    {
+     "label": "The NSC, in its own words",
+     "voice": "nsc",
+     "who": [
+      [
+       "maurer120",
+       "p"
+      ],
+      [
+       " · ",
+       ""
+      ],
+      [
+       "d120a",
+       "d"
+      ],
+      [
+       " · To: ",
+       ""
+      ],
+      [
+       "google.com",
+       "W:to120a"
+      ],
+      [
+       " addresses",
+       ""
+      ]
+     ],
+     "items": [
+      [
+       "q",
+       "q120sug"
+      ],
+      [
+       "tags",
+       "q120list",
+       [
+        "The Insider",
+        "Proyekt/Agenstvo",
+        "iStories",
+        "7x7",
+        "Meduza",
+        "TV Rain",
+        "Team Navalny",
+        "Free Russia Foundation",
+        "Golos"
+       ]
+      ]
+     ],
+     "src": [
+      "publication-120",
+      3
+     ]
+    },
+    {
+     "label": "Then, in its own words",
+     "voice": "nsc",
+     "who": [
+      [
+       "berschinski120",
+       "p"
+      ],
+      [
+       " · ",
+       ""
+      ],
+      [
+       "d120b",
+       "d"
+      ]
+     ],
+     "items": [
+      [
+       "q",
+       "q120med"
+      ],
+      [
+       "q",
+       "q120inc"
+      ],
+      [
+       "q",
+       "q120rev"
+      ]
+     ],
+     "src": [
+      "publication-120",
+      2
+     ]
+    },
+    {
+     "label": "How it reached USAID: the card's words",
+     "voice": "card",
+     "who": [],
+     "items": [
+      [
+       "k",
+       "k120fwd",
+       [
+        [
+         "On ",
+         ""
+        ],
+        [
+         "d120f",
+         "d"
+        ],
+        [
+         ", ",
+         ""
+        ],
+        [
+         "berschinski120",
+         "p2"
+        ],
+        [
+         " forwarded the thread to ",
+         ""
+        ],
+        [
+         "power",
+         "p"
+        ],
+        [
+         " at a ",
+         ""
+        ],
+        [
+         "usaid.gov",
+         "W:fwd120"
+        ],
+        [
+         " address. The forward reports a call from YouTube the day before: under a newly signed agreement, the caller indicated, Google funding would soon begin to enable grants to Russian independent outlets.",
+         ""
+        ]
+       ]
+      ]
+     ],
+     "src": [
+      "publication-120",
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "card": 4,
+   "form": "scene",
+   "big": true,
+   "kicker": "A note-taker's notes of a USAID meeting, {d:d195}: what the notes record a person as saying, not a transcript",
+   "headline": "May 2023, USAID's notes of its talk with two guests from the White House and the NSC: {q:q195b}",
+   "boxes": [
+    {
+     "label": "The guests, as the notes name them",
+     "voice": "card",
+     "who": [
+      [
+       "protentis195",
+       "p"
+      ],
+      [
+       "; ",
+       ""
+      ],
+      [
+       "dragseth195",
+       "p"
+      ]
+     ],
+     "items": [
+      [
+       "k",
+       "k195pol",
+       [
+        [
+         "The card's words: just before, the notes record talk of re-starting a strategic statement in government on foreign malign influence (FMI), and a USAID official's remark on the policy's focus.",
+         ""
+        ]
+       ]
+      ]
+     ],
+     "src": [
+      "batch-2-195",
+      4
+     ]
+    },
+    {
+     "label": "The notes record",
+     "voice": "notes",
+     "who": [
+      [
+       "protentis195",
+       "p2"
+      ]
+     ],
+     "items": [
+      [
+       "q",
+       "q195a"
+      ],
+      [
+       "q",
+       "q195bb"
+      ],
+      [
+       "q",
+       "q195c"
+      ]
+     ],
+     "src": [
+      "batch-2-195",
+      4
+     ]
+    },
+    {
+     "label": "Later, the notes record",
+     "voice": "notes",
+     "who": [
+      [
+       "The card's words: asked what works in strategic communications by ",
+       ""
+      ],
+      [
+       "shaw",
+       "p"
+      ],
+      [
+       ", the notes record ",
+       ""
+      ],
+      [
+       "protentis195",
+       "p2"
+      ]
+     ],
+     "items": [
+      [
+       "q",
+       "q195d"
+      ],
+      [
+       "q",
+       "q195e"
+      ]
+     ],
+     "src": [
+      "batch-2-195",
+      5
+     ]
+    }
+   ]
+  },
+  {
+   "card": 5,
+   "form": "scene",
+   "big": true,
+   "type_px": {
+    "label": 17,
+    "who": 22,
+    "quote": 31,
+    "cardwords": 24,
+    "source": 15
+   },
+   "kicker": "An e-mail of the National Security Council staff, {d:d150}",
+   "headline": "Feb. 2024, in a thread with the subject {w:s150}, a National Security Council staffer writes {q:q150h1}, and {q:q150h2}",
+   "boxes": [
+    {
+     "label": "Earlier that day: the card's words",
+     "voice": "card",
+     "who": [],
+     "items": [
+      [
+       "k",
+       "k150ask",
+       [
+        [
+         "E-mails from an ned.org address ask ",
+         ""
+        ],
+        [
+         "zakem150",
+         "p"
+        ],
+        [
+         ", for contact information for Anthropic and YouTube, and give the names the Korean MOFA approved: ",
+         ""
+        ],
+        [
+         "mohan",
+         "p"
+        ],
+        [
+         " and ",
+         ""
+        ],
+        [
+         "amodei",
+         "p"
+        ],
+        [
+         ".",
+         ""
+        ]
+       ]
+      ]
+     ],
+     "src": [
+      "publication-150",
+      2
+     ]
+    },
+    {
+     "label": "The NSC, in its own words",
+     "voice": "nsc",
+     "who": [
+      [
+       "michel",
+       "p"
+      ],
+      [
+       " · ",
+       ""
+      ],
+      [
+       "d150",
+       "d"
+      ]
+     ],
+     "items": [
+      [
+       "q",
+       "q150a"
+      ],
+      [
+       "q",
+       "q150b"
+      ],
+      [
+       "q",
+       "q150c"
+      ]
+     ],
+     "src": [
+      "publication-150",
+      1
+     ]
+    },
+    {
+     "label": "USAID's answer: the card's words",
+     "voice": "card",
+     "who": [],
+     "items": [
+      [
+       "k",
+       "k150ans",
+       [
+        [
+         "One minute later, ",
+         ""
+        ],
+        [
+         "zakem150",
+         "p2"
+        ],
+        [
+         " answers that the NSC staffer will be copied.",
+         ""
+        ]
+       ]
+      ]
+     ],
+     "src": [
+      "publication-150",
+      1
+     ]
+    }
+   ]
+  }
+ ]
+}

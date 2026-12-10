@@ -1,0 +1,16 @@
+wid	text	document	page	where
+s177	Subject: Introduction	publication-177	2	the subject line of the e-mail of Nov. 12, 2021
+to177	To: Shaarik Zafar <[REDACTED] @fb.com>, 'Colin Thomas-Jensen' <cthomasjensen@usaid.gov>	publication-177	2	the To line of the e-mail of Nov. 12, 2021
+s009	Re: Informal write-up of mis/dis/malinformation proposal	batch-2-009	1	the thread's subject, at the head of the page
+g009	Johnny / Vera,	batch-2-009	1	the first line of the e-mail of Aug. 26, 2022 (no To line is printed for it)
+s234	Subject: Re: tomorrow's meeting	publication-234	1	the subject line of the thread (Vera Zakem's e-mail of 2:58 PM)
+g234	Hi Vera,	publication-234	1	the first line of both e-mails of Sept. 12, 2022 (no To line is printed for them)
+s120a	Subject: Follow-up: YouTube / NSC Sync on Russia	publication-120	3	the subject line of the e-mail of Oct. 4, 2022, 12:05 PM
+to120a	To: [REDACTED]@google.com; [REDACTED]@google.com; [REDACTED]@google.com; Ben Mitchell <[REDACTED]@google.com>	publication-120	2	the To line of the e-mail of 12:05 PM
+s120b	Subject: RE: Follow-up: YouTube / NSC Sync on Russia	publication-120	2	the subject line of the e-mail of Oct. 4, 2022, 12:22 PM
+to120b	To: Maurer, Tim EOP/NSC <[REDACTED]@nsc.eop.gov>, [REDACTED]@google.com	publication-120	2	the To line of the e-mail of 12:22 PM
+fwd120	To: Samantha Power <powersj@usaid.gov>	publication-120	1	the To line of the forward of Dec. 22, 2022
+s086	Subject: Tech Engagement Guidance	batch-2-086	1	the subject line of the e-mail of Jan. 11, 2024
+to086	To: Vera Zakem <vzakem@usaid.gov>, Christopher Runyan <crunyan@usaid.gov>	batch-2-086	1	the To line of the e-mail of Jan. 11, 2024
+s150	Re: Anthropic	publication-150	1	the thread's subject, at the head of the page
+to150z	To: @nsc.eop.gov Michel, Randi B. EOP/NSC	publication-150	1	the To line of Vera Zakem's answer of 3:34 PM

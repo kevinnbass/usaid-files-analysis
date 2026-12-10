@@ -1,0 +1,229 @@
+element	card	kind	text	claims	waiting	whose_words
+c1.mast01	1	mast	The USAID Files · In the agency's own files	F:The_USAID_Files_In_the_agency_s_own_file		
+c1.pagenum02	1	pagenum	1 / 5	C:cards		
+c1.kicker03	1	kicker	16 e-mails of 8 NSC staff in the checked passages, Nov. 12, 2021 to Feb. 8, 2024 · 7 shown	C:n_emails C:n_writers C:first C:last C:n_shown		
+c1.headline04	1	headline	National Security Council staff, 2021 to 2024, in their own e-mails: Ethiopia, Twitter, YouTube, Anthropic	Q:q177 Q:q234tw W:s120a W:s150		
+c1.date05	1	date	Nov. 12, 2021	D:d177		
+c1.name06	1	name	Judd Devermont,	N:devermont R:devermont		
+c1.role07	1	role	Special Advisor for Africa Strategy, National Security Council	R:devermont		
+c1.quote_nsc08	1	quote	"""our concerns about hate speech, disinformation, and the risk of more ethnic violence in Ethiopia"""	Q:q177		nsc_staff_own_email
+c1.to09	1	to	To: an 	W:to177		
+c1.to10	1	to	fb.com	W:to177		
+c1.to11	1	to	 address; 	W:to177		
+c1.to_name12	1	to_name	Colin Thomas-Jensen	N:thomasjensen		
+c1.to13	1	to	 (	W:to177		
+c1.to14	1	to	usaid.gov	W:to177		
+c1.to15	1	to	)	W:to177		
+c1.subject16	1	subject	Subject: Introduction	W:s177		
+c1.source17	1	source	Re: Introduction, p. 2	T:publication-177		
+c1.date18	1	date	Aug. 26, 2022	D:d009		
+c1.name19	1	name	Robert G. Berschinski,	N:berschinski009 R:berschinski009		
+c1.role20	1	role	EOP/NSC	R:berschinski009		
+c1.quote_nsc21	1	quote	"""supply your non-paper to senior leadership here focused on the influence/MDM issue set"""	Q:q009		nsc_staff_own_email
+c1.to22	1	to	Opens: 	W:g009		
+c1.to23	1	to	Johnny / Vera,	W:g009		
+c1.subject24	1	subject	Subject: Re: Informal write-up of mis/dis/malinformation proposal	W:s009		
+c1.source25	1	source	Informal Write-up of Mis/Dis/Malinformation Proposal, p. 1	T:batch-2-009		
+c1.date26	1	date	Sept. 12, 2022	D:d234a		
+c1.name27	1	name	Tim Maurer,	N:maurer234 R:maurer234		
+c1.role28	1	role	EOP/NSC	R:maurer234		
+c1.tag29	1	tag	Twitter	Q:q234tw		
+c1.quote_nsc30	1	quote	"""We look forward to the readout from the Northern triangle task force meeting with Twitter."""	Q:q234tw		nsc_staff_own_email
+c1.to31	1	to	Opens: 	W:g234		
+c1.to32	1	to	Hi Vera,	W:g234		
+c1.subject33	1	subject	Subject: Re: tomorrow's meeting	W:s234		
+c1.source34	1	source	Re: tomorrow's meeting, p. 1	T:publication-234		
+c1.date35	1	date	Oct. 4, 2022	D:d120a		
+c1.name36	1	name	Dr. Tim Maurer,	N:maurer120 R:maurer120		
+c1.role37	1	role	Director for Technology and Democracy, Democracy and Human Rights Directorate, National Security Council, The White House	R:maurer120		
+c1.quote_nsc38	1	quote	"""a preliminary list of organizations affected by the demonetization in Russia"""	Q:q120ov		nsc_staff_own_email
+c1.to39	1	to	To: 	W:to120a		
+c1.to40	1	to	google.com	W:to120a		
+c1.to41	1	to	 addresses	W:to120a		
+c1.subject42	1	subject	Subject: Follow-up: YouTube / NSC Sync on Russia	W:s120a		
+c1.source43	1	source	Fwd: [EXTERNAL] Fwd Follow-up YouTube NSC Sync on Russia, p. 3	T:publication-120		
+c1.date44	1	date	Oct. 4, 2022	D:d120b		
+c1.name45	1	name	Rob Berschinski,	N:berschinski120 R:berschinski120		
+c1.role46	1	role	Special Assistant to the President and Senior Director for Democracy and Human Rights, National Security Council	R:berschinski120		
+c1.tag47	1	tag	Meduza	Q:q120med		
+c1.tag48	1	tag	Rain	Q:q120med		
+c1.tag49	1	tag	FRF	Q:q120med		
+c1.tag50	1	tag	Golos	Q:q120med		
+c1.quote_nsc51	1	quote	"""the list below includes both media enterprises (e.g., Meduza, Rain) and NGOs (e.g., FRF, Golos)"""	Q:q120med		nsc_staff_own_email
+c1.to52	1	to	To: 	W:to120b		
+c1.to_name53	1	to_name	Tim Maurer	N:maurer120to		
+c1.to54	1	to	 and 	W:to120b		
+c1.to55	1	to	google.com	W:to120b		
+c1.to56	1	to	 addresses	W:to120b		
+c1.subject57	1	subject	Subject: RE: Follow-up: YouTube / NSC Sync on Russia	W:s120b		
+c1.source58	1	source	Fwd: [EXTERNAL] Fwd Follow-up YouTube NSC Sync on Russia, p. 2	T:publication-120		
+c1.date59	1	date	Jan. 11, 2024	D:d086		
+c1.name60	1	name	Lauren Protentis,	N:protentis086 R:protentis086		
+c1.role61	1	role	Director for Countering Malign Influence, National Security Council | The White House	R:protentis086		
+c1.quote_nsc62	1	quote	"""Sharing in case it doesn't trickle down from your legal shop."""	Q:q086		nsc_staff_own_email
+c1.to63	1	to	To: 	W:to086		
+c1.to_name64	1	to_name	Vera Zakem	N:zakem086		
+c1.to65	1	to	, 	W:to086		
+c1.to_name66	1	to_name	Christopher Runyan	N:runyan086		
+c1.to67	1	to	 (	W:to086		
+c1.to68	1	to	usaid.gov	W:to086		
+c1.to69	1	to	)	W:to086		
+c1.subject70	1	subject	Subject: Tech Engagement Guidance	W:s086		
+c1.source71	1	source	Tech Engagement Guidance, p. 2	T:batch-2-086		
+c1.date72	1	date	Feb. 8, 2024	D:d150		
+c1.name73	1	name	Randi B. Michel,	N:michel R:michel		
+c1.role74	1	role	EOP/NSC	R:michel		
+c1.tag75	1	tag	ROK	Q:q150ov		
+c1.quote_nsc76	1	quote	"""this is not a USG thing but rather we are helping make the connection for ROK"""	Q:q150ov		nsc_staff_own_email
+c1.cardwords77	1	cardwords	No To line printed: a reply in the thread	K:k150to		
+c1.subject78	1	subject	Subject: Re: Anthropic	W:s150		
+c1.source79	1	source	Re: Anthropic, p. 1	T:publication-150		
+c1.legend80	1	legend	One row per e-mail, dated by its sent line: the writer and the role the page prints; the writer's own words; in red, a company or body those words name; to whom (company staff by e-mail domain; with no To line, the first line), the subject, the file.	F:One_row_per_e_mail_dated_by_its_sent_lin		
+c1.count_foot81	1	count_foot	Counted: 21 passages of their words, each counted once. Not shown: 3 e-mails of April 2022 on Slovakia (on the cards on USAID's Administrator) and 6 more. Not e-mails, so not here: USAID's notes of a meeting of May 24, 2023 (card 4) and a press article of June 26, 2024.	C:n_runs C:n_posted C:n_other F:Counted_n_runs_passages_of_their_words_e		
+c1.foot82	1	foot	Source: the 459 files usaid.gov posted as the USAID Files. The National Security Council staff of 2021 to 2024, word for word, as the files print them.	C:n_files F:Source_the_n_files_files_usaid_gov_poste		
+c2.mast01	2	mast	The USAID Files · In the agency's own files	F:The_USAID_Files_In_the_agency_s_own_file		
+c2.pagenum02	2	pagenum	2 / 5	C:cards		
+c2.kicker03	2	kicker	Two e-mails of the National Security Council staff, Sept. 12, 2022	D:d234a		
+c2.headline04	2	headline	"Sept. 2022, a National Security Council staffer to USAID: ""Lorri, please make sure to include that in the updates tomorrow"". ""We have asked GEC et al to do the same."""	Q:q234inc Q:q234gec		
+c2.label05	2	label	The NSC, in its own words	Q:q234tw		
+c2.name06	2	name	Tim Maurer,	N:maurer234 R:maurer234		
+c2.role07	2	role	EOP/NSC	R:maurer234		
+c2.who08	2	who	 · 	Q:q234tw		
+c2.date09	2	date	Sept. 12, 2022	D:d234a		
+c2.who10	2	who	 · 	Q:q234tw		
+c2.subject11	2	subject	Hi Vera,	W:g234		
+c2.quote_nsc12	2	quote	"""We look forward to the readout from the Northern triangle task force meeting with Twitter."""	Q:q234tw		nsc_staff_own_email
+c2.source13	2	source	Re: tomorrow's meeting, p. 1	T:publication-234		
+c2.label14	2	label	USAID's next e-mail in the thread	Q:q234jig		
+c2.name15	2	name	Vera Zakem,	N:zakem234 R:zakem234		
+c2.role16	2	role	Senior Technology and Democracy Advisor, U.S. Agency for International Development / DRG	R:zakem234		
+c2.who17	2	who	 · 	Q:q234jig		
+c2.date18	2	date	Sept. 12, 2022	D:d234z		
+c2.who19	2	who	 · 	Q:q234jig		
+c2.subject20	2	subject	Subject: Re: tomorrow's meeting	W:s234		
+c2.quote_usaid21	2	quote	"""Separately, our Europe team has requested a call with on JIGSAW Euro disinfo pilot project."""	Q:q234jig		usaid
+c2.source22	2	source	Re: tomorrow's meeting, p. 1	T:publication-234		
+c2.label23	2	label	The NSC answers, in its own words	Q:q234inc Q:q234ab Q:q234gec		
+c2.name24	2	name	Tim Maurer	N:maurer234 R:maurer234		
+c2.who25	2	who	 · 	Q:q234inc Q:q234ab Q:q234gec		
+c2.date26	2	date	Sept. 12, 2022	D:d234b		
+c2.quote_nsc27	2	quote	"""Lorri, please make sure to include that in the updates tomorrow"""	Q:q234inc		nsc_staff_own_email
+c2.quote_nsc28	2	quote	"""(a) level of participation in engagement with tech company and (b) who beyond USAID across the interagency has been invited to the meeting"""	Q:q234ab		nsc_staff_own_email
+c2.quote_nsc29	2	quote	"""We have asked GEC et al to do the same."""	Q:q234gec		nsc_staff_own_email
+c2.source30	2	source	Re: tomorrow's meeting, p. 1	T:publication-234		
+c2.label31	2	label	USAID's answer	Q:q234bil		
+c2.name32	2	name	Vera Zakem	N:zakem234 R:zakem234		
+c2.who33	2	who	 · 	Q:q234bil		
+c2.date34	2	date	Sept. 12, 2022	D:d234y		
+c2.quote_usaid35	2	quote	"""These are bilateral USAID - tech mtgs on specific issues."""	Q:q234bil		usaid
+c2.source36	2	source	Re: tomorrow's meeting, p. 1	T:publication-234		
+c2.foot37	2	foot	Source: the 459 files usaid.gov posted as the USAID Files. The National Security Council staff of 2021 to 2024, word for word, as the files print them.	C:n_files F:Source_the_n_files_files_usaid_gov_poste		
+c3.mast01	3	mast	The USAID Files · In the agency's own files	F:The_USAID_Files_In_the_agency_s_own_file		
+c3.pagenum02	3	pagenum	3 / 5	C:cards		
+c3.kicker03	3	kicker	Two e-mails of the National Security Council staff, Oct. 4, 2022	D:d120a		
+c3.headline04	3	headline	"Oct. 2022: National Security Council staff send google.com addresses ""a preliminary list of organizations affected by the demonetization in Russia"""	Q:q120ov		
+c3.label05	3	label	The meeting before	Q:q120inv		
+c3.who06	3	who	An invitation from 	Q:q120inv		
+c3.name07	3	name	Anthony P. Bucci III,	N:bucci R:bucci		
+c3.role08	3	role	EOP/NSC	R:bucci		
+c3.who09	3	who	, for 	Q:q120inv		
+c3.date10	3	date	Sept. 22, 2022	D:d120m		
+c3.quote_invite11	3	quote	"""YouTube / NSC Sync on Russia"""	Q:q120inv		invitation
+c3.source12	3	source	Fwd: [EXTERNAL] Fwd Follow-up YouTube NSC Sync on Russia, p. 3	T:publication-120		
+c3.label13	3	label	The NSC, in its own words	Q:q120sug		
+c3.name14	3	name	Dr. Tim Maurer,	N:maurer120 R:maurer120		
+c3.role15	3	role	Director for Technology and Democracy, Democracy and Human Rights Directorate, National Security Council, The White House	R:maurer120		
+c3.who16	3	who	 · 	Q:q120sug		
+c3.date17	3	date	Oct. 4, 2022	D:d120a		
+c3.who18	3	who	 · To: 	Q:q120sug		
+c3.to19	3	to	google.com	W:to120a		
+c3.who20	3	who	 addresses	Q:q120sug		
+c3.quote_nsc21	3	quote	"""Following your suggestion, please find below a preliminary list of organizations affected by the demonetization in Russia"""	Q:q120sug		nsc_staff_own_email
+c3.tag22	3	tag	The Insider	Q:q120list		
+c3.tag23	3	tag	Proyekt/Agenstvo	Q:q120list		
+c3.tag24	3	tag	iStories	Q:q120list		
+c3.tag25	3	tag	7x7	Q:q120list		
+c3.tag26	3	tag	Meduza	Q:q120list		
+c3.tag27	3	tag	TV Rain	Q:q120list		
+c3.tag28	3	tag	Team Navalny	Q:q120list		
+c3.tag29	3	tag	Free Russia Foundation	Q:q120list		
+c3.tag30	3	tag	Golos	Q:q120list		
+c3.source31	3	source	Fwd: [EXTERNAL] Fwd Follow-up YouTube NSC Sync on Russia, p. 3	T:publication-120		
+c3.label32	3	label	Then, in its own words	Q:q120med Q:q120inc Q:q120rev		
+c3.name33	3	name	Rob Berschinski,	N:berschinski120 R:berschinski120		
+c3.role34	3	role	Special Assistant to the President and Senior Director for Democracy and Human Rights, National Security Council	R:berschinski120		
+c3.who35	3	who	 · 	Q:q120med Q:q120inc Q:q120rev		
+c3.date36	3	date	Oct. 4, 2022	D:d120b		
+c3.quote_nsc37	3	quote	"""the list below includes both media enterprises (e.g., Meduza, Rain) and NGOs (e.g., FRF, Golos)"""	Q:q120med		nsc_staff_own_email
+c3.quote_nsc38	3	quote	"""we're consistently hearing from all involved that demonetization has had an inadvertent yet negative impact"""	Q:q120inc		nsc_staff_own_email
+c3.quote_nsc39	3	quote	"""we're particularly interested in what light your data might be able to shed on revenue loss concerning the former group"""	Q:q120rev		nsc_staff_own_email
+c3.source40	3	source	Fwd: [EXTERNAL] Fwd Follow-up YouTube NSC Sync on Russia, p. 2	T:publication-120		
+c3.label41	3	label	How it reached USAID: the card's words	K:k120fwd		
+c3.cardwords42	3	cardwords	On 	K:k120fwd		
+c3.date43	3	date	Dec. 22, 2022	D:d120f		
+c3.cardwords44	3	cardwords	, 	K:k120fwd		
+c3.name45	3	name	Rob Berschinski	N:berschinski120 R:berschinski120		
+c3.cardwords46	3	cardwords	 forwarded the thread to 	K:k120fwd		
+c3.name47	3	name	Samantha Power	N:power		
+c3.cardwords48	3	cardwords	 at a 	K:k120fwd		
+c3.to49	3	to	usaid.gov	W:fwd120		
+c3.cardwords50	3	cardwords	 address. The forward reports a call from YouTube the day before: under a newly signed agreement, the caller indicated, Google funding would soon begin to enable grants to Russian independent outlets.	K:k120fwd		
+c3.source51	3	source	Fwd: [EXTERNAL] Fwd Follow-up YouTube NSC Sync on Russia, p. 1	T:publication-120		
+c3.foot52	3	foot	Source: the 459 files usaid.gov posted as the USAID Files. The National Security Council staff of 2021 to 2024, word for word, as the files print them.	C:n_files F:Source_the_n_files_files_usaid_gov_poste		
+c4.mast01	4	mast	The USAID Files · In the agency's own files	F:The_USAID_Files_In_the_agency_s_own_file		
+c4.pagenum02	4	pagenum	4 / 5	C:cards		
+c4.kicker03	4	kicker	A note-taker's notes of a USAID meeting, May 24, 2023: what the notes record a person as saying, not a transcript	D:d195		
+c4.headline04	4	headline	"May 2023, USAID's notes of its talk with two guests from the White House and the NSC: ""We can't do this domestically."""	Q:q195b		
+c4.label05	4	label	The guests, as the notes name them	K:k195pol		
+c4.name06	4	name	Lauren Protentis,	N:protentis195 R:protentis195		
+c4.role07	4	role	Democracy and Human Rights Directorate at NSC	R:protentis195		
+c4.who08	4	who	; 	K:k195pol		
+c4.name09	4	name	John Dragseth,	N:dragseth195 R:dragseth195		
+c4.role10	4	role	Resilience Response Director, Information Integrity, FMI, and Democracy	R:dragseth195		
+c4.cardwords11	4	cardwords	The card's words: just before, the notes record talk of re-starting a strategic statement in government on foreign malign influence (FMI), and a USAID official's remark on the policy's focus.	K:k195pol		
+c4.source12	4	source	IRC Senior Leadership Meeting, p. 4	T:batch-2-195		
+c4.label13	4	label	The notes record	Q:q195a Q:q195bb Q:q195c		
+c4.name14	4	name	Lauren Protentis	N:protentis195 R:protentis195		
+c4.quote_notes15	4	quote	"""How does it affect national security and how do we address it from a national security lens?"""	Q:q195a		notes_of_a_meeting
+c4.quote_notes16	4	quote	"""How do we identify the audiences and how do we impact them? We can't do this domestically."""	Q:q195bb		notes_of_a_meeting
+c4.quote_notes17	4	quote	"""USAID will be brought in for our own specific experience."""	Q:q195c		notes_of_a_meeting
+c4.source18	4	source	IRC Senior Leadership Meeting, p. 4	T:batch-2-195		
+c4.label19	4	label	Later, the notes record	Q:q195d Q:q195e		
+c4.who20	4	who	The card's words: asked what works in strategic communications by 	Q:q195d Q:q195e		
+c4.name21	4	name	Lauren Shaw,	N:shaw R:shaw		
+c4.role22	4	role	Director of International Communications, LPA	R:shaw		
+c4.who23	4	who	, the notes record 	Q:q195d Q:q195e		
+c4.name24	4	name	Lauren Protentis	N:protentis195 R:protentis195		
+c4.quote_notes25	4	quote	"""We see it as a tool in the proactive and reactive space."""	Q:q195d		notes_of_a_meeting
+c4.quote_notes26	4	quote	"""If you don't tell your story someone else will."""	Q:q195e		notes_of_a_meeting
+c4.source27	4	source	IRC Senior Leadership Meeting, p. 5	T:batch-2-195		
+c4.foot28	4	foot	Source: the 459 files usaid.gov posted as the USAID Files. The National Security Council staff of 2021 to 2024, word for word, as the files print them.	C:n_files F:Source_the_n_files_files_usaid_gov_poste		
+c5.mast01	5	mast	The USAID Files · In the agency's own files	F:The_USAID_Files_In_the_agency_s_own_file		
+c5.pagenum02	5	pagenum	5 / 5	C:cards		
+c5.kicker03	5	kicker	An e-mail of the National Security Council staff, Feb. 8, 2024	D:d150		
+c5.headline04	5	headline	"Feb. 2024, in a thread with the subject ""Re: Anthropic"", a National Security Council staffer writes ""good to go to get contacts"", and ""this is not a USG thing"""	W:s150 Q:q150h1 Q:q150h2		
+c5.label05	5	label	Earlier that day: the card's words	K:k150ask		
+c5.cardwords06	5	cardwords	E-mails from an ned.org address ask 	K:k150ask		
+c5.name07	5	name	Vera Zakem,	N:zakem150 R:zakem150		
+c5.role08	5	role	Chief Digital Democracy and Rights Officer, USAID	R:zakem150		
+c5.cardwords09	5	cardwords	, for contact information for Anthropic and YouTube, and give the names the Korean MOFA approved: 	K:k150ask		
+c5.name10	5	name	Neal Mohan/Youtube	N:mohan		
+c5.cardwords11	5	cardwords	 and 	K:k150ask		
+c5.name12	5	name	Dario Amodei/Anthropic	N:amodei		
+c5.cardwords13	5	cardwords	.	K:k150ask		
+c5.source14	5	source	Re: Anthropic, p. 2	T:publication-150		
+c5.label15	5	label	The NSC, in its own words	Q:q150a Q:q150b Q:q150c		
+c5.name16	5	name	Randi B. Michel,	N:michel R:michel		
+c5.role17	5	role	EOP/NSC	R:michel		
+c5.who18	5	who	 · 	Q:q150a Q:q150b Q:q150c		
+c5.date19	5	date	Feb. 8, 2024	D:d150		
+c5.quote_nsc20	5	quote	"""Ok, good to go to get contacts."""	Q:q150a		nsc_staff_own_email
+c5.quote_nsc21	5	quote	"""Let's just be super clear when you reach out that this is not a USG thing"""	Q:q150b		nsc_staff_own_email
+c5.quote_nsc22	5	quote	"""we are helping make the connection for ROK, who asked to get in touch"""	Q:q150c		nsc_staff_own_email
+c5.source23	5	source	Re: Anthropic, p. 1	T:publication-150		
+c5.label24	5	label	USAID's answer: the card's words	K:k150ans		
+c5.cardwords25	5	cardwords	One minute later, 	K:k150ans		
+c5.name26	5	name	Vera Zakem	N:zakem150 R:zakem150		
+c5.cardwords27	5	cardwords	 answers that the NSC staffer will be copied.	K:k150ans		
+c5.source28	5	source	Re: Anthropic, p. 1	T:publication-150		
+c5.foot29	5	foot	Source: the 459 files usaid.gov posted as the USAID Files. The National Security Council staff of 2021 to 2024, word for word, as the files print them.	C:n_files F:Source_the_n_files_files_usaid_gov_poste		
