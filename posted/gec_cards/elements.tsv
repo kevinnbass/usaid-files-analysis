@@ -1,0 +1,183 @@
+element	card	kind	text	claims	waiting	whose_words
+c1.mast01	1	mast	The USAID Files · State's Global Engagement Center, 2020 to 2024	F:The_USAID_Files_State_s_Global_Engagemen		
+c1.pagenum02	1	pagenum	1 / 5	C:cards		
+c1.kicker03	1	kicker	The checked passages of USAID's files on State's Global Engagement Center (GEC), 2020 to 2024	C:y0 C:y1 F:The_checked_passages_of_USAID_s_files_on		
+c1.headline04	1	headline	USAID's own files hold 229 checked passages on State's Global Engagement Center, 2020 to 2024	C:n_pass C:y0 C:y1 F:USAID_s_own_files_hold_n_pass_checked_pa		
+c1.count05	1	count	229	C:n_pass		
+c1.total_label06	1	total_label	checked passages	F:checked_passages		
+c1.count07	1	count	206	C:n_runs		
+c1.total_label08	1	total_label	distinct runs of words	F:distinct_runs_of_words		
+c1.count09	1	count	54	C:n_docs		
+c1.total_label10	1	total_label	files	F:files		
+c1.bar_label11	1	bar_label	The passages by the year their file prints for them	F:The_passages_by_the_year_their_file_prin		
+c1.year_count12	1	year_count	2020: 9	C:y_all_2020		
+c1.year_count13	1	year_count	2021: 26	C:y_all_2021		
+c1.year_count14	1	year_count	2022: 63	C:y_all_2022		
+c1.year_count15	1	year_count	2023: 86	C:y_all_2023		
+c1.year_count16	1	year_count	2024: 12	C:y_all_2024		
+c1.year_count17	1	year_count	no year printed: 33	C:y_all_none		
+c1.heading18	1	heading	The GEC to coordinate, or USAID to co-own	F:The_GEC_to_coordinate_or_USAID_to_co_own		
+c1.quote19	1	quote	"""while NSC would like State's Global Engagement Center to take on a coordinating role, USAID believes it should co-own foreign disinformation efforts"""	Q:k_guarded		usaid_memo
+c1.name20	1	name	Sophia Lalani,	N:lalani R:lalani		
+c1.role21	1	role	Senior National Security Advisor, A/AID	R:lalani		
+c1.date22	1	date	Feb. 22, 2022	D:d_k_guarded		
+c1.source23	1	source	Information Memo: USAID’s Response to Disinformation Across Bureaus, p. 2	T:publication-003		
+c1.heading24	1	heading	Announce only with no mention of the GEC	F:Announce_only_with_no_mention_of_the_GEC		
+c1.quote25	1	quote	"""I'm ok to announce if changes are made and there's absolutely no mention of GEC or content moderation, and we appease interagency.."""	Q:k_keptout		usaid_chat
+c1.name26	1	name	Vera Zakem,	N:zakem042		
+c1.role27	1	role	Senior Advisor for Tech and Democracy	R:zakem063		
+c1.date28	1	date	June 6, 2022	D:d_k_keptout		
+c1.source29	1	source	Staff Chat Log, p. 5	T:batch-2-042		
+c1.heading30	1	heading	Missions practically not using the GEC's data	F:Missions_practically_not_using_the_GEC_s		
+c1.quote31	1	quote	"""we have practically no missions really using the GEC data."""	Q:k_standing		usaid_email
+c1.name32	1	name	Meral Karan,	N:karan R:karan		
+c1.role33	1	role	Team Lead, Democratic Resilience and Innovation Team	R:karan		
+c1.date34	1	date	Nov. 9, 2022	D:d_k_standing		
+c1.source35	1	source	A/AID Feedback on MDM Response to February Disinformation Memo, p. 9	T:publication-009		
+c1.heading36	1	heading	Coordinating with the GEC on its campaigns	F:Coordinating_with_the_GEC_on_its_campaig		
+c1.quote37	1	quote	"""we are coordinating with the Global Engagement Center (GEC) on its strategic campaigns."""	Q:k_together		usaid_memo
+c1.name38	1	name	Vera Zakem,	N:zakem207 R:zakem207		
+c1.role39	1	role	Agency's Chief Digital Democracy and Rights Officer/DRG	R:zakem207		
+c1.date40	1	date	May 8, 2023	D:d_k_together		
+c1.source41	1	source	Information Memo: IRC Communications Pilot, p. 4	T:batch-2-207		
+c1.count_foot42	1	count_foot	Counted: 229 passages (each place the words stand, once; 206 distinct runs of words) in 54 files. Year: the year the file prints for the passage, on its page or another.	C:n_pass C:n_runs C:n_docs F:Counted_n_pass_passages_each_place_the_w		
+c1.foot43	1	foot	Source: the 459 files usaid.gov posted as the USAID Files. The State Department's Global Engagement Center (GEC) of 2020 to 2024 in USAID's own files, word for word.	C:n_files F:Source_the_n_files_files_usaid_gov_poste		
+c2.mast01	2	mast	The USAID Files · State's Global Engagement Center, 2020 to 2024	F:The_USAID_Files_State_s_Global_Engagemen		
+c2.pagenum02	2	pagenum	2 / 5	C:cards		
+c2.kicker03	2	kicker	A USAID staff chat of June 6, 2022 on announcing a USAID council, in the staff's own words, and what three other files show of it	F:A_USAID_staff_chat_of_June_6_2022_on_ann		
+c2.headline04	2	headline	"June 2022, a USAID official on announcing a USAID council: ""There cannot under any circumstances have the words content moderation anywhere or the GEC."""	Q:c2_none F:June_2022_a_USAID_official_on_announcing		
+c2.label05	2	label	What is to be announced: a USAID official's own words	Q:c2_fo		usaid
+c2.name06	2	name	Johnny Walsh,	N:walsh042		
+c2.role07	2	role	Deputy Assistant Administrator for Democracy, Human Rights, and Governance	R:walsh063		
+c2.who08	2	who	 · 	Q:c2_fo		
+c2.date09	2	date	June 6, 2022, 2:30 PM	D:d0606f		
+c2.who10	2	who	 · to 	Q:c2_fo		
+c2.name11	2	name	Vera Zakem	N:zakem042		
+c2.quote12	2	quote	"""maany says the FO likes the idea of announcing, as long as it doesn't sound so formal as to upset congress. Info Integrity Council?"""	Q:c2_fo		usaid_chat
+c2.source13	2	source	Staff Chat Log, p. 1	T:batch-2-042		
+c2.label14	2	label	A USAID official's own words	Q:k_keptout		usaid
+c2.name15	2	name	Vera Zakem,	N:zakem042		
+c2.role16	2	role	Senior Advisor for Tech and Democracy	R:zakem063		
+c2.who17	2	who	 · 	Q:k_keptout		
+c2.date18	2	date	June 6, 2022, 5:13 PM	D:d0606a		
+c2.who19	2	who	 · to 	Q:k_keptout		
+c2.name20	2	name	Johnny Walsh	N:walsh042		
+c2.cardwords21	2	cardwords	The line in the headline, then the reason:	K:k042reason		
+c2.quote22	2	quote	"""We are gonna get into way more trouble like DHS governance board."""	W:p042dhs1 W:p042dhs2		usaid_chat
+c2.cardwords23	2	cardwords	Then other words to say:	K:k042reason		
+c2.quote24	2	quote	"""It's better to just say work with tech to develop an affirmative agenda to strengthen the resilience of the information ecosystem."""	W:p042say		usaid_chat
+c2.date25	2	date	June 6, 2022, 5:53 PM	D:d0606b		
+c2.quote26	2	quote	"""I'm ok to announce if changes are made and there's absolutely no mention of GEC or content moderation, and we appease interagency.."""	Q:k_keptout		usaid_chat
+c2.date27	2	date	June 6, 2022, 5:55 PM	D:d0606p		
+c2.quote28	2	quote	"""Also. I prefer information integrity and resilience council"""	W:p042pref		usaid_chat
+c2.source29	2	source	Staff Chat Log, pp. 2-5	T:batch-2-042		
+c2.label30	2	label	What became of it: the file, then the other files	K:k042end K:k020 K:k071 K:k110		card
+c2.cardwords31	2	cardwords	That evening the chat turns to the edits and the final language; the file ends at 6:38 PM with the edits still under way. No page of it prints the announcement.	K:k042end		
+c2.date32	2	date	Aug. 26, 2022	D:d0826m		
+c2.cardwords33	2	cardwords	: an action memo to the Administrator from 	K:k020		
+c2.name34	2	name	Johnny Walsh,	N:walsh020 R:walsh020		
+c2.role35	2	role	DDI/DAA Democracy, Human Rights, and Governance (DRG)	R:walsh020		
+c2.cardwords36	2	cardwords	, subject:	K:k020		
+c2.quote37	2	quote	"""Request for Authorization to Establish the Information Resilience (IR) Council and Agency Coordinator"""	W:sub020		usaid_memo
+c2.cardwords38	2	cardwords	The same day, in a staff chat about that memo, 	K:k071		
+c2.name39	2	name	Vera Zakem	N:zakem071		
+c2.cardwords40	2	cardwords	:	K:k071		
+c2.quote41	2	quote	"""we want it to be a council or something similar so it can stand on its own (in case also it gets announced eventually)"""	W:p071		usaid_chat
+c2.cardwords42	2	cardwords	USAID's white paper for the NSC (no date printed) says:	K:k110		
+c2.quote43	2	quote	"""USAID also does not intend to publicly announce the IR Council at this time."""	W:p110		usaid_paper
+c2.source44	2	source	Staff Chat Log, pp. 4-7 · Action Memo: Information Resilience Council, p. 1 · Staff Chat Log, p. 1 · White Paper for the NSC: USAID’s Efforts and Activities to Address MDM, p. 2	T:batch-2-042 T:batch-2-020 T:batch-2-071 T:batch-2-110		
+c2.foot45	2	foot	Source: the 459 files usaid.gov posted as the USAID Files. The State Department's Global Engagement Center (GEC) of 2020 to 2024 in USAID's own files, word for word.	C:n_files F:Source_the_n_files_files_usaid_gov_poste		
+c3.mast01	3	mast	The USAID Files · State's Global Engagement Center, 2020 to 2024	F:The_USAID_Files_State_s_Global_Engagemen		
+c3.pagenum02	3	pagenum	3 / 5	C:cards		
+c3.kicker03	3	kicker	The GEC's own e-mail to USAID on a briefing by Alphabet, Dec. 9, 2022, and USAID's forward	D:d1209 F:The_GEC_s_own_e_mail_to_USAID_on_a_brief		
+c3.headline04	3	headline	"Dec. 2022, State's GEC to USAID: Alphabet suggested ""a red teaming/threat ideation/hackathon collaboration between State, USAID, and Alphabet."""	Q:c3_head F:Dec_2022_State_s_GEC_to_USAID_Alphabet_s		
+c3.label05	3	label	The GEC, in its own words	Q:c3_briefed Q:c3_fewer Q:c3_inq Q:c3_suggest		gec
+c3.name06	3	name	Alexis Frisbie,	N:frisbie R:frisbie		
+c3.role07	3	role	Senior Technology Advisor, Technology Engagement Team, Global Engagement Center, Department of State	R:frisbie		
+c3.who08	3	who	 · 	Q:c3_briefed Q:c3_fewer Q:c3_inq Q:c3_suggest		
+c3.date09	3	date	Dec. 9, 2022	D:d1209		
+c3.who10	3	who	 · 	Q:c3_briefed Q:c3_fewer Q:c3_inq Q:c3_suggest		
+c3.to11	3	to	To: Zakem, Vera (DDI/DRG)	W:to116		
+c3.cardwords12	3	cardwords	On Dec. 7, 	K:k116brief		
+c3.name13	3	name	Laurie Richardson,	N:richardson R:richardson		
+c3.role14	3	role	Alphabet's Vice President of Trust & Safety	R:richardson		
+c3.cardwords15	3	cardwords	, and 	K:k116brief		
+c3.name16	3	name	Shane Huntley,	N:huntley R:huntley		
+c3.role17	3	role	Threat Analysis Group Director	R:huntley		
+c3.cardwords18	3	cardwords	:	K:k116brief		
+c3.quote19	3	quote	"""briefed Department seniors and expert-level representatives from GEC, CDP, DRL, INR, WHA, EUR, NEA, AF, SCA, EAP, CT, as well as USAID, and DHS."""	Q:c3_briefed		gec_email
+c3.quote20	3	quote	"""Alphabet emphasized that they had seen fewer foreign threats than expected during the 2022 U.S. and Brazil elections."""	Q:c3_fewer		gec_email
+c3.quote21	3	quote	"""Inquiries by USAID and State on resilience-building partnership opportunities with Alphabet were raised"""	Q:c3_inq		gec_email
+c3.quote22	3	quote	"""Alphabet also suggested a red teaming/threat ideation/hackathon collaboration between State, USAID, and Alphabet. GEC will work with Alphabet and Department stakeholders to coordinate."""	Q:c3_suggest		gec_email
+c3.source23	3	source	Fwd: Readout 12 7 Alphabet Global Election Protection - Lessons Learned and Future Efforts Brief, pp. 1-2	T:publication-116		
+c3.label24	3	label	A USAID official, four days later, to ten colleagues	Q:c3_attended Q:c3_subipc Q:c3_share K:k116ten		usaid
+c3.name25	3	name	Vera Zakem,	N:zakem116 R:zakem116		
+c3.role26	3	role	Chief Digital Democracy and Rights Officer	R:zakem116		
+c3.who27	3	who	 · 	Q:c3_attended Q:c3_subipc Q:c3_share		
+c3.date28	3	date	Dec. 13, 2022	D:d1213		
+c3.quote29	3	quote	"""I attended this at State last week."""	Q:c3_attended		usaid_email
+c3.quote30	3	quote	"""we are engaged in a sub-IPC process right now on engaging tech co's on atrocity prevention and key events."""	Q:c3_subipc		usaid_email
+c3.quote31	3	quote	"""I did ask Google to follow up with an updated list of countries they are focusing for 2023 and 2024"""	W:p116google		usaid_email
+c3.quote32	3	quote	"""Please feel free to share as appropriate."""	Q:c3_share		usaid_email
+c3.source33	3	source	Fwd: Readout 12 7 Alphabet Global Election Protection - Lessons Learned and Future Efforts Brief, pp. 1-2	T:publication-116		
+c3.label34	3	label	What the files show next: the card's words	K:k_hack		card
+c3.cardwords35	3	cardwords	The suggested collaboration stands on two pages of the files: this e-mail and the GEC's readout of the briefing. No page shows it held.	K:k_hack		
+c3.source36	3	source	Fwd: Readout 12 7 Alphabet Global Election Protection - Lessons Learned and Future Efforts Brief, p. 1 · 12072022 Alphabet Global Election Protection Efforts and Lessons Learned, p. 5	T:publication-116 T:publication-085		
+c3.foot37	3	foot	Source: the 459 files usaid.gov posted as the USAID Files. The State Department's Global Engagement Center (GEC) of 2020 to 2024 in USAID's own files, word for word.	C:n_files F:Source_the_n_files_files_usaid_gov_poste		
+c4.mast01	4	mast	The USAID Files · State's Global Engagement Center, 2020 to 2024	F:The_USAID_Files_State_s_Global_Engagemen		
+c4.pagenum02	4	pagenum	4 / 5	C:cards		
+c4.kicker03	4	kicker	What USAID's own briefers for two meetings at the State Department, June 16, 2023 and Sept. 13, 2023, say of its Global Engagement Center (GEC)	D:d0616 D:d0913b F:What_USAID_s_own_briefers_for_two_meetin		
+c4.headline04	4	headline	"June 2023, USAID's briefer: ""We should be firm against any Global Engagement Center (GEC) attempt to seize programming control and resources."""	Q:c4_firm F:June_2023_USAID_s_briefer_q_c4_firm		
+c4.label05	4	label	USAID's briefer for a meeting at State: Red Flags	Q:c4_firm Q:c4_tried W:rf011 W:t011		usaid
+c4.cardwords06	4	cardwords	USAID's briefer, no writer printed	K:k011who		
+c4.who07	4	who	 · 	Q:c4_firm Q:c4_tried		
+c4.date08	4	date	June 16, 2023	D:d0616		
+c4.quote09	4	quote	"""We should be firm against any Global Engagement Center (GEC) attempt to seize programming control and resources."""	Q:c4_firm		usaid_briefer_red_flags
+c4.quote10	4	quote	"""This is something that the GEC has tried to do during Vera's S4D2 negotiations with the GEC"""	Q:c4_tried		usaid_briefer_red_flags
+c4.source11	4	source	Briefer: Disinformation Spotlight Meeting, p. 3	T:batch-2-011		
+c4.label12	4	label	Key Points: words prepared for the meeting with the GEC's Special Envoy	Q:c4_happy Q:c4_unfair W:kp046		prepared
+c4.cardwords13	4	cardwords	USAID's briefer, no writer printed	K:k046who		
+c4.who14	4	who	 · 	Q:c4_happy Q:c4_unfair		
+c4.date15	4	date	Sept. 13, 2023	D:d0913b		
+c4.quote16	4	quote	"""We are happy that our direct working level relationship with the GEC is expanding."""	Q:c4_happy		usaid_briefer_key_points
+c4.quote17	4	quote	"""The GEC team has faced unfair scrutiny from some members of the public and Congress, and we commend your efforts to explain your important work."""	Q:c4_unfair		usaid_briefer_key_points
+c4.source18	4	source	BCL: Vera Zakem Meeting with Special Envoy Rubin, GEC, pp. 1-2	T:batch-2-046		
+c4.label19	4	label	The same briefer, under Red Flags and Background	Q:c4_congress Q:c4_sought Q:c4_mandate W:rf046 W:bg046		usaid
+c4.cardwords20	4	cardwords	Of the GEC:	K:k046gec		
+c4.quote21	4	quote	"""it has garnered considerable scrutiny from Congress over concerns its work could be impinging on U.S. freedom of speech."""	Q:c4_congress		usaid_briefer_red_flags
+c4.quote22	4	quote	"""The GEC has previously sought a leadership oversight role inclusive of our programming"""	Q:c4_sought		usaid_briefer_red_flags
+c4.quote23	4	quote	"""The GEC may seek to establish leadership across the USG on the issues of information integrity, but there is no such mandate."""	Q:c4_mandate		usaid_briefer_background
+c4.source24	4	source	BCL: Vera Zakem Meeting with Special Envoy Rubin, GEC, pp. 4-5	T:batch-2-046		
+c4.foot25	4	foot	Source: the 459 files usaid.gov posted as the USAID Files. The State Department's Global Engagement Center (GEC) of 2020 to 2024 in USAID's own files, word for word.	C:n_files F:Source_the_n_files_files_usaid_gov_poste		
+c5.mast01	5	mast	The USAID Files · State's Global Engagement Center, 2020 to 2024	F:The_USAID_Files_State_s_Global_Engagemen		
+c5.pagenum02	5	pagenum	5 / 5	C:cards		
+c5.kicker03	5	kicker	USAID's Summary of Conclusions of its meeting with the State Department's GEC Special Envoy, Sept. 13, 2023: USAID's account, not a transcript	D:d0913s F:USAID_s_Summary_of_Conclusions_of_its_me		
+c5.headline04	5	headline	"Sept. 2023, USAID's summary of its meeting with State's GEC Special Envoy: ""he noted his skepticism about the interagency foreign malign influence (FMI) process"""	Q:c5_head F:Sept_2023_USAID_s_summary_of_its_meeting		
+c5.label05	5	label	The Special Envoy, as USAID's summary gives the words	Q:c5_appr Q:c5_skept Q:c5_expo Q:c5_mou W:soc004		summary
+c5.name06	5	name	Jamie Rubin,	N:rubin004 R:rubin004		
+c5.role07	5	role	Special Envoy and Coordinator of Department of State, Global Engagement Center	R:rubin004		
+c5.who08	5	who	 · 	Q:c5_appr Q:c5_skept Q:c5_expo Q:c5_mou		
+c5.date09	5	date	Sept. 13, 2023	D:d0913s		
+c5.quote10	5	quote	"""SE Rubin expressed his appreciation for USAID's role in positive messaging abroad"""	Q:c5_appr		usaid_summary
+c5.quote11	5	quote	"""he noted his skepticism about the interagency foreign malign influence (FMI) process, saying that it conflates domestic and foreign issues"""	Q:c5_skept		usaid_summary
+c5.quote12	5	quote	"""He stressed that more exposure messaging is needed."""	Q:c5_expo		usaid_summary
+c5.quote13	5	quote	"""At request, he also shared that GEC has an MOU with an unspecified Ukrainian ministry and will be sending a detail to Ukraine."""	Q:c5_mou		usaid_summary
+c5.source14	5	source	Summary of Conclusions: CDDRO Zakem and SE Rubin Meeting, p. 1	T:batch-2-004		
+c5.label15	5	label	USAID's officer, as the same summary gives the words	Q:c5_decouple Q:c5_declass		summary
+c5.name16	5	name	Vera Zakem,	N:zakem004 R:zakem004		
+c5.role17	5	role	Chief Digital Democracy and Rights Officer	R:zakem004		
+c5.quote18	5	quote	"""Chief Digital Democracy and Rights Officer Vera Zakem stressed that the interagency FMI process needs to decouple domestic and foreign issues."""	Q:c5_decouple		usaid_summary
+c5.quote19	5	quote	"""she stressed the continued need for GEC to declassify more of its work, so USAID can share it with local partners."""	Q:c5_declass		usaid_summary
+c5.source20	5	source	Summary of Conclusions: CDDRO Zakem and SE Rubin Meeting, p. 1	T:batch-2-004		
+c5.label21	5	label	"""Asks/Tasks"" in the same summary"	Q:c5_task1 Q:c5_task2 W:at004		summary
+c5.quote22	5	quote	"""GEC to share the PRC report when ready and other declassified documents as appropriate"""	Q:c5_task1		usaid_summary
+c5.quote23	5	quote	"""GEC to share information with USAID on countries that may sign onto their framework"""	Q:c5_task2		usaid_summary
+c5.source24	5	source	Summary of Conclusions: CDDRO Zakem and SE Rubin Meeting, p. 2	T:batch-2-004		
+c5.label25	5	label	Six days later, USAID's memo to its Administrator	Q:c5_memo W:im016		usaid
+c5.name26	5	name	Vera Zakem,	N:zakem016 R:zakem016		
+c5.role27	5	role	Chief Digital Democracy and Rights Officer	R:zakem016		
+c5.who28	5	who	 · 	Q:c5_memo		
+c5.date29	5	date	Sept. 19, 2023	D:d0919		
+c5.quote30	5	quote	"""Separately, I recently met with State's Global Engagement Center (GEC)'s Special Envoy Jaime Rubin who had indicated that they will declassify some products."""	Q:c5_memo		usaid_memo
+c5.source31	5	source	Information Memo: Information Manipulation Reporting, p. 1	T:batch-2-016		
+c5.foot32	5	foot	Source: the 459 files usaid.gov posted as the USAID Files. The State Department's Global Engagement Center (GEC) of 2020 to 2024 in USAID's own files, word for word.	C:n_files F:Source_the_n_files_files_usaid_gov_poste		

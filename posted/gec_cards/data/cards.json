@@ -1,0 +1,739 @@
+{
+ "mast": "The USAID Files · State's Global Engagement Center, 2020 to 2024",
+ "foot": "Source: the {n_files} files usaid.gov posted as the USAID Files. The State Department's Global Engagement Center (GEC) of 2020 to 2024 in USAID's own files, word for word.",
+ "cards": [
+  {
+   "card": 1,
+   "form": "overview",
+   "room_px": {
+    "bar": 12,
+    "gap": 3
+   },
+   "kicker": "The checked passages of USAID's files on State's Global Engagement Center (GEC), {y0} to {y1}",
+   "headline": "USAID's own files hold {n_pass} checked passages on State's Global Engagement Center, {y0} to {y1}",
+   "totals": [
+    [
+     "n_pass",
+     "checked passages"
+    ],
+    [
+     "n_runs",
+     "distinct runs of words"
+    ],
+    [
+     "n_docs",
+     "files"
+    ]
+   ],
+   "bar_label": "The passages by the year their file prints for them",
+   "quotes": [
+    {
+     "heading": "The GEC to coordinate, or USAID to co-own",
+     "q": "k_guarded",
+     "p": "lalani",
+     "d": "d_k_guarded"
+    },
+    {
+     "heading": "Announce only with no mention of the GEC",
+     "q": "k_keptout",
+     "p": "zakem042",
+     "d": "d_k_keptout",
+     "role": "zakem063"
+    },
+    {
+     "heading": "Missions practically not using the GEC's data",
+     "q": "k_standing",
+     "p": "karan",
+     "d": "d_k_standing"
+    },
+    {
+     "heading": "Coordinating with the GEC on its campaigns",
+     "q": "k_together",
+     "p": "zakem207",
+     "d": "d_k_together"
+    }
+   ],
+   "foot2": "Counted: {n_pass} passages (each place the words stand, once; {n_runs} distinct runs of words) in {n_docs} files. Year: the year the file prints for the passage, on its page or another."
+  },
+  {
+   "card": 2,
+   "form": "scene",
+   "tight": true,
+   "type_px": {
+    "headline": 32,
+    "quote": 20
+   },
+   "room_px": {
+    "box": 5,
+    "line": 2,
+    "source": 3
+   },
+   "kicker": "A USAID staff chat of June 6, 2022 on announcing a USAID council, in the staff's own words, and what three other files show of it",
+   "headline": "June 2022, a USAID official on announcing a USAID council: {q:c2_none}",
+   "boxes": [
+    {
+     "label": "What is to be announced: a USAID official's own words",
+     "voice": "usaid",
+     "who": [
+      [
+       "walsh042",
+       "pr:walsh063"
+      ],
+      [
+       " · ",
+       ""
+      ],
+      [
+       "d0606f",
+       "d"
+      ],
+      [
+       " · to ",
+       ""
+      ],
+      [
+       "zakem042",
+       "p2"
+      ]
+     ],
+     "items": [
+      [
+       "q",
+       "c2_fo"
+      ]
+     ],
+     "src": [
+      "batch-2-042",
+      1
+     ]
+    },
+    {
+     "label": "A USAID official's own words",
+     "voice": "usaid",
+     "who": [
+      [
+       "zakem042",
+       "pr:zakem063"
+      ],
+      [
+       " · ",
+       ""
+      ],
+      [
+       "d0606a",
+       "d"
+      ],
+      [
+       " · to ",
+       ""
+      ],
+      [
+       "walsh042",
+       "p2"
+      ]
+     ],
+     "items": [
+      [
+       "il",
+       [
+        [
+         "k",
+         "k042reason",
+         [
+          [
+           "The line in the headline, then the reason:",
+           ""
+          ]
+         ]
+        ],
+        [
+         "wj",
+         [
+          "p042dhs1",
+          "p042dhs2"
+         ]
+        ]
+       ]
+      ],
+      [
+       "il",
+       [
+        [
+         "k",
+         "k042reason",
+         [
+          [
+           "Then other words to say:",
+           ""
+          ]
+         ]
+        ],
+        [
+         "w",
+         "p042say"
+        ]
+       ]
+      ],
+      [
+       "il",
+       [
+        [
+         "d",
+         "d0606b"
+        ],
+        [
+         "q",
+         "k_keptout"
+        ]
+       ]
+      ],
+      [
+       "il",
+       [
+        [
+         "d",
+         "d0606p"
+        ],
+        [
+         "w",
+         "p042pref"
+        ]
+       ]
+      ]
+     ],
+     "src": [
+      "batch-2-042",
+      "2-5"
+     ]
+    },
+    {
+     "label": "What became of it: the file, then the other files",
+     "voice": "card",
+     "who": [],
+     "items": [
+      [
+       "k",
+       "k042end",
+       [
+        [
+         "That evening the chat turns to the edits and the final language; the file ends at 6:38 PM with the edits still under way. No page of it prints the announcement.",
+         ""
+        ]
+       ]
+      ],
+      [
+       "il",
+       [
+        [
+         "k",
+         "k020",
+         [
+          [
+           "d0826m",
+           "d"
+          ],
+          [
+           ": an action memo to the Administrator from ",
+           ""
+          ],
+          [
+           "walsh020",
+           "p"
+          ],
+          [
+           ", subject:",
+           ""
+          ]
+         ]
+        ],
+        [
+         "w",
+         "sub020"
+        ]
+       ]
+      ],
+      [
+       "il",
+       [
+        [
+         "k",
+         "k071",
+         [
+          [
+           "The same day, in a staff chat about that memo, ",
+           ""
+          ],
+          [
+           "zakem071",
+           "p2"
+          ],
+          [
+           ":",
+           ""
+          ]
+         ]
+        ],
+        [
+         "w",
+         "p071"
+        ]
+       ]
+      ],
+      [
+       "il",
+       [
+        [
+         "k",
+         "k110",
+         [
+          [
+           "USAID's white paper for the NSC (no date printed) says:",
+           ""
+          ]
+         ]
+        ],
+        [
+         "w",
+         "p110"
+        ]
+       ]
+      ]
+     ],
+     "src": [
+      [
+       "batch-2-042",
+       "4-7"
+      ],
+      [
+       "batch-2-020",
+       1
+      ],
+      [
+       "batch-2-071",
+       1
+      ],
+      [
+       "batch-2-110",
+       2
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "card": 3,
+   "form": "scene",
+   "tight": true,
+   "type_px": {
+    "headline": 31,
+    "quote": 19
+   },
+   "kicker": "The GEC's own e-mail to USAID on a briefing by Alphabet, {d:d1209}, and USAID's forward",
+   "headline": "Dec. 2022, State's GEC to USAID: Alphabet suggested {q:c3_head}",
+   "boxes": [
+    {
+     "label": "The GEC, in its own words",
+     "voice": "gec",
+     "who": [
+      [
+       "frisbie",
+       "p"
+      ],
+      [
+       " · ",
+       ""
+      ],
+      [
+       "d1209",
+       "d"
+      ],
+      [
+       " · ",
+       ""
+      ],
+      [
+       "To: Zakem, Vera (DDI/DRG)",
+       "W:to116"
+      ]
+     ],
+     "items": [
+      [
+       "k",
+       "k116brief",
+       [
+        [
+         "On Dec. 7, ",
+         ""
+        ],
+        [
+         "richardson",
+         "p"
+        ],
+        [
+         ", and ",
+         ""
+        ],
+        [
+         "huntley",
+         "p"
+        ],
+        [
+         ":",
+         ""
+        ]
+       ]
+      ],
+      [
+       "q",
+       "c3_briefed"
+      ],
+      [
+       "q",
+       "c3_fewer"
+      ],
+      [
+       "q",
+       "c3_inq"
+      ],
+      [
+       "q",
+       "c3_suggest"
+      ]
+     ],
+     "src": [
+      "publication-116",
+      "1-2"
+     ]
+    },
+    {
+     "label": "A USAID official, four days later, to ten colleagues",
+     "label_cards": [
+      "k116ten"
+     ],
+     "voice": "usaid",
+     "who": [
+      [
+       "zakem116",
+       "p"
+      ],
+      [
+       " · ",
+       ""
+      ],
+      [
+       "d1213",
+       "d"
+      ]
+     ],
+     "items": [
+      [
+       "q",
+       "c3_attended"
+      ],
+      [
+       "q",
+       "c3_subipc"
+      ],
+      [
+       "w",
+       "p116google"
+      ],
+      [
+       "q",
+       "c3_share"
+      ]
+     ],
+     "src": [
+      "publication-116",
+      "1-2"
+     ]
+    },
+    {
+     "label": "What the files show next: the card's words",
+     "voice": "card",
+     "who": [],
+     "items": [
+      [
+       "k",
+       "k_hack",
+       [
+        [
+         "The suggested collaboration stands on two pages of the files: this e-mail and the GEC's readout of the briefing. No page shows it held.",
+         ""
+        ]
+       ]
+      ]
+     ],
+     "src": [
+      [
+       "publication-116",
+       1
+      ],
+      [
+       "publication-085",
+       5
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "card": 4,
+   "form": "scene",
+   "big": true,
+   "type_px": {
+    "headline": 36,
+    "quote": 22,
+    "who": 16.5,
+    "label": 14,
+    "cardwords": 17
+   },
+   "kicker": "What USAID's own briefers for two meetings at the State Department, {d:d0616} and {d:d0913b}, say of its Global Engagement Center (GEC)",
+   "headline": "June 2023, USAID's briefer: {q:c4_firm}",
+   "boxes": [
+    {
+     "label": "USAID's briefer for a meeting at State: Red Flags",
+     "label_words": [
+      "rf011",
+      "t011"
+     ],
+     "voice": "usaid",
+     "who": [
+      [
+       "k011who",
+       "K:k011who",
+       "USAID's briefer, no writer printed"
+      ],
+      [
+       " · ",
+       ""
+      ],
+      [
+       "d0616",
+       "d"
+      ]
+     ],
+     "items": [
+      [
+       "q",
+       "c4_firm"
+      ],
+      [
+       "q",
+       "c4_tried"
+      ]
+     ],
+     "src": [
+      "batch-2-011",
+      3
+     ]
+    },
+    {
+     "label": "Key Points: words prepared for the meeting with the GEC's Special Envoy",
+     "label_words": [
+      "kp046"
+     ],
+     "voice": "prepared",
+     "who": [
+      [
+       "k046who",
+       "K:k046who",
+       "USAID's briefer, no writer printed"
+      ],
+      [
+       " · ",
+       ""
+      ],
+      [
+       "d0913b",
+       "d"
+      ]
+     ],
+     "items": [
+      [
+       "q",
+       "c4_happy"
+      ],
+      [
+       "q",
+       "c4_unfair"
+      ]
+     ],
+     "src": [
+      "batch-2-046",
+      "1-2"
+     ]
+    },
+    {
+     "label": "The same briefer, under Red Flags and Background",
+     "label_words": [
+      "rf046",
+      "bg046"
+     ],
+     "voice": "usaid",
+     "who": [],
+     "items": [
+      [
+       "k",
+       "k046gec",
+       [
+        [
+         "Of the GEC:",
+         ""
+        ]
+       ]
+      ],
+      [
+       "q",
+       "c4_congress"
+      ],
+      [
+       "q",
+       "c4_sought"
+      ],
+      [
+       "q",
+       "c4_mandate"
+      ]
+     ],
+     "src": [
+      "batch-2-046",
+      "4-5"
+     ]
+    }
+   ]
+  },
+  {
+   "card": 5,
+   "form": "scene",
+   "type_px": {
+    "headline": 31,
+    "quote": 19.5
+   },
+   "kicker": "USAID's Summary of Conclusions of its meeting with the State Department's GEC Special Envoy, {d:d0913s}: USAID's account, not a transcript",
+   "headline": "Sept. 2023, USAID's summary of its meeting with State's GEC Special Envoy: {q:c5_head}",
+   "boxes": [
+    {
+     "label": "The Special Envoy, as USAID's summary gives the words",
+     "label_words": [
+      "soc004"
+     ],
+     "voice": "summary",
+     "who": [
+      [
+       "rubin004",
+       "p"
+      ],
+      [
+       " · ",
+       ""
+      ],
+      [
+       "d0913s",
+       "d"
+      ]
+     ],
+     "items": [
+      [
+       "q",
+       "c5_appr"
+      ],
+      [
+       "q",
+       "c5_skept"
+      ],
+      [
+       "q",
+       "c5_expo"
+      ],
+      [
+       "q",
+       "c5_mou"
+      ]
+     ],
+     "src": [
+      "batch-2-004",
+      1
+     ]
+    },
+    {
+     "label": "USAID's officer, as the same summary gives the words",
+     "voice": "summary",
+     "who": [
+      [
+       "zakem004",
+       "p"
+      ]
+     ],
+     "items": [
+      [
+       "q",
+       "c5_decouple"
+      ],
+      [
+       "q",
+       "c5_declass"
+      ]
+     ],
+     "src": [
+      "batch-2-004",
+      1
+     ]
+    },
+    {
+     "label": "\"Asks/Tasks\" in the same summary",
+     "label_words": [
+      "at004"
+     ],
+     "voice": "summary",
+     "who": [],
+     "items": [
+      [
+       "q",
+       "c5_task1"
+      ],
+      [
+       "q",
+       "c5_task2"
+      ]
+     ],
+     "src": [
+      "batch-2-004",
+      2
+     ]
+    },
+    {
+     "label": "Six days later, USAID's memo to its Administrator",
+     "label_words": [
+      "im016"
+     ],
+     "voice": "usaid",
+     "who": [
+      [
+       "zakem016",
+       "p"
+      ],
+      [
+       " · ",
+       ""
+      ],
+      [
+       "d0919",
+       "d"
+      ]
+     ],
+     "items": [
+      [
+       "q",
+       "c5_memo"
+      ]
+     ],
+     "src": [
+      "batch-2-016",
+      1
+     ]
+    }
+   ]
+  }
+ ]
+}

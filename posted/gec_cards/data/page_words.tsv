@@ -1,0 +1,20 @@
+wid	text	document	page	where	read_by	whose
+rf011	Red Flags	batch-2-011	3	the heading on p. 3 above the paragraph the card draws	the page text (text layer)	
+t011	Spotlight Session on Disinformation	batch-2-011	1	"the briefer's title, p. 1 (""Deputy Administrator Adams-Allen's Participation in the Spotlight Session on Disinformation"")"	the page text (text layer)	
+kp046	Key Points:	batch-2-046	1	the heading on p. 1 above the points the card draws	the page text (text layer)	
+rf046	Red Flags	batch-2-046	4	the heading on p. 4	the page text (text layer)	
+bg046	Background	batch-2-046	5	the heading on p. 5 above the paragraph the card draws	the page text (text layer)	
+soc004	Summary of Conclusions	batch-2-004	1	the heading at the head of p. 1	the page text (text layer)	
+at004	Asks/Tasks	batch-2-004	2	the heading on p. 2	the page text (text layer)	
+im016	INFORMATION MEMO FOR ADMINISTRATOR POWER	batch-2-016	1	the heading of p. 1	the page text (text layer)	
+to116	To: Zakem, Vera (DDI/DRG)	publication-116	1	the To line of the GEC's e-mail of Dec. 9, 2022	the page text (text layer)	
+sub116	Readout: 12/7 Alphabet Global Election Protection - Lessons Learned and Future Efforts Brief	publication-116	1	the subject line of the GEC's e-mail	the page text (text layer)	
+p042dhs1	We are gonna get into	batch-2-042	2	the message of 5:13:21 PM, the last words of p. 2; the sentence runs on to p. 3	read word for word on the page image by the check of the first cards of this set and by this build	usaid_chat
+p042dhs2	way more trouble like DHS governance board.	batch-2-042	3	the message of 5:13:21 PM, the first line of p. 3	read word for word on the page image by the check of the first cards of this set and by this build	usaid_chat
+p042say	It's better to just say work with tech to develop an affirmative agenda to strengthen the resilience of the information ecosystem.	batch-2-042	3	the message of 5:13:21 PM, its last paragraph, p. 3	read word for word on the page image by the check of the first cards of this set and by this build	usaid_chat
+p042pref	Also. I prefer information integrity and resilience council	batch-2-042	5	the message of 5:55:35 PM, Vera Zakem to Johnny Walsh, p. 5	read word for word on the page image by this build	usaid_chat
+sub020	Request for Authorization to Establish the Information Resilience (IR) Council and Agency Coordinator	batch-2-020	1	the Subject line of the action memo of August 26, 2022, p. 1	read word for word on the page image by the check of the first cards of this set and by this build	usaid_memo
+am020	ACTION MEMO FOR ADMINISTRATOR POWER	batch-2-020	1	the heading of p. 1	read word for word on the page image by this build	
+p071	we want it to be a council or something similar so it can stand on its own (in case also it gets announced eventually)	batch-2-071	1	"the message of 10:47:09 AM, Vera Zakem to a USAID colleague, p. 1; the message goes on "", but we don't want an ALC"" (cut for the 25-word limit)"	read word for word on the page image by the check of the first cards of this set and by this build	usaid_chat
+p110	USAID also does not intend to publicly announce the IR Council at this time.	batch-2-110	2	"the paper's second page, under ""USAID's Next Steps:""; the sentence begins ""Third,"""	read word for word on the page image by the check of the first cards of this set and by this build; a checked row of the White House table of the USAID files, W-0448 (not a row of the GEC table)	usaid_paper
+p116google	I did ask Google to follow up with an updated list of countries they are focusing for 2023 and 2024	publication-116	1	"Vera Zakem's forward of Dec. 13, 2022, p. 1; the sentence goes on "", and also where they are scaling ..."""	read word for word on the page image by the check of the first cards of this set and by this build	usaid_email

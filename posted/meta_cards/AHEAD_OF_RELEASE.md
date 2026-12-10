@@ -1,18 +1,18 @@
 # This folder is on the branch `meta-cards`, ahead of the release that lists it
 
-The branch `meta-cards` is release v1.12 of this repository (commit 6a79149; `main` has since moved on to v1.13) with seven folders added on
+The branch `meta-cards` is release v1.12 of this repository (commit 6a79149; `main` has since moved on to v1.13) with eight folders added on
 2026-12-09 and 2026-12-10: `posted/meta_cards/` (this one), `posted/midterms_email_oct_7_2022/`, `posted/nsm_answer_oct_31_2022/`,
-`posted/gdi_cards/`, `posted/white_house_cards/`, `posted/white_house_own_words_cards/` and `posted/white_house_people_cards/`. `main` does not hold them until a release lists them.
+`posted/gdi_cards/`, `posted/white_house_cards/`, `posted/white_house_own_words_cards/`, `posted/white_house_people_cards/` and `posted/gec_cards/`. `main` does not hold them until a release lists them.
 
 On this branch, until then:
 
 - `MANIFEST.sha256`, `README.md`, `POSTED.md`, `FIELDS.md`, `AGENTS.md` and `figures/README.md` do not name these folders or
   their files, and `CHANGES.md` has no entry for them;
-- `python3 -I -B method/scripts/match_posted.py` ends `MATCH FAIL 1330 failures`: it compares every PNG of the repository with
-  every picture served for a post, and `posted/match.tsv` has no pairs for the 40 pictures of the seven folders yet (at release
+- `python3 -I -B method/scripts/match_posted.py` ends `MATCH FAIL 1496 failures`: it compares every PNG of the repository with
+  every picture served for a post, and `posted/match.tsv` has no pairs for the 45 pictures of the eight folders yet (at release
   v1.12 it ends `MATCH PASS 33 pictures`; with this folder alone it ended `MATCH FAIL 366 failures`, with the first three
   `MATCH FAIL 432 failures`, with a set of ten in `posted/gdi_cards/` `MATCH FAIL 797 failures`, with the eleven
-  `MATCH FAIL 830 failures`, with the first five folders `MATCH FAIL 998 failures`, with six `MATCH FAIL 1163 failures`); `sha256sum -c MANIFEST.sha256`,
+  `MATCH FAIL 830 failures`, with the first five folders `MATCH FAIL 998 failures`, with six `MATCH FAIL 1163 failures`, with seven `MATCH FAIL 1330 failures`); `sha256sum -c MANIFEST.sha256`,
   `method/scripts/check_posted_lines.py` and `method/scripts/check_changes_entry.py` end as on `main`;
 - this note is not a line of `PACK.tsv`.
 

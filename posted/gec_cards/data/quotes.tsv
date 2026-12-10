@@ -1,0 +1,32 @@
+qid	uid	whose	text
+k_together	E-0164	usaid_memo	we are coordinating with the Global Engagement Center (GEC) on its strategic campaigns.
+k_standing	E-0288	usaid_email	we have practically no missions really using the GEC data.
+k_guarded	E-0168	usaid_memo	while NSC would like State's Global Engagement Center to take on a coordinating role, USAID believes it should co-own foreign disinformation efforts
+k_keptout	E-0060	usaid_chat	I'm ok to announce if changes are made and there's absolutely no mention of GEC or content moderation, and we appease interagency..
+c2_none	E-0059	usaid_chat	There cannot under any circumstances have the words content moderation anywhere or the GEC.
+c2_fo	x1_03-007	usaid_chat	maany says the FO likes the idea of announcing, as long as it doesn't sound so formal as to upset congress. Info Integrity Council?
+c3_head	E-0309	gec_email	a red teaming/threat ideation/hackathon collaboration between State, USAID, and Alphabet.
+c3_briefed	E-0308	gec_email	briefed Department seniors and expert-level representatives from GEC, CDP, DRL, INR, WHA, EUR, NEA, AF, SCA, EAP, CT, as well as USAID, and DHS.
+c3_fewer	E-0381	gec_email	Alphabet emphasized that they had seen fewer foreign threats than expected during the 2022 U.S. and Brazil elections.
+c3_inq	E-0382	gec_email	Inquiries by USAID and State on resilience-building partnership opportunities with Alphabet were raised
+c3_suggest	E-0309	gec_email	Alphabet also suggested a red teaming/threat ideation/hackathon collaboration between State, USAID, and Alphabet. GEC will work with Alphabet and Department stakeholders to coordinate.
+c3_attended	E-0307	usaid_email	I attended this at State last week.
+c3_subipc	E-0307	usaid_email	we are engaged in a sub-IPC process right now on engaging tech co's on atrocity prevention and key events.
+c3_share	E-0380	usaid_email	Please feel free to share as appropriate.
+c4_firm	E-0255	usaid_briefer_red_flags	We should be firm against any Global Engagement Center (GEC) attempt to seize programming control and resources.
+c4_tried	E-0024	usaid_briefer_red_flags	This is something that the GEC has tried to do during Vera's S4D2 negotiations with the GEC
+c4_happy	E-0065	usaid_briefer_key_points	We are happy that our direct working level relationship with the GEC is expanding.
+c4_unfair	E-0071	usaid_briefer_key_points	The GEC team has faced unfair scrutiny from some members of the public and Congress, and we commend your efforts to explain your important work.
+c4_sought	E-0091	usaid_briefer_red_flags	The GEC has previously sought a leadership oversight role inclusive of our programming
+c4_mandate	E-0093	usaid_briefer_background	The GEC may seek to establish leadership across the USG on the issues of information integrity, but there is no such mandate.
+c4_congress	E-0085	usaid_briefer_red_flags	it has garnered considerable scrutiny from Congress over concerns its work could be impinging on U.S. freedom of speech.
+c5_head	E-0005	usaid_summary	he noted his skepticism about the interagency foreign malign influence (FMI) process
+c5_appr	E-0005	usaid_summary	SE Rubin expressed his appreciation for USAID's role in positive messaging abroad
+c5_skept	E-0005	usaid_summary	he noted his skepticism about the interagency foreign malign influence (FMI) process, saying that it conflates domestic and foreign issues
+c5_expo	E-0005	usaid_summary	He stressed that more exposure messaging is needed.
+c5_mou	E-0008	usaid_summary	At request, he also shared that GEC has an MOU with an unspecified Ukrainian ministry and will be sending a detail to Ukraine.
+c5_decouple	E-0315	usaid_summary	Chief Digital Democracy and Rights Officer Vera Zakem stressed that the interagency FMI process needs to decouple domestic and foreign issues.
+c5_declass	E-0012	usaid_summary	she stressed the continued need for GEC to declassify more of its work, so USAID can share it with local partners.
+c5_task1	E-0251	usaid_summary	GEC to share the PRC report when ready and other declassified documents as appropriate
+c5_task2	E-0253	usaid_summary	GEC to share information with USAID on countries that may sign onto their framework
+c5_memo	E-0033	usaid_memo	Separately, I recently met with State's Global Engagement Center (GEC)'s Special Envoy Jaime Rubin who had indicated that they will declassify some products.

@@ -1,0 +1,120 @@
+RUN.txt: the trial of posted/gec_cards/ (paths: <trial> the trial folder, <data> the data repository, <python> a Python with playwright 1.62.0)
+started 2026-12-10T08:59:11Z; the command ended 2026-12-10T08:59:15Z; the checks ended 2026-12-10T08:59:17Z (clock: date -u)
+<trial>/analysis: an otherwise empty folder holding a copy of this pack at posted/gec_cards/ (without RUN.txt, PACK.tsv and SHA256SUMS.txt), made read-only before the command
+<data>: the data repository, read-only use
+browser: Google Chrome 158.0.8127.88 
+environment of the shell (all of it): PATH=<python>/bin:/usr/bin:/bin HOME=<trial>/home TMPDIR=<trial>/tmp ANALYSIS=<trial>/analysis DATA=<data> OUT=<trial>/out
+
+the command, as written in REPRODUCE.md ("## The command"), run with bash -e:
+  python3 -I -B "$ANALYSIS/posted/gec_cards/build/build_cards.py" --data "$DATA" --out "$OUT/cards" --png --browser chrome
+  (cd "$OUT" && sha256sum -c "$ANALYSIS/posted/gec_cards/build/EXPECTED.sha256")
+  for i in 1 2 3 4 5; do cp "$OUT/cards/card-$i.png" "$OUT/gec_card_0$i.png"; done
+  for i in 1 2 3 4 5; do cmp "$OUT/cards/card-$i.png" "$ANALYSIS/posted/gec_cards/gec_card_0$i.png"; done
+exit status 0
+its output:
+  cards 5; elements 182; claims 150
+  captured with google-chrome 158.0.8127.88: card-1.png 3000x3000, card-2.png 3000x3000, card-3.png 3000x3000, card-4.png 3000x3000, card-5.png 3000x3000
+  cards/card-1.html: OK
+  cards/card-2.html: OK
+  cards/card-3.html: OK
+  cards/card-4.html: OK
+  cards/card-5.html: OK
+  cards/elements.tsv: OK
+  cards/claims.tsv: OK
+  cards/card-1.png: OK
+  cards/card-2.png: OK
+  cards/card-3.png: OK
+  cards/card-4.png: OK
+  cards/card-5.png: OK
+
+the check, as written in REPRODUCE.md ("## How to check every element"), run with bash -e:
+  python3 -I -B "$ANALYSIS/posted/gec_cards/check_figure.py" --data "$DATA"
+  python3 -I -B "$ANALYSIS/posted/gec_cards/check_figure.py" --data "$DATA" --control
+exit status 0
+its output:
+  V: ok
+  Q1: ok
+  Q2: ok
+  Q3: ok
+  Q4: ok
+  S: ok
+  R: ok
+  K: ok
+  X: ok
+  C: ok
+  H: ok
+  N: ok
+  T: ok
+  D: ok
+  W2: ok
+  KW: ok
+  PR: ok
+  P: ok
+  U: ok
+  CHECK PASS 182 elements
+  control Q1: words from the page but outside the passage's quotation: reported (Q:c3_share: not inside the quotation of the checked passage E-0380)
+  control Q1: one word of a quotation altered: reported (Q:c3_fewer: not inside the quotation of the checked passage E-0381)
+  control Q1: a quotation pointed at another passage: reported (Q:c5_expo: not inside the quotation of the checked passage E-0008)
+  control Q2: a quotation pointed at another page: reported (Q:c4_happy: not on batch-2-046 p. 3)
+  control Q1: a quotation of the released row altered: reported (Q:c2_fo: not inside the quotation of the checked passage x1_03-007)
+  control Q1: page words drawn as a quotation without the basis "word for word from the page": reported (W:p110: a quotation in no row that is not a page-words line with its whose words)
+  control Q1: a quotation with an empty passage that is no page-words line: reported (W:p042say: a quotation in no row that is not a page-words line with its whose words)
+  control K: page words of a chat drawn as a memo: reported (c2.quote28: drawn as usaid_memo, but W:p042pref is 'usaid_chat')
+  control Q3: a quotation run past 25 words: reported (Q:c4_unfair: 35 words)
+  control Q4: words in quotation marks that no claim carries: reported (c2.cardwords21: 'no mention of the GEC at all' has no quotation claim)
+  control S: a quotation that runs across a word the page prints struck through: reported (Q:c2_none: not inside ONE piece of the drawn_as of E-0059 (a struck word or a join of pieces))
+  control R: a quotation that repeats words an earlier card draws: reported (Q:c2_none: repeats words of the earlier pack planted: 'have the words content moderation anywhere or the GEC')
+  control K: USAID's chat drawn as the GEC's own e-mail: reported (c2.quote26: drawn as gec_email, but E-0060 is 'usaid_chat')
+  control K: USAID's summary drawn as USAID's chat: reported (c5.quote13: drawn as usaid_chat, but E-0008 is 'usaid_summary')
+  control K: a quotation without its whose_words: reported (c3.quote21: a quotation without whose_words)
+  control K: USAID's words in a box of the GEC's voice: reported (c3.label24: a box of the voice gec over words that are ['usaid_email'])
+  control K: prepared Key Points in a box of USAID's own voice: reported (c4.label12: a box of the voice usaid over words that are ['usaid_briefer_key_points'])
+  control K: "in its own words" over USAID's summary: reported (c5.label05: 'The Special Envoy, in its own words' over words that are no one's own e-mail, chat or memo)
+  control C: a row's printed year changed under its passage: reported (C:y_all_2021: 26, recount 27)
+  control C: a year the recount finds left out of the bar: reported (C:y_gone: a count with no recount)
+  control C: a count changed: reported (C:n_runs: 207, recount 206)
+  control C: a count of a year changed: reported (C:y_all_2022: 62, recount 63)
+  control C: the headline printing another number: reported (c1.headline04: does not print 229)
+  control X: change 2: "79" drawn on card 1 again: reported (c1.headline04: the number 79 is neither a year nor a count the element cites)
+  control X: change 2: "16" drawn beside a heading of card 1: reported (c1.heading18: the number 16 is neither a year nor a count the element cites)
+  control X: change 2: a count by kind among the claims: reported (C:n_together: a count that is neither a total nor a year (a count by kind))
+  control X: change 1: "EVERY PASSAGE" in the kicker again: reported (c1.kicker03: the old kicker of card 1 drawn again: "Every passage of USAID's files, 2020 to 2024, naming State's")
+  control X: change 3: the old cut of the co-own quotation: reported (c1.quote19: the old cut of the co-own quotation drawn again: '"USAID believes it should co-own foreign disinformation effo')
+  control X: change 5: "on an announcement:" in the headline again: reported (c2.headline04: the old headline of card 2 drawn again: 'June 2022, a USAID official on an announcement: "There canno')
+  control X: change 5: the line of 2:30 PM left out: reported (card 2: change 5: no quote holds '"maany says the FO likes the idea of announcing')
+  control X: change 6: the old line on the DHS board: reported (c2.quote22: the old line on the DHS board drawn again: 'Its next lines name the DHS governance board.')
+  control X: change 7: "IN ITS OWN WORDS" over a USAID official: reported (c2.label14: "in its own words" over words that are not the GEC's: 'USAID, in its own words')
+  control X: change 7: the kicker in USAID's own words: reported (c2.kicker03: the old kicker of card 2 drawn again: 'A USAID staff chat of June 6, 2022 on announcing a USAID cou')
+  control X: change 8: the NSC paper's sentence left out: reported (card 2: change 8: no quote holds '"USAID also does not intend to publicly announce the IR Coun')
+  control X: change 9: the old label of card 3: reported (c3.label24: "in its own words" over words that are not the GEC's: 'USAID, four days later, in its own words')
+  control X: change 10: the old line on Google: reported (c3.quote31: the old line on Google drawn again: 'The same e-mail says Google was asked of countries they are ')
+  control X: change 12: the old kicker of card 4: reported (card 4: change 12: no kicker holds "What USAID's own briefers for two meetings at the State Depa")
+  control X: second check, change 1: the old label of the bar: reported (c1.bar_label11: the old label of card 1's bar (second check) drawn again: 'The passages by the year their page prints')
+  control X: second check, change 1: the old last sentence of the foot: reported (c1.count_foot42: the old last sentence of card 1's foot (second check) drawn again: 'Counted: 229 passages (each place the words stand, once; 206')
+  control X: second check, change 2: the old kicker of card 2: reported (c2.kicker03: the old kicker of card 2 (second check) drawn again: 'Two USAID staff chats of 2022 on announcing a USAID council,')
+  control X: titles: the Oct. 2022 title on June 6, 2022: reported (c1.role27: the memo of Oct. 2022 title drawn again: 'USAID head of Information Resilience and DRG Senior Advisor')
+  control X: titles: the action memo's title on June 6, 2022: reported (c2.role07: Johnny Walsh on the chat of June 6, 2022 drawn as 'DDI/DAA Democracy, Human Rights, and Governance (DRG)', not the ruled 'Deputy Assistant Administrator for Democracy, Human Rights, and Governance')
+  control H: a headline without its year: reported (c3.headline04: no year)
+  control H: a kicker naming the GEC without a year: reported (c4.kicker03: State or the GEC without a year)
+  control N: a name without its table line and without a flag: reported (N:zakem071: no line of the names table and no waiting flag)
+  control N: a waiting name drawn without its flag: reported (c2.name39: a waiting name drawn without its flag)
+  control N: a role altered on the card: reported (c5.role07: does not draw 'Special Envoy and Coordinator of Department of State, Global Engagement Center')
+  control N: a role no page gives: reported (R:karan: role part 'Director' not on publication-009 p. 9)
+  control N: a name altered by one letter: reported (N:frisbie: 'Alexis Frisbee' not on publication-116 p. 2)
+  control N: a surname drawn outside a name element: reported (c3.cardwords12: Frisbie outside a name element and with no name claim)
+  control T: a posted title shortened: reported (T:batch-2-004: not the posted title)
+  control D: a date changed by one day: reported (D:d1209: Dec. 10, 2022 is not the printed Fri, Dec 9, 2022)
+  control D: a time changed: reported (D:d0606b: the time 'June 6, 2022, 5:35 PM' is not the printed 'Monday, June 6, 2022 at 5:53:46 PM Eastern Daylight Time')
+  control D: a time drawn without its day: reported (D:d0606b: 5:53 PM is not the printed Monday, June 6, 2022 at 5:53:46 PM)
+  control D: a date line no page prints: reported (D:d0919: 'September 19, 2023' not on its page in its date line)
+  control W2: page words altered: reported (W:to116: not on publication-116 p. 1)
+  control KW: the card's words without their claim: reported (c3.cardwords12: the card's words without a card-words claim)
+  control PR: a pronoun for a person: reported (c2.cardwords21: 'She')
+  control P: the GEC said to have directed it: reported (c3.label05: 'directed')
+  control U: a row id drawn: reported (c3.cardwords12)
+  control U: a folder name drawn: reported (c1.bar_label11)
+  control V: an element without a claim: reported (c4.label05: no claim)
+  CONTROL PASS: 62 of 62 changes reported
+
+pictures of the pack written at the top of OUT, byte for byte: 5 of 5; lines of the table of expected outputs that hold: 12 of 12
+files written or changed in the analysis copy: 0
