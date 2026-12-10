@@ -1,0 +1,196 @@
+RUN.txt: the trial of posted/gdi_cards/ (written by the project's scripts/trial_posted_pack.py; paths: <trial> the trial folder)
+started 2026-12-10T03:48:10Z; the command ended 2026-12-10T03:48:21Z; the checks ended 2026-12-10T03:48:23Z (clock: date -u)
+<trial>/analysis: a copy of release analysis-v1.13 without its .git (648 files of its MANIFEST.sha256 checked, 0 differ), with this pack placed at posted/gdi_cards/ (27 files: the pack without its RUN*.txt and PACK.tsv, which the release adds after the trial); the copy made read-only before the command
+<trial>/data: a copy of release data-v1.2 without its .git (3273 files of its MANIFEST.sha256 checked, 0 differ), read-only
+Python: <trial>/venv, a new virtual environment of the system Python with only these packages copied in: Python 3.14.4; playwright 1.62.0, greenlet 3.5.5, pyee 13.0.1, typing_extensions 4.16.0, pillow 12.3.0
+browser: Google Chrome 158.0.8127.88 (installed; the pack's build starts it with --browser chrome where it draws with a browser)
+environment of the shell (all of it): PATH=<trial>/venv/bin:/usr/bin:/bin HOME=<trial>/home ANALYSIS=<trial>/analysis DATA=<trial>/data OUT=<trial>/out
+
+the command, as written in REPRODUCE.md ("## The command"), run with bash -e from <trial>:
+  python3 -I -B "$ANALYSIS/posted/gdi_cards/build/build_gdi_cards.py" --data "$DATA" --out "$OUT/cards" --png --browser chrome
+  (cd "$OUT" && sha256sum -c "$ANALYSIS/posted/gdi_cards/build/EXPECTED.sha256")
+  for i in 1 2 3 4 5 6 7 8 9 10 11; do cp "$OUT/cards/card-$i.png" "$OUT/gdi_card_$(printf %02d "$i").png"; done
+  cp "$OUT/cards/set-long.png" "$OUT/gdi_cards_all_in_one.png"
+  for i in 1 2 3 4 5 6 7 8 9 10 11; do cmp "$OUT/cards/card-$i.png" "$ANALYSIS/posted/gdi_cards/gdi_card_$(printf %02d "$i").png"; done
+  cmp "$OUT/cards/set-long.png" "$ANALYSIS/posted/gdi_cards/gdi_cards_all_in_one.png"
+exit status 0
+its output:
+  cards 11; elements 349; claims 211
+  counts n_passages=46 n_pages=28 n_docs=8 n_files=459 n_image=18 n_transcript=11 n_rows=3 n_wait=0
+  captured 11 cards with google-chrome 158.0.8127.88: card-1.png 1290x3612, card-2.png 1290x5196, card-3.png 1290x3462, card-4.png 1290x4536, card-5.png 1290x4389, card-6.png 1290x4815, card-7.png 1290x4620, card-8.png 1290x4953, card-9.png 1290x4464, card-10.png 1290x4923, card-11.png 1290x3492
+  cards/card-1.html: OK
+  cards/card-2.html: OK
+  cards/card-3.html: OK
+  cards/card-4.html: OK
+  cards/card-5.html: OK
+  cards/card-6.html: OK
+  cards/card-7.html: OK
+  cards/card-8.html: OK
+  cards/card-9.html: OK
+  cards/card-10.html: OK
+  cards/card-11.html: OK
+  cards/elements.tsv: OK
+  cards/claims.tsv: OK
+  cards/card-1.png: OK
+  cards/card-2.png: OK
+  cards/card-3.png: OK
+  cards/card-4.png: OK
+  cards/card-5.png: OK
+  cards/card-6.png: OK
+  cards/card-7.png: OK
+  cards/card-8.png: OK
+  cards/card-9.png: OK
+  cards/card-10.png: OK
+  cards/card-11.png: OK
+  cards/set-long.png: OK
+files written under $OUT (path, bytes, sha256):
+  gdi_card_01.png	675208	0cb2b720104af85779b6777a602fc833cbd6657e56ddecf0ede9834302a6776b
+  gdi_card_02.png	816116	7a41227179246465f3c373eb0a86c403fc9aead5955f5ad73a756aa726e7af09
+  gdi_card_03.png	636308	1252bfc5d30b6cad6ba64c60c800c331b93a5e9971a8cd64f7e8a58236a972d2
+  gdi_card_04.png	823134	d414f166bc200dcf6b2c68c370da1955bc252b11ba8d2605ef587862830c068f
+  gdi_card_05.png	789011	51553717128d60cbe35b0de844c41e1651edbb2ffd7a33cf789ee81fde04e0fc
+  gdi_card_06.png	668986	e3d1f6e9448aba3affee422a4b2626d7dcf8a510ee052b8ac39ca0a6c7921d94
+  gdi_card_07.png	660810	314e0b706bd94a4188a1e226c14910638497c208ed10488d303b0636b6a72660
+  gdi_card_08.png	826494	ad3ec88d416dcf5f2172c22074b8692302ebffc966efd3b165a02b003ab561d2
+  gdi_card_09.png	748835	1cc5612e363cc27ea256f5e42c4ddf81af78ccf1e9dde495404772eb87bac7ba
+  gdi_card_10.png	816008	fd7031953c7943a8652361eb7090103a5a67d57afed76d82dbfab224e8272e19
+  gdi_card_11.png	576734	78fe6b8ba671dfb5cadea131d7ed689d4b8646eea334b1b294baa935d252a0c1
+  gdi_cards_all_in_one.png	8084276	22322bffcb0710a302cf861feee9c5349ec83ed7f209c218b8147e0acb0bf3e1
+  cards/BUILD.txt	428	aa374b002caafc99269284881ae459c4bbf6d326be448805cc05dced07c71ee9
+  cards/card-1.html	13318	c1909e25904b59b9c111f5fd18a870cf2075ece1050e918b4dffff78e06cc600
+  cards/card-1.png	675208	0cb2b720104af85779b6777a602fc833cbd6657e56ddecf0ede9834302a6776b
+  cards/card-10.html	14505	352a6ff90e31f66bf7a9ca2fc809142acc44c377cf495982cf9cce3bfedf2e25
+  cards/card-10.png	816008	fd7031953c7943a8652361eb7090103a5a67d57afed76d82dbfab224e8272e19
+  cards/card-11.html	12866	93e1e96f85d8295e897aebe2ba4dac39c200ece5592057a36f7f97e56fadabbc
+  cards/card-11.png	576734	78fe6b8ba671dfb5cadea131d7ed689d4b8646eea334b1b294baa935d252a0c1
+  cards/card-2.html	14508	2c890d7d5ebd32e10450d6085b4e0e203a1ffc84c61a097d725c6e36c9f6f429
+  cards/card-2.png	816116	7a41227179246465f3c373eb0a86c403fc9aead5955f5ad73a756aa726e7af09
+  cards/card-3.html	13191	17be71d844beb9200a6e10f803c45441410170888052804acc2a05ae1ceeacc9
+  cards/card-3.png	636308	1252bfc5d30b6cad6ba64c60c800c331b93a5e9971a8cd64f7e8a58236a972d2
+  cards/card-4.html	14511	293fcbf3d45940b2818c6bcdfc5e400e4c9c4c660aadfd2ca7adeea0557eb1b2
+  cards/card-4.png	823134	d414f166bc200dcf6b2c68c370da1955bc252b11ba8d2605ef587862830c068f
+  cards/card-5.html	14048	ccfee6680bc9c55d68045cde38bfb83cef092ba70299f3a61f00d7f47cb52e72
+  cards/card-5.png	789011	51553717128d60cbe35b0de844c41e1651edbb2ffd7a33cf789ee81fde04e0fc
+  cards/card-6.html	13930	ebec4a96010ac09c6690a012af584eb092553d977bae933f078688e9e37ae703
+  cards/card-6.png	668986	e3d1f6e9448aba3affee422a4b2626d7dcf8a510ee052b8ac39ca0a6c7921d94
+  cards/card-7.html	13202	027555634cbcaa34f37279f5ba0fe311b4a6c175bc5cbc5a1133b86d8c44eab8
+  cards/card-7.png	660810	314e0b706bd94a4188a1e226c14910638497c208ed10488d303b0636b6a72660
+  cards/card-8.html	14280	463238b0e519eaecb4e1f491fb29d8d1bf09756440098d7db0d370f12bae922c
+  cards/card-8.png	826494	ad3ec88d416dcf5f2172c22074b8692302ebffc966efd3b165a02b003ab561d2
+  cards/card-9.html	13139	a8e445662b5e9d637fea895cb4762679885359dd6081c071db93963c996f3aa4
+  cards/card-9.png	748835	1cc5612e363cc27ea256f5e42c4ddf81af78ccf1e9dde495404772eb87bac7ba
+  cards/claims.tsv	50269	0471559b84097e7ca75efb3add4a7ce2caa5760293870863d47a71e19f3d5d73
+  cards/elements.tsv	46545	c14377be13116e2bb277e0da9764c02b1c096f33c86f3311b031f3d9df6e88e0
+  cards/set-long.png	8084276	22322bffcb0710a302cf861feee9c5349ec83ed7f209c218b8147e0acb0bf3e1
+files written or changed in the copies of the two repositories: none
+the pictures:
+  gdi_card_01.png: sha256 0cb2b720104af85779b6777a602fc833cbd6657e56ddecf0ede9834302a6776b EQUALS this folder's gdi_card_01.png
+  gdi_card_02.png: sha256 7a41227179246465f3c373eb0a86c403fc9aead5955f5ad73a756aa726e7af09 EQUALS this folder's gdi_card_02.png
+  gdi_card_03.png: sha256 1252bfc5d30b6cad6ba64c60c800c331b93a5e9971a8cd64f7e8a58236a972d2 EQUALS this folder's gdi_card_03.png
+  gdi_card_04.png: sha256 d414f166bc200dcf6b2c68c370da1955bc252b11ba8d2605ef587862830c068f EQUALS this folder's gdi_card_04.png
+  gdi_card_05.png: sha256 51553717128d60cbe35b0de844c41e1651edbb2ffd7a33cf789ee81fde04e0fc EQUALS this folder's gdi_card_05.png
+  gdi_card_06.png: sha256 e3d1f6e9448aba3affee422a4b2626d7dcf8a510ee052b8ac39ca0a6c7921d94 EQUALS this folder's gdi_card_06.png
+  gdi_card_07.png: sha256 314e0b706bd94a4188a1e226c14910638497c208ed10488d303b0636b6a72660 EQUALS this folder's gdi_card_07.png
+  gdi_card_08.png: sha256 ad3ec88d416dcf5f2172c22074b8692302ebffc966efd3b165a02b003ab561d2 EQUALS this folder's gdi_card_08.png
+  gdi_card_09.png: sha256 1cc5612e363cc27ea256f5e42c4ddf81af78ccf1e9dde495404772eb87bac7ba EQUALS this folder's gdi_card_09.png
+  gdi_card_10.png: sha256 fd7031953c7943a8652361eb7090103a5a67d57afed76d82dbfab224e8272e19 EQUALS this folder's gdi_card_10.png
+  gdi_card_11.png: sha256 78fe6b8ba671dfb5cadea131d7ed689d4b8646eea334b1b294baa935d252a0c1 EQUALS this folder's gdi_card_11.png
+  gdi_cards_all_in_one.png: sha256 22322bffcb0710a302cf861feee9c5349ec83ed7f209c218b8147e0acb0bf3e1 EQUALS this folder's gdi_cards_all_in_one.png
+the outputs REPRODUCE.md lists with their sha256:
+  $OUT/cards/card-1.html: EQUALS the sha256 REPRODUCE.md gives (c1909e25904b59b9c111f5fd18a870cf2075ece1050e918b4dffff78e06cc600)
+  $OUT/cards/card-1.png: EQUALS the sha256 REPRODUCE.md gives (0cb2b720104af85779b6777a602fc833cbd6657e56ddecf0ede9834302a6776b)
+  $OUT/cards/card-10.html: EQUALS the sha256 REPRODUCE.md gives (352a6ff90e31f66bf7a9ca2fc809142acc44c377cf495982cf9cce3bfedf2e25)
+  $OUT/cards/card-10.png: EQUALS the sha256 REPRODUCE.md gives (fd7031953c7943a8652361eb7090103a5a67d57afed76d82dbfab224e8272e19)
+  $OUT/cards/card-11.html: EQUALS the sha256 REPRODUCE.md gives (93e1e96f85d8295e897aebe2ba4dac39c200ece5592057a36f7f97e56fadabbc)
+  $OUT/cards/card-11.png: EQUALS the sha256 REPRODUCE.md gives (78fe6b8ba671dfb5cadea131d7ed689d4b8646eea334b1b294baa935d252a0c1)
+  $OUT/cards/card-2.html: EQUALS the sha256 REPRODUCE.md gives (2c890d7d5ebd32e10450d6085b4e0e203a1ffc84c61a097d725c6e36c9f6f429)
+  $OUT/cards/card-2.png: EQUALS the sha256 REPRODUCE.md gives (7a41227179246465f3c373eb0a86c403fc9aead5955f5ad73a756aa726e7af09)
+  $OUT/cards/card-3.html: EQUALS the sha256 REPRODUCE.md gives (17be71d844beb9200a6e10f803c45441410170888052804acc2a05ae1ceeacc9)
+  $OUT/cards/card-3.png: EQUALS the sha256 REPRODUCE.md gives (1252bfc5d30b6cad6ba64c60c800c331b93a5e9971a8cd64f7e8a58236a972d2)
+  $OUT/cards/card-4.html: EQUALS the sha256 REPRODUCE.md gives (293fcbf3d45940b2818c6bcdfc5e400e4c9c4c660aadfd2ca7adeea0557eb1b2)
+  $OUT/cards/card-4.png: EQUALS the sha256 REPRODUCE.md gives (d414f166bc200dcf6b2c68c370da1955bc252b11ba8d2605ef587862830c068f)
+  $OUT/cards/card-5.html: EQUALS the sha256 REPRODUCE.md gives (ccfee6680bc9c55d68045cde38bfb83cef092ba70299f3a61f00d7f47cb52e72)
+  $OUT/cards/card-5.png: EQUALS the sha256 REPRODUCE.md gives (51553717128d60cbe35b0de844c41e1651edbb2ffd7a33cf789ee81fde04e0fc)
+  $OUT/cards/card-6.html: EQUALS the sha256 REPRODUCE.md gives (ebec4a96010ac09c6690a012af584eb092553d977bae933f078688e9e37ae703)
+  $OUT/cards/card-6.png: EQUALS the sha256 REPRODUCE.md gives (e3d1f6e9448aba3affee422a4b2626d7dcf8a510ee052b8ac39ca0a6c7921d94)
+  $OUT/cards/card-7.html: EQUALS the sha256 REPRODUCE.md gives (027555634cbcaa34f37279f5ba0fe311b4a6c175bc5cbc5a1133b86d8c44eab8)
+  $OUT/cards/card-7.png: EQUALS the sha256 REPRODUCE.md gives (314e0b706bd94a4188a1e226c14910638497c208ed10488d303b0636b6a72660)
+  $OUT/cards/card-8.html: EQUALS the sha256 REPRODUCE.md gives (463238b0e519eaecb4e1f491fb29d8d1bf09756440098d7db0d370f12bae922c)
+  $OUT/cards/card-8.png: EQUALS the sha256 REPRODUCE.md gives (ad3ec88d416dcf5f2172c22074b8692302ebffc966efd3b165a02b003ab561d2)
+  $OUT/cards/card-9.html: EQUALS the sha256 REPRODUCE.md gives (a8e445662b5e9d637fea895cb4762679885359dd6081c071db93963c996f3aa4)
+  $OUT/cards/card-9.png: EQUALS the sha256 REPRODUCE.md gives (1cc5612e363cc27ea256f5e42c4ddf81af78ccf1e9dde495404772eb87bac7ba)
+  $OUT/cards/claims.tsv: EQUALS the sha256 REPRODUCE.md gives (0471559b84097e7ca75efb3add4a7ce2caa5760293870863d47a71e19f3d5d73)
+  $OUT/cards/elements.tsv: EQUALS the sha256 REPRODUCE.md gives (c14377be13116e2bb277e0da9764c02b1c096f33c86f3311b031f3d9df6e88e0)
+  $OUT/cards/set-long.png: EQUALS the sha256 REPRODUCE.md gives (22322bffcb0710a302cf861feee9c5349ec83ed7f209c218b8147e0acb0bf3e1)
+
+the checks, as written in REPRODUCE.md ("## How to check every element"), run the same way:
+  python3 -I -B "$ANALYSIS/posted/gdi_cards/check_figure.py" --data "$DATA"
+  python3 -I -B "$ANALYSIS/posted/gdi_cards/check_figure.py" --data "$DATA" --control
+exit status 0
+their output:
+  V: ok
+  Q1: ok
+  Q2: ok
+  Q3: ok
+  Q4: ok
+  D1: ok
+  T: ok
+  N1: ok
+  N2: ok
+  N3: ok
+  R: ok
+  P: ok
+  X: ok
+  C: ok
+  M: ok
+  W: ok
+  G: ok
+  G0: ok
+  WT: ok
+  CHECK PASS 349 elements
+  control Q1: a quotation altered on the card and in its claim: reported (Q:dec14_review: not word for word in passage G-0151)
+  control Q1: a quotation without a claim added to a headline: reported (c1.headline33: quotation "Deplatform" has no quote claim)
+  control Q2: a quotation lengthened past the word limit: reported (Q:aug_defund: more than 25 words)
+  control Q3: two slide pieces run together as one quotation: reported (Q:d6_t1: not inside one piece of G-0069)
+  control Q4: a quotation pointed at a passage not checked: reported (Q:dec14_review: passage G-0999 not in data/passages.tsv)
+  control D1: a date changed by one day: reported (D:jul14w: July 15, 2022 is not the printed Jul 14, 2022, at 12:05 PM)
+  control D1: the talk dated off its posted title: reported (D:talk: January 6, 2022 is not the posted title's date)
+  control T: a posted title shortened: reported (T:publication-065: not the posted title)
+  control N1: a name altered by one letter: reported (c8.who09: Ana Ingram is not the name as printed (Anna Ingram))
+  control N1: a name's page misnamed: reported (parzik: Diana Parzik not on publication-071 p. 1)
+  control N2: a name the pages do not give these cards: reported (c2.limit19: Samantha Power)
+  control N3: the office drawn without the redaction: reported (c8.who02: the office without the redaction)
+  control R: a role drawn that no checked passage gives: reported (c8.who09: role word 'advisor' outside a drawn role)
+  control R: a printed title altered: reported (walsh: role not on publication-071 p. 1)
+  control P: a pronoun for a person: reported (c2.who02: pronoun 'he')
+  control X: a payment stated as done: reported (c8.limit24: 'paid' outside quotations)
+  control X: a proposal worded as carried out: reported (c1.entry_who26: 'carried out' outside quotations)
+  control C: a count on the last card changed: reported (the last card's counts are not the recount)
+  control V: an element without a claim: reported (c2.limit19: no claim)
+  control M: a transcript quotation run across two runs of the machine readings: reported (Q:bb_radar: a part stands in no run both machine readings give)
+  control M: a card of the talk without its machine-transcript line: reported (card 4: quotes the transcript without the machine-transcript line)
+  control M: a mark of the transcript inside a quotation: reported (Q:bb_backs: a mark of the transcript inside the quotation)
+  control W: a voice the transcript does not name, given a name: reported (c5.whose08: names Johnny Walsh, who is not the passage's speaker)
+  control W: GDI's sentence called USAID's words: reported (c9.whose10: calls the words USAID's)
+  control W: a question of the talk without its whose-words line: reported (card 5: words of G-0134 without a whose-words line naming Speaker A)
+  control G: a grade changed from the data release: reported (c9.grade21: the grade of x1_12-019 is not the data release's)
+  control G: a quotation cleared by a row without its grade line: reported (card 9: a quotation cleared by row x1_12-021 without a grade line naming it)
+  control G0: a no-grade line over a passage the data release grades: reported (card 3: words of G-0101 with neither a grade line nor a no-grade line)
+  control G0: words of the talk without a grade or no-grade line: reported (card 4: words of G-0108 with neither a grade line nor a no-grade line)
+  control G: a row id of the data release drawn on a card: reported (c9.grade21: a row id of the data release drawn on a card)
+  control Q2: a whole sentence cut short and kept past the word limit: reported (Q:aug_ind: more than 25 words)
+  control WT: G-0033, one of the five e-mails of USAID's reply, drawn where the set does not allow it: reported (S:s10: rests on G-0033, which waits for its reading on the page image and is not)
+  control WT: G-0035, one of the five e-mails of USAID's reply, drawn where the set does not allow it: reported (S:s10: rests on G-0033, which waits for its reading on the page image and is not)
+  control WT: G-0040, one of the five e-mails of USAID's reply, drawn where the set does not allow it: reported (S:s10: rests on G-0033, which waits for its reading on the page image and is not)
+  control WT: G-0048, one of the five e-mails of USAID's reply, drawn where the set does not allow it: reported (S:s10: rests on G-0033, which waits for its reading on the page image and is not)
+  control WT: G-0050, one of the five e-mails of USAID's reply, drawn where the set does not allow it: reported (S:s10: rests on G-0033, which waits for its reading on the page image and is not)
+  control WT: G-0017, a passage that waits and is not one of the five, drawn even when listed as allowed: reported (waiting_allowed names ['G-0017'], not among the five of USAID's reply)
+  control WT: G-0017, a passage that waits and is not one of the five, listed as read on the image since: reported (read_on_the_image_since names ['G-0017'], not among the five of USAID's reply)
+  control WT: G-0040 listed as read on the image since while its where still says not yet read: reported (G-0040: named in read_on_the_image_since, but its where_words_stand does not say)
+  control G: the quotation cleared by row x1_35-032 without its grade line: reported (card 10: a quotation cleared by row x1_35-032 without a grade line naming it)
+  control P: a pronoun for Vera Zakem in the who-line of February 13, 2023: reported (c10.who22: pronoun 'her')
+  CONTROL PASS: 41 of 41 changes reported
+
+Result: the trial at this place (copies of release analysis-v1.13 and of release data-v1.2, made read-only, under env -i): the command exited 0; all 12 pictures (`gdi_card_01.png`, `gdi_card_02.png`, `gdi_card_03.png`, `gdi_card_04.png`, `gdi_card_05.png`, `gdi_card_06.png`, `gdi_card_07.png`, `gdi_card_08.png`, `gdi_card_09.png`, `gdi_card_10.png`, `gdi_card_11.png`, `gdi_cards_all_in_one.png`) came out byte for byte those of this folder; 25 of the 25 outputs REPRODUCE.md lists with a sha256 have it; nothing in the copies of the two repositories was written or changed; the checks exited 0: CHECK PASS 349 elements / CONTROL PASS: 41 of 41 changes reported.
+
+trial: PASS

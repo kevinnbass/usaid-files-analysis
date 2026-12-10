@@ -1,0 +1,99 @@
+RUN.txt: the trial of posted/nsm_answer_oct_31_2022/ (written by the project's scripts/trial_posted_pack.py; paths: <trial> the trial folder)
+started 2026-12-09T23:29:45Z; the command ended 2026-12-09T23:29:48Z; the checks ended 2026-12-09T23:29:48Z (clock: date -u)
+<trial>/analysis: a copy of release analysis-v1.13 without its .git (648 files of its MANIFEST.sha256 checked, 0 differ), with this pack placed at posted/nsm_answer_oct_31_2022/ (17 files: the pack without its RUN*.txt and PACK.tsv, which the release adds after the trial); the copy made read-only before the command
+<trial>/data: a copy of release data-v1.2 without its .git (3273 files of its MANIFEST.sha256 checked, 0 differ), read-only
+Python: <trial>/venv, a new virtual environment of the system Python with only these packages copied in: Python 3.14.4; playwright 1.62.0, greenlet 3.5.5, pyee 13.0.1, typing_extensions 4.16.0, pillow 12.3.0
+browser: Google Chrome 158.0.8127.88 (installed; the pack's build starts it with --browser chrome where it draws with a browser)
+environment of the shell (all of it): PATH=<trial>/venv/bin:/usr/bin:/bin HOME=<trial>/home ANALYSIS=<trial>/analysis DATA=<trial>/data OUT=<trial>/out
+
+the command, as written in REPRODUCE.md ("## The command"), run with bash -e from <trial>:
+  cd "$ANALYSIS"
+  python3 -I -B posted/nsm_answer_oct_31_2022/build/build_company_cards.py --data "$DATA" --out "$OUT/cards" --png --browser chrome
+  (cd "$OUT" && sha256sum -c "$ANALYSIS/posted/nsm_answer_oct_31_2022/build/EXPECTED.sha256")
+  cp "$OUT/cards/card-1.png" "$OUT/nsm_answer_oct_31_2022.png"
+  cmp "$OUT/cards/card-1.png" posted/nsm_answer_oct_31_2022/nsm_answer_oct_31_2022.png
+exit status 0
+its output:
+  cards 1; elements 28; claims 29
+  counts all_files=459 pages=1 files=1 scans=1 scenes=2
+  captured 1 cards with google-chrome 158.0.8127.88: card-1.png 1290x4104
+  cards/card-1.html: OK
+  cards/elements.tsv: OK
+  cards/claims.tsv: OK
+  cards/card-1.png: OK
+files written under $OUT (path, bytes, sha256):
+  nsm_answer_oct_31_2022.png	774726	3acadeeaca3d2eb3e215542a7a0e7af784088857737a7c23b52f50b4226713d9
+  cards/BUILD.txt	158	2974790ec6252c86aa0daa143b8b191f3cc5cf5d4d052fac29c6bebec6616f06
+  cards/capture_jobs.json	236	fe1f887bba75cf235447629e423e23ac1785c50f2f4902d6eb1f14def06386c4
+  cards/card-1.html	12644	3ef8fffbe790d17610c541e03c019dc9b9bffab1297824b21f6a2e1a89b0cd14
+  cards/card-1.png	774726	3acadeeaca3d2eb3e215542a7a0e7af784088857737a7c23b52f50b4226713d9
+  cards/claims.tsv	4666	2d9aecc0b3b41f58d296a7377c18006a1fdca90ae00c23f9619ec4419243b4b3
+  cards/elements.tsv	3751	2b27ee6154e95d1fb4f9606639a3dead823e253b473abf66bbf531d5252ff0bd
+files written or changed in the copies of the two repositories: none
+the pictures:
+  nsm_answer_oct_31_2022.png: sha256 3acadeeaca3d2eb3e215542a7a0e7af784088857737a7c23b52f50b4226713d9 EQUALS this folder's nsm_answer_oct_31_2022.png
+the outputs REPRODUCE.md lists with their sha256:
+  $OUT/cards/card-1.html: EQUALS the sha256 REPRODUCE.md gives (3ef8fffbe790d17610c541e03c019dc9b9bffab1297824b21f6a2e1a89b0cd14)
+  $OUT/cards/card-1.png: EQUALS the sha256 REPRODUCE.md gives (3acadeeaca3d2eb3e215542a7a0e7af784088857737a7c23b52f50b4226713d9)
+  $OUT/cards/claims.tsv: EQUALS the sha256 REPRODUCE.md gives (2d9aecc0b3b41f58d296a7377c18006a1fdca90ae00c23f9619ec4419243b4b3)
+  $OUT/cards/elements.tsv: EQUALS the sha256 REPRODUCE.md gives (2b27ee6154e95d1fb4f9606639a3dead823e253b473abf66bbf531d5252ff0bd)
+
+the checks, as written in REPRODUCE.md ("## How to check every element"), run the same way:
+  cd "$ANALYSIS"
+  python3 -I -B posted/nsm_answer_oct_31_2022/check_figure.py --data "$DATA"
+  python3 -I -B posted/nsm_answer_oct_31_2022/check_figure.py --data "$DATA" --control
+exit status 0
+their output:
+  V   ok   28 checked
+  Q1  ok   8 checked
+  Q2  ok   8 checked
+  Q3  ok   13 checked
+  D1  ok   2 checked
+  D2  ok   5 checked
+  G   ok   3 checked
+  T   ok   6 checked
+  R   ok   2 checked
+  N1  ok   28 checked
+  N3  ok   6 checked
+  N2  ok   27 checked
+  P1  ok   0 checked
+  P2  ok   0 checked
+  P3  ok   4 checked
+  C   ok   2 checked
+  CHECK PASS 28 elements
+  control Q1: planted in Q:sb.t: reported (Q:sb.t: not on publication-024 p. 1 (text layer): "eRsponse to Administrator's O)
+  control Q3: one word altered in c1.quote03: reported (c1.quote03: drawn text is not its quotation claim)
+  control Q1: planted in Q:sb.q: reported (Q:sb.q: not on publication-024 p. 1 (text layer): 'hWatever happened to NSM?')
+  control Q3: one word altered in c1.quote06: reported (c1.quote06: drawn text is not its quotation claim)
+  control Q1: planted in Q:sb.a: reported (Q:sb.a: not on publication-024 p. 1 (text layer): 'hTis IPC met an untimely end )
+  control Q3: one word altered in c1.quote10: reported (c1.quote10: drawn text is not its quotation claim)
+  control Q1: planted in Q:sb.p: reported (Q:sb.p: not on publication-024 p. 1 (text layer): 'the rdaft NSM it produced')
+  control Q1: planted in Q:sb.s: reported (Q:sb.s: not on publication-024 p. 1 (text layer): 'The uSite')
+  control Q1: planted in Q:sb.n: reported (Q:sb.n: not on publication-024 p. 1 (OCR of page image; the quoted words were re)
+  control Q1: planted in Q:sw.a: reported (Q:sw.a: not on publication-024 p. 1 (text layer): 'eVra Zakem and Johnny Walsh a)
+  control Q3: one word altered in c1.quote19: reported (c1.quote19: drawn text is not its quotation claim)
+  control Q1: planted in Q:sb.h: reported (Q:sb.h: not on publication-024 p. 1 (text layer): 'afiled to square the challeng)
+  control D2: planted in c1.kicker25: reported (c1.kicker25: date '10/30/2022' is no date claim of the element)
+  control G: planted in c1.grade22: reported (c1.grade22: prints 'discussed', the row's grade is 'done')
+  control G: scene sb with row 'x1_24-002': reported (c1.no_grade14: a no-grade line for a scene that has a row (['sb']))
+  control G: removed c1.no_grade14: reported (scene sb: drawn without a row and no no_grade line says so)
+  control G: scene sw drawn as in no row, with a no-grade line: reported (c1.grade22: Q:sw.a stands inside the quotation of a row of publication-024 p. 1; a no-grad)
+  control Q1: company.json changed for sb.a (word_limit): reported (Q:sb.a: 63 words (its lifted limit is exactly 62))
+  control Q1: planted in Q:sb.q: reported (Q:sb.q: not on publication-024 p. 1 (text layer): 'Whatever happened with this N)
+  control Q1: planted in Q:sb.a: reported (Q:sb.a: 64 words (its lifted limit is exactly 63))
+  control N1: NAMES_HELD.tsv changed for p_walsh: reported (c1.who17: prints held name form 'Johnny Walsh')
+  control N3: NAMES_HELD.tsv changed for p_bershinski: reported (p_bershinski: 'Rob Berschinski' not on publication-024 p. 1)
+  control N3: planted in c1.who17: reported (c1.who17: draws p_walsh by role without the name)
+  control N2: planted in c1.limit23: reported (c1.limit23: capitalised words not known as not names: ['John', 'Smith'])
+  control R: planted in R:p_walsh:a: reported (R:p_walsh:a: drawn role adds ['senior'])
+  control T: planted in c1.role_src18: reported (c1.role_src18: the page named is not a page that prints the role)
+  control T: removed c1.role_src18: reported (c1.who17: the role R:p_walsh:a is printed off the scene's pages (publication-187)
+  control D1: planted in D:sb: reported (D:sb: header prints 2022-10-31, claim 2022-10-30)
+  control Q2: company.json changed for sb.a (company_outside): reported (Q:sb.a: no row, and not listed in page_words_outside_rows)
+  control P3: planted in c1.who02: reported (c1.who02: pronoun ['she'] with people without a basis ['p_zakem'])
+  control P1: planted in c1.who17 with scene sw nature 'plan': reported (c1.who17: worded as done: 'Vera Zakem and Johnny Walsh, Deputy Assistant Adminis)
+  CONTROL PASS: 31 of 31 changes reported
+
+Result: the trial at this place (copies of release analysis-v1.13 and of release data-v1.2, made read-only, under env -i): the command exited 0; the picture (`nsm_answer_oct_31_2022.png`) came out byte for byte those of this folder; 4 of the 4 outputs REPRODUCE.md lists with a sha256 have it; nothing in the copies of the two repositories was written or changed; the checks exited 0: CHECK PASS 28 elements / CONTROL PASS: 31 of 31 changes reported.
+
+trial: PASS

@@ -1,0 +1,48 @@
+qid	scene	row	document	page	page_source	quote
+s01.a	s01	x1_39-077	publication-187	1	OCR of page image; the quoted words were read against the page image	expanding content moderation to places FB doesn't
+s01.b	s01	x1_39-077	publication-187	2	text layer	adequately cover, including reference to B-Tech.
+s01.c	s01	x1_39-077	publication-187	2	text layer	all are entirely within the realm of what FB could and would do
+s01.h	s01	x1_39-077	publication-187	1	OCR of page image; the quoted words were read against the page image	expanding content moderation
+s13.a	s13	x1_39-078	publication-187	2	text layer	Working with Meta is thorny, and we should have a group huddle to talk this through.
+s13.b	s13	x1_39-078	publication-187	2	text layer	At the same time, the degree of willingness on their end to do specific things was striking, even if it comes from some amount of guilt/PR desperation over the perception that their company broke the world.
+s02.a	s02	x1_39-069	publication-207	1	text layer	a key platform for USAID's work with global youth was taken down recently, we haven't succeeded in figuring out why
+s02.b	s02	x1_39-069	publication-207	2	text layer	Our goal is to have the @Youthleadglobal page republished so we don't lose our 36,000+ followers
+s02.h	s02	x1_39-069	publication-207	2	text layer	republished
+s02.t	s02	x1_39-069	publication-207	2	text layer	Our goal is to have the @Youthleadglobal page republished
+s03.t	s03	x1_39-042	publication-140	2	text layer	on the lack of content moderators
+s04.a	s04	x1_39-014	publication-221	1	text layer	there are an increasing number of conversations between USAID and Meta, including the one this week with the Administrator and Nick Clegg.
+s04.h	s04	x1_39-014	publication-221	1	text layer	an increasing number of conversations between USAID and Meta
+s04.t	s04	x1_39-014	publication-221	1	text layer	this week with the Administrator and Nick Clegg
+s05.a	s05	x1_41-015	publication-208	1	text layer	expanding your network of trusted partners, connecting our missions in the LAC region with your content teams
+s05.h	s05	x1_41-015	publication-208	1	text layer	connecting our missions in the LAC region with your content teams
+s12.a	s12	x2_38-a015	publication-170	1	OCR of page image; the quoted words were read against the page image	how we might move ahead with a partnership to address the concerns you and the Administrator have raised with respect to misinformation
+s12.b	s12	x2_38-a015	publication-170	1	OCR of page image; the quoted words were read against the page image	wanted to circle back with you individually to hopefully follow up on the conversation we started at the Summit
+s12.h	s12	x2_38-a015	publication-170	1	OCR of page image; the quoted words were read against the page image	a partnership to address the concerns you and the Administrator have raised with respect to misinformation
+s12.t	s12	x2_38-a015	publication-170	1	OCR of page image; the quoted words were read against the page image	a partnership to address the concerns you and the Administrator have raised
+s06.a	s06	x1_39-010	publication-203	3	text layer	owe you a follow-on email ... capturing some of the specific things SP is hoping we can do together, with Slovakia/Moldova is a starting point
+s06.h	s06	x1_39-010	publication-203	3	text layer	with Slovakia/Moldova
+s06.t	s06	x1_39-010	publication-203	3	text layer	things SP is hoping we can do together
+s07.a	s07	x1_38-110	publication-254	3	text layer	b) gin up a list of actors that could do trainings if Meta funded them, and c) send a list of priority elections
+s07.h	s07	x1_38-110	publication-254	3	text layer	a list of priority elections
+s07.t	s07	x1_38-110	publication-254	3	text layer	send a list of priority elections
+s08.a	s08	x1_07-144	batch-2-124	1	text layer	a list of trusted organizations—media and others—that have been vetted by the interagency that can be passed to Meta.
+s08.h	s08	x1_07-144	batch-2-124	1	text layer	that can be passed to Meta
+s14.a	s14	x1_07-143	batch-2-124	1	text layer	We can't tell them how to do content moderation, but we can be their eyes and ears on the ground.
+s14.w	s14	x1_07-143	batch-2-124	1	text layer	tech firms
+s14.m	s14	x1_07-143	batch-2-124	1	text layer	them
+s10.a	s10	x1_37-019	publication-190	2	OCR of page image; the quoted words were read against the page image	Did anything ever result from us forwarding the trusted list from our Moldova mission to you guys?
+s10.t	s10	x1_37-019	publication-190	2	OCR of page image; the quoted words were read against the page image	forwarding the trusted list from our Moldova mission
+s09.a	s09	x1_37-033	publication-099	1	text layer	What is the role of Telus in Bulgaria? What languages does it monitor content in?
+s09.b	s09	x1_37-033	publication-099	1	text layer	In Slovakia, what is the most effective way for the government and civil society to voice their concerns so they are heard by Meta?
+s09.h	s09	x1_37-033	publication-099	1	text layer	heard by Meta
+s09.w	s09	x1_37-033	publication-099	1	text layer	the questions I put forward
+s09.t	s09	x1_37-033	publication-099	1	text layer	What languages does it monitor content in?
+s11.a	s11	x1_09-110	batch-2-167	1	text layer	when we met with Meta months ago (December, I think) to talk about X-check and other processes that they flag content or protect users,
+s11.b	s11	x1_09-110	batch-2-167	1	text layer	it seems that the guidance calls for us to secure GC approval.
+s11.h1	s11	x1_09-110	batch-2-167	1	text layer	to talk about X-check
+s11.h2	s11	x1_09-110	batch-2-167	1	text layer	GC approval
+s11.d	s11	x1_09-110	batch-2-167	1	text layer	December, I think
+s11.t	s11	x1_09-110	batch-2-167	1	text layer	the guidance calls for us to secure GC approval
+s11.g	s11	x1_09-110	batch-2-167	2	text layer	Office of the General Counsel
+pb.c	pb		publication-140	1	text layer	a chat with my usual contact on Meta's security team
+pb.a	pb		publication-140	2	text layer	I got mild push-back indicating their sense that they have more bodies on the problem than what has been relayed to you.

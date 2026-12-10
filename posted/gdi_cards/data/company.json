@@ -1,0 +1,395 @@
+{
+ "series": "The USAID Files · USAID and GDI",
+ "source_line": "Source: the {n_files} files usaid.gov posted as the USAID Files (data release v1.2). Quotations are word for word; each carries its file, page and the date its page prints (for the talk, the date in the video's posted title).",
+ "key_line": "Each quotation is word for word from its page. An orange bar marks words of USAID's own e-mails, written from a usaid.gov address; a grey bar, words of GDI or others, and every word said at the talk.",
+ "transcript_line": "Machine transcript of the posted video, checked by a second machine transcription: not a person listening. Only words both readings give are quoted.",
+ "word_limit": 25,
+ "whole_sentences": [
+  "aug_ind",
+  "aug_deplat",
+  "sep26_road"
+ ],
+ "waiting_allowed": [],
+ "read_on_the_image_since": [
+  "G-0033",
+  "G-0035",
+  "G-0040",
+  "G-0048",
+  "G-0050"
+ ],
+ "people": {
+  "stolkowski": {
+   "name": "Daniel Stolkowski",
+   "form": "{name}, {role}",
+   "role": "USAID Office of Security",
+   "at": [
+    [
+     "publication-072",
+     1
+    ],
+    [
+     "publication-070",
+     1
+    ],
+    [
+     "publication-068",
+     1
+    ]
+   ],
+   "printed_as": "Daniel Stolkowski / USAID Office of Security (the signature, publication-072 p. 1)"
+  },
+  "rogers": {
+   "name": "Danny Rogers",
+   "form": "{name} of GDI",
+   "role": "",
+   "at": [
+    [
+     "publication-071",
+     1
+    ],
+    [
+     "publication-070",
+     1
+    ],
+    [
+     "publication-063",
+     10
+    ],
+    [
+     "publication-072",
+     1
+    ]
+   ],
+   "printed_as": "Danny Rogers, writing from a disinformationindex.org address; the deck prints Dr. Daniel J. Rogers and GDI on its title slide (publication-064 p. 1)"
+  },
+  "drrogers": {
+   "name": "Dr. Daniel Rogers",
+   "form": "{name}, {role}",
+   "role": "co-founder and executive director at the Global Disinformation Index",
+   "at": [
+    [
+     "publication-066",
+     1
+    ]
+   ],
+   "printed_as": "the host of the talk, in the machine transcript: \"Dr. Rogers is the co-founder and executive director at the Global Disinformation Index\" (publication-066 p. 1); the speaker as the checked passages give it"
+  },
+  "parzik": {
+   "name": "Diana Parzik",
+   "form": "{name}",
+   "role": "",
+   "at": [
+    [
+     "publication-070",
+     1
+    ]
+   ],
+   "printed_as": "Diana Parzik. She is USAID's coordinator for disinformation."
+  },
+  "walsh": {
+   "name": "Johnny Walsh",
+   "form": "{name}, {role}",
+   "role": "Deputy Assistant Administrator for Democracy, Human Rights, and Governance",
+   "at": [
+    [
+     "publication-071",
+     1
+    ],
+    [
+     "publication-063",
+     2
+    ],
+    [
+     "publication-063",
+     21
+    ]
+   ],
+   "printed_as": "Johnny Walsh / Deputy Assistant Administrator for Democracy, Human Rights, and Governance / U.S. Agency for International Development"
+  },
+  "melford": {
+   "name": "Clare Melford",
+   "form": "{name}, {role}",
+   "role": "Co-founder & CEO, The Global Disinformation Index",
+   "at": [
+    [
+     "publication-063",
+     2
+    ]
+   ],
+   "printed_as": "Clare Melford / Co-founder & CEO, The Global Disinformation Index"
+  },
+  "ingram": {
+   "name": "Anna Ingram",
+   "form": "{name}, writing from a disinformationindex.org address",
+   "role": "",
+   "at": [
+    [
+     "publication-063",
+     7
+    ],
+    [
+     "publication-063",
+     12
+    ]
+   ],
+   "printed_as": "disinformationindex.org Anna Ingram"
+  },
+  "zakem": {
+   "name": "Vera Zakem",
+   "form": "{name}, {role}",
+   "role": "Senior Advisor for Tech and Democracy",
+   "at": [
+    [
+     "publication-063",
+     5
+    ],
+    [
+     "publication-063",
+     7
+    ],
+    [
+     "publication-071",
+     1
+    ]
+   ],
+   "printed_as": "Vera Zakem, Senior Advisor for Tech and Democracy: Johnny Walsh's e-mail of June 13, 2022 (publication-063 p. 5): \"adding Vera Zakem, our new Senior Advisor for Tech and Democracy and overall lead on disinformation\""
+  },
+  "rodriguez": {
+   "name": "Sofia Rodriguez",
+   "form": "{name}",
+   "role": "",
+   "at": [
+    [
+     "publication-063",
+     7
+    ]
+   ],
+   "printed_as": "srodriguez@usaid.gov Sofia Rodriguez"
+  },
+  "zakem_sep": {
+   "name": "Vera Zakem",
+   "form": "{name}, {role}",
+   "role": "Senior Technology and Policy Advisor",
+   "at": [
+    [
+     "publication-063",
+     33
+    ],
+    [
+     "publication-063",
+     29
+    ],
+    [
+     "publication-063",
+     25
+    ]
+   ],
+   "printed_as": "Vera Zakem / Senior Technology and Policy Advisor / USAID (a signature on publication-063 p. 33, the page of the e-mail of September 27, 2022; and p. 29)"
+  },
+  "jenks": {
+   "name": "Jo Jenks",
+   "form": "{name} of GDI",
+   "role": "",
+   "at": [
+    [
+     "publication-063",
+     42
+    ],
+    [
+     "publication-063",
+     21
+    ]
+   ],
+   "printed_as": "disinformationindex.org Jo Jenks (the To line, publication-063 p. 42)"
+  },
+  "zakem_feb": {
+   "name": "Vera Zakem",
+   "form": "{name}, {role}",
+   "role": "Chief Digital Democracy and Rights Officer",
+   "at": [
+    [
+     "publication-063",
+     45
+    ]
+   ],
+   "printed_as": "Vera Zakem / Chief Digital Democracy and Rights Officer / USAID | www.usaid.gov/democracy (the signature block that closes the e-mail of February 13, 2023, publication-063 p. 45)"
+  }
+ },
+ "redacted": {
+  "form": "a person at the Office of the Director of National Intelligence whose name the files redact",
+  "office": "Office of the Director of National Intelligence",
+  "at": [
+   [
+    "publication-063",
+    2
+   ]
+  ]
+ },
+ "organisations": {
+  "USAID": [
+   "publication-070",
+   1
+  ],
+  "GDI": [
+   "publication-064",
+   1
+  ],
+  "Global Disinformation Index": [
+   "publication-063",
+   2
+  ],
+  "BREITBART": [
+   "publication-064",
+   6
+  ],
+  "Breitbart News": [
+   "publication-066",
+   2
+  ],
+  "Office of the Director of National Intelligence": [
+   "publication-063",
+   2
+  ],
+  "Moldova": [
+   "publication-065",
+   2
+  ],
+  "Zambia": [
+   "publication-065",
+   2
+  ],
+  "Armenia": [
+   "publication-065",
+   2
+  ],
+  "GEC": [
+   "publication-064",
+   12
+  ],
+  "Hunter Biden": [
+   "publication-066",
+   5
+  ],
+  "Alphabet": [
+   "publication-065",
+   3
+  ],
+  "Meta": [
+   "publication-065",
+   3
+  ]
+ },
+ "speakers": {
+  "G-0101": "The host, whom the transcript does not name",
+  "G-0104": "Dr. Daniel Rogers",
+  "G-0105": "Dr. Daniel Rogers",
+  "G-0106": "Dr. Daniel Rogers",
+  "G-0108": "Dr. Daniel Rogers",
+  "G-0111": "Dr. Daniel Rogers",
+  "G-0128": "Dr. Daniel Rogers",
+  "G-0136": "Dr. Daniel Rogers",
+  "G-0137": "Dr. Daniel Rogers",
+  "G-0124": "Speaker B",
+  "G-0134": "Speaker A",
+  "G-0097": "GDI's"
+ },
+ "not_names": [
+  "Samantha Power",
+  "Vadim Pistrinciuc",
+  "Hakainde Hichilema",
+  "Anne Applebaum",
+  "Marshall McLuhan",
+  "Richard Szapranski",
+  "David Axe",
+  "Sofie",
+  "Rudy Giuliani",
+  "Hillary Clinton",
+  "Facebook",
+  "Google",
+  "Microsoft",
+  "MediaMath",
+  "Paradigm Initiative",
+  "Union of Informed Citizens",
+  "Peer39",
+  "Oracle",
+  "IAS",
+  "Vera",
+  "Clare",
+  "Johnny",
+  "Danny",
+  "Edgar",
+  "Eshoo",
+  "First Draft"
+ ],
+ "role_words": [
+  "director",
+  "advisor",
+  "adviser",
+  "coordinator",
+  "ceo",
+  "founder",
+  "administrator",
+  "officer",
+  "chief",
+  "head of",
+  "senior",
+  "lead on",
+  "executive",
+  "president",
+  "secretary",
+  "manager",
+  "staff",
+  "moderator",
+  "host of"
+ ],
+ "pronouns": [
+  "he",
+  "him",
+  "his",
+  "himself",
+  "she",
+  "her",
+  "hers",
+  "herself"
+ ],
+ "done_verbs": [
+  "paid",
+  "pays",
+  "paying",
+  "funded",
+  "funds",
+  "funding",
+  "accepted",
+  "accepts",
+  "agreed",
+  "agrees",
+  "approved",
+  "awarded",
+  "hired",
+  "contracted",
+  "signed",
+  "defunded",
+  "defunds",
+  "downranked",
+  "deplatformed",
+  "conducted",
+  "carried out",
+  "implemented",
+  "launched",
+  "delivered",
+  "removed",
+  "censored",
+  "blocked",
+  "banned",
+  "targeted",
+  "took down",
+  "did",
+  "acted on"
+ ],
+ "grade_words": {
+  "A_funded": "paid for",
+  "B_done": "done",
+  "C_proposed": "proposed",
+  "D_discussed": "discussed"
+ }
+}

@@ -1,0 +1,17 @@
+scene	row	document	page	also_page	header_page	header_line	date_iso	date_of	date_words	message	nature	split
+s01	x1_39-077	publication-187	2	1	1	On Thu, Jan 6, 2022 at 12:26 AM Johnny Walsh <jowalsh@usaid.gov> wrote:	2022-01-06	message_quoted	e-mail of January 6, 2022	internal e-mail	offer	yes
+s13	x1_39-078	publication-187	2		1	On Thu, Jan 6, 2022 at 12:26 AM Johnny Walsh <jowalsh@usaid.gov> wrote:	2022-01-06	message_quoted	e-mail of January 6, 2022	internal e-mail	view	no
+s02	x1_39-069	publication-207	1	2	1	On Fri, Feb 18, 2022 at 2:25 PM Johnny Walsh <jowalsh@usaid.gov> wrote:	2022-02-18	message_quoted	e-mail of February 18, 2022	e-mail	request	no
+s03	x1_39-042	publication-140	2		2	On Apr 16, 2022, at 4:59 PM, Berschinski, Robert G. EOP/NSC	2022-04-16	message_quoted	e-mail of April 16, 2022	e-mail	offer	no
+s04	x1_39-014	publication-221	1		1	Date: Tuesday, April 26, 2022 at 11:01 PM	2022-04-26	message_quoted	e-mail of April 26, 2022	e-mail	done	no
+s05	x1_41-015	publication-208	1		1	On Fri, Apr 29, 2022 at 3:02 PM Pedro Less	2022-04-29	replied_to	a reply to Meta's e-mail of April 29, 2022	e-mail	plan	no
+s06	x1_39-010	publication-203	3		3	Sent: Thursday, June 2, 2022 12:59 AM	2022-06-02	message_quoted	e-mail of June 2, 2022	e-mail	promise	no
+s07	x1_38-110	publication-254	3		3	jowalsh@usaid.gov Johnny Walsh Tuesday, July 12, 2022 at 11:51:05 PM Eastern Daylight Time	2022-07-12	message_quoted	chat message of July 12, 2022	internal chat	plan	no
+s12	x2_38-a015	publication-170	1		1	On Tue, Jul 19, 2022 at 9:24 AM Brian Rice	2022-07-19	message_quoted	Meta's e-mail of July 19, 2022	e-mail	offer	no
+s08	x1_07-144	batch-2-124	1		1	October 28, 2022 at 2-2:45pm	2022-10-28	message_quoted	notes of the meeting of October 28, 2022	internal meeting notes	plan	yes
+s14	x1_07-143	batch-2-124	1		1	October 28, 2022 at 2-2:45pm	2022-10-28	message_quoted	notes of the meeting of October 28, 2022	internal meeting notes	view	yes
+s10	x1_37-019	publication-190	2		2	On Fri, Oct 28, 2022 at 6:06 PM Vera Zakem <vzakem@usaid.gov> wrote:	2022-10-28	message_quoted	e-mail of October 28, 2022	e-mail	question	yes
+s09	x1_37-033	publication-099	1		1	vzakem@usaid.gov Vera Zakem Saturday, December 17, 2022 at 12:46:06 AM Eastern Standard Time	2022-12-17	message_quoted	e-mail of December 17, 2022	internal e-mail	question	no
+s11	x1_09-110	batch-2-167	1		1	On Sat, Oct 21, 2023 at 5:40 AM Joshua Machleder <jmachleder@usaid.gov> wrote:	2023-10-21	message_quoted	e-mail of October 21, 2023	internal e-mail	report	no
+rb		publication-184	1		1	On Tue, Apr 26, 2022 at 3:48 PM Amol Shalia <ashalia@usaid.gov> wrote:	2022-04-26	message_quoted	e-mail of April 26, 2022	e-mail	report	no
+pb		publication-140	2		1	On Apr 26, 2022, at 3:38 PM, Berschinski, Robert G. EOP/NSC	2022-04-26	message_quoted	e-mail of April 26, 2022	e-mail	report	no

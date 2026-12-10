@@ -25,6 +25,9 @@ What is checked, for each such pack:
               folder; the route's step 6 naming the folder;
   FIELDS.md   its section: for every table of the folder (`.tsv`, `.jsonl`), its line count and its columns in order, and no table left out;
   README.md   the row of `posted/` naming the folder.
+Builder packmail (2026-12-09; brief docs/waves/REPO_PACKMAIL_BRIEF.md): the catalogue version of a listed pack's AGENTS.md row is `none`
+where its line of POSTED.md says "It reads no catalogue version." (it was an empty cell, which the build never writes); and a count of
+pictures over ten, which the build writes in digits ("four of its 11 pictures were posted"), is read as a number.
 Builder postedadd (2026-12-09; brief docs/waves/POSTED_ADD_POST_BRIEF.md): also, in POSTED.md, (a) the first paragraph's figures and days:
 "<n> pictures in <k> posts on X by the author" (the lines of the table and their posts) and "all of his posts of <first day> and <last
 day> (US Central time)" (the first and last day of the table's posts, UTC - 6 hours); (b) for every folder of `posted/` whose pictures
@@ -114,7 +117,9 @@ def check(texts):
                 need(shown == pics, f'POSTED.md {name}: the line names no picture as posted; the table shows {shown} of {pics}')
             else:
                 named = re.findall(r'`([^`]+\.png)`', m.group(12))
-                need(named == shown and NUM.get(m.group(10)) == len(shown) and NUM.get(m.group(11)) == len(pics) and len(shown) < len(pics),
+                # packmail: the build writes a count over ten in digits ("four of its 11 pictures"): read as a number
+                num = lambda w_: NUM.get(w_) or (int(w_) if w_.isdigit() else None)
+                need(named == shown and num(m.group(10)) == len(shown) and num(m.group(11)) == len(pics) and len(shown) < len(pics),
                      f'POSTED.md {name}: "{m.group(10)} of its {m.group(11)} pictures", {named}; the table shows {shown} of {pics}')
         # AGENTS.md: the row of the pictures' table
         ag = [l for l in texts['AGENTS.md'].split('\n') if l.startswith('| ') and f'(`{d}/`' in l.split('|')[1]]
@@ -122,7 +127,8 @@ def check(texts):
         if len(ag) == 1:
             c = [x.strip() for x in ag[0].strip().strip('|').split(' | ')]
             label = c[0].split(' (`')[0]
-            need(c[1] == (m.group(7) or ''), f'AGENTS.md {name}: catalogue version {c[1]!r}')
+            # packmail (round 17): a listed pack that reads no catalogue version has `none` in this cell, as the build writes it from the list
+            need(c[1] == (m.group(7) or 'none'), f'AGENTS.md {name}: catalogue version {c[1]!r}')
             cell = lambda s: [x.strip('`') for x in s.split('<br>') if x.strip()]
             need(cell(c[2]) == commands(md, '## The command'), f'AGENTS.md {name}: the rebuild commands differ from REPRODUCE.md')
             need(cell(c[3]) == commands(md, '## How to check every element'), f'AGENTS.md {name}: the check commands differ from REPRODUCE.md')
@@ -167,8 +173,20 @@ def check(texts):
         need(bool(m1) and (int(m1.group(1)), int(m1.group(2))) == (len(tab), len({t[2] for t in tab})),
              f'POSTED.md first paragraph: {m1.groups() if m1 else None} pictures and posts; the table has {len(tab)} lines of {len({t[2] for t in tab})} posts')
         m2 = re.search(r'all of his posts of (\d{4}-\d{2}-\d{2})(?: (?:and|to) (\d{4}-\d{2}-\d{2}))? \(US Central time\)', pm)
-        need(bool(m2) and (m2.group(1), m2.group(2) or m2.group(1)) == (days[0], days[-1]),
-             f'POSTED.md first paragraph: the days {m2.groups() if m2 else None}; the table\'s posts run from {days[0]} to {days[-1]} (US Central time)')
+        # packgdiwh (round 18): the days run to the last day the author's record of his posts covers whole, as the clause "(read through
+        # <day>, US Central time)" names it; a post of a later day stays in the table, and the paragraph names that day and says the list
+        # is not complete for it (without the clause, as before v1.14: the table's last day)
+        mt = re.search(r'rest on his own record of his posts \(read through (\d{4}-\d{2}-\d{2}), US Central time\)', pm)
+        through = mt.group(1) if mt else days[-1]
+        later = [d_ for d_ in days if d_ > through]
+        need(bool(m2) and (m2.group(1), m2.group(2) or m2.group(1)) == (days[0], min(days[-1], through)),
+             f'POSTED.md first paragraph: the days {m2.groups() if m2 else None}; the table\'s posts run from {days[0]} to {days[-1]} (US Central '
+             f'time), the record covers them through {through}')
+        ml = re.search(r'The table also lists his posts? of ([0-9, and-]+) \(US Central time\) that his record held when this release was built; '
+                       r'for (?:that day|those days) the list is not complete\.', pm)
+        need((re.findall(r'\d{4}-\d{2}-\d{2}', ml.group(1)) if ml else []) == later,
+             f'POSTED.md first paragraph: the days it says the list is not complete for: {ml.group(1) if ml else None}; the table\'s days after '
+             f'{through}: {later}')
         for l in pm.split('\n'):
             mf = re.match(r'^- `posted/([a-z0-9_]+)/`: ', l)
             if not mf:

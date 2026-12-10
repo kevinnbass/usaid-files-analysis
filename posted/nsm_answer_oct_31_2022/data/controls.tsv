@@ -1,0 +1,20 @@
+rule	target	kind	old	new	what
+D2	c1	kicker	10/31/2022	10/30/2022	a changed date in the kicker
+G	c1	grade	done	discussed	a changed grade
+G	sb	scene	row	x1_24-002	a row given to the two sentences, which have none
+G	c1	remove:no_grade	S:sb		the no-grade line under the two sentences removed
+G	sw	as_round1			USAID's own part drawn as in no row, with a no-grade line, though it is row x1_24-002's quotation (rule G's test of no-grade lines must refuse it)
+Q1	sb.a	word_limit	63	62	the lifted word limit one short of the drawn sentences
+Q1	Q:sb.q	claim	Whatever happened to NSM?	Whatever happened with this NSM?	the longer form of the question, which the text layer does not print
+Q1	Q:sb.a	claim	domestic vs. foreign disinformation. The Suite	domestic vs. foreign disinformation. The NSC Suite	"a gloss put into ""The Suite"""
+N1	p_walsh	names	print_name	no	a name switched off in the names table while the card draws it
+N3	p_bershinski	names	name_on_page	Rob Berschinski	the name in another spelling than this page prints
+N3	c1	who	Johnny Walsh, Deputy	Deputy	a name left out where its person's role is drawn
+N2	c1	limit	Rob Bershinski	Rob Bershinski or John Smith	a name the names table does not hold
+R	R:p_walsh:a	claim	Deputy Assistant	Deputy Senior Assistant	a word added to a drawn role
+T	c1	role_src	, p. 2	, p. 1	the page of an off-page title misnamed
+T	c1	remove:role_src	R:p_walsh:a		the line naming the page of the off-page title removed
+D1	D:sb	claim	2022-10-31	2022-10-30	a date that its date line does not print
+Q2	sb.a	company_outside			the two sentences taken off the list of page words outside rows
+P3	c1	who	the drafter, under	the drafter, in her answer under	a pronoun for a person with no basis
+P1	c1	who@sw.nature=plan	and Governance.	and Governance, who sent word.	a done word on a scene planted as a plan

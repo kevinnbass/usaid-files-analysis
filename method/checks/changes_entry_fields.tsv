@@ -1,128 +1,133 @@
 version	field	value	table	rule
-v1.13	template.1	texts_check rc9	-	the template and what it is about
-v1.13	texts_check.rc9.check	ninth	method/checks/readme_check_statements.tsv	the column `check` of its line for the wave rc9
-v1.13	texts_check.rc9.statements	102	method/checks/readme_check_statements.tsv	the column `statements_read` of its line for the wave rc9
-v1.13	texts_check.rc9.holds	83	method/checks/readme_check_statements.tsv	the column `holds` of its line for the wave rc9
-v1.13	texts_check.rc9.not_hold	13	method/checks/readme_check_statements.tsv	the column `does_not_hold` of its line for the wave rc9
-v1.13	texts_check.rc9.more	3	method/checks/readme_check_statements.tsv	the column `says_more_than_the_records` of its line for the wave rc9
-v1.13	texts_check.rc9.cannot	3	method/checks/readme_check_statements.tsv	the column `cannot_be_checked_from_the_records` of its line for the wave rc9
-v1.13	texts_check.rc9.listed	0	method/checks/readme_check_statements.tsv	the column `rests_on_the_authors_record_listed` of its line for the wave rc9
-v1.13	texts_check.rc9.planted	9	method/checks/readme_check_statements.tsv	the column `planted_figures` of its line for the wave rc9
-v1.13	texts_check.rc9.caught	9	method/checks/readme_check_statements.tsv	the column `planted_caught` of its line for the wave rc9
-v1.13	texts_check.rc9.findings_table	method/checks/readme_check9_findings.tsv	method/checks/readme_check_statements.tsv	the column `findings_table` of its line for the wave rc9
-v1.13	texts_check.rc9.dispositions_table	method/checks/readme_check9_dispositions.tsv	method/checks/readme_check_statements.tsv	the column `dispositions_table` of its line for the wave rc9
-v1.13	texts_check.rc9.findings	10	method/checks/readme_check9_findings.tsv	its lines
-v1.13	texts_check.rc9.verdicts	does not hold 4, cannot be checked from the records 3, says more than the records 3	method/checks/readme_check9_findings.tsv	its lines by the column `verdict`, most first
-v1.13	texts_check.rc9.dispositions	"""reworded"" 5, ""consequence of a planted figure; holds in the draft"" 2, ""corrected"" 2, ""reworded, with a counted field"" 1"	method/checks/readme_check9_dispositions.tsv	its lines by the column `disposition`, most first
-v1.13	texts_check.rc9.changed_texts	`AGENTS.md`, `CHANGES.md`, `FIELDS.md`, `KNOWN_ERRORS.md` and `posted/monitoring_67/corrected/README.md`	method/checks/readme_check9_dispositions.tsv	the texts (column `file`, without the repository) of its lines disposed `corrected` or `reworded`
-v1.13	texts_check.rc9.model	claude-opus-5-5	method/models.tsv	the column `model` of its line `lane wave rc9`
-v1.13	texts_check.rc9.unchecked_table	method/checks/readme_changed_since_rc9.tsv	method/checks/readme_changed_since_rc9.tsv	the table of statements changed since the wave rc9
-v1.13	texts_check.rc9.unchecked_n	66	method/checks/readme_changed_since_rc9.tsv	its lines
-v1.13	texts_check.rc9.unchecked_outside	65	method/checks/readme_changed_since_rc9.tsv	its lines whose `file` is not analysis/CHANGES.md
-v1.13	template.2	known_errors c	-	the template and what it is about
-v1.13	known_errors.c.ke_dir	method/checks/known_errors	method/checks/known_errors/	the folder of the tables
-v1.13	known_errors.c.ke_lines	316	method/checks/known_errors/known_errors.tsv	its lines
-v1.13	known_errors.c.ke_kinds	`joined_quotation` 207, `entry_part_of_rows` 56, `double_count` 18, `dropped_letters` 16, `label_on_8` 10, `draft_without_word` 4, `readme_statement` 4, `cut_quotation` 1	method/checks/known_errors/known_errors.tsv	its lines by the column `kind`, most first
-v1.13	known_errors.c.ke_tables	23	method/checks/known_errors/	the .tsv files of the folder
-v1.13	known_errors.c.joined	207	method/checks/known_errors/known_errors.tsv	its lines of kind `joined_quotation`
-v1.13	known_errors.c.jq_quote	181	method/checks/known_errors/joined_quotations.tsv	its lines whose `field` is quote
-v1.13	known_errors.c.jq_quote2	26	method/checks/known_errors/joined_quotations.tsv	its lines whose `field` is quote2
-v1.13	known_errors.c.jq_tests	57	method/checks/known_errors/joined_quotations.tsv	its lines whose `tests` is not empty
-v1.13	known_errors.c.jq_exact	207	method/checks/known_errors/joined_quotations.tsv	its lines whose `v4_exact` is yes (the corrected words read exact on the page image)
-v1.13	known_errors.c.jq_docs	43	method/checks/known_errors/joined_quotations.tsv	its distinct `doc_id`
-v1.13	known_errors.c.jq_more	43	method/checks/known_errors/joined_quotations.tsv	its lines whose `corrected_words`, folded to lower-case words, hold a word that is not among the words of `quote_published`
-v1.13	known_errors.c.rule_tag	round 1, corrected before the looks (rule of 2026-12-09)	method/checks/known_errors/joined_quotations.tsv	the `looks_from` of the lines the rule of 2026-12-09 added
-v1.13	known_errors.c.rule_added	2	method/checks/known_errors/joined_quotations.tsv	its lines whose `looks_from` is that tag
-v1.13	known_errors.c.rule_added_list	`x1_03-085` quote (batch-2-050 p. 6) and `x1_08-004` quote (batch-2-131 p. 6)	method/checks/known_errors/joined_quotations.tsv	those lines: uid, field, document and page, in order
-v1.13	known_errors.c.joined_before	205	method/checks/known_errors/joined_quotations.tsv	its lines whose `looks_from` is not that tag
-v1.13	known_errors.c.jq_quote_before	179	method/checks/known_errors/joined_quotations.tsv	of those, the lines whose `field` is quote
-v1.13	known_errors.c.jq_tests_before	55	method/checks/known_errors/joined_quotations.tsv	of those, the lines whose `tests` is not empty
-v1.13	known_errors.c.jq_docs_before	43	method/checks/known_errors/joined_quotations.tsv	of those, the distinct `doc_id`
-v1.13	known_errors.c.jq_exact_before	205	method/checks/known_errors/joined_quotations.tsv	of those, the lines whose `v4_exact` is yes
-v1.13	known_errors.c.cut_n	1	method/checks/known_errors/known_errors.tsv	its lines of kind `cut_quotation`
-v1.13	known_errors.c.cut_list	`x1_33-037` quote (publication-022 p. 54)	method/checks/known_errors/known_errors.tsv	those lines: the uid and field of `subject`, and the document and page that begin `detail`
-v1.13	known_errors.c.cut_exact	1	method/checks/known_errors/known_errors.tsv	"those of them whose `detail` says ""(read exact on the page image)"""
-v1.13	known_errors.c.ke_lines_before	313	method/checks/known_errors/known_errors.tsv and method/checks/known_errors/joined_quotations.tsv	ke_lines less rule_added and cut_n
-v1.13	known_errors.c.tr_lines	81	method/checks/known_errors/table_row_quotes.tsv	its lines
-v1.13	known_errors.c.dropped	16	method/checks/known_errors/known_errors.tsv	its lines of kind `dropped_letters`
-v1.13	known_errors.c.dl_rows	15	method/checks/known_errors/known_errors.tsv	the distinct rows (first word of `subject`) of kind `dropped_letters`
-v1.13	known_errors.c.dl_tests	2	method/checks/known_errors/known_errors.tsv	"its lines of kind `dropped_letters` whose `detail` does not say ""tests none"""
-v1.13	known_errors.c.dl_corrected	14	method/checks/known_errors/known_errors.tsv	"its lines of kind `dropped_letters` whose `detail` says ""corrected"""
-v1.13	known_errors.c.dl_open	2	method/checks/known_errors/known_errors.tsv	"its lines of kind `dropped_letters` whose `detail` says ""open"""
-v1.13	known_errors.c.dl_pages	2, 3, 4 and 5	method/checks/known_errors/known_errors.tsv	"the pages (`detail`, ""p. N;"") of its lines of kind `dropped_letters`, in order"
-v1.13	known_errors.c.layer_lines	18	method/checks/known_errors/layer_corrections.tsv	its lines
-v1.13	known_errors.c.n1_same	11	method/checks/known_errors/pairs_n1.tsv	its lines with `n1a` and `n1b` both `same` (`agree` yes)
-v1.13	known_errors.c.r6_same	10	method/checks/known_errors/pairs_r6.tsv	"its lines whose `outcome` is ""same by both"""
-v1.13	known_errors.c.pairs_same	21	method/checks/known_errors/pairs_n1.tsv and method/checks/known_errors/pairs_r6.tsv	n1_same + r6_same
-v1.13	known_errors.c.c7_n	23	method/checks/known_errors/merge_audit_c7.tsv	its lines
-v1.13	known_errors.c.c7_upheld	23	method/checks/known_errors/merge_audit_c7.tsv	its lines whose `verdict` is upheld
-v1.13	known_errors.c.twin_lines	18	method/checks/known_errors/twin_rows.tsv	its lines
-v1.13	known_errors.c.groups	18	method/checks/known_errors/known_errors.tsv	its lines of kind `double_count` (each a group of activities joined)
-v1.13	known_errors.c.groups_3	2	method/checks/known_errors/known_errors.tsv	its lines of kind `double_count` that join three activities
-v1.13	known_errors.c.acts_c	610	method/checks/known_errors/joins_effect_on_c.tsv	the column `printed` of its line 2026-12-07c, all joins, activities
-v1.13	known_errors.c.acts_c_after	590	method/checks/known_errors/joins_effect_on_c.tsv	the column `after` of that line
-v1.13	known_errors.c.acts_a	410	method/checks/known_errors/joins_effect_on_c.tsv	the column `printed` of its line 2026-12-07a, all joins, activities
-v1.13	known_errors.c.acts_a_after	409	method/checks/known_errors/joins_effect_on_c.tsv	the column `after` of that line
-v1.13	known_errors.c.entries	56	method/checks/known_errors/known_errors.tsv	its lines of kind `entry_part_of_rows`
-v1.13	known_errors.c.entries_rows	220	method/checks/known_errors/known_errors.tsv	"the sum of ""N rows"" of the `detail` of those lines"
-v1.13	known_errors.c.entries_why	row moved in by a merge 158, test added later 47, new row 15	method/checks/known_errors/known_errors.tsv	the sums of the reasons in brackets of the `detail` of those lines
-v1.13	known_errors.c.first_rows	6	method/scripts/make_actcheck_lanes.py	the slice `given = us[:N]` of its lanes
-v1.13	known_errors.c.fw2e_items	130	method/checks/known_errors/final_check_fw2e.tsv	its lines
-v1.13	known_errors.c.fw2e_entries	65	method/checks/known_errors/final_check_fw2e.tsv	its distinct activity and test
-v1.13	known_errors.c.fw2e_verdicts	stands 121, grade_too_high 7, grade_too_low 2	method/checks/known_errors/final_check_fw2e.tsv	its lines by `verdict`, most first
-v1.13	known_errors.c.labels	10	method/checks/known_errors/known_errors.tsv	its lines of kind `label_on_8`
-v1.13	known_errors.c.label_members	8	method/scripts/make_labelcheck_lanes.py	the slice `x['members'][:N]` of its lanes
-v1.13	known_errors.c.draft_parts	4	method/checks/known_errors/known_errors.tsv	its lines of kind `draft_without_word`
-v1.13	known_errors.c.draft_rows	62	method/checks/known_errors/known_errors.tsv	"the sum of ""N rows marked draft"" of their `detail`"
-v1.13	known_errors.c.draft_tests	30	method/checks/known_errors/known_errors.tsv	"the sum of ""(N with a test)"" of their `detail`"
-v1.13	known_errors.c.drawn_lines	1054	method/checks/known_errors/status_draft_drawn.tsv	its lines
-v1.13	known_errors.c.drawn_files	25	method/checks/known_errors/status_draft_drawn.tsv	its distinct `file`
-v1.13	known_errors.c.readme_n	4	method/checks/known_errors/known_errors.tsv	its lines of kind `readme_statement`
-v1.13	known_errors.c.fk_lines	16	method/checks/known_errors/figcheck_dispositions_keyed.tsv	its lines
-v1.13	known_errors.c.pf_lines	72	method/checks/known_errors/posted_figures.tsv	its lines
-v1.13	known_errors.c.pf_pics	16	method/checks/known_errors/posted_figures.tsv	its distinct `picture`
-v1.13	known_errors.c.pf_posted	12	method/checks/known_errors/posted_figures.tsv	its distinct `picture` whose `posted` begins yes
-v1.13	known_errors.c.pf_folders	10	method/checks/known_errors/posted_figures.tsv	the distinct folders of its `picture`
-v1.13	known_errors.c.pf_rules	count 33, joins 18, plain 7, final 6, draft 5, amounts 2, test_off 1	method/checks/known_errors/posted_figures.tsv	its lines by `rule`, most first
-v1.13	known_errors.c.tc_n	10	method/checks/known_errors/text_corrections.tsv	its lines
-v1.13	known_errors.c.posted_days	2026-12-07 and 2026-12-08	POSTED.md	the first and last day (US Central time) of the posts of its table
-v1.13	known_errors.c.v4p_read	551	method/checks/known_errors/ocr_reading_v4p.tsv	its lines
-v1.13	known_errors.c.v4p_exact	547	method/checks/known_errors/ocr_reading_v4p.tsv	its lines whose `verdict` is exact
-v1.13	known_errors.c.v4p_differ	4	method/checks/known_errors/ocr_reading_v4p.tsv	its lines whose `verdict` is not exact
-v1.13	known_errors.c.v4p_planted	72	method/checks/known_errors/ocr_reading_v4p_key_score.tsv	the sum of its `planted`
-v1.13	known_errors.c.v4p_caught	72	method/checks/known_errors/ocr_reading_v4p_key_score.tsv	the sum of its `caught`
-v1.13	known_errors.c.v4p_disp	9	method/checks/known_errors/ocr_reading_v4p_dispositions.tsv	its lines
-v1.13	known_errors.c.v4p_disp_v4q	8	method/checks/known_errors/ocr_reading_v4p_dispositions.tsv	"its lines whose `disposition` holds ""when wave v4q"""
-v1.13	known_errors.c.v4p_disp_same	1	method/checks/known_errors/ocr_reading_v4p_dispositions.tsv	"its lines whose `disposition` begins ""read exact, no change"""
-v1.13	known_errors.c.ocr_unread	5	method/checks/known_errors/ocr_still_unread.tsv	its lines
-v1.13	known_errors.c.tc.1	README.md: The rows of the data repository, each with an exact quotation re-found by script in the text of its page (its text, not its image: 207 quotation fields of version 2026-12-07c run words of two table cells or columns together, and 16 stand in a text layer that drops letters; a quotation that stands only in the OCR of a scanned page was read on the page image only where its row carried a test; `KNOWN_ERRORS.md`).	README.md	the corrected statement stands once and the statement before it does not
-v1.13	known_errors.c.tc.2	README.md: two rows were treated as one activity only when the documents show it (same named program, country and period); pairs not proven so were kept apart. 21 pairs of activities that two readers later each judged to be one activity were not joined in version 2026-12-07c (18 groups; `KNOWN_ERRORS.md`).	README.md	the corrected statement stands once and the statement before it does not
-v1.13	known_errors.c.tc.3	README.md: The two final readers judged every activity-and-test entry of the first count against the pages (test shown, grade right, plain or strained fit), each entry on at most its first 6 rows: 56 entries held 220 rows carrying the test that no final reader was given (`KNOWN_ERRORS.md`);	README.md	the corrected statement stands once and the statement before it does not
-v1.13	known_errors.c.tc.4	README.md: Every label was checked by a reader that did not write it, on at most the activity's first 8 rows (10 activities have more; `KNOWN_ERRORS.md`);	README.md	the corrected statement stands once and the statement before it does not
-v1.13	known_errors.c.tc.5	README.md: the safeguards are exact quotations re-found by script in the text of their pages,	README.md	the corrected statement stands once and the statement before it does not
-v1.13	known_errors.c.tc.6	README.md: 235 pairs of activities that may be one activity were kept apart because the documents do not prove it; if every such pair were one, there would be 391 activities (`activities/pairs_kept_apart_or_merged.tsv`). Other pairs, which that list does not hold, are one activity by the documents: two readers each judged 21 of them so, and the merge audit upheld 23 of the 23 joins it was given; joined, version 2026-12-07c's 610 activities would be 590 (`KNOWN_ERRORS.md`).	README.md	the corrected statement stands once and the statement before it does not
-v1.13	known_errors.c.tc.7	README.md: | `CATALOGUE.md` | the activities by test, each with its quotation, document and page | | | `KNOWN_ERRORS.md` | the errors of version 2026-12-07c found after it was published, with the tables behind them (`method/checks/known_errors/`); the frozen files stay as published | 316 lines |	README.md	the corrected statement stands once and the statement before it does not
-v1.13	known_errors.c.tc.8	README.md: (that they are all of his posts of 2026-12-07 and 2026-12-08 (US Central time) showing a file here,	README.md	the corrected statement stands once and the statement before it does not
-v1.13	known_errors.c.tc.9	AGENTS.md: with its quotation re-found in the text of its page |	AGENTS.md	the corrected statement stands once and the statement before it does not
-v1.13	known_errors.c.tc.10	figures/README.md: (the author's posts of 2026-12-07 and 2026-12-08, US Central time, that show a file of this repository)	figures/README.md	the corrected statement stands once and the statement before it does not
-v1.13	template.3	corrected monitoring_67	-	the template and what it is about
-v1.13	corrected.monitoring_67.label	The monitoring figure, 67 activities, two images	-	given by hand (not counted; the next reader's check of the texts reads it)
-v1.13	corrected.monitoring_67.name	monitoring_67	posted/monitoring_67/	the folder of the pack
-v1.13	corrected.monitoring_67.pics	`corrected/monitoring_67_2.png`	posted/monitoring_67/corrected/	its PNG files, by name
-v1.13	corrected.monitoring_67.pics_word	one picture	posted/monitoring_67/corrected/	how many PNG files it holds
-v1.13	corrected.monitoring_67.n_el	378	posted/monitoring_67/corrected/elements.tsv	its lines
-v1.13	corrected.monitoring_67.n_el_was	379	posted/monitoring_67/elements.tsv	its lines
-v1.13	corrected.monitoring_67.el_diff	`a.c1_03-a013.note` of monitoring_67_2.png (gone), `a.c1_03-a013.q` of monitoring_67_2.png	posted/monitoring_67/corrected/elements.tsv	the elements (image and element) whose line differs from the pack's elements.tsv or that one of the two lacks
-v1.13	corrected.monitoring_67.n_cl	378	posted/monitoring_67/corrected/claims.tsv	its lines
-v1.13	corrected.monitoring_67.n_cl_was	379	posted/monitoring_67/claims.tsv	its lines
-v1.13	corrected.monitoring_67.cl_diff	1 new, 2 gone, of the elements `a.c1_03-a013.note`, `a.c1_03-a013.q`	posted/monitoring_67/corrected/claims.tsv	its lines not in the pack's claims.tsv, and the pack's not in it, with their `element`
-v1.13	corrected.monitoring_67.pack_changed	0 of its 17 files differ from release v1.12's	MANIFEST.sha256	the files of posted/monitoring_67/ that release v1.12 lists, compared by sha256
-v1.13	corrected.monitoring_67.trial	the trial at this place (copies of release analysis-v1.12 and of release data-v1.2, made read-only, under env -i): the command exited 0; both pictures (`monitoring_67_1.png`, `monitoring_67_2.png`) came out byte for byte those of this folder; 3 of the 3 outputs REPRODUCE.md lists with a sha256 have it; nothing in the copies of the two repositories was written or changed; the checks exited 0: CHECK PASS 378 elements / CONTROL PASS: 4 of 4 changes reported	posted/monitoring_67/corrected/RUN.txt	"its last line beginning ""Result: """
-v1.13	corrected.monitoring_67.check_line	CHECK PASS 378 elements	posted/monitoring_67/corrected/RUN.txt	"its last line beginning ""Check: """
-v1.13	corrected.monitoring_67.control_line	CONTROL PASS: 4 of 4 changes reported	posted/monitoring_67/corrected/RUN.txt	"its last line beginning ""Control: """
-v1.13	corrected.monitoring_67.not_corrected	3	posted/monitoring_67/corrected/README.md	"the items after its line beginning ""Not corrected here"""
-v1.13	corrections_n	1	CHANGES.md	the statements of the entries that differ from release v1.12's, found statement by statement
-v1.13	correction.1	"v1.10: ""`method/checks/readme_check_statements.tsv` has two more columns, `planted_figures` and `planted_caught`, counted from the scorer's table of each wave from the seventh on;"" -> ""`method/checks/readme_check_statements.tsv` has two more columns, `planted_figures` and `planted_caught`, counted from the scorer's table of each wave from the seventh on (the scorers' tables are not in the repositories);"""	CHANGES.md	a statement of entry v1.10 as release v1.12 printed it and as this release prints it
-v1.13	previous	v1.12	CHANGES.md	the newest entry below this one whose release the history holds (or --previous)
-v1.13	protected_changed	0	MANIFEST.sha256	the files PROTECTED names in release v1.12's MANIFEST.sha256 whose sha256 differs here or that are missing
-v1.13	hand_n	0	CHANGES.md	the items of the entry after its templated items
+v1.14	template.1	pack meta_cards	-	the template and what it is about
+v1.14	pack.meta_cards.label	The Meta cards, ten cards and their long image	-	given by hand (not counted; the next reader's check of the texts reads it)
+v1.14	pack.meta_cards.what	Ten cards on USAID's dealings with Meta as the files show them	-	given by hand (not counted; the next reader's check of the texts reads it)
+v1.14	pack.meta_cards.reads	It reads no catalogue version.	-	given by hand (not counted; the next reader's check of the texts reads it)
+v1.14	pack.meta_cards.stack	5	-	given by hand (not counted; the next reader's check of the texts reads it)
+v1.14	pack.meta_cards.name	meta_cards	posted/meta_cards/	the folder of the pack
+v1.14	pack.meta_cards.pics	`meta_card_01.png`, `meta_card_02.png`, `meta_card_03.png`, `meta_card_04.png`, `meta_card_05.png`, `meta_card_06.png`, `meta_card_07.png`, `meta_card_08.png`, `meta_card_09.png`, `meta_card_10.png` and `meta_cards_all_in_one.png`	posted/meta_cards/	the PNG files at the top of its folder, by name
+v1.14	pack.meta_cards.pics_word	11 pictures	posted/meta_cards/	how many PNG files stand at the top of its folder, in words up to three
+v1.14	pack.meta_cards.n_el	244	posted/meta_cards/elements.tsv	its lines
+v1.14	pack.meta_cards.n_cl	173	posted/meta_cards/claims.tsv	its lines
+v1.14	pack.meta_cards.trial_copies	copies of release analysis-v1.13 and of release data-v1.2, made read-only, under env -i	posted/meta_cards/RUN.txt	"its last line beginning ""Result:"", the words in brackets"
+v1.14	pack.meta_cards.trial_result	the command exited 0; all 11 pictures (`meta_card_01.png`, `meta_card_02.png`, `meta_card_03.png`, `meta_card_04.png`, `meta_card_05.png`, `meta_card_06.png`, `meta_card_07.png`, `meta_card_08.png`, `meta_card_09.png`, `meta_card_10.png`, `meta_cards_all_in_one.png`) came out byte for byte those of this folder; 23 of the 23 outputs REPRODUCE.md lists with a sha256 have it; nothing in the copies of the two repositories was written or changed; the checks exited 0: CHECK PASS 244 elements / CONTROL PASS: 24 of 24 changes reported	posted/meta_cards/RUN.txt	"its last line beginning ""Result:"", the words after the brackets"
+v1.14	pack.meta_cards.posted	The author posted it on X on Dec 9, 2:40 PM (US Central time; 2026-12-09T20:40:05Z).	POSTED.md	the first row of its table whose file is in the pack's folder: its times; none: not posted
+v1.14	pack.meta_cards.pairs	3196	posted/match.tsv	its lines
+v1.14	pack.meta_cards.raised	8	POSTED.md	the rows of its table (post and image) whose `next best` differs from release v1.13's
+v1.14	pack.meta_cards.served_new	14	MANIFEST.sha256	the files of posted/served/ that release v1.13 does not list
+v1.14	pack.meta_cards.pack_texts	`posted/meta_cards/REPRODUCE.md`	posted/meta_cards/	the .md files at the top of its folder
+v1.14	template.2	posted meta_cards	-	the template and what it is about
+v1.14	posted.meta_cards.label	The Meta cards, ten cards and their long image	-	given by hand (not counted; the next reader's check of the texts reads it)
+v1.14	posted.meta_cards.name	meta_cards	posted/meta_cards/	the folder of the pack
+v1.14	posted.meta_cards.post	https://x.com/kevinnbass/status/2130764442975469764	POSTED.md	the column `post` of the rows of its table whose file is in the pack's folder
+v1.14	posted.meta_cards.central	Dec 9, 2:40 PM	POSTED.md	the column `posted (US Central time)` of those rows
+v1.14	posted.meta_cards.utc	2026-12-09T20:40:05Z	POSTED.md	the column `UTC` of those rows
+v1.14	posted.meta_cards.served_word	4 pictures	posted/served/SERVED.tsv	how many of its lines are those rows' post and image, in words up to three
+v1.14	posted.meta_cards.served_files	`posted/served/2130764442975469764_1.jpg`, `posted/served/2130764442975469764_2.jpg`, `posted/served/2130764442975469764_3.jpg` and `posted/served/2130764442975469764_4.jpg`	posted/served/SERVED.tsv	the column `file` of those lines
+v1.14	posted.meta_cards.matches	image 1, `posted/meta_cards/meta_card_01.png` at 1.000; image 2, `posted/meta_cards/meta_card_02.png` at 1.000; image 3, `posted/meta_cards/meta_card_06.png` at 1.000; image 4, `posted/meta_cards/meta_card_07.png` at 1.000	posted/match.tsv	for each served picture, the repository file of its line with the highest `correlation`, and that correlation to three places
+v1.14	posted.meta_cards.on_post	The post showed 4 of the pack's 11 pictures, `meta_card_01.png`, `meta_card_02.png`, `meta_card_06.png` and `meta_card_07.png`; `meta_card_03.png`, `meta_card_04.png`, `meta_card_05.png`, `meta_card_08.png`, `meta_card_09.png`, `meta_card_10.png` and `meta_cards_all_in_one.png` were not posted.	posted/meta_cards/	its PNG files at the top of its folder that are the best match of a served picture at 0.99 or more, against all
+v1.14	posted.meta_cards.served_new	4	MANIFEST.sha256	the served pictures of those lines that release v1.13 does not list
+v1.14	posted.meta_cards.pairs	272	posted/match.tsv	its lines whose `served_file` is one of those pictures
+v1.14	posted.meta_cards.rows_new	4	POSTED.md	those rows whose post and image release v1.13's table does not have
+v1.14	posted.meta_cards.pack_changed	`posted/meta_cards/PACK.tsv`, `posted/meta_cards/REPRODUCE.md`, `posted/meta_cards/RUN.pack-trial.txt`, `posted/meta_cards/RUN.txt`, `posted/meta_cards/build/EXPECTED.sha256`, `posted/meta_cards/build/INPUTS.tsv`, `posted/meta_cards/build/build_company_cards.py`, `posted/meta_cards/build/capture_company_cards.py`, `posted/meta_cards/build/power_style.py`, `posted/meta_cards/check_figure.py`, `posted/meta_cards/claims.tsv`, `posted/meta_cards/data/FIELDS.md`, `posted/meta_cards/data/NAMES_HELD.tsv`, `posted/meta_cards/data/company.json`, `posted/meta_cards/data/quotes.tsv`, `posted/meta_cards/data/scenes.tsv`, `posted/meta_cards/data/story.tsv`, `posted/meta_cards/elements.tsv`, `posted/meta_cards/meta_card_01.png`, `posted/meta_cards/meta_card_02.png`, `posted/meta_cards/meta_card_03.png`, `posted/meta_cards/meta_card_04.png`, `posted/meta_cards/meta_card_05.png`, `posted/meta_cards/meta_card_06.png`, `posted/meta_cards/meta_card_07.png`, `posted/meta_cards/meta_card_08.png`, `posted/meta_cards/meta_card_09.png`, `posted/meta_cards/meta_card_10.png` and `posted/meta_cards/meta_cards_all_in_one.png`	posted/meta_cards/	its files whose sha256 differs from release v1.13's MANIFEST.sha256 or that it does not list
+v1.14	template.3	pack midterms_email_oct_7_2022	-	the template and what it is about
+v1.14	pack.midterms_email_oct_7_2022.label	The e-mail of October 7, 2022, one card	-	given by hand (not counted; the next reader's check of the texts reads it)
+v1.14	pack.midterms_email_oct_7_2022.what	One card on a USAID e-mail thread of October 6 and 7, 2022, as its page prints it	-	given by hand (not counted; the next reader's check of the texts reads it)
+v1.14	pack.midterms_email_oct_7_2022.reads	It reads no catalogue version.	-	given by hand (not counted; the next reader's check of the texts reads it)
+v1.14	pack.midterms_email_oct_7_2022.stack	5	-	given by hand (not counted; the next reader's check of the texts reads it)
+v1.14	pack.midterms_email_oct_7_2022.name	midterms_email_oct_7_2022	posted/midterms_email_oct_7_2022/	the folder of the pack
+v1.14	pack.midterms_email_oct_7_2022.pics	`midterms_email_oct_7_2022.png`	posted/midterms_email_oct_7_2022/	the PNG files at the top of its folder, by name
+v1.14	pack.midterms_email_oct_7_2022.pics_word	One picture	posted/midterms_email_oct_7_2022/	how many PNG files stand at the top of its folder, in words up to three
+v1.14	pack.midterms_email_oct_7_2022.n_el	27	posted/midterms_email_oct_7_2022/elements.tsv	its lines
+v1.14	pack.midterms_email_oct_7_2022.n_cl	31	posted/midterms_email_oct_7_2022/claims.tsv	its lines
+v1.14	pack.midterms_email_oct_7_2022.trial_copies	copies of release analysis-v1.13 and of release data-v1.2, made read-only, under env -i	posted/midterms_email_oct_7_2022/RUN.txt	"its last line beginning ""Result:"", the words in brackets"
+v1.14	pack.midterms_email_oct_7_2022.trial_result	the command exited 0; the picture (`midterms_email_oct_7_2022.png`) came out byte for byte those of this folder; 4 of the 4 outputs REPRODUCE.md lists with a sha256 have it; nothing in the copies of the two repositories was written or changed; the checks exited 0: CHECK PASS 27 elements / CONTROL PASS: 25 of 25 changes reported	posted/midterms_email_oct_7_2022/RUN.txt	"its last line beginning ""Result:"", the words after the brackets"
+v1.14	pack.midterms_email_oct_7_2022.posted	The author posted it on X on Dec 9, 4:29 PM (US Central time; 2026-12-09T22:29:58Z).	POSTED.md	the first row of its table whose file is in the pack's folder: its times; none: not posted
+v1.14	pack.midterms_email_oct_7_2022.pairs	3196	posted/match.tsv	its lines
+v1.14	pack.midterms_email_oct_7_2022.raised	8	POSTED.md	the rows of its table (post and image) whose `next best` differs from release v1.13's
+v1.14	pack.midterms_email_oct_7_2022.served_new	14	MANIFEST.sha256	the files of posted/served/ that release v1.13 does not list
+v1.14	pack.midterms_email_oct_7_2022.pack_texts	`posted/midterms_email_oct_7_2022/REPRODUCE.md`	posted/midterms_email_oct_7_2022/	the .md files at the top of its folder
+v1.14	template.4	pack nsm_answer_oct_31_2022	-	the template and what it is about
+v1.14	pack.nsm_answer_oct_31_2022.label	The answer dated 10/31/2022, one card	-	given by hand (not counted; the next reader's check of the texts reads it)
+v1.14	pack.nsm_answer_oct_31_2022.what	One card on USAID's answer dated 10/31/2022 to the Administrator's question on NSM, as its page prints it	-	given by hand (not counted; the next reader's check of the texts reads it)
+v1.14	pack.nsm_answer_oct_31_2022.reads	It reads no catalogue version.	-	given by hand (not counted; the next reader's check of the texts reads it)
+v1.14	pack.nsm_answer_oct_31_2022.stack	5	-	given by hand (not counted; the next reader's check of the texts reads it)
+v1.14	pack.nsm_answer_oct_31_2022.name	nsm_answer_oct_31_2022	posted/nsm_answer_oct_31_2022/	the folder of the pack
+v1.14	pack.nsm_answer_oct_31_2022.pics	`nsm_answer_oct_31_2022.png`	posted/nsm_answer_oct_31_2022/	the PNG files at the top of its folder, by name
+v1.14	pack.nsm_answer_oct_31_2022.pics_word	One picture	posted/nsm_answer_oct_31_2022/	how many PNG files stand at the top of its folder, in words up to three
+v1.14	pack.nsm_answer_oct_31_2022.n_el	28	posted/nsm_answer_oct_31_2022/elements.tsv	its lines
+v1.14	pack.nsm_answer_oct_31_2022.n_cl	29	posted/nsm_answer_oct_31_2022/claims.tsv	its lines
+v1.14	pack.nsm_answer_oct_31_2022.trial_copies	copies of release analysis-v1.13 and of release data-v1.2, made read-only, under env -i	posted/nsm_answer_oct_31_2022/RUN.txt	"its last line beginning ""Result:"", the words in brackets"
+v1.14	pack.nsm_answer_oct_31_2022.trial_result	the command exited 0; the picture (`nsm_answer_oct_31_2022.png`) came out byte for byte those of this folder; 4 of the 4 outputs REPRODUCE.md lists with a sha256 have it; nothing in the copies of the two repositories was written or changed; the checks exited 0: CHECK PASS 28 elements / CONTROL PASS: 31 of 31 changes reported	posted/nsm_answer_oct_31_2022/RUN.txt	"its last line beginning ""Result:"", the words after the brackets"
+v1.14	pack.nsm_answer_oct_31_2022.posted	It had not been posted when this release was built.	POSTED.md	the first row of its table whose file is in the pack's folder: its times; none: not posted
+v1.14	pack.nsm_answer_oct_31_2022.pairs	3196	posted/match.tsv	its lines
+v1.14	pack.nsm_answer_oct_31_2022.raised	8	POSTED.md	the rows of its table (post and image) whose `next best` differs from release v1.13's
+v1.14	pack.nsm_answer_oct_31_2022.served_new	14	MANIFEST.sha256	the files of posted/served/ that release v1.13 does not list
+v1.14	pack.nsm_answer_oct_31_2022.pack_texts	`posted/nsm_answer_oct_31_2022/REPRODUCE.md`	posted/nsm_answer_oct_31_2022/	the .md files at the top of its folder
+v1.14	template.5	pack gdi_cards	-	the template and what it is about
+v1.14	pack.gdi_cards.label	The GDI cards, eleven cards and their long image	-	given by hand (not counted; the next reader's check of the texts reads it)
+v1.14	pack.gdi_cards.what	Eleven cards on USAID's dealings with the Global Disinformation Index (GDI) as the posted files show them	-	given by hand (not counted; the next reader's check of the texts reads it)
+v1.14	pack.gdi_cards.reads	It reads no catalogue version.	-	given by hand (not counted; the next reader's check of the texts reads it)
+v1.14	pack.gdi_cards.stack	5	-	given by hand (not counted; the next reader's check of the texts reads it)
+v1.14	pack.gdi_cards.name	gdi_cards	posted/gdi_cards/	the folder of the pack
+v1.14	pack.gdi_cards.pics	`gdi_card_01.png`, `gdi_card_02.png`, `gdi_card_03.png`, `gdi_card_04.png`, `gdi_card_05.png`, `gdi_card_06.png`, `gdi_card_07.png`, `gdi_card_08.png`, `gdi_card_09.png`, `gdi_card_10.png`, `gdi_card_11.png` and `gdi_cards_all_in_one.png`	posted/gdi_cards/	the PNG files at the top of its folder, by name
+v1.14	pack.gdi_cards.pics_word	12 pictures	posted/gdi_cards/	how many PNG files stand at the top of its folder, in words up to three
+v1.14	pack.gdi_cards.n_el	349	posted/gdi_cards/elements.tsv	its lines
+v1.14	pack.gdi_cards.n_cl	211	posted/gdi_cards/claims.tsv	its lines
+v1.14	pack.gdi_cards.trial_copies	copies of release analysis-v1.13 and of release data-v1.2, made read-only, under env -i	posted/gdi_cards/RUN.txt	"its last line beginning ""Result:"", the words in brackets"
+v1.14	pack.gdi_cards.trial_result	the command exited 0; all 12 pictures (`gdi_card_01.png`, `gdi_card_02.png`, `gdi_card_03.png`, `gdi_card_04.png`, `gdi_card_05.png`, `gdi_card_06.png`, `gdi_card_07.png`, `gdi_card_08.png`, `gdi_card_09.png`, `gdi_card_10.png`, `gdi_card_11.png`, `gdi_cards_all_in_one.png`) came out byte for byte those of this folder; 25 of the 25 outputs REPRODUCE.md lists with a sha256 have it; nothing in the copies of the two repositories was written or changed; the checks exited 0: CHECK PASS 349 elements / CONTROL PASS: 41 of 41 changes reported	posted/gdi_cards/RUN.txt	"its last line beginning ""Result:"", the words after the brackets"
+v1.14	pack.gdi_cards.posted	The author posted it on X on Dec 9, 5:56 PM (US Central time; 2026-12-09T23:56:13Z).	POSTED.md	the first row of its table whose file is in the pack's folder: its times; none: not posted
+v1.14	pack.gdi_cards.pairs	3196	posted/match.tsv	its lines
+v1.14	pack.gdi_cards.raised	8	POSTED.md	the rows of its table (post and image) whose `next best` differs from release v1.13's
+v1.14	pack.gdi_cards.served_new	14	MANIFEST.sha256	the files of posted/served/ that release v1.13 does not list
+v1.14	pack.gdi_cards.pack_texts	`posted/gdi_cards/REPRODUCE.md`	posted/gdi_cards/	the .md files at the top of its folder
+v1.14	template.6	pack white_house_cards	-	the template and what it is about
+v1.14	pack.white_house_cards.label	The White House cards, five cards	-	given by hand (not counted; the next reader's check of the texts reads it)
+v1.14	pack.white_house_cards.what	Five cards on what USAID's own papers say of its work with the White House and the National Security Council on disinformation	-	given by hand (not counted; the next reader's check of the texts reads it)
+v1.14	pack.white_house_cards.reads	It reads no catalogue version.	-	given by hand (not counted; the next reader's check of the texts reads it)
+v1.14	pack.white_house_cards.stack	5	-	given by hand (not counted; the next reader's check of the texts reads it)
+v1.14	pack.white_house_cards.name	white_house_cards	posted/white_house_cards/	the folder of the pack
+v1.14	pack.white_house_cards.pics	`white_house_card_01.png`, `white_house_card_02.png`, `white_house_card_03.png`, `white_house_card_04.png` and `white_house_card_05.png`	posted/white_house_cards/	the PNG files at the top of its folder, by name
+v1.14	pack.white_house_cards.pics_word	5 pictures	posted/white_house_cards/	how many PNG files stand at the top of its folder, in words up to three
+v1.14	pack.white_house_cards.n_el	157	posted/white_house_cards/elements.tsv	its lines
+v1.14	pack.white_house_cards.n_cl	114	posted/white_house_cards/claims.tsv	its lines
+v1.14	pack.white_house_cards.trial_copies	copies of release analysis-v1.13 and of release data-v1.2, made read-only, under env -i	posted/white_house_cards/RUN.txt	"its last line beginning ""Result:"", the words in brackets"
+v1.14	pack.white_house_cards.trial_result	the command exited 0; all 5 pictures (`white_house_card_01.png`, `white_house_card_02.png`, `white_house_card_03.png`, `white_house_card_04.png`, `white_house_card_05.png`) came out byte for byte those of this folder; 12 of the 12 outputs REPRODUCE.md lists with a sha256 have it; nothing in the copies of the two repositories was written or changed; the checks exited 0: CHECK PASS 157 elements / CONTROL PASS: 34 of 34 changes reported	posted/white_house_cards/RUN.txt	"its last line beginning ""Result:"", the words after the brackets"
+v1.14	pack.white_house_cards.posted	The author posted it on X on Dec 9, 10:13 PM (US Central time; 2026-12-10T04:13:09Z).	POSTED.md	the first row of its table whose file is in the pack's folder: its times; none: not posted
+v1.14	pack.white_house_cards.pairs	3196	posted/match.tsv	its lines
+v1.14	pack.white_house_cards.raised	8	POSTED.md	the rows of its table (post and image) whose `next best` differs from release v1.13's
+v1.14	pack.white_house_cards.served_new	14	MANIFEST.sha256	the files of posted/served/ that release v1.13 does not list
+v1.14	pack.white_house_cards.pack_texts	`posted/white_house_cards/REPRODUCE.md`	posted/white_house_cards/	the .md files at the top of its folder
+v1.14	template.7	posted white_house_cards	-	the template and what it is about
+v1.14	posted.white_house_cards.label	The White House cards, five cards	-	given by hand (not counted; the next reader's check of the texts reads it)
+v1.14	posted.white_house_cards.name	white_house_cards	posted/white_house_cards/	the folder of the pack
+v1.14	posted.white_house_cards.post	https://x.com/kevinnbass/status/2130878460901904859	POSTED.md	the column `post` of the rows of its table whose file is in the pack's folder
+v1.14	posted.white_house_cards.central	Dec 9, 10:13 PM	POSTED.md	the column `posted (US Central time)` of those rows
+v1.14	posted.white_house_cards.utc	2026-12-10T04:13:09Z	POSTED.md	the column `UTC` of those rows
+v1.14	posted.white_house_cards.served_word	5 pictures	posted/served/SERVED.tsv	how many of its lines are those rows' post and image, in words up to three
+v1.14	posted.white_house_cards.served_files	`posted/served/2130878460901904859_1.jpg`, `posted/served/2130878460901904859_2.png`, `posted/served/2130878460901904859_3.png`, `posted/served/2130878460901904859_4.png` and `posted/served/2130878460901904859_5.png`	posted/served/SERVED.tsv	the column `file` of those lines
+v1.14	posted.white_house_cards.matches	image 1, `posted/white_house_cards/white_house_card_01.png` at 1.000; image 2, `posted/white_house_cards/white_house_card_02.png` at 1.000; image 3, `posted/white_house_cards/white_house_card_03.png` at 1.000; image 4, `posted/white_house_cards/white_house_card_04.png` at 1.000; image 5, `posted/white_house_cards/white_house_card_05.png` at 1.000	posted/match.tsv	for each served picture, the repository file of its line with the highest `correlation`, and that correlation to three places
+v1.14	posted.white_house_cards.on_post	The post showed all of the pack's 5 pictures.	posted/white_house_cards/	its PNG files at the top of its folder that are the best match of a served picture at 0.99 or more, against all
+v1.14	posted.white_house_cards.served_new	5	MANIFEST.sha256	the served pictures of those lines that release v1.13 does not list
+v1.14	posted.white_house_cards.pairs	340	posted/match.tsv	its lines whose `served_file` is one of those pictures
+v1.14	posted.white_house_cards.rows_new	5	POSTED.md	those rows whose post and image release v1.13's table does not have
+v1.14	posted.white_house_cards.pack_changed	`posted/white_house_cards/PACK.tsv`, `posted/white_house_cards/REPRODUCE.md`, `posted/white_house_cards/RUN.pack-trial.txt`, `posted/white_house_cards/RUN.txt`, `posted/white_house_cards/build/EXPECTED.sha256`, `posted/white_house_cards/build/INPUTS.tsv`, `posted/white_house_cards/build/build_cards.py`, `posted/white_house_cards/build/capture_cards.py`, `posted/white_house_cards/build/power_style.py`, `posted/white_house_cards/check_figure.py`, `posted/white_house_cards/claims.tsv`, `posted/white_house_cards/data/cards.json`, `posted/white_house_cards/data/dates.tsv`, `posted/white_house_cards/data/page_words.tsv`, `posted/white_house_cards/data/passages.tsv`, `posted/white_house_cards/data/people.tsv`, `posted/white_house_cards/data/quotes.tsv`, `posted/white_house_cards/elements.tsv`, `posted/white_house_cards/white_house_card_01.png`, `posted/white_house_cards/white_house_card_02.png`, `posted/white_house_cards/white_house_card_03.png`, `posted/white_house_cards/white_house_card_04.png` and `posted/white_house_cards/white_house_card_05.png`	posted/white_house_cards/	its files whose sha256 differs from release v1.13's MANIFEST.sha256 or that it does not list
+v1.14	template.8	posted midterms_email_oct_7_2022	-	the template and what it is about
+v1.14	posted.midterms_email_oct_7_2022.label	The e-mail of October 7, 2022, one card	-	given by hand (not counted; the next reader's check of the texts reads it)
+v1.14	posted.midterms_email_oct_7_2022.name	midterms_email_oct_7_2022	posted/midterms_email_oct_7_2022/	the folder of the pack
+v1.14	posted.midterms_email_oct_7_2022.post	https://x.com/kevinnbass/status/2130792095627538474	POSTED.md	the column `post` of the rows of its table whose file is in the pack's folder
+v1.14	posted.midterms_email_oct_7_2022.central	Dec 9, 4:29 PM	POSTED.md	the column `posted (US Central time)` of those rows
+v1.14	posted.midterms_email_oct_7_2022.utc	2026-12-09T22:29:58Z	POSTED.md	the column `UTC` of those rows
+v1.14	posted.midterms_email_oct_7_2022.served_word	one picture	posted/served/SERVED.tsv	how many of its lines are those rows' post and image, in words up to three
+v1.14	posted.midterms_email_oct_7_2022.served_files	`posted/served/2130792095627538474_1.jpg`	posted/served/SERVED.tsv	the column `file` of those lines
+v1.14	posted.midterms_email_oct_7_2022.matches	image 1, `posted/midterms_email_oct_7_2022/midterms_email_oct_7_2022.png` at 1.000	posted/match.tsv	for each served picture, the repository file of its line with the highest `correlation`, and that correlation to three places
+v1.14	posted.midterms_email_oct_7_2022.on_post	The post showed the pack's one picture.	posted/midterms_email_oct_7_2022/	its PNG files at the top of its folder that are the best match of a served picture at 0.99 or more, against all
+v1.14	posted.midterms_email_oct_7_2022.served_new	1	MANIFEST.sha256	the served pictures of those lines that release v1.13 does not list
+v1.14	posted.midterms_email_oct_7_2022.pairs	68	posted/match.tsv	its lines whose `served_file` is one of those pictures
+v1.14	posted.midterms_email_oct_7_2022.rows_new	1	POSTED.md	those rows whose post and image release v1.13's table does not have
+v1.14	posted.midterms_email_oct_7_2022.pack_changed	`posted/midterms_email_oct_7_2022/PACK.tsv`, `posted/midterms_email_oct_7_2022/REPRODUCE.md`, `posted/midterms_email_oct_7_2022/RUN.pack-trial.txt`, `posted/midterms_email_oct_7_2022/RUN.txt`, `posted/midterms_email_oct_7_2022/build/EXPECTED.sha256`, `posted/midterms_email_oct_7_2022/build/INPUTS.tsv`, `posted/midterms_email_oct_7_2022/build/build_company_cards.py`, `posted/midterms_email_oct_7_2022/build/capture_company_cards.py`, `posted/midterms_email_oct_7_2022/build/power_style.py`, `posted/midterms_email_oct_7_2022/check_figure.py`, `posted/midterms_email_oct_7_2022/claims.tsv`, `posted/midterms_email_oct_7_2022/data/FIELDS.md`, `posted/midterms_email_oct_7_2022/data/NAMES_HELD.tsv`, `posted/midterms_email_oct_7_2022/data/company.json`, `posted/midterms_email_oct_7_2022/data/controls.tsv`, `posted/midterms_email_oct_7_2022/data/quotes.tsv`, `posted/midterms_email_oct_7_2022/data/scenes.tsv`, `posted/midterms_email_oct_7_2022/data/story.tsv`, `posted/midterms_email_oct_7_2022/elements.tsv` and `posted/midterms_email_oct_7_2022/midterms_email_oct_7_2022.png`	posted/midterms_email_oct_7_2022/	its files whose sha256 differs from release v1.13's MANIFEST.sha256 or that it does not list
+v1.14	scripts_changed	`method/scripts/check_changes_entry.py` and `method/scripts/check_posted_lines.py`	MANIFEST.sha256	the files of method/scripts/ whose sha256 differs from release v1.13's MANIFEST.sha256 or that it does not list
+v1.14	corrections_n	0	CHANGES.md	the statements of the entries that differ from release v1.13's, found statement by statement
+v1.14	previous	v1.13	CHANGES.md	the newest entry below this one whose release the history holds (or --previous)
+v1.14	protected_changed	0	MANIFEST.sha256	the files PROTECTED names in release v1.13's MANIFEST.sha256 whose sha256 differs here or that are missing
+v1.14	hand_n	0	CHANGES.md	the items of the entry after its templated items

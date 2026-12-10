@@ -1,0 +1,496 @@
+{
+ "mast": "The USAID Files · In the agency's own files",
+ "foot": "Source: the {n_files} files usaid.gov posted as the USAID Files (data release v1.2). USAID's papers, not the White House's. Word for word.",
+ "grade_words": {
+  "B_done": "done",
+  "C_proposed": "proposed",
+  "D_discussed": "discussed"
+ },
+ "legend": "Done: shown done or under way. Proposed: a plan, draft or recommendation. Discussed: raised or briefed, no USAID action shown.",
+ "cards": [
+  {
+   "card": 1,
+   "form": "roster",
+   "kicker": "{n_docs} papers, {n_quotes} quotations",
+   "headline": "The National Security Council keeps turning up in USAID's papers on disinformation",
+   "headline_claims": [
+    "appr",
+    "fornsc",
+    "many",
+    "natsec",
+    "power"
+   ],
+   "rows": [
+    {
+     "body": "NSC",
+     "tie": [
+      "Q:appr"
+     ],
+     "doc": "publication-003",
+     "date": "feb7",
+     "page": 40,
+     "passages": [
+      {
+       "uid": "x1_27-116",
+       "lead": "A Central Asia plan, {q:appr}:",
+       "q": "altn"
+      }
+     ]
+    },
+    {
+     "body": "Deputies Committee",
+     "tie": [
+      "T:batch-2-066"
+     ],
+     "doc": "batch-2-066",
+     "date": "mar1",
+     "pages": [
+      1,
+      9,
+      26
+     ],
+     "passages": [
+      {
+       "uid": "x1_03-142",
+       "lead": "To decide: whether to",
+       "q": "policy"
+      },
+      {
+       "uid": "x2_03-a015",
+       "lead": "Talking points, an example: a campaign in",
+       "q": "incl_us"
+      },
+      {
+       "uid": "x1_03-223",
+       "lead": "A draft {q:fornsc}:",
+       "q": "bracket"
+      }
+     ]
+    },
+    {
+     "body": "Sub-IPC",
+     "tie": [
+      "T:publication-046"
+     ],
+     "doc": "publication-046",
+     "date": "jan23",
+     "page": 14,
+     "name": "willis",
+     "passages": [
+      {
+       "uid": "x1_22-061",
+       "lead": "Tech companies: after {q:many}, the proposed pilot is",
+       "q": "phase"
+      }
+     ]
+    },
+    {
+     "body": "White House/ NSC",
+     "tie": [
+      "W:wh_nsc"
+     ],
+     "doc": "batch-2-195",
+     "date": "may24",
+     "page": 3,
+     "passages": [
+      {
+       "uid": "x1_10-086",
+       "lead": "A talk about the information integrity process: it",
+       "q": "dom_hw"
+      }
+     ]
+    },
+    {
+     "body": "White House",
+     "tie": [
+      "Q:partner"
+     ],
+     "doc": "batch-2-011",
+     "date": "jun8",
+     "page": 9,
+     "name": "zakem23",
+     "passages": [
+      {
+       "uid": "x1_01-042",
+       "lead": "Digital democracy:",
+       "q": "partner"
+      }
+     ]
+    },
+    {
+     "body": "National Security Council",
+     "tie": [
+      "Q:natsec",
+      "Q:nsc_b",
+      "Q:nsc_c"
+     ],
+     "docs": [
+      "batch-2-095",
+      "batch-2-103",
+      "batch-2-126"
+     ],
+     "pages": [
+      8,
+      7,
+      11
+     ],
+     "date": "oct1a",
+     "dates": [
+      "oct1a",
+      "oct1b",
+      "oct1c"
+     ],
+     "passages": [
+      {
+       "uids": [
+        "x1_05-133",
+        "x1_06-061",
+        "x1_07-192"
+       ],
+       "lead": "One recommendation in three papers: share information with the National Security Council, to",
+       "q": "tailor",
+       "qs": [
+        "tailor",
+        "tailor_b",
+        "tailor_c"
+       ]
+      }
+     ]
+    },
+    {
+     "body": "IPC",
+     "tie": [
+      "T:publication-043"
+     ],
+     "doc": "publication-043",
+     "pages": [
+      2,
+      3
+     ],
+     "passages": [
+      {
+       "uid": "r1_25-001",
+       "lead": "Advice:",
+       "q": "fringe_s"
+      },
+      {
+       "uid": "x1_25-012",
+       "lead": "Messaging:",
+       "q": "local"
+      }
+     ]
+    },
+    {
+     "body": "NSC",
+     "tie": [
+      "Q:power"
+     ],
+     "doc": "batch-2-024",
+     "page": 6,
+     "passages": [
+      {
+       "uid": "x1_02-012",
+       "lead": "South Africa:",
+       "q": "narr"
+      },
+      {
+       "uid": "x2_02-a005",
+       "lead": "Same page:",
+       "q": "power"
+      }
+     ]
+    },
+    {
+     "body": "White House, IPC",
+     "tie": [
+      "Q:wh_tie",
+      "Q:ipc24"
+     ],
+     "other": [
+      {
+       "uid": "x1_24-072",
+       "doc": "publication-038",
+       "page": 1,
+       "date": "oct7",
+       "lead": "On its own card: the e-mail ·",
+       "tie": "Q:wh_tie"
+      },
+      {
+       "uid": "x1_24-001",
+       "doc": "publication-024",
+       "page": 1,
+       "date": "oct31",
+       "lead": "On its own card: the answer ·",
+       "tie": "Q:ipc24"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "card": 2,
+   "form": "scene",
+   "small_headline": true,
+   "kicker": "The briefer for the Deputies Committee meeting of March 1, 2022",
+   "kdate": "mar1",
+   "headline": "USAID's talking points float a fourth prong, for information that {q:crosses}. Their example: a campaign in {q:incl_us}",
+   "blocks": [
+    {
+     "label": "What the meeting was to decide",
+     "who": [
+      [
+       "The paper is for ",
+       ""
+      ],
+      [
+       "coleman",
+       "p"
+      ],
+      [
+       ". To chair: ",
+       ""
+      ],
+      [
+       "finer",
+       "p"
+      ],
+      [
+       ", and ",
+       ""
+      ],
+      [
+       "sherwood",
+       "p"
+      ],
+      [
+       ".",
+       ""
+      ]
+     ],
+     "quotes": [
+      "decide",
+      "separate"
+     ],
+     "notes": [
+      "",
+      "What USAID wanted from it:"
+     ],
+     "grade": [
+      "x1_03-142"
+     ]
+    },
+    {
+     "label": "The talking points, eight pages on",
+     "who": [
+      [
+       "What USAID was to suggest:",
+       ""
+      ]
+     ],
+     "quotes": [
+      "prong",
+      "organic"
+     ],
+     "notes": [
+      "",
+      ""
+     ],
+     "grade": [
+      "x2_03-a015"
+     ],
+     "limit": "A later paper says what became of it: the draft memorandum {w:square}, and {w:suite} (MDM Response to February 2022 Disinformation Memo, p. 1 · October 31, 2022; on its own card).",
+     "limit_claims": [
+      "T:publication-024",
+      "D:oct31"
+     ]
+    }
+   ]
+  },
+  {
+   "card": 3,
+   "form": "scene",
+   "kicker": "From the IPC paper on information integrity",
+   "kclaim": "T:publication-043",
+   "headline": "USAID's advice: {q:fringe_s}",
+   "blocks": [
+    {
+     "label": "On rating a narrative by its reach",
+     "who": [
+      [
+       "The paper is headed {w:responses}. The points of contact: ",
+       ""
+      ],
+      [
+       "zakem22",
+       "p"
+      ],
+      [
+       ", and ",
+       ""
+      ],
+      [
+       "walsh43",
+       "p"
+      ],
+      [
+       ".",
+       ""
+      ]
+     ],
+     "quotes": [
+      "fringe_src",
+      "under",
+      "fringe"
+     ],
+     "notes": [
+      "",
+      "",
+      ""
+     ],
+     "grade": [
+      "r1_25-001"
+     ],
+     "limit": "The point USAID is answering is about {w:foreign}."
+    }
+   ]
+  },
+  {
+   "card": 4,
+   "form": "scene",
+   "kicker": "The e-mails of December 2022 and January 2023",
+   "kdate": "jan23",
+   "headline": "A plan to engage tech companies, after {q:many}. The proposed pilot: Burma and Bangladesh",
+   "blocks": [
+    {
+     "label": "Who set the task",
+     "who": [
+      [
+       "willis",
+       "p"
+      ],
+      [
+       ", to colleagues across USAID:",
+       ""
+      ]
+     ],
+     "quotes": [
+      "tasked",
+      "pushed"
+     ],
+     "notes": [
+      "",
+      ""
+     ],
+     "grade": [
+      "x1_22-060"
+     ]
+    },
+    {
+     "label": "What the plan is",
+     "who": [
+      [
+       "willis",
+       "p"
+      ],
+      [
+       ", to colleagues across USAID:",
+       ""
+      ]
+     ],
+     "quotes": [
+      "process",
+      "attn"
+     ],
+     "notes": [
+      "",
+      ""
+     ],
+     "grade": []
+    },
+    {
+     "label": "Where it would start",
+     "who": [
+      [
+       "willis",
+       "p"
+      ],
+      [
+       ", to ",
+       ""
+      ],
+      [
+       "chelius",
+       "p"
+      ],
+      [
+       ":",
+       ""
+      ]
+     ],
+     "quotes": [
+      "vision",
+      "pilot"
+     ],
+     "notes": [
+      "",
+      ""
+     ],
+     "grade": [
+      "x1_22-061"
+     ],
+     "limit": "Subject to the agreement of USAID's bureaus and missions, the page says. Its stated aim is preventing atrocities."
+    }
+   ]
+  },
+  {
+   "card": 5,
+   "form": "scene",
+   "kicker": "IRC Senior Leadership Meeting, May 24, 2023",
+   "kdate": "may24",
+   "headline": "The information integrity process {q:dom_hw}, say USAID's notes. And the focus shifted to foreign malign influence",
+   "blocks": [
+    {
+     "label": "In USAID's notes of a meeting",
+     "who": [
+      [
+       "Under {w:wh_nsc}: ",
+       ""
+      ],
+      [
+       "dragseth",
+       "p"
+      ],
+      [
+       ", and ",
+       ""
+      ],
+      [
+       "protentis",
+       "p"
+      ],
+      [
+       ".",
+       ""
+      ]
+     ],
+     "quotes": [
+      "two",
+      "headwinds",
+      "shift",
+      "domdis"
+     ],
+     "notes": [
+      "",
+      "",
+      "",
+      "Under {q:scope}:"
+     ],
+     "grade": [
+      "x1_10-086"
+     ],
+     "limit": "IIR and FMI are short for the two processes. The notes are USAID's; these lines name no speaker."
+    }
+   ]
+  }
+ ]
+}

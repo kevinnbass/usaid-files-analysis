@@ -1,0 +1,18 @@
+rule	target	kind	old	new	what
+D2	c1	kicker	October 7, 2022	October 8, 2022	a changed date in the kicker
+G	c1	grade	discussed	done	a changed grade
+G	sn	scene	row	x1_24-073	a row given to the note, which has none: its no-grade line no longer stands
+G	c1	remove:no_grade	S:sn		the no-grade line of the White House note removed
+G	sf	as_round1			round 1's card A: the forwarding sentence drawn as in no row, with a no-grade line, though it stands inside row x1_24-072's quotation (rule G's new test must refuse it)
+N1	p_ostp	names	print_name	no	a name switched off in the names table while the card draws it
+N3	p_karan	names	name_on_page	Meral Karen	a name altered by one letter so that no page prints it
+N3	c1	who	Meral Karan, Team Lead	Team Lead	a name left out where its person's role is drawn
+N2	c1	headline	of USAID	and John Smith of USAID	a name the names table does not hold
+R	R:p_ostp:a	claim	Health Technologies	Health Care Technologies	a word added to a drawn role
+R	R:p_zakem:a	claim	Policy Advisor	Policy Advisor to the Administrator	words added to the writer's role
+T	c1	role_src	, p. 2)	, p. 1)	the page of an off-page title misnamed
+T	c1	remove:role_src	R:p_zakem:a		the line naming the page of the off-page title removed
+D1	D:sr	claim	2022-10-07	2022-10-08	a date that its header line does not print
+Q2	sn.a	company_outside			the White House note taken off the list of page words outside rows
+P3	c1	who	replying to Meral Karan.	replying to her colleague Meral Karan.	a pronoun for a person with no basis
+P1	c1	who@sf.nature=plan	forwarding the note.	forwarded the note.	a done word on a scene planted as a plan

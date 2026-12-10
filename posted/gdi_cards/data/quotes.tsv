@@ -1,0 +1,97 @@
+qid	uid	text	date
+nov14_web	G-0178	Please let me know if you'd like to build out a 1 hour webinar that will be open to all of USAID.	nov14
+nov14_web_s	G-0178	build out a 1 hour webinar that will be open to all of USAID	nov14
+nov14_topic	G-0178	I'm thinking something along the lines of disinformation, dark web, authoritarianism.	nov14
+nov17_cap	G-0175	I'll just plan on doing this in a personal capacity ... (though mentioning my affiliation and our work is totally fine)	nov17
+dec3_talk	G-0165	Would you be able to give this presentation on Wednesday, January 5th (instead of the 22nd)?	dec3
+dec13_chat	G-0161	Thanks (again) for making time to chat today @ 1pm with me and Diana Parzik. She is USAID's coordinator for disinformation.	dec13
+dec14_review	G-0151	We welcome any changes. This will be sent to thousands of people, so feel free to edit where you wish.	dec14
+dec14_s	G-0151	This will be sent to thousands of people	dec14
+dec15_tiny	G-0149	This looks great, thanks. Made a few tiny changes:	dec15
+dec15_title	G-0150	with Dr. Daniel Rogers, the Co-Founder and Executive Director at the Global Disinformation Index	dec15
+talk_intro	G-0101	it's my pleasure to introduce today's guest speaker, Dr. Daniel Rogers. Dr. Rogers is the co-founder and executive director at the Global Disinformation Index	talk
+talk_thanks_s	G-0104	thanks so much for the invitation to speak	talk
+bg_ic	G-0105	I spent uh about six years in the intelligence community um doing technology development for various cyber information operations	talk
+war	G-0106	this really is fifth-generation warfare that we are currently experiencing	talk
+bb_widely	G-0108	widely considered	talk
+bb_community	G-0108	the community at this point	talk
+bb_peddler	G-0108	a frequent peddler of disinformation	talk
+bb_radar	G-0108	they're certainly on our radar ... at the Global Disinformation Index, as a high-risk outlet	talk
+bb_radar_s	G-0108	they're certainly on our radar ... as a high-risk outlet	talk
+bb_backs	G-0111	our organization has had backs and forth with Breitbart News about exactly ... this kind of headline on Breitbart	talk
+lap_faux	G-0128	a faux pas to be talking about like domestic politics in a forum like this	talk
+lap_leaks	G-0128	if we all remember back to the Hunter Biden laptop leaks	talk
+lap_impact	G-0128	it had a very different impact in the campaign than the Hillary Clinton email leaks had	talk
+lap_fd	G-0128	that was because organizations like First Draft had been spending four years going around to newsrooms explaining what a disinformation campaign looked like	talk
+lap_fd_s	G-0128	organizations like First Draft had been spending four years going around to newsrooms	talk
+qa_praise	G-0124	The work you're doing is amazing. The analysis you presented is amazing	talk
+usaid_q	G-0134	And because we are USAID, it raises an interesting question ... anything that we can be doing in our work in, you know, mostly poor countries	talk
+usaid_q_s	G-0134	And because we are USAID	talk
+ans_econ	G-0136	anything you can do to raise the kind of economic standard of living ... is clearly like part of the solution	talk
+imm	G-0137	I think it's really about like taking away this ridiculous immunity ... and letting our system that exists kind of sort it out	talk
+imm_s	G-0137	taking away this ridiculous immunity	talk
+imm_bill	G-0137	there's a bill sitting ... in the House right now, Eshoo's bill, around like just even the most basic mens rea standard for platform liability	talk
+d1_title	G-0064	Information Disorder and Its Threat to Democracy	deck
+d1_name	G-0064	Dr. Daniel J. Rogers	deck
+d1_gdi	G-0064	GDI	deck
+d1_date	G-0064	January 2022	deck
+d6_title	G-0069	Adversarial Narratives	deck
+d6_site	G-0069	BREITBART	deck
+d6_tr	G-0069	TRENDING:	deck
+d6_t1	G-0069	YOUNGKIN WIN	deck
+d6_t2	G-0069	COVID-1984	deck
+d6_t3	G-0069	DEM SPENDING BONANZA	deck
+d6_t4	G-0069	BIDENFLATION	deck
+d6_t5	G-0069	BORDER CRISIS	deck
+d6_t6	G-0069	MASTERS OF THE UNIVERSE	deck
+d6_head	G-0069	CRIMES BY ILLEGAL ALIENS	deck
+d8_title	G-0072	Examples of Pernicious Adversarial Narratives	deck
+d8_site	G-0072	BREITBART	deck
+d8_t1	G-0072	CLIMATE CRAZIES	deck
+d8_t2	G-0072	RITTENHOUSE TRIAL	deck
+d8_head	G-0072	GIULIANI ON PA PRESIDENTIAL ELECTION TALLY:	deck
+d7_lens	G-0070	GDI views disinformation through the lens of adversarial narrative conflict.	deck
+d7_brands	G-0071	identifies disinformation explicitly by adversarial narrative topic, such as anti-immigrant, misogyny, anti-vax, etc., which is useful and compelling for brands.	deck
+d4_outs	G-0067	Winning in narrative conflict requires a new approach that rapidly identifies and persistently outs the sources of disinformation.	deck
+d12_q	G-0076	What is the GDI?	deck
+d12_ind	G-0076	We are not for profit and diversely funded, with no funder contributing greater than 33%.	deck
+d12_sel	G-0077	Select philanthropic funders:	deck
+d12_f1	G-0077	National Endowment for Democracy	deck
+d12_f2	G-0077	CHARLES KOCH INSTITUTE	deck
+d12_f3	G-0077	GEC	deck
+d12_f4	G-0077	KNIGHT FOUNDATION	deck
+d12_f5	G-0077	Luminate	deck
+d12_f6	G-0077	OPEN SOCIETY FOUNDATIONS	deck
+d12_f7	G-0077	Craig Newmark Philanthropies	deck
+d12_f8	G-0077	Foreign, Commonwealth & Development Office	deck
+d14_100m	G-0079	Along with our partners, we've redirected nearly $100M worth of ad revenue away from disinformation and toward quality journalism.	deck
+d16_230	G-0083	Section 230 essentially makes internet platforms immune to legal liability	deck
+jun10_intro	G-0010	I'm writing to introduce my friend Johnny Walsh, DAA for Democracy, Human Rights, and Governance at USAID.	jun10
+jun10_best	G-0011	As I mentioned GDI is the best organization I know working on the commercial, for-profit side of the disinformation challenge.	jun10
+jun10_best_s	G-0011	GDI is the best organization I know	jun10
+jun16_invite	G-0022	Morning everyone, I have now circulated the invite (thank you Sofie for being so quick to reply!)	jun16
+jul14_ten	G-0173	Here are the 10 countries we particularly have in mind as homes to promising democratic openings, that need help before they backslide	jul14w
+jul14_ten_s	G-0173	the 10 countries we particularly have in mind	jul14w
+jul14_onepager	G-0173	we'd love to hear your reactions, and better yet a one-pager on whether/how we might collaborate to help them.	jul14w
+jul14_note	G-0169	We'll put together a concept note focused on the countries you outlined, so thank you for the list.	jul14r
+aug_head	G-0084	Concept note prepared for USAID – August 2022	aug
+aug_mmr	G-0089	GDI proposes to carry out Media Market Reviews (MMRs) in three of USAID's priority countries	aug
+aug_three	G-0091	We propose to conduct MMRs in Moldova, Zambia, and Armenia.	aug
+aug_ind	G-0097	USAID has indicated that its growing relationships with the large online platforms, including Alphabet and Meta, offer an opportunity to take action in these three countries based on the data that GDI's MMRs produce.	aug
+aug_ind_s	G-0097	USAID has indicated that its growing relationships with the large online platforms, including Alphabet and Meta, offer an opportunity	aug
+aug_defund	G-0098	Defund: Work with platforms to defund high disinformation risk media in these countries, including through advertising and other audience monetisation techniques.	aug
+aug_defund_w	G-0098	Defund	aug
+aug_defund_s	G-0098	Work with platforms to defund high disinformation risk media in these countries	aug
+aug_downrank	x1_12-020	Downrank: Work with platforms to downrank this content in search, newsfeed, and other recommender systems that suggest content to users in these countries.	aug
+aug_downrank_w	x1_12-020	Downrank	aug
+aug_deplat	x1_12-021	Deplatform: Work with platforms to block or eliminate the most egregious disinformation peddlers in these countries that violate existing platform policies, as identified by the GDI MMRs.	aug
+aug_deplat_w	x1_12-021	Deplatform	aug
+sep26_vague	G-0033	Any reactions? Seems oddly vague about what they'd do	sep26a
+sep26_not	G-0035	This is not what we need right now at all.	sep26b
+sep26_other	G-0035	I'm introducing the agency about another capability that is desperately needed.	sep26b
+sep26_road	G-0040	this is something we can explore down the road, but what the agency needs is a social media analytics capability to help with risk and programs.	sep26c
+sep27_value	G-0048	I still don't see the immediate value added	sep27
+sep27_run	G-0048	this will need to be run not by us but by EE and the missions	sep27
+feb13_revisit	G-0050	I think we will want to revisit this	feb13
+feb13_revisit_w	G-0050	revisit	feb13
+feb13_wait	x1_35-032	this will need to wait until after the Summit for Democracy	feb13r

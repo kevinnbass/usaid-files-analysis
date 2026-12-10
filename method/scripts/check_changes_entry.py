@@ -516,6 +516,14 @@ def ke_posted_days(root):
                    for r in rows if re.match(r'\d{4}-\d\d-\d\dT', r.get('UTC', ''))})
     if not days:
         raise ValueError('POSTED.md: no row of its table has a UTC time')
+    # packgdiwh (round 18): only the days the author's record of his posts covers whole ("(read through <day>, US Central time)" in
+    # POSTED.md; without it, the table's last day, as before v1.14)
+    with open(os.path.join(root, 'POSTED.md'), encoding='utf-8') as fh:
+        mt = re.search(r'rest on his own record of his posts \(read through (\d{4}-\d{2}-\d{2}), US Central time\)', fh.read())
+    if mt:
+        days = [d for d in days if d <= mt.group(1)]
+        if not days:
+            raise ValueError('POSTED.md: no post of its table is of a day its record covers')
     if days[0] == days[-1]:
         return days[0]
     gap = (datetime.date.fromisoformat(days[-1]) - datetime.date.fromisoformat(days[0])).days

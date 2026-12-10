@@ -1,0 +1,174 @@
+id	kind	value	row	document	page	page_source	header_line	nature	split	basis
+S:s01	scene	internal e-mail	x1_39-077	publication-187	2			offer	yes	scenes.tsv: what the scene's words are (nature) and whether the row's platforms fit is split
+D:s01	date	2022-01-06	x1_39-077	publication-187	1		On Thu, Jan 6, 2022 at 12:26 AM Johnny Walsh <jowalsh@usaid.gov> wrote:			the date printed in the header line of the message quoted
+Q:s01.h	quote	expanding content moderation	x1_39-077	publication-187	1	OCR of page image; the quoted words were read against the page image		offer	yes	word for word from the page (data repository, table pages)
+S:s02	scene	e-mail	x1_39-069	publication-207	1			request	no	scenes.tsv: what the scene's words are (nature) and whether the row's platforms fit is split
+D:s02	date	2022-02-18	x1_39-069	publication-207	1		On Fri, Feb 18, 2022 at 2:25 PM Johnny Walsh <jowalsh@usaid.gov> wrote:			the date printed in the header line of the message quoted
+Q:s02.t	quote	Our goal is to have the @Youthleadglobal page republished	x1_39-069	publication-207	2	text layer		request	no	word for word from the page (data repository, table pages)
+S:s03	scene	e-mail	x1_39-042	publication-140	2			offer	no	scenes.tsv: what the scene's words are (nature) and whether the row's platforms fit is split
+D:s03	date	2022-04-16	x1_39-042	publication-140	2		On Apr 16, 2022, at 4:59 PM, Berschinski, Robert G. EOP/NSC			the date printed in the header line of the message quoted
+R:p_nsc:a	role	White House National Security Council staff		publication-184:1			Rob Berschinski, White House National Security Council staff			"NAMES_HELD.tsv: publication-184 p. 1 (a scan: read against the page image, word for word ""Rob Berschinski, White House National Security Council staff""; the OCR text of the page prints the line too; USAID's e-mail of April 26, 2022 listing who would join the call); publication-140 p. 1 and p. 2 print the header form ""Berschinski, Robert G. EOP/NSC"" (text layer), recorded as that file's printed form, not drawn"
+N:Rob_Berschinski	name	Rob Berschinski								NAMES_HELD.tsv print_name yes
+R:p_meta_secpol:a	role	Meta's head of security policy		publication-140:2			their head of security policy			NAMES_HELD.tsv: publication-140 p. 2 (text layer)
+Q:s03.t	quote	on the lack of content moderators	x1_39-042	publication-140	2	text layer		offer	no	word for word from the page (data repository, table pages)
+S:s04	scene	e-mail	x1_39-014	publication-221	1			done	no	scenes.tsv: what the scene's words are (nature) and whether the row's platforms fit is split
+D:s04	date	2022-04-26	x1_39-014	publication-221	1		Date: Tuesday, April 26, 2022 at 11:01 PM			the date printed in the header line of the message quoted
+Q:s04.t	quote	this week with the Administrator and Nick Clegg	x1_39-014	publication-221	1	text layer		done	no	word for word from the page (data repository, table pages)
+S:s05	scene	e-mail	x1_41-015	publication-208	1			plan	no	scenes.tsv: what the scene's words are (nature) and whether the row's platforms fit is split
+D:s05	date	2022-04-29	x1_41-015	publication-208	1		On Fri, Apr 29, 2022 at 3:02 PM Pedro Less			the date printed in the header line of the e-mail the quoted reply answers; the reply prints no date of its own
+Q:s05.h	quote	connecting our missions in the LAC region with your content teams	x1_41-015	publication-208	1	text layer		plan	no	word for word from the page (data repository, table pages)
+S:s06	scene	e-mail	x1_39-010	publication-203	3			promise	no	scenes.tsv: what the scene's words are (nature) and whether the row's platforms fit is split
+D:s06	date	2022-06-02	x1_39-010	publication-203	3		Sent: Thursday, June 2, 2022 12:59 AM			the date printed in the header line of the message quoted
+Q:s06.t	quote	things SP is hoping we can do together	x1_39-010	publication-203	3	text layer		promise	no	word for word from the page (data repository, table pages)
+S:s07	scene	internal chat	x1_38-110	publication-254	3			plan	no	scenes.tsv: what the scene's words are (nature) and whether the row's platforms fit is split
+D:s07	date	2022-07-12	x1_38-110	publication-254	3		jowalsh@usaid.gov Johnny Walsh Tuesday, July 12, 2022 at 11:51:05 PM Eastern Daylight Time			the date printed in the header line of the message quoted
+Q:s07.t	quote	send a list of priority elections	x1_38-110	publication-254	3	text layer		plan	no	word for word from the page (data repository, table pages)
+S:s12	scene	e-mail	x2_38-a015	publication-170	1			offer	no	scenes.tsv: what the scene's words are (nature) and whether the row's platforms fit is split
+D:s12	date	2022-07-19	x2_38-a015	publication-170	1		On Tue, Jul 19, 2022 at 9:24 AM Brian Rice			the date printed in the header line of the message quoted
+Q:s12.t	quote	a partnership to address the concerns you and the Administrator have raised	x2_38-a015	publication-170	1	OCR of page image; the quoted words were read against the page image		offer	no	word for word from the page (data repository, table pages)
+S:s08	scene	internal meeting notes	x1_07-144	batch-2-124	1			plan	yes	scenes.tsv: what the scene's words are (nature) and whether the row's platforms fit is split
+D:s08	date	2022-10-28	x1_07-144	batch-2-124	1		October 28, 2022 at 2-2:45pm			the date printed in the header line of the message quoted
+Q:s08.h	quote	that can be passed to Meta	x1_07-144	batch-2-124	1	text layer		plan	yes	word for word from the page (data repository, table pages)
+S:s10	scene	e-mail	x1_37-019	publication-190	2			question	yes	scenes.tsv: what the scene's words are (nature) and whether the row's platforms fit is split
+D:s10	date	2022-10-28	x1_37-019	publication-190	2		On Fri, Oct 28, 2022 at 6:06 PM Vera Zakem <vzakem@usaid.gov> wrote:			the date printed in the header line of the message quoted
+Q:s10.t	quote	forwarding the trusted list from our Moldova mission	x1_37-019	publication-190	2	OCR of page image; the quoted words were read against the page image		question	yes	word for word from the page (data repository, table pages)
+S:s09	scene	internal e-mail	x1_37-033	publication-099	1			question	no	scenes.tsv: what the scene's words are (nature) and whether the row's platforms fit is split
+D:s09	date	2022-12-17	x1_37-033	publication-099	1		vzakem@usaid.gov Vera Zakem Saturday, December 17, 2022 at 12:46:06 AM Eastern Standard Time			the date printed in the header line of the message quoted
+Q:s09.t	quote	What languages does it monitor content in?	x1_37-033	publication-099	1	text layer		question	no	word for word from the page (data repository, table pages)
+S:s11	scene	internal e-mail	x1_09-110	batch-2-167	1			report	no	scenes.tsv: what the scene's words are (nature) and whether the row's platforms fit is split
+D:s11	date	2023-10-21	x1_09-110	batch-2-167	1		On Sat, Oct 21, 2023 at 5:40 AM Joshua Machleder <jmachleder@usaid.gov> wrote:			the date printed in the header line of the message quoted
+R:p_media:a	role	USAID's Senior Media and Internet Freedom Advisor		batch-2-167:2			Senior Media and Internet Freedom Advisor			NAMES_HELD.tsv: batch-2-167 p. 2 (text layer; the signature of the scene's own message)
+N:Joshua_Machleder	name	Joshua Machleder								NAMES_HELD.tsv print_name yes
+Q:s11.t	quote	the guidance calls for us to secure GC approval	x1_09-110	batch-2-167	1	text layer		report	no	word for word from the page (data repository, table pages)
+F:key1	fixed	Each line: the date printed in the header of the message quoted (for one reply, which prints no date of its own, the date of the e-mail it answers), what the page shows, and words from that page. Offers, plans and questions are called so; none of them shows the thing was done.								story.tsv card 1
+C:all_files	count	459								the number of lines of the data repository's table documents
+F:foot_timeline	fixed	Source: the {all} files usaid.gov posted as the USAID Files (data release v1.2). Quotations are word for word; each carries the date of its message here and its file and page on the cards that follow (for one reply that prints no date, the date of the e-mail it answers).								company.json
+F:masthead	fixed	The USAID Files · USAID and Meta								company.json
+F:page_no	fixed									builder
+F:label.2.s01	fixed	An offer, in USAID's own e-mail								story.tsv
+R:p_dda:a	role	USAID's Deputy Assistant Administrator for Democracy, Human Rights, and Governance		publication-187:2 publication-207:2			Deputy Assistant Administrator for Democracy, Human Rights, and Governance			NAMES_HELD.tsv: publication-187 p. 2 and publication-207 p. 2 (text layer; the signature of the scenes' own messages); publication-203 p. 4 (OCR of page image) for scene 6, whose own page p. 3 prints no title
+N:Johnny_Walsh	name	Johnny Walsh								NAMES_HELD.tsv print_name yes
+R:p_meta_outreach:a	role	Meta's lead for outreach to the Executive branch		publication-187:1			their overall lead for outreach to the Executive branch			"NAMES_HELD.tsv: publication-187 p. 1 (OCR of page image; the scene's own message: ""Facebook/Meta's ... their overall lead for outreach to the Executive branch"")"
+N:Brian_Rice	name	Brian Rice								NAMES_HELD.tsv print_name yes
+R:p_meta_dc:a	role	former DOS Special Envoy to Muslim Communities, now with the DC office's Public Policy team		publication-187:1			former DOS Special Envoy to Muslim Communities, now with the DC office's Public Policy team			NAMES_HELD.tsv: publication-187 p. 1 (a scan: read against the page image; the OCR text of the page prints the words too; the scene's own message)
+N:Shaarik_Zafar	name	Shaarik Zafar								NAMES_HELD.tsv print_name yes
+Q:s01.a	quote	expanding content moderation to places FB doesn't	x1_39-077	publication-187	1	OCR of page image; the quoted words were read against the page image		offer	yes	word for word from the page (data repository, table pages)
+Q:s01.b	quote	adequately cover, including reference to B-Tech.	x1_39-077	publication-187	2	text layer		offer	yes	word for word from the page (data repository, table pages)
+T:publication-187	title	Re: Meeting with Meta today		publication-187						documents.title_on_usaid_gov
+Q:s01.c	quote	all are entirely within the realm of what FB could and would do	x1_39-077	publication-187	2	text layer		offer	yes	word for word from the page (data repository, table pages)
+G:s01	grade	proposed	x1_39-077	publication-187	2					the row's grade in the data repository (rows.grade), in plain words
+F:limit.2.s01	fixed	These were offers. The second quotation is USAID's account of Meta's answer. No page here shows the work was done, or a request about any post.								story.tsv
+S:s13	scene	internal e-mail	x1_39-078	publication-187	2			view	no	scenes.tsv: what the scene's words are (nature) and whether the row's platforms fit is split
+F:label.2.s13	fixed	Further on in the same e-mail								story.tsv
+D:s13	date	2022-01-06	x1_39-078	publication-187	1		On Thu, Jan 6, 2022 at 12:26 AM Johnny Walsh <jowalsh@usaid.gov> wrote:			the date printed in the header line of the message quoted
+Q:s13.a	quote	Working with Meta is thorny, and we should have a group huddle to talk this through.	x1_39-078	publication-187	2	text layer		view	no	word for word from the page (data repository, table pages)
+Q:s13.b	quote	At the same time, the degree of willingness on their end to do specific things was striking, even if it comes from some amount of guilt/PR desperation over the perception that their company broke the world.	x1_39-078	publication-187	2	text layer		view	no	word for word from the page (data repository, table pages)
+G:s13	grade	proposed	x1_39-078	publication-187	2					the row's grade in the data repository (rows.grade), in plain words
+F:quote_key	fixed	Each quotation is word for word from its page. An orange bar marks words written by USAID staff; a grey bar, words written by Meta's staff or by others.								company.json
+F:foot	fixed	Source: the {all} files usaid.gov posted as the USAID Files (data release v1.2). Quotations are word for word; each carries its file, page and the date of its message (for one reply that prints no date, the date of the e-mail it answers).								company.json
+F:label.3.s02	fixed	A request to restore, in USAID's own e-mail								story.tsv
+Q:s02.a	quote	a key platform for USAID's work with global youth was taken down recently, we haven't succeeded in figuring out why	x1_39-069	publication-207	1	text layer		request	no	word for word from the page (data repository, table pages)
+T:publication-207	title	Re: Thanks for the discussion		publication-207						documents.title_on_usaid_gov
+Q:s02.b	quote	Our goal is to have the @Youthleadglobal page republished so we don't lose our 36,000+ followers	x1_39-069	publication-207	2	text layer		request	no	word for word from the page (data repository, table pages)
+G:s02	grade	done	x1_39-069	publication-207	1					the row's grade in the data repository (rows.grade), in plain words
+F:limit.3.s02	fixed	A request to restore a page of USAID's own: the reverse of a removal.								story.tsv
+Q:s02.h	quote	republished	x1_39-069	publication-207	2	text layer		request	no	word for word from the page (data repository, table pages)
+F:label.4.s04	fixed	USAID's own e-mail, to Meta								story.tsv
+R:p_tech:a	role	the Deputy Director of USAID's Technology Division		publication-221:1			Deputy Director, Technology Division			NAMES_HELD.tsv: publication-221 p. 1 (text layer; the scene's own page)
+N:Sabeen_Dhanani	name	Sabeen Dhanani								NAMES_HELD.tsv print_name yes
+Q:s04.a	quote	there are an increasing number of conversations between USAID and Meta, including the one this week with the Administrator and Nick Clegg.	x1_39-014	publication-221	1	text layer		done	no	word for word from the page (data repository, table pages)
+T:publication-221	title	Re: USAID-Meta Coordination		publication-221						documents.title_on_usaid_gov
+G:s04	grade	done	x1_39-014	publication-221	1					the row's grade in the data repository (rows.grade), in plain words
+F:limit.4.s04	fixed	The e-mail names the conversation; it does not say what was said in it.								story.tsv
+Q:s04.h	quote	an increasing number of conversations between USAID and Meta	x1_39-014	publication-221	1	text layer		done	no	word for word from the page (data repository, table pages)
+N:Nick_Clegg	name	Nick Clegg								"company.json allowed_names: Meta's president of global affairs; named in a posted title (""Re: Meeting Request USAID Administrator Samantha Power Nick Clegg""); the basis given in posted/power_cards/data/person.json"
+F:label.5.s05	fixed	USAID's own e-mail, to Meta								story.tsv
+R:p_lac_staff:a	role	a USAID official		publication-208:1			abrockwehl@usaid.gov			"NAMES_HELD.tsv: publication-208 p. 1 (text layer): the page prints no title for the writer, only a USAID address; ""a USAID official"" is the cards' plain description"
+N:Alexander_Brockwehl	name	Alexander Brockwehl								NAMES_HELD.tsv print_name yes
+R:p_meta_lac:a	role	Meta's Vice President | Public Policy Latin America		publication-208:1			Vice President | Public Policy Latin America			NAMES_HELD.tsv: publication-208 p. 1 (text layer; the signature of the e-mail of April 29, 2022 that scene 5 answers, on the scene's own page)
+N:Pedro_Less	name	Pedro Less								NAMES_HELD.tsv print_name yes
+Q:s05.a	quote	expanding your network of trusted partners, connecting our missions in the LAC region with your content teams	x1_41-015	publication-208	1	text layer		plan	no	word for word from the page (data repository, table pages)
+T:publication-208	title	Re: Thanks!		publication-208						documents.title_on_usaid_gov
+G:s05	grade	proposed	x1_41-015	publication-208	1					the row's grade in the data repository (rows.grade), in plain words
+F:limit.5.s05	fixed	Ideas USAID looked forward to discussing; no page here shows they were carried out.								story.tsv
+F:label.5.s12	fixed	Meta's e-mail, to USAID								story.tsv
+R:p_meta_outreach:b	role	Meta's VP Public Policy, Executive Branch		publication-184:1			Brian Rice, VP Public Policy, Executive Branch			NAMES_HELD.tsv: publication-184 p. 1 (a scan: read against the page image, Meta's own e-mail of April 27, 2022; the OCR text of the page prints the line too); drawn for scene 12 (July 19, 2022)
+R:p_lac_aa:a	role	the Assistant Administrator of USAID's Latin America & Caribbean Bureau		publication-170:3			Assistant Administrator Latin America & Caribbean Bureau			NAMES_HELD.tsv: publication-170 p. 3 (text layer: the signature in the scene's own file; p. 2, a scan, prints it too)
+N:Marcela_Escobari	name	Marcela Escobari								NAMES_HELD.tsv print_name yes
+T:publication-184	title	Re: Meeting Request USAID Administrator Samantha Power Nick Clegg		publication-184						documents.title_on_usaid_gov
+T:publication-170	title	Re: Follow up		publication-170						documents.title_on_usaid_gov
+Q:s12.b	quote	wanted to circle back with you individually to hopefully follow up on the conversation we started at the Summit	x2_38-a015	publication-170	1	OCR of page image; the quoted words were read against the page image		offer	no	word for word from the page (data repository, table pages)
+Q:s12.a	quote	how we might move ahead with a partnership to address the concerns you and the Administrator have raised with respect to misinformation	x2_38-a015	publication-170	1	OCR of page image; the quoted words were read against the page image		offer	no	word for word from the page (data repository, table pages)
+G:s12	grade	done	x2_38-a015	publication-170	1					the row's grade in the data repository (rows.grade), in plain words
+F:limit.5.s12	fixed	A talk on a partnership, proposed by Meta. The page shows no request to remove or restrict anything.								story.tsv
+Q:s12.h	quote	a partnership to address the concerns you and the Administrator have raised with respect to misinformation	x2_38-a015	publication-170	1	OCR of page image; the quoted words were read against the page image		offer	no	word for word from the page (data repository, table pages)
+F:label.6.s06	fixed	To Meta, in an e-mail								story.tsv
+Q:s06.a	quote	owe you a follow-on email ... capturing some of the specific things SP is hoping we can do together, with Slovakia/Moldova is a starting point	x1_39-010	publication-203	3	text layer		promise	no	word for word from the page (data repository, table pages)
+N:Samantha_Power	name	Samantha Power								company.json allowed_names: USAID's Administrator, a Senate-confirmed office (posted/power_cards/data/person.json)
+T:publication-203	title	Re: Summit of Americas		publication-203						documents.title_on_usaid_gov
+G:s06	grade	proposed	x1_39-010	publication-203	3					the row's grade in the data repository (rows.grade), in plain words
+F:limit.6.s06	fixed	A follow-on e-mail owed; this page does not show it was sent.								story.tsv
+F:label.6.s07	fixed	In an internal chat								story.tsv
+R:p_techdem:a	role	USAID's Senior Technology and Democracy Advisor		publication-190:3			Senior Technology and Democracy Advisor			"NAMES_HELD.tsv: publication-190 p. 3 (text layer; the signature of her e-mails of Oct. 28 to Nov. 1, 2022; scene 10's own file; scene 8's notes print only ""Vera:"")"
+N:Vera_Zakem	name	Vera Zakem								NAMES_HELD.tsv print_name yes
+T:publication-190	title	Re: Meta Eastern Europe contact		publication-190						documents.title_on_usaid_gov
+Q:s07.a	quote	b) gin up a list of actors that could do trainings if Meta funded them, and c) send a list of priority elections	x1_38-110	publication-254	3	text layer		plan	no	word for word from the page (data repository, table pages)
+T:publication-254	title	chatlog vzakem jowalsh 20220712		publication-254						documents.title_on_usaid_gov
+G:s07	grade	proposed	x1_38-110	publication-254	3					the row's grade in the data repository (rows.grade), in plain words
+F:limit.6.s07	fixed	Internal words; this page does not show a list went to Meta.								story.tsv
+F:label.6.s08	fixed	In internal meeting notes, titled a draft								story.tsv
+Q:s14.w	quote	tech firms	x1_07-143	batch-2-124	1	text layer		view	yes	word for word from the page (data repository, table pages)
+Q:s14.a	quote	We can't tell them how to do content moderation, but we can be their eyes and ears on the ground.	x1_07-143	batch-2-124	1	text layer		view	yes	word for word from the page (data repository, table pages)
+S:s14	scene	internal meeting notes	x1_07-143	batch-2-124	1			view	yes	scenes.tsv: what the scene's words are (nature) and whether the row's platforms fit is split
+Q:s14.m	quote	them	x1_07-143	batch-2-124	1	text layer		view	yes	word for word from the page (data repository, table pages)
+T:batch-2-124	title	IRC External Engagement Subgroup Meeting Notes (Draft)		batch-2-124						documents.title_on_usaid_gov
+D:s14	date	2022-10-28	x1_07-143	batch-2-124	1		October 28, 2022 at 2-2:45pm			the date printed in the header line of the message quoted
+G:s14	grade	proposed	x1_07-143	batch-2-124	1					the row's grade in the data repository (rows.grade), in plain words
+Q:s08.a	quote	a list of trusted organizations—media and others—that have been vetted by the interagency that can be passed to Meta.	x1_07-144	batch-2-124	1	text layer		plan	yes	word for word from the page (data repository, table pages)
+G:s08	grade	done	x1_07-144	batch-2-124	1					the row's grade in the data repository (rows.grade), in plain words
+F:limit.6.s08	fixed	A list made to be passed; these notes do not show it was.								story.tsv
+Q:s06.h	quote	with Slovakia/Moldova	x1_39-010	publication-203	3	text layer		promise	no	word for word from the page (data repository, table pages)
+Q:s07.h	quote	a list of priority elections	x1_38-110	publication-254	3	text layer		plan	no	word for word from the page (data repository, table pages)
+F:label.7.s10	fixed	USAID's own e-mail, to Meta								story.tsv
+Q:s10.a	quote	Did anything ever result from us forwarding the trusted list from our Moldova mission to you guys?	x1_37-019	publication-190	2	OCR of page image; the quoted words were read against the page image		question	yes	word for word from the page (data repository, table pages)
+G:s10	grade	done	x1_37-019	publication-190	2					the row's grade in the data repository (rows.grade), in plain words
+F:limit.7.s10	fixed	The words are USAID's. The page does not say what the list held or what it was for.								story.tsv
+F:label.8.s09	fixed	Questions, in an internal USAID e-mail								story.tsv
+R:p_techdem:b	role	USAID's Chief Digital Democracy and Rights Officer		publication-099:1			Chief Digital Democracy and Rights Officer			NAMES_HELD.tsv: publication-099 p. 1 (text layer; the scene's own page)
+Q:s09.w	quote	the questions I put forward	x1_37-033	publication-099	1	text layer		question	no	word for word from the page (data repository, table pages)
+Q:s09.a	quote	What is the role of Telus in Bulgaria? What languages does it monitor content in?	x1_37-033	publication-099	1	text layer		question	no	word for word from the page (data repository, table pages)
+T:publication-099	title	Call with meta on Monday		publication-099						documents.title_on_usaid_gov
+Q:s09.b	quote	In Slovakia, what is the most effective way for the government and civil society to voice their concerns so they are heard by Meta?	x1_37-033	publication-099	1	text layer		question	no	word for word from the page (data repository, table pages)
+G:s09	grade	done	x1_37-033	publication-099	1					the row's grade in the data repository (rows.grade), in plain words
+F:limit.8.s09	fixed	Questions for a call. Nothing on this page shows Meta's answers.								story.tsv
+Q:s09.h	quote	heard by Meta	x1_37-033	publication-099	1	text layer		question	no	word for word from the page (data repository, table pages)
+F:label.9.s11	fixed	USAID's own e-mail								story.tsv
+T:batch-2-167	title	GC Guidance on Communications with Social Media Companies		batch-2-167						documents.title_on_usaid_gov
+Q:s11.a	quote	when we met with Meta months ago (December, I think) to talk about X-check and other processes that they flag content or protect users,	x1_09-110	batch-2-167	1	text layer		report	no	word for word from the page (data repository, table pages)
+Q:s11.b	quote	it seems that the guidance calls for us to secure GC approval.	x1_09-110	batch-2-167	1	text layer		report	no	word for word from the page (data repository, table pages)
+Q:s11.g	quote	Office of the General Counsel	x1_09-110	batch-2-167	2	text layer		report	no	word for word from the page (data repository, table pages)
+G:s11	grade	done	x1_09-110	batch-2-167	1					the row's grade in the data repository (rows.grade), in plain words
+Q:s11.d	quote	December, I think	x1_09-110	batch-2-167	1	text layer		report	no	word for word from the page (data repository, table pages)
+F:limit.9.s11	fixed	{q:s11.d} is the writer's own doubt about the date of that meeting.								story.tsv
+Q:s11.h2	quote	GC approval	x1_09-110	batch-2-167	1	text layer		report	no	word for word from the page (data repository, table pages)
+Q:s11.h1	quote	to talk about X-check	x1_09-110	batch-2-167	1	text layer		report	no	word for word from the page (data repository, table pages)
+C:pages	count	16								distinct (document, page) of every quotation drawn on the cards (claims of kind quote that an element cites)
+C:files	count	12								distinct document of every quotation drawn on the cards
+F:read.quoted	fixed	These cards quote {pages} pages of {files} files, of the {all_files} files usaid.gov posted. Each quoted page was read whole.								company.json read_lines
+C:scans	count	3								"distinct (document, page) of the quotations drawn whose page_source begins ""OCR"""
+F:read.scans	fixed	{scans} of those pages are scans; their quoted words were checked against the page image.								company.json read_lines
+F:read.dates	fixed	Each date is the one printed in the header of the message quoted; one reply prints no date of its own and is dated by the e-mail it answers.								company.json read_lines
+F:read.names	fixed	People are named as the pages print them, each with the role a page prints; where a page prints no title, none is given.								company.json read_lines
+F:sec.read	fixed									builder
+F:not_show.0	fixed	The administration chose which files to post, so nothing here is a share of USAID's dealings with Meta.								story.tsv, the last card
+F:not_show.1	fixed	An offer, a plan or a question does not show the thing was done. The three areas of January 2022 were offered; the ideas in USAID's reply to Meta's e-mail of April 29, 2022 were ideas to discuss; Meta's e-mail of July 2022 proposed a talk on a partnership; the follow-on e-mail of June 2022 was owed and the lists of July 2022 were planned; the notes of October 2022 record a list made to be passed.								story.tsv, the last card
+T:publication-140	title	Re: Slovakia disinfo		publication-140						documents.title_on_usaid_gov
+Q:pb.c	quote	a chat with my usual contact on Meta's security team		publication-140	1	text layer		report	no	word for word from the page (data repository, table pages)
+F:not_show.2	fixed	On April 16, 2022 {p_nsc}, offered to push {p_meta_secpol} {q:s03.t} ({t:publication-140}, p. 2). Ten days later the same official reported {q:pb.c} (the same file, p. 1) and the push-back quoted below; the page does not say who that contact was.								story.tsv, the last card
+F:not_show.3	fixed	No scene here shows a request to remove or restrict a post. The files' request to Meta about posts against a Guatemalan judge is a different record, already on the author's posted platforms figure.								story.tsv, the last card
+F:sec.not	fixed									builder
+S:pb	scene	e-mail		publication-140	2			report	no	scenes.tsv: what the scene's words are (nature) and whether the row's platforms fit is split
+F:label.pb	fixed	Meta, as the White House official reported it								story.tsv
+D:rb	date	2022-04-26		publication-184	1		On Tue, Apr 26, 2022 at 3:48 PM Amol Shalia <ashalia@usaid.gov> wrote:			the date printed in the header line of the message quoted
+Q:pb.a	quote	I got mild push-back indicating their sense that they have more bodies on the problem than what has been relayed to you.		publication-140	2	text layer		report	no	word for word from the page (data repository, table pages)
+D:pb	date	2022-04-26		publication-140	1		On Apr 26, 2022, at 3:38 PM, Berschinski, Robert G. EOP/NSC			the date printed in the header line of the message quoted

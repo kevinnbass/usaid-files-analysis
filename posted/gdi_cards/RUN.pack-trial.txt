@@ -1,0 +1,114 @@
+RUN.txt: the trial of posted/gdi_cards/ (paths: <trial> the trial folder, <data> the data repository, <python> a Python with playwright 1.62.0 and Pillow 12.3.0)
+started 2026-12-09T23:34:25Z; the command ended 2026-12-09T23:34:36Z; the checks ended 2026-12-09T23:34:38Z (clock: date -u)
+<trial>/analysis: an otherwise empty folder holding a copy of this pack at posted/gdi_cards/ (without RUN.txt, PACK.tsv and SHA256SUMS.txt), made read-only before the command
+<data>: the data repository at release data-v1.2, read-only use
+browser: Google Chrome 158.0.8127.88 
+environment of the shell (all of it): PATH=<python>/bin:/usr/bin:/bin HOME=<trial>/home TMPDIR=<trial>/tmp ANALYSIS=<trial>/analysis DATA=<data> OUT=<trial>/out
+
+the command, as written in REPRODUCE.md ("## The command"), run with bash -e:
+  python3 -I -B "$ANALYSIS/posted/gdi_cards/build/build_gdi_cards.py" --data "$DATA" --out "$OUT/cards" --png --browser chrome
+  (cd "$OUT" && sha256sum -c "$ANALYSIS/posted/gdi_cards/build/EXPECTED.sha256")
+  for i in 1 2 3 4 5 6 7 8 9 10 11; do cp "$OUT/cards/card-$i.png" "$OUT/gdi_card_$(printf %02d "$i").png"; done
+  cp "$OUT/cards/set-long.png" "$OUT/gdi_cards_all_in_one.png"
+  for i in 1 2 3 4 5 6 7 8 9 10 11; do cmp "$OUT/cards/card-$i.png" "$ANALYSIS/posted/gdi_cards/gdi_card_$(printf %02d "$i").png"; done
+  cmp "$OUT/cards/set-long.png" "$ANALYSIS/posted/gdi_cards/gdi_cards_all_in_one.png"
+exit status 0
+its output:
+  cards 11; elements 349; claims 211
+  counts n_passages=46 n_pages=28 n_docs=8 n_files=459 n_image=18 n_transcript=11 n_rows=3 n_wait=0
+  captured 11 cards with google-chrome 158.0.8127.88: card-1.png 1290x3612, card-2.png 1290x5196, card-3.png 1290x3462, card-4.png 1290x4536, card-5.png 1290x4389, card-6.png 1290x4815, card-7.png 1290x4620, card-8.png 1290x4953, card-9.png 1290x4464, card-10.png 1290x4923, card-11.png 1290x3492
+  cards/card-1.html: OK
+  cards/card-2.html: OK
+  cards/card-3.html: OK
+  cards/card-4.html: OK
+  cards/card-5.html: OK
+  cards/card-6.html: OK
+  cards/card-7.html: OK
+  cards/card-8.html: OK
+  cards/card-9.html: OK
+  cards/card-10.html: OK
+  cards/card-11.html: OK
+  cards/elements.tsv: OK
+  cards/claims.tsv: OK
+  cards/card-1.png: OK
+  cards/card-2.png: OK
+  cards/card-3.png: OK
+  cards/card-4.png: OK
+  cards/card-5.png: OK
+  cards/card-6.png: OK
+  cards/card-7.png: OK
+  cards/card-8.png: OK
+  cards/card-9.png: OK
+  cards/card-10.png: OK
+  cards/card-11.png: OK
+  cards/set-long.png: OK
+
+the check, as written in REPRODUCE.md ("## How to check every element"), run with bash -e:
+  python3 -I -B "$ANALYSIS/posted/gdi_cards/check_figure.py" --data "$DATA"
+  python3 -I -B "$ANALYSIS/posted/gdi_cards/check_figure.py" --data "$DATA" --control
+exit status 0
+its output:
+  V: ok
+  Q1: ok
+  Q2: ok
+  Q3: ok
+  Q4: ok
+  D1: ok
+  T: ok
+  N1: ok
+  N2: ok
+  N3: ok
+  R: ok
+  P: ok
+  X: ok
+  C: ok
+  M: ok
+  W: ok
+  G: ok
+  G0: ok
+  WT: ok
+  CHECK PASS 349 elements
+  control Q1: a quotation altered on the card and in its claim: reported (Q:dec14_review: not word for word in passage G-0151)
+  control Q1: a quotation without a claim added to a headline: reported (c1.headline33: quotation "Deplatform" has no quote claim)
+  control Q2: a quotation lengthened past the word limit: reported (Q:aug_defund: more than 25 words)
+  control Q3: two slide pieces run together as one quotation: reported (Q:d6_t1: not inside one piece of G-0069)
+  control Q4: a quotation pointed at a passage not checked: reported (Q:dec14_review: passage G-0999 not in data/passages.tsv)
+  control D1: a date changed by one day: reported (D:jul14w: July 15, 2022 is not the printed Jul 14, 2022, at 12:05 PM)
+  control D1: the talk dated off its posted title: reported (D:talk: January 6, 2022 is not the posted title's date)
+  control T: a posted title shortened: reported (T:publication-065: not the posted title)
+  control N1: a name altered by one letter: reported (c8.who09: Ana Ingram is not the name as printed (Anna Ingram))
+  control N1: a name's page misnamed: reported (parzik: Diana Parzik not on publication-071 p. 1)
+  control N2: a name the pages do not give these cards: reported (c2.limit19: Samantha Power)
+  control N3: the office drawn without the redaction: reported (c8.who02: the office without the redaction)
+  control R: a role drawn that no checked passage gives: reported (c8.who09: role word 'advisor' outside a drawn role)
+  control R: a printed title altered: reported (walsh: role not on publication-071 p. 1)
+  control P: a pronoun for a person: reported (c2.who02: pronoun 'he')
+  control X: a payment stated as done: reported (c8.limit24: 'paid' outside quotations)
+  control X: a proposal worded as carried out: reported (c1.entry_who26: 'carried out' outside quotations)
+  control C: a count on the last card changed: reported (the last card's counts are not the recount)
+  control V: an element without a claim: reported (c2.limit19: no claim)
+  control M: a transcript quotation run across two runs of the machine readings: reported (Q:bb_radar: a part stands in no run both machine readings give)
+  control M: a card of the talk without its machine-transcript line: reported (card 4: quotes the transcript without the machine-transcript line)
+  control M: a mark of the transcript inside a quotation: reported (Q:bb_backs: a mark of the transcript inside the quotation)
+  control W: a voice the transcript does not name, given a name: reported (c5.whose08: names Johnny Walsh, who is not the passage's speaker)
+  control W: GDI's sentence called USAID's words: reported (c9.whose10: calls the words USAID's)
+  control W: a question of the talk without its whose-words line: reported (card 5: words of G-0134 without a whose-words line naming Speaker A)
+  control G: a grade changed from the data release: reported (c9.grade21: the grade of x1_12-019 is not the data release's)
+  control G: a quotation cleared by a row without its grade line: reported (card 9: a quotation cleared by row x1_12-021 without a grade line naming it)
+  control G0: a no-grade line over a passage the data release grades: reported (card 3: words of G-0101 with neither a grade line nor a no-grade line)
+  control G0: words of the talk without a grade or no-grade line: reported (card 4: words of G-0128 with neither a grade line nor a no-grade line)
+  control G: a row id of the data release drawn on a card: reported (c9.grade21: a row id of the data release drawn on a card)
+  control Q2: a whole sentence cut short and kept past the word limit: reported (Q:aug_ind: more than 25 words)
+  control WT: G-0033, one of the five e-mails of USAID's reply, drawn where the set does not allow it: reported (S:s10: rests on G-0033, which waits for its reading on the page image and is not)
+  control WT: G-0035, one of the five e-mails of USAID's reply, drawn where the set does not allow it: reported (S:s10: rests on G-0033, which waits for its reading on the page image and is not)
+  control WT: G-0040, one of the five e-mails of USAID's reply, drawn where the set does not allow it: reported (S:s10: rests on G-0033, which waits for its reading on the page image and is not)
+  control WT: G-0048, one of the five e-mails of USAID's reply, drawn where the set does not allow it: reported (S:s10: rests on G-0033, which waits for its reading on the page image and is not)
+  control WT: G-0050, one of the five e-mails of USAID's reply, drawn where the set does not allow it: reported (S:s10: rests on G-0033, which waits for its reading on the page image and is not)
+  control WT: G-0017, a passage that waits and is not one of the five, drawn even when listed as allowed: reported (waiting_allowed names ['G-0017'], not among the five of USAID's reply)
+  control WT: G-0017, a passage that waits and is not one of the five, listed as read on the image since: reported (read_on_the_image_since names ['G-0017'], not among the five of USAID's reply)
+  control WT: G-0040 listed as read on the image since while its where still says not yet read: reported (G-0040: named in read_on_the_image_since, but its where_words_stand does not say)
+  control G: the quotation cleared by row x1_35-032 without its grade line: reported (card 10: a quotation cleared by row x1_35-032 without a grade line naming it)
+  control P: a pronoun for Vera Zakem in the who-line of February 13, 2023: reported (c10.who22: pronoun 'her')
+  CONTROL PASS: 41 of 41 changes reported
+
+files written or changed in the analysis copy: 0

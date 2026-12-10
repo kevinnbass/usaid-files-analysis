@@ -1,0 +1,93 @@
+RUN.txt: the trial of posted/midterms_email_oct_7_2022/ (written by the project's scripts/trial_posted_pack.py; paths: <trial> the trial folder)
+started 2026-12-09T23:29:45Z; the command ended 2026-12-09T23:29:48Z; the checks ended 2026-12-09T23:29:48Z (clock: date -u)
+<trial>/analysis: a copy of release analysis-v1.13 without its .git (648 files of its MANIFEST.sha256 checked, 0 differ), with this pack placed at posted/midterms_email_oct_7_2022/ (17 files: the pack without its RUN*.txt and PACK.tsv, which the release adds after the trial); the copy made read-only before the command
+<trial>/data: a copy of release data-v1.2 without its .git (3273 files of its MANIFEST.sha256 checked, 0 differ), read-only
+Python: <trial>/venv, a new virtual environment of the system Python with only these packages copied in: Python 3.14.4; playwright 1.62.0, greenlet 3.5.5, pyee 13.0.1, typing_extensions 4.16.0, pillow 12.3.0
+browser: Google Chrome 158.0.8127.88 (installed; the pack's build starts it with --browser chrome where it draws with a browser)
+environment of the shell (all of it): PATH=<trial>/venv/bin:/usr/bin:/bin HOME=<trial>/home ANALYSIS=<trial>/analysis DATA=<trial>/data OUT=<trial>/out
+
+the command, as written in REPRODUCE.md ("## The command"), run with bash -e from <trial>:
+  cd "$ANALYSIS"
+  python3 -I -B posted/midterms_email_oct_7_2022/build/build_company_cards.py --data "$DATA" --out "$OUT/cards" --png --browser chrome
+  (cd "$OUT" && sha256sum -c "$ANALYSIS/posted/midterms_email_oct_7_2022/build/EXPECTED.sha256")
+  cp "$OUT/cards/card-1.png" "$OUT/midterms_email_oct_7_2022.png"
+  cmp "$OUT/cards/card-1.png" posted/midterms_email_oct_7_2022/midterms_email_oct_7_2022.png
+exit status 0
+its output:
+  cards 1; elements 27; claims 31
+  counts all_files=459 pages=1 files=1 scans=0 scenes=3
+  captured 1 cards with google-chrome 158.0.8127.88: card-1.png 1290x3519
+  cards/card-1.html: OK
+  cards/elements.tsv: OK
+  cards/claims.tsv: OK
+  cards/card-1.png: OK
+files written under $OUT (path, bytes, sha256):
+  midterms_email_oct_7_2022.png	569950	79d7f0f4c37228ddb5dc5505c31287015f9a2283c58d5baa829ae63274c7fe71
+  cards/BUILD.txt	158	94ccb5f7011884383dc3747e3adfe3143113146a831342f92ac0e22a226eb3b6
+  cards/capture_jobs.json	242	935742a58c9b866f6248f88456c9e4d29b155b51eefe419a4d5793f5b857cb14
+  cards/card-1.html	12114	bc6d1c13eeaa578e012b3c9fd07c94ba33f68bb5509f89d6bd24b8423d34ed71
+  cards/card-1.png	569950	79d7f0f4c37228ddb5dc5505c31287015f9a2283c58d5baa829ae63274c7fe71
+  cards/claims.tsv	4942	f96e36744444252a099fdfa128638d35f824c9b381f16b84b1a54aecc25edb6e
+  cards/elements.tsv	3176	1a626e6cd87ffc7b52765625cc4250b7a3ef7cadcee1dc2338fdad2d7235bc1b
+files written or changed in the copies of the two repositories: none
+the pictures:
+  midterms_email_oct_7_2022.png: sha256 79d7f0f4c37228ddb5dc5505c31287015f9a2283c58d5baa829ae63274c7fe71 EQUALS this folder's midterms_email_oct_7_2022.png
+the outputs REPRODUCE.md lists with their sha256:
+  $OUT/cards/card-1.html: EQUALS the sha256 REPRODUCE.md gives (bc6d1c13eeaa578e012b3c9fd07c94ba33f68bb5509f89d6bd24b8423d34ed71)
+  $OUT/cards/card-1.png: EQUALS the sha256 REPRODUCE.md gives (79d7f0f4c37228ddb5dc5505c31287015f9a2283c58d5baa829ae63274c7fe71)
+  $OUT/cards/claims.tsv: EQUALS the sha256 REPRODUCE.md gives (f96e36744444252a099fdfa128638d35f824c9b381f16b84b1a54aecc25edb6e)
+  $OUT/cards/elements.tsv: EQUALS the sha256 REPRODUCE.md gives (1a626e6cd87ffc7b52765625cc4250b7a3ef7cadcee1dc2338fdad2d7235bc1b)
+
+the checks, as written in REPRODUCE.md ("## How to check every element"), run the same way:
+  cd "$ANALYSIS"
+  python3 -I -B posted/midterms_email_oct_7_2022/check_figure.py --data "$DATA"
+  python3 -I -B posted/midterms_email_oct_7_2022/check_figure.py --data "$DATA" --control
+exit status 0
+their output:
+  V   ok   27 checked
+  Q1  ok   5 checked
+  Q2  ok   5 checked
+  Q3  ok   8 checked
+  D1  ok   3 checked
+  D2  ok   4 checked
+  G   ok   4 checked
+  T   ok   5 checked
+  R   ok   3 checked
+  N1  ok   27 checked
+  N3  ok   7 checked
+  N2  ok   19 checked
+  P1  ok   0 checked
+  P2  ok   0 checked
+  P3  ok   4 checked
+  C   ok   2 checked
+  CHECK PASS 27 elements
+  control Q1: planted in Q:sn.a: reported (Q:sn.a: not on publication-038 p. 1 (text layer): 'DHS, ICSA, and NSF projects o)
+  control Q3: one word altered in c1.quote03: reported (c1.quote03: drawn text is not its quotation claim)
+  control Q1: planted in Q:sf.a: reported (Q:sf.a: not on publication-038 p. 1 (text layer): 'The eblow was sent by our col)
+  control Q3: one word altered in c1.quote09: reported (c1.quote09: drawn text is not its quotation claim)
+  control Q1: planted in Q:sr.a: reported (Q:sr.a: not on publication-038 p. 1 (text layer): 'I htink the biggest issue as )
+  control Q3: one word altered in c1.quote17: reported (c1.quote17: drawn text is not its quotation claim)
+  control Q1: planted in Q:sr.l: reported (Q:sr.l: not on publication-038 p. 1 (text layer): 'elaks')
+  control Q1: planted in Q:sr.h: reported (Q:sr.h: not on publication-038 p. 1 (text layer): 'we ened to get through the mi)
+  control D2: planted in c1.kicker24: reported (c1.kicker24: date 'October 8, 2022' is no date claim of the element)
+  control G: planted in c1.grade21: reported (c1.grade21: prints 'done', the row's grade is 'discussed')
+  control G: scene sn with row 'x1_24-073': reported (c1.no_grade06: a no-grade line for a scene that has a row (['sn']))
+  control G: removed c1.no_grade06: reported (scene sn: drawn without a row and no no_grade line says so)
+  control G: scene sf drawn as in no row, with a no-grade line: reported (c1.grade12: Q:sf.a stands inside the quotation of a row of publication-038 p. 1; a no-grad)
+  control N1: NAMES_HELD.tsv changed for p_ostp: reported (c1.who02: prints held name form 'Jennifer Roberts')
+  control N3: NAMES_HELD.tsv changed for p_karan: reported (p_karan: 'Meral Karen' not on publication-038 p. 1)
+  control N3: planted in c1.who08: reported (c1.who08: draws p_karan by role without the name)
+  control N2: planted in c1.headline25: reported (c1.headline25: capitalised words not known as not names: ['John', 'Smith'])
+  control R: planted in R:p_ostp:a: reported (R:p_ostp:a: drawn role adds ['care'])
+  control R: planted in R:p_zakem:a: reported (R:p_zakem:a: drawn role adds ['to', 'administrator'])
+  control T: planted in c1.role_src16: reported (c1.role_src16: the page named is not a page that prints the role)
+  control T: removed c1.role_src16: reported (c1.who15: the role R:p_zakem:a is printed off the scene's pages (publication-038)
+  control D1: planted in D:sr: reported (D:sr: header prints 2022-10-07, claim 2022-10-08)
+  control Q2: company.json changed for sn.a (company_outside): reported (Q:sn.a: no row, and not listed in page_words_outside_rows)
+  control P3: planted in c1.who15: reported (c1.who15: pronoun ['she'] with people without a basis ['p_zakem'])
+  control P1: planted in c1.who08 with scene sf nature 'plan': reported (c1.who08: worded as done: 'Meral Karan, Team Lead, Democratic Resilience and Inn)
+  CONTROL PASS: 25 of 25 changes reported
+
+Result: the trial at this place (copies of release analysis-v1.13 and of release data-v1.2, made read-only, under env -i): the command exited 0; the picture (`midterms_email_oct_7_2022.png`) came out byte for byte those of this folder; 4 of the 4 outputs REPRODUCE.md lists with a sha256 have it; nothing in the copies of the two repositories was written or changed; the checks exited 0: CHECK PASS 27 elements / CONTROL PASS: 25 of 25 changes reported.
+
+trial: PASS

@@ -1,0 +1,170 @@
+RUN.txt: the trial of posted/meta_cards/ (written by the project's scripts/trial_posted_pack.py; paths: <trial> the trial folder)
+started 2026-12-09T23:37:21Z; the command ended 2026-12-09T23:37:30Z; the checks ended 2026-12-09T23:37:31Z (clock: date -u)
+<trial>/analysis: a copy of release analysis-v1.13 without its .git (648 files of its MANIFEST.sha256 checked, 0 differ), with this pack placed at posted/meta_cards/ (26 files: the pack without its RUN*.txt and PACK.tsv, which the release adds after the trial); the copy made read-only before the command
+<trial>/data: a copy of release data-v1.2 without its .git (3273 files of its MANIFEST.sha256 checked, 0 differ), read-only
+Python: <trial>/venv, a new virtual environment of the system Python with only these packages copied in: Python 3.14.4; playwright 1.62.0, greenlet 3.5.5, pyee 13.0.1, typing_extensions 4.16.0, pillow 12.3.0
+browser: Google Chrome 158.0.8127.88 (installed; the pack's build starts it with --browser chrome where it draws with a browser)
+environment of the shell (all of it): PATH=<trial>/venv/bin:/usr/bin:/bin HOME=<trial>/home ANALYSIS=<trial>/analysis DATA=<trial>/data OUT=<trial>/out
+
+the command, as written in REPRODUCE.md ("## The command"), run with bash -e from <trial>:
+  cd "$ANALYSIS"
+  python3 -I -B posted/meta_cards/build/build_company_cards.py --data "$DATA" --out "$OUT/cards" --png --browser chrome
+  (cd "$OUT" && sha256sum -c "$ANALYSIS/posted/meta_cards/build/EXPECTED.sha256")
+  for i in 1 2 3 4 5 6 7 8 9 10; do cp "$OUT/cards/card-$i.png" "$OUT/meta_card_$(printf %02d "$i").png"; done
+  cp "$OUT/cards/set-long.png" "$OUT/meta_cards_all_in_one.png"
+  for i in 1 2 3 4 5 6 7 8 9 10; do cmp "$OUT/cards/card-$i.png" "posted/meta_cards/meta_card_$(printf %02d "$i").png"; done
+  cmp "$OUT/cards/set-long.png" posted/meta_cards/meta_cards_all_in_one.png
+exit status 0
+its output:
+  cards 10; elements 244; claims 173
+  counts all_files=459 pages=16 files=12 scans=3 scenes=14
+  captured 10 cards with google-chrome 158.0.8127.88: card-1.png 1290x3876, card-2.png 1290x3402, card-3.png 1290x2034, card-4.png 1290x1803, card-5.png 1290x3480, card-6.png 1290x4518, card-7.png 1290x1719, card-8.png 1290x2016, card-9.png 1290x2316, card-10.png 1290x4149
+  cards/card-1.html: OK
+  cards/card-2.html: OK
+  cards/card-3.html: OK
+  cards/card-4.html: OK
+  cards/card-5.html: OK
+  cards/card-6.html: OK
+  cards/card-7.html: OK
+  cards/card-8.html: OK
+  cards/card-9.html: OK
+  cards/card-10.html: OK
+  cards/elements.tsv: OK
+  cards/claims.tsv: OK
+  cards/card-1.png: OK
+  cards/card-2.png: OK
+  cards/card-3.png: OK
+  cards/card-4.png: OK
+  cards/card-5.png: OK
+  cards/card-6.png: OK
+  cards/card-7.png: OK
+  cards/card-8.png: OK
+  cards/card-9.png: OK
+  cards/card-10.png: OK
+  cards/set-long.png: OK
+files written under $OUT (path, bytes, sha256):
+  meta_card_01.png	673361	81ba72edf5e82571a71fa475387028745ac522972d130c9d5ffafe5cd30244cf
+  meta_card_02.png	604912	b59773446686ba5bcdd7893cc137f53146c316795f300db55d6bc4906791f262
+  meta_card_03.png	362319	c91d7819454fd2f0293a2a282d4951794313644b0bf78f600da4509cc7bec2ef
+  meta_card_04.png	306658	c9a31fe1e9497e988745f32fcb8c4ecb15f4e1cdea2c5866ad96ec419262e88d
+  meta_card_05.png	634292	1bb43f44df10e1efa6a4b476e818838e4d905357ee2ef4fb22a2dfb674994a2f
+  meta_card_06.png	813016	b788ca3899b37ea797beaca9b3dbe2fca9e26167f11d2cc2ef804809c833480b
+  meta_card_07.png	297517	56c951c4eab5346d7cdc6cbe67dd0c3f0c54be527ef87cf5192ecd77757e1eed
+  meta_card_08.png	372228	115272518f454365d771713b0177c58f8e338eb6ff7c041f410e93883376b1ae
+  meta_card_09.png	426748	a53e9a39ca6f866bd96af06106297555f953f6729982223a7c0f20d3957d9e25
+  meta_card_10.png	684663	2c5761aa8c9076900d4107eea4c1d26aec98b54b87d34c72b37d01b386640c32
+  meta_cards_all_in_one.png	5218420	4f386ea6bcb2e3cd675f4afa80bab3a0898e04363a0845d4d3730ad49fd2d6c7
+  cards/BUILD.txt	364	284e893dcba36cf3ce936f8d7c156a7e1258bb1c7a48c1fa2daa5778d429fea7
+  cards/card-1.html	13411	630d63f84f573cf973708dd77e92ed78896b89a70527c7a7a10d43ba058ac716
+  cards/card-1.png	673361	81ba72edf5e82571a71fa475387028745ac522972d130c9d5ffafe5cd30244cf
+  cards/card-10.html	13468	44d7138406f5f068255582d6b2f7f44f7157c7aab271e726196521bfbbdabb58
+  cards/card-10.png	684663	2c5761aa8c9076900d4107eea4c1d26aec98b54b87d34c72b37d01b386640c32
+  cards/card-2.html	12454	f51a447c768cac0924cabff1d799fb242c2f067377d1f082dea5a4f70bb062f3
+  cards/card-2.png	604912	b59773446686ba5bcdd7893cc137f53146c316795f300db55d6bc4906791f262
+  cards/card-3.html	10876	bd7414f23d0d017c56d3f8392fa85bf163515313e02e890acda08e68e6f3cabd
+  cards/card-3.png	362319	c91d7819454fd2f0293a2a282d4951794313644b0bf78f600da4509cc7bec2ef
+  cards/card-4.html	10373	1d0ad0e50220f5aa190d506eccf8bc7f2be8e913d9f495d205eb3ffc98dfeb27
+  cards/card-4.png	306658	c9a31fe1e9497e988745f32fcb8c4ecb15f4e1cdea2c5866ad96ec419262e88d
+  cards/card-5.html	12424	3c61ec7425da2d889eb4cc1a1c135c56c0e6aa81c011fb2dfbab4b26fd30b7ad
+  cards/card-5.png	634292	1bb43f44df10e1efa6a4b476e818838e4d905357ee2ef4fb22a2dfb674994a2f
+  cards/card-6.html	13846	53c2fd86cb3dac22e86a641aa6fa934b524c6b30440bc7a7077ec7a1ed7cb26d
+  cards/card-6.png	813016	b788ca3899b37ea797beaca9b3dbe2fca9e26167f11d2cc2ef804809c833480b
+  cards/card-7.html	10365	59abb29952b0f2ceea8b3ceac33df41e13f5c1b15dfa41bb85499b1d55784143
+  cards/card-7.png	297517	56c951c4eab5346d7cdc6cbe67dd0c3f0c54be527ef87cf5192ecd77757e1eed
+  cards/card-8.html	10746	a2df6f746ff83f4a407ea90ec6db9fd367ec56ad55223fbe0c2fb35d33d8dd1b
+  cards/card-8.png	372228	115272518f454365d771713b0177c58f8e338eb6ff7c041f410e93883376b1ae
+  cards/card-9.html	11211	5c0b272b14b1c57f90f786bd6d4afd0e110f1c7a8751bcf9459b4b10fb16482a
+  cards/card-9.png	426748	a53e9a39ca6f866bd96af06106297555f953f6729982223a7c0f20d3957d9e25
+  cards/claims.tsv	28221	fe87977ff53182e4acf32b99d444ec8842f0d99b1348faa692657618a82121f2
+  cards/elements.tsv	29653	e0dee9b4f026944fe8d00c014c5aebd9faa2f7e14d2e62d60210b3fcd4016231
+  cards/set-long.png	5218420	4f386ea6bcb2e3cd675f4afa80bab3a0898e04363a0845d4d3730ad49fd2d6c7
+files written or changed in the copies of the two repositories: none
+the pictures:
+  meta_card_01.png: sha256 81ba72edf5e82571a71fa475387028745ac522972d130c9d5ffafe5cd30244cf EQUALS this folder's meta_card_01.png
+  meta_card_02.png: sha256 b59773446686ba5bcdd7893cc137f53146c316795f300db55d6bc4906791f262 EQUALS this folder's meta_card_02.png
+  meta_card_03.png: sha256 c91d7819454fd2f0293a2a282d4951794313644b0bf78f600da4509cc7bec2ef EQUALS this folder's meta_card_03.png
+  meta_card_04.png: sha256 c9a31fe1e9497e988745f32fcb8c4ecb15f4e1cdea2c5866ad96ec419262e88d EQUALS this folder's meta_card_04.png
+  meta_card_05.png: sha256 1bb43f44df10e1efa6a4b476e818838e4d905357ee2ef4fb22a2dfb674994a2f EQUALS this folder's meta_card_05.png
+  meta_card_06.png: sha256 b788ca3899b37ea797beaca9b3dbe2fca9e26167f11d2cc2ef804809c833480b EQUALS this folder's meta_card_06.png
+  meta_card_07.png: sha256 56c951c4eab5346d7cdc6cbe67dd0c3f0c54be527ef87cf5192ecd77757e1eed EQUALS this folder's meta_card_07.png
+  meta_card_08.png: sha256 115272518f454365d771713b0177c58f8e338eb6ff7c041f410e93883376b1ae EQUALS this folder's meta_card_08.png
+  meta_card_09.png: sha256 a53e9a39ca6f866bd96af06106297555f953f6729982223a7c0f20d3957d9e25 EQUALS this folder's meta_card_09.png
+  meta_card_10.png: sha256 2c5761aa8c9076900d4107eea4c1d26aec98b54b87d34c72b37d01b386640c32 EQUALS this folder's meta_card_10.png
+  meta_cards_all_in_one.png: sha256 4f386ea6bcb2e3cd675f4afa80bab3a0898e04363a0845d4d3730ad49fd2d6c7 EQUALS this folder's meta_cards_all_in_one.png
+the outputs REPRODUCE.md lists with their sha256:
+  $OUT/cards/card-1.html: EQUALS the sha256 REPRODUCE.md gives (630d63f84f573cf973708dd77e92ed78896b89a70527c7a7a10d43ba058ac716)
+  $OUT/cards/card-1.png: EQUALS the sha256 REPRODUCE.md gives (81ba72edf5e82571a71fa475387028745ac522972d130c9d5ffafe5cd30244cf)
+  $OUT/cards/card-10.html: EQUALS the sha256 REPRODUCE.md gives (44d7138406f5f068255582d6b2f7f44f7157c7aab271e726196521bfbbdabb58)
+  $OUT/cards/card-10.png: EQUALS the sha256 REPRODUCE.md gives (2c5761aa8c9076900d4107eea4c1d26aec98b54b87d34c72b37d01b386640c32)
+  $OUT/cards/card-2.html: EQUALS the sha256 REPRODUCE.md gives (f51a447c768cac0924cabff1d799fb242c2f067377d1f082dea5a4f70bb062f3)
+  $OUT/cards/card-2.png: EQUALS the sha256 REPRODUCE.md gives (b59773446686ba5bcdd7893cc137f53146c316795f300db55d6bc4906791f262)
+  $OUT/cards/card-3.html: EQUALS the sha256 REPRODUCE.md gives (bd7414f23d0d017c56d3f8392fa85bf163515313e02e890acda08e68e6f3cabd)
+  $OUT/cards/card-3.png: EQUALS the sha256 REPRODUCE.md gives (c91d7819454fd2f0293a2a282d4951794313644b0bf78f600da4509cc7bec2ef)
+  $OUT/cards/card-4.html: EQUALS the sha256 REPRODUCE.md gives (1d0ad0e50220f5aa190d506eccf8bc7f2be8e913d9f495d205eb3ffc98dfeb27)
+  $OUT/cards/card-4.png: EQUALS the sha256 REPRODUCE.md gives (c9a31fe1e9497e988745f32fcb8c4ecb15f4e1cdea2c5866ad96ec419262e88d)
+  $OUT/cards/card-5.html: EQUALS the sha256 REPRODUCE.md gives (3c61ec7425da2d889eb4cc1a1c135c56c0e6aa81c011fb2dfbab4b26fd30b7ad)
+  $OUT/cards/card-5.png: EQUALS the sha256 REPRODUCE.md gives (1bb43f44df10e1efa6a4b476e818838e4d905357ee2ef4fb22a2dfb674994a2f)
+  $OUT/cards/card-6.html: EQUALS the sha256 REPRODUCE.md gives (53c2fd86cb3dac22e86a641aa6fa934b524c6b30440bc7a7077ec7a1ed7cb26d)
+  $OUT/cards/card-6.png: EQUALS the sha256 REPRODUCE.md gives (b788ca3899b37ea797beaca9b3dbe2fca9e26167f11d2cc2ef804809c833480b)
+  $OUT/cards/card-7.html: EQUALS the sha256 REPRODUCE.md gives (59abb29952b0f2ceea8b3ceac33df41e13f5c1b15dfa41bb85499b1d55784143)
+  $OUT/cards/card-7.png: EQUALS the sha256 REPRODUCE.md gives (56c951c4eab5346d7cdc6cbe67dd0c3f0c54be527ef87cf5192ecd77757e1eed)
+  $OUT/cards/card-8.html: EQUALS the sha256 REPRODUCE.md gives (a2df6f746ff83f4a407ea90ec6db9fd367ec56ad55223fbe0c2fb35d33d8dd1b)
+  $OUT/cards/card-8.png: EQUALS the sha256 REPRODUCE.md gives (115272518f454365d771713b0177c58f8e338eb6ff7c041f410e93883376b1ae)
+  $OUT/cards/card-9.html: EQUALS the sha256 REPRODUCE.md gives (5c0b272b14b1c57f90f786bd6d4afd0e110f1c7a8751bcf9459b4b10fb16482a)
+  $OUT/cards/card-9.png: EQUALS the sha256 REPRODUCE.md gives (a53e9a39ca6f866bd96af06106297555f953f6729982223a7c0f20d3957d9e25)
+  $OUT/cards/claims.tsv: EQUALS the sha256 REPRODUCE.md gives (fe87977ff53182e4acf32b99d444ec8842f0d99b1348faa692657618a82121f2)
+  $OUT/cards/elements.tsv: EQUALS the sha256 REPRODUCE.md gives (e0dee9b4f026944fe8d00c014c5aebd9faa2f7e14d2e62d60210b3fcd4016231)
+  $OUT/cards/set-long.png: EQUALS the sha256 REPRODUCE.md gives (4f386ea6bcb2e3cd675f4afa80bab3a0898e04363a0845d4d3730ad49fd2d6c7)
+
+the checks, as written in REPRODUCE.md ("## How to check every element"), run the same way:
+  cd "$ANALYSIS"
+  python3 -I -B posted/meta_cards/check_figure.py --data "$DATA"
+  python3 -I -B posted/meta_cards/check_figure.py --data "$DATA" --control
+exit status 0
+their output:
+  V   ok   244 checked
+  Q1  ok   47 checked
+  Q2  ok   47 checked
+  Q3  ok   87 checked
+  D1  ok   16 checked
+  D2  ok   48 checked
+  G   ok   13 checked
+  T   ok   54 checked
+  R   ok   13 checked
+  N1  ok   244 checked
+  N3  ok   31 checked
+  N2  ok   123 checked
+  P1  ok   143 checked
+  P2  ok   62 checked
+  P3  ok   14 checked
+  C   ok   19 checked
+  CHECK PASS 244 elements
+  control Q3: planted in c2.quote08: reported (c2.quote08: drawn text is not its quotation claim)
+  control Q1: planted in Q:s01.c: reported (Q:s01.c: not on publication-187 p. 2 (text layer): 'all are entirely within the )
+  control P1: planted in c2.headline24: reported (c2.headline24: worded as done: 'USAID expanded, for Meta, work on  .')
+  control N2: planted in c4.headline10: reported (c4.headline10: capitalised words not known as not names: ['Mark', 'Zuckerberg'])
+  control N1: NAMES_HELD.tsv changed for p_techdem: reported (c6.who11: prints held name form 'Vera Zakem')
+  control N3: NAMES_HELD.tsv changed for p_nsc: reported (p_nsc: 'Berschinski, Robert F.' not on publication-184 p. 1)
+  control N3: planted in c8.who02: reported (c8.who02: draws p_techdem by role without the name)
+  control R: planted in R:p_meta_dc:a: reported (R:p_meta_dc:a: drawn role adds ['senior'])
+  control D2: planted in c3.kicker13: reported (c3.kicker13: date 'February 19, 2022' is no date claim of the element)
+  control G: planted in c5.grade07: reported (c5.grade07: prints 'done', the row's grade is 'proposed')
+  control P2: planted in c6.headline34: reported (c6.headline34: says USAID acted on content: 'After USAID flagged posts, USAID st)
+  control T: planted in c5.role_src12: reported (c5.role_src12: the page named is not a page that prints the role)
+  control D1: scene s12 marked a reply dated by the e-mail it answers: reported (D:s12: the reply's quotation Q:s12.t does not stand above the header it answers)
+  control P3: planted in c10.who12: reported (c10.who12: pronoun ['he'] with people without a basis ['p_nsc'])
+  control P3: planted in c5.who02: reported (c5.who02: pronoun ['he'] with people without a basis ['p_lac_staff'])
+  control Q1: planted in Q:s13.b: reported (Q:s13.b: 37 words (its lifted limit is exactly 36))
+  control Q2: planted in Q:s13.b: reported (Q:s13.b: its words up to 'striking,' are not within row x1_39-078's words)
+  control T: planted in c10.not_show08: reported (c10.not_show08: '(Re: Slovakia disinfo, p. 3)' is not a posted title with the pa)
+  control T: planted in c10.not_show08: reported (c10.not_show08: '(the same file, p. 3)' is not a posted title with the page of o)
+  control P3: planted in c10.role_src13: reported (c10.role_src13: pronoun ['he'] with people without a basis ['p_nsc'])
+  control P3: planted in c10.role_src13: reported (c10.role_src13: pronoun ['he'] with people without a basis ['p_nsc'])
+  control T: removed c10.role_src13: reported (c1.entry_who08: the role R:p_nsc:a is printed off the scene's pages (publication)
+  control P3: NAMES_HELD.tsv changed for p_media: reported (p_media: the pronoun basis 'Josh Machleder (he / him/ his)' does not stand on ba)
+  control P3: NAMES_HELD.tsv changed for p_lac_aa: reported (p_lac_aa: no basis, yet NAMES_HELD.tsv's text gives a pronoun: ['she'])
+  CONTROL PASS: 24 of 24 changes reported
+
+Result: the trial at this place (copies of release analysis-v1.13 and of release data-v1.2, made read-only, under env -i): the command exited 0; all 11 pictures (`meta_card_01.png`, `meta_card_02.png`, `meta_card_03.png`, `meta_card_04.png`, `meta_card_05.png`, `meta_card_06.png`, `meta_card_07.png`, `meta_card_08.png`, `meta_card_09.png`, `meta_card_10.png`, `meta_cards_all_in_one.png`) came out byte for byte those of this folder; 23 of the 23 outputs REPRODUCE.md lists with a sha256 have it; nothing in the copies of the two repositories was written or changed; the checks exited 0: CHECK PASS 244 elements / CONTROL PASS: 24 of 24 changes reported.
+
+trial: PASS

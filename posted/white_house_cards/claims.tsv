@@ -1,0 +1,115 @@
+id	kind	value	passage	document	page	where	printed_as	basis
+C:n_docs	count	12						the papers this card shows
+C:n_quotes	count	12						the quotations this card draws in bold serif
+F:The_USAID_Files_In_the_agency_s_own_file	fixed	The USAID Files · In the agency's own files						cards.json
+C:cards	count	5						cards.json: the number of cards
+Q:appr	quote	NSC-approved	x1_27-116	publication-003	40	quote		word for word inside this row's quotation (DATA table rows) and on its page (DATA table pages)
+Q:fornsc	quote	(for NSC)	x1_03-223	batch-2-066	26	quote2		word for word inside this row's quotation (DATA table rows) and on its page (DATA table pages)
+Q:many	quote	many conversations with State and the NSC	x1_22-061	publication-046	14	quote		word for word inside this row's quotation (DATA table rows) and on its page (DATA table pages)
+Q:natsec	quote	the National Security Council	x1_05-133	batch-2-095	8	quote2		word for word inside this row's quotation (DATA table rows) and on its page (DATA table pages)
+Q:power	quote	the Mission has heard that the NSC has reached out to Power Africa	x2_02-a005	batch-2-024	6	quote		word for word inside this row's quotation (DATA table rows) and on its page (DATA table pages)
+G:x1_27-116	grade	proposed	x1_27-116	publication-003	40		C_proposed	DATA table rows, column grade
+Q:altn	quote	alternative narratives about the United States	x1_27-116	publication-003	40	quote		word for word inside this row's quotation (DATA table rows) and on its page (DATA table pages)
+T:publication-003	title	Information Memo: USAID’s Response to Disinformation Across Bureaus		publication-003				documents.title_on_usaid_gov
+D:feb7	date	February 7, 2022		publication-003	37		February 7, 2022	the memo's own date line
+T:batch-2-066	title	Deputies Committee Briefer: USG Efforts to Counter Information Manipulation		batch-2-066				documents.title_on_usaid_gov
+G:x1_03-142	grade	proposed	x1_03-142	batch-2-066	1		C_proposed	DATA table rows, column grade
+Q:policy	quote	develop a federal policy on information manipulation	x1_03-142	batch-2-066	1	quote		word for word inside this row's quotation (DATA table rows) and on its page (DATA table pages)
+G:x2_03-a015	grade	proposed	x2_03-a015	batch-2-066	9		C_proposed	DATA table rows, column grade
+Q:incl_us	quote	multiple countries including the United States	x2_03-a015	batch-2-066	9	quote		word for word inside this row's quotation (DATA table rows) and on its page (DATA table pages)
+G:x1_03-223	grade	proposed	x1_03-223	batch-2-066	26		C_proposed	DATA table rows, column grade
+Q:bracket	quote	[foreign and domestic] engagement at the state and local level	x1_03-223	batch-2-066	26	quote		word for word inside this row's quotation (DATA table rows) and on its page (DATA table pages)
+D:mar1	date	March 1, 2022		batch-2-066	1		March 1, 2022, 2:30-4:00 PM ET	the date of the meeting the briefer is for
+T:publication-046	title	Sub-IPC on Tech and Atrocity Prevention: Key Events		publication-046				documents.title_on_usaid_gov
+G:x1_22-061	grade	proposed	x1_22-061	publication-046	14		C_proposed	DATA table rows, column grade
+Q:phase	quote	Burma and Bangladesh	x1_22-061	publication-046	14	quote		word for word inside this row's quotation (DATA table rows) and on its page (DATA table pages)
+D:jan23	date	January 23, 2023		publication-046	14		On Mon, Jan 23, 2023 at 10:18 AM Garth Willis	the header of the message quoted
+R:willis	role	Digital Development Executive Fellow		publication-046	13	the signature	Digital Development Executive Fellow	people.tsv
+N:willis	name	Garth Willis		publication-046	13	the signature	Garth Willis	people.tsv
+W:wh_nsc	page	White House/ NSC Conversation with		batch-2-195	3	the heading over the two names		word for word from the page (DATA table pages); in no row of the release
+G:x1_10-086	grade	discussed	x1_10-086	batch-2-195	3		D_discussed	DATA table rows, column grade
+Q:dom_hw	quote	faced domestic headwinds	x1_10-086	batch-2-195	3	quote		word for word inside this row's quotation (DATA table rows) and on its page (DATA table pages)
+T:batch-2-195	title	IRC Senior Leadership Meeting		batch-2-195				documents.title_on_usaid_gov
+D:may24	date	May 24, 2023		batch-2-195	1		May 24, 2023	the heading of the notes
+Q:partner	quote	USAID partnered with the State Department and White House	x1_01-042	batch-2-011	9	quote		word for word inside this row's quotation (DATA table rows) and on its page (DATA table pages)
+G:x1_01-042	grade	done	x1_01-042	batch-2-011	9		B_done	DATA table rows, column grade
+T:batch-2-011	title	Briefer: Disinformation Spotlight Meeting		batch-2-011				documents.title_on_usaid_gov
+D:jun8	date	June 8, 2023		batch-2-011	9		June 8, 2023	the memo's own date line, above the words
+R:zakem23	role	Chief Digital Democracy and Rights Officer		batch-2-011	9	the memo's From line	Chief Digital Democracy and Rights Officer	people.tsv
+N:zakem23	name	Vera Zakem		batch-2-011	9	the memo's From line	Vera Zakem	people.tsv
+Q:nsc_b	quote	the NSC	x1_06-061	batch-2-103	7	quote		word for word inside this row's quotation (DATA table rows) and on its page (DATA table pages)
+Q:nsc_c	quote	the NSC	x1_07-192	batch-2-126	11	quote2		word for word inside this row's quotation (DATA table rows) and on its page (DATA table pages)
+G:x1_05-133	grade	proposed	x1_05-133	batch-2-095	8		C_proposed	DATA table rows, column grade
+G:x1_06-061	grade	proposed	x1_06-061	batch-2-103	7		C_proposed	DATA table rows, column grade
+G:x1_07-192	grade	proposed	x1_07-192	batch-2-126	11		C_proposed	DATA table rows, column grade
+Q:tailor	quote	tailor our affirmative messaging	x1_05-133	batch-2-095	8	quote		word for word inside this row's quotation (DATA table rows) and on its page (DATA table pages)
+Q:tailor_b	quote	tailor our affirmative messaging	x1_06-061	batch-2-103	7	quote		word for word inside this row's quotation (DATA table rows) and on its page (DATA table pages)
+Q:tailor_c	quote	tailor our affirmative messaging	x1_07-192	batch-2-126	11	quote		word for word inside this row's quotation (DATA table rows) and on its page (DATA table pages)
+T:batch-2-095	title	Information Resilience Council: Strategic Communications Campaigns Summary Report (Draft)		batch-2-095				documents.title_on_usaid_gov
+T:batch-2-103	title	Information Resilience Council: Strategic Communications Campaigns Summary Report		batch-2-103				documents.title_on_usaid_gov
+T:batch-2-126	title	Information Memo: IRC Communications Campaigns, with DAPP Queries		batch-2-126				documents.title_on_usaid_gov
+D:oct1a	date	October 1, 2024		batch-2-095	1		OCTOBER 1, 2024	the heading of the report
+D:oct1b	date	October 1, 2024		batch-2-103	1		October 1, 2024	the heading of the report
+D:oct1c	date	October 1, 2024		batch-2-126	1		October 1, 2024	the memo's own date line
+T:publication-043	title	Summary of Conclusions: Information Integrity and Resilience IPC, USAID Response		publication-043				documents.title_on_usaid_gov
+G:r1_25-001	grade	proposed	r1_25-001	publication-043	2		C_proposed	DATA table rows, column grade
+Q:fringe_s	quote	fringe outlets could serve as early detection platforms	r1_25-001	publication-043	2	quote		word for word inside this row's quotation (DATA table rows) and on its page (DATA table pages)
+G:x1_25-012	grade	done	x1_25-012	publication-043	3		B_done	DATA table rows, column grade
+Q:local	quote	our strategic and local messaging is critical	x1_25-012	publication-043	3	quote		word for word inside this row's quotation (DATA table rows) and on its page (DATA table pages)
+G:x1_02-012	grade	proposed	x1_02-012	batch-2-024	6		C_proposed	DATA table rows, column grade
+Q:narr	quote	counter a narrative that USAID is not focused on sustainability	x1_02-012	batch-2-024	6	quote		word for word inside this row's quotation (DATA table rows) and on its page (DATA table pages)
+G:x2_02-a005	grade	discussed	x2_02-a005	batch-2-024	6		D_discussed	DATA table rows, column grade
+T:batch-2-024	title	Disinformation Pilot Campaigns Concept Note		batch-2-024				documents.title_on_usaid_gov
+Q:wh_tie	quote	White House	x1_24-072	publication-038	1	quote		word for word inside this row's quotation (DATA table rows) and on its page (DATA table pages)
+Q:ipc24	quote	Information Integrity and Resilience IPC	x1_24-001	publication-024	1	quote		word for word inside this row's quotation (DATA table rows) and on its page (DATA table pages)
+G:x1_24-072	grade	done	x1_24-072	publication-038	1		B_done	DATA table rows, column grade
+T:publication-038	title	You May Be Interested		publication-038				documents.title_on_usaid_gov
+D:oct7	date	October 7, 2022		publication-038	1		On Fri, Oct 7, 2022 at 5:05 AM Meral Karan	the forwarding line above the words
+G:x1_24-001	grade	done	x1_24-001	publication-024	1		B_done	DATA table rows, column grade
+T:publication-024	title	MDM Response to February 2022 Disinformation Memo		publication-024				documents.title_on_usaid_gov
+D:oct31	date	October 31, 2022		publication-024	1		10/31/2022	the date line of the answer
+F:Done_shown_done_or_under_way_Proposed_a_	fixed	Done: shown done or under way. Proposed: a plan, draft or recommendation. Discussed: raised or briefed, no USAID action shown.						cards.json
+C:n_files	count	459						DATA table documents
+F:Source_the_n_files_files_usaid_gov_poste	fixed	Source: the {n_files} files usaid.gov posted as the USAID Files (data release v1.2). USAID's papers, not the White House's. Word for word.						cards.json
+Q:crosses	quote	inherently crosses categories	x2_03-a015	batch-2-066	9	quote		word for word inside this row's quotation (DATA table rows) and on its page (DATA table pages)
+Q:decide	quote	Deputies will decide whether to develop a federal policy on information manipulation, focused on three primary lines of effort	x1_03-142	batch-2-066	1	quote		word for word inside this row's quotation (DATA table rows) and on its page (DATA table pages)
+Q:separate	quote	support a new policy, but ensure it accommodates a reasonable separation between foreign and domestic work	x1_03-142	batch-2-066	1	quote2		word for word inside this row's quotation (DATA table rows) and on its page (DATA table pages)
+Q:prong	quote	adding a fourth, cross-cutting prong to focus on mis-, dis-, and mal-information (MDM) that inherently crosses categories	x2_03-a015	batch-2-066	9	quote		word for word inside this row's quotation (DATA table rows) and on its page (DATA table pages)
+Q:organic	quote	An information campaign that arises organically in multiple countries including the United States	x2_03-a015	batch-2-066	9	quote		word for word inside this row's quotation (DATA table rows) and on its page (DATA table pages)
+R:coleman	role	Deputy Administrator		batch-2-066	1	the heading	Deputy Administrator Isobel Coleman	people.tsv
+N:coleman	name	Isobel Coleman		batch-2-066	1	the heading	Isobel Coleman	people.tsv
+R:finer	role	Principal Deputy National Security Advisor		batch-2-066	1	the line on who chairs (OCR of the page image)	Principal Deputy National Security Advisor Jon Finer	people.tsv
+N:finer	name	Jon Finer		batch-2-066	1	the line on who chairs (OCR of the page image)	Jon Finer	people.tsv
+R:sherwood	role	Homeland Security Advisor		batch-2-066	1	the line on who chairs (OCR of the page image)	Homeland Security Advisor Dr. Liz Sherwood-Randall	people.tsv
+N:sherwood	name	Dr. Liz Sherwood-Randall		batch-2-066	1	the line on who chairs (OCR of the page image)	Sherwood-Randall	people.tsv
+Q:square	quote	failed to square the challenges of domestic vs. foreign disinformation		publication-024	1	page		word for word from the page (DATA table pages)
+Q:suite	quote	The Suite pulled it down, used the planned DC instead for an open-ended discussion of the issue		publication-024	1	page		word for word from the page (DATA table pages)
+Q:fringe_src	quote	fringe outlets and websites are likely to be the source of conspiracy theories and narratives that can trigger a wider and more viral response	r1_25-001	publication-043	2	quote		word for word inside this row's quotation (DATA table rows) and on its page (DATA table pages)
+Q:under	quote	narratives with low reach or only resonating on fringe outlets should not be underestimated	r1_25-001	publication-043	2	quote		word for word inside this row's quotation (DATA table rows) and on its page (DATA table pages)
+Q:fringe	quote	fringe outlets could serve as early detection platforms and therefore may warrant more attention	r1_25-001	publication-043	2	quote		word for word inside this row's quotation (DATA table rows) and on its page (DATA table pages)
+W:responses	page	USAID’s Responses to the NSC		publication-043	1	the heading under the title		word for word from the page (DATA table pages); in no row of the release
+R:zakem22	role	USAID DDI / DRG		publication-043	1	the answer on the point of contact	USAID DDI / DRG: Vera Zakem and Johnny Walsh	people.tsv
+N:zakem22	name	Vera Zakem		publication-043	1	the answer on the point of contact	Vera Zakem	people.tsv
+R:walsh43	role	USAID DDI / DRG		publication-043	1	the answer on the point of contact	USAID DDI / DRG: Vera Zakem and Johnny Walsh	people.tsv
+N:walsh43	name	Johnny Walsh		publication-043	1	the answer on the point of contact	Johnny Walsh	people.tsv
+W:foreign	page	campaigns by foreign state and non-state actors		publication-043	2	the point USAID is answering		word for word from the page (DATA table pages); in no row of the release
+D:dec9	date	December 9, 2022		publication-046	1		Friday, December 9, 2022 at 12:58:28 PM	the header of the message quoted
+D:dec13	date	December 13, 2022		publication-046	11		Tuesday, December 13, 2022 at 2:04:50 PM	the header of the message quoted (p. 11; the words stand on p. 12)
+Q:tasked	quote	We have been tasked to send this list to the White House by COB on Tuesday 12/13.	x1_22-060	publication-046	1	quote		word for word inside this row's quotation (DATA table rows) and on its page (DATA table pages)
+Q:pushed	quote	Both State and USAID pushed back that this is unreasonable, but the deadline was set for us.	x1_22-060	publication-046	1	quote		word for word inside this row's quotation (DATA table rows) and on its page (DATA table pages)
+Q:process	quote	put in place a process to coordinate Tech companies with relevant USG Bureaus/Agencies/Departments in advance of a potential event to mitigate harm	x1_22-061	publication-046	12	quote2		word for word inside this row's quotation (DATA table rows) and on its page (DATA table pages)
+Q:attn	quote	This is an opportunity to get the attention of tech companies	x1_22-061	publication-046	12	quote2		word for word inside this row's quotation (DATA table rows) and on its page (DATA table pages)
+Q:vision	quote	After many conversations with State and the NSC we were able to pare down the NSC vision to have a much longer list of countries for the pilot phase to 2-4 countries	x1_22-061	publication-046	14	quote		word for word inside this row's quotation (DATA table rows) and on its page (DATA table pages)
+Q:pilot	quote	two countries that would work well for the pilot phase are Burma and Bangladesh	x1_22-061	publication-046	14	quote		word for word inside this row's quotation (DATA table rows) and on its page (DATA table pages)
+G:x1_22-060	grade	done	x1_22-060	publication-046	1		B_done	DATA table rows, column grade
+R:chelius	role	Division Chief, Democracy/Governance and Peace/Security (DGPS) Division, USAID Asia Bureau		publication-046	11	the signature	Division Chief, Democracy/Governance and Peace/Security (DGPS) Division USAID Asia Bureau	people.tsv
+N:chelius	name	Michael Chelius		publication-046	11	the signature	Michael Chelius	people.tsv
+Q:two	quote	Two processes: Information Integrity and Resilience, and Foreign Malign Influences	x1_10-086	batch-2-195	3	quote		word for word inside this row's quotation (DATA table rows) and on its page (DATA table pages)
+Q:headwinds	quote	IIR process faced domestic headwinds	x1_10-086	batch-2-195	3	quote		word for word inside this row's quotation (DATA table rows) and on its page (DATA table pages)
+Q:shift	quote	In the last six months, shift away from IIR, and more towards FMI and what they are doing in the information space	x1_10-086	batch-2-195	3	quote		word for word inside this row's quotation (DATA table rows) and on its page (DATA table pages)
+Q:domdis	quote	Domestic disinformation from FMI	x1_10-086	batch-2-195	3	quote		word for word inside this row's quotation (DATA table rows) and on its page (DATA table pages)
+R:dragseth	role	Resilience Response Director, Information Integrity, FMI, and Democracy		batch-2-195	3	the list of who the conversation was with	Resilience Response Director, Information Integrity, FMI, and Democracy	people.tsv
+N:dragseth	name	John Dragseth		batch-2-195	3	the list of who the conversation was with	John Dragseth	people.tsv
+R:protentis	role	Democracy and Human Rights Directorate at NSC		batch-2-195	3	the list of who the conversation was with	Democracy and Human Rights Directorate at NSC	people.tsv
+N:protentis	name	Lauren Protentis		batch-2-195	3	the list of who the conversation was with	Lauren Protentis	people.tsv
+Q:scope	quote	How we scope the challenge	x1_10-086	batch-2-195	3	quote		word for word inside this row's quotation (DATA table rows) and on its page (DATA table pages)

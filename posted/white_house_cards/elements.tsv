@@ -1,0 +1,158 @@
+element	card	kind	text	claims
+c1.mast01	1	mast	The USAID Files · In the agency's own files	F:The_USAID_Files_In_the_agency_s_own_file
+c1.pagenum02	1	pagenum	1 / 5	C:cards
+c1.kicker03	1	kicker	12 papers, 12 quotations	C:n_docs C:n_quotes
+c1.headline04	1	headline	The National Security Council keeps turning up in USAID's papers on disinformation	Q:appr Q:fornsc Q:many Q:natsec Q:power
+c1.body05	1	body	NSC	Q:appr
+c1.mark06	1	mark	proposed	G:x1_27-116
+c1.lead07	1	lead	"A Central Asia plan, ""NSC-approved"":"	Q:appr Q:altn
+c1.quote08	1	quote	"""alternative narratives about the United States"""	Q:altn
+c1.source09	1	source	Information Memo: USAID’s Response to Disinformation Across Bureaus, p. 40 · February 7, 2022	T:publication-003 D:feb7
+c1.body10	1	body	Deputies Committee	T:batch-2-066
+c1.mark11	1	mark	proposed	G:x1_03-142
+c1.lead12	1	lead	To decide: whether to	Q:policy
+c1.quote13	1	quote	"""develop a federal policy on information manipulation"""	Q:policy
+c1.mark14	1	mark	proposed	G:x2_03-a015
+c1.lead15	1	lead	Talking points, an example: a campaign in	Q:incl_us
+c1.quote16	1	quote	"""multiple countries including the United States"""	Q:incl_us
+c1.mark17	1	mark	proposed	G:x1_03-223
+c1.lead18	1	lead	"A draft ""(for NSC)"":"	Q:fornsc Q:bracket
+c1.quote19	1	quote	"""[foreign and domestic] engagement at the state and local level"""	Q:bracket
+c1.source20	1	source	Deputies Committee Briefer: USG Efforts to Counter Information Manipulation, pp. 1, 9, 26 · for the meeting of March 1, 2022	T:batch-2-066 D:mar1
+c1.body21	1	body	Sub-IPC	T:publication-046
+c1.mark22	1	mark	proposed	G:x1_22-061
+c1.lead23	1	lead	"Tech companies: after ""many conversations with State and the NSC"", the proposed pilot is"	Q:many Q:phase
+c1.quote24	1	quote	"""Burma and Bangladesh"""	Q:phase
+c1.source25	1	source	Sub-IPC on Tech and Atrocity Prevention: Key Events, p. 14 · January 23, 2023	T:publication-046 D:jan23
+c1.name26	1	name	· Garth Willis, Digital Development Executive Fellow	N:willis R:willis
+c1.body27	1	body	White House/ NSC	W:wh_nsc
+c1.mark28	1	mark	discussed	G:x1_10-086
+c1.lead29	1	lead	A talk about the information integrity process: it	Q:dom_hw
+c1.quote30	1	quote	"""faced domestic headwinds"""	Q:dom_hw
+c1.source31	1	source	IRC Senior Leadership Meeting, p. 3 · May 24, 2023	T:batch-2-195 D:may24
+c1.body32	1	body	White House	Q:partner
+c1.mark33	1	mark	done	G:x1_01-042
+c1.lead34	1	lead	Digital democracy:	Q:partner
+c1.quote35	1	quote	"""USAID partnered with the State Department and White House"""	Q:partner
+c1.source36	1	source	Briefer: Disinformation Spotlight Meeting, p. 9 · June 8, 2023	T:batch-2-011 D:jun8
+c1.name37	1	name	· Vera Zakem, Chief Digital Democracy and Rights Officer	N:zakem23 R:zakem23
+c1.body38	1	body	National Security Council	Q:natsec Q:nsc_b Q:nsc_c
+c1.mark39	1	mark	proposed	G:x1_05-133 G:x1_06-061 G:x1_07-192
+c1.lead40	1	lead	One recommendation in three papers: share information with the National Security Council, to	Q:tailor Q:tailor_b Q:tailor_c
+c1.quote41	1	quote	"""tailor our affirmative messaging"""	Q:tailor Q:tailor_b Q:tailor_c
+c1.source42	1	source	Information Resilience Council: Strategic Communications Campaigns Summary Report (Draft), p. 8; Information Resilience Council: Strategic Communications Campaigns Summary Report, p. 7; Information Memo: IRC Communications Campaigns, with DAPP Queries, p. 11 · October 1, 2024	T:batch-2-095 T:batch-2-103 T:batch-2-126 D:oct1a D:oct1b D:oct1c
+c1.body43	1	body	IPC	T:publication-043
+c1.mark44	1	mark	proposed	G:r1_25-001
+c1.lead45	1	lead	Advice:	Q:fringe_s
+c1.quote46	1	quote	"""fringe outlets could serve as early detection platforms"""	Q:fringe_s
+c1.mark47	1	mark	done	G:x1_25-012
+c1.lead48	1	lead	Messaging:	Q:local
+c1.quote49	1	quote	"""our strategic and local messaging is critical"""	Q:local
+c1.source50	1	source	Summary of Conclusions: Information Integrity and Resilience IPC, USAID Response, pp. 2, 3	T:publication-043
+c1.body51	1	body	NSC	Q:power
+c1.mark52	1	mark	proposed	G:x1_02-012
+c1.lead53	1	lead	South Africa:	Q:narr
+c1.quote54	1	quote	"""counter a narrative that USAID is not focused on sustainability"""	Q:narr
+c1.mark55	1	mark	discussed	G:x2_02-a005
+c1.lead56	1	lead	Same page:	Q:power
+c1.quote57	1	quote	"""the Mission has heard that the NSC has reached out to Power Africa"""	Q:power
+c1.source58	1	source	Disinformation Pilot Campaigns Concept Note, p. 6	T:batch-2-024
+c1.body59	1	body	White House, IPC	Q:wh_tie Q:ipc24
+c1.mark60	1	mark	done	G:x1_24-072
+c1.lead61	1	lead	On its own card: the e-mail ·	Q:wh_tie
+c1.source62	1	source	You May Be Interested, p. 1 · October 7, 2022	T:publication-038 D:oct7
+c1.mark63	1	mark	done	G:x1_24-001
+c1.lead64	1	lead	On its own card: the answer ·	Q:ipc24
+c1.source65	1	source	MDM Response to February 2022 Disinformation Memo, p. 1 · October 31, 2022	T:publication-024 D:oct31
+c1.key66	1	key	Done: shown done or under way. Proposed: a plan, draft or recommendation. Discussed: raised or briefed, no USAID action shown.	F:Done_shown_done_or_under_way_Proposed_a_
+c1.foot67	1	foot	Source: the 459 files usaid.gov posted as the USAID Files (data release v1.2). USAID's papers, not the White House's. Word for word.	C:n_files F:Source_the_n_files_files_usaid_gov_poste
+c2.mast01	2	mast	The USAID Files · In the agency's own files	F:The_USAID_Files_In_the_agency_s_own_file
+c2.pagenum02	2	pagenum	2 / 5	C:cards
+c2.kicker03	2	kicker	The briefer for the Deputies Committee meeting of March 1, 2022	D:mar1
+c2.headline04	2	headline	"USAID's talking points float a fourth prong, for information that ""inherently crosses categories"". Their example: a campaign in ""multiple countries including the United States"""	Q:crosses Q:incl_us Q:decide Q:separate Q:prong Q:organic
+c2.label05	2	label	What the meeting was to decide	Q:decide Q:separate
+c2.who06	2	who	The paper is for 	Q:decide Q:separate
+c2.name07	2	name	Isobel Coleman, Deputy Administrator	N:coleman R:coleman
+c2.who08	2	who	. To chair: 	Q:decide Q:separate
+c2.name09	2	name	Jon Finer, Principal Deputy National Security Advisor	N:finer R:finer
+c2.who10	2	who	, and 	Q:decide Q:separate
+c2.name11	2	name	Dr. Liz Sherwood-Randall, Homeland Security Advisor	N:sherwood R:sherwood
+c2.who12	2	who	.	Q:decide Q:separate
+c2.quote13	2	quote	"""Deputies will decide whether to develop a federal policy on information manipulation, focused on three primary lines of effort"""	Q:decide
+c2.note14	2	note	What USAID wanted from it:	Q:separate
+c2.quote15	2	quote	"""support a new policy, but ensure it accommodates a reasonable separation between foreign and domestic work"""	Q:separate
+c2.source16	2	source	Deputies Committee Briefer: USG Efforts to Counter Information Manipulation, p. 1 · for the meeting of March 1, 2022	T:batch-2-066 D:mar1
+c2.grade17	2	grade	In the record: proposed.	G:x1_03-142
+c2.label18	2	label	The talking points, eight pages on	Q:prong Q:organic
+c2.who19	2	who	What USAID was to suggest:	Q:prong Q:organic
+c2.quote20	2	quote	"""adding a fourth, cross-cutting prong to focus on mis-, dis-, and mal-information (MDM) that inherently crosses categories"""	Q:prong
+c2.quote21	2	quote	"""An information campaign that arises organically in multiple countries including the United States"""	Q:organic
+c2.source22	2	source	Deputies Committee Briefer: USG Efforts to Counter Information Manipulation, p. 9 · for the meeting of March 1, 2022	T:batch-2-066 D:mar1
+c2.grade23	2	grade	In the record: proposed.	G:x2_03-a015
+c2.limit24	2	limit	"A later paper says what became of it: the draft memorandum ""failed to square the challenges of domestic vs. foreign disinformation"", and ""The Suite pulled it down, used the planned DC instead for an open-ended discussion of the issue"" (MDM Response to February 2022 Disinformation Memo, p. 1 · October 31, 2022; on its own card)."	Q:square Q:suite T:publication-024 D:oct31 Q:prong Q:organic
+c2.foot25	2	foot	Source: the 459 files usaid.gov posted as the USAID Files (data release v1.2). USAID's papers, not the White House's. Word for word.	C:n_files F:Source_the_n_files_files_usaid_gov_poste
+c3.mast01	3	mast	The USAID Files · In the agency's own files	F:The_USAID_Files_In_the_agency_s_own_file
+c3.pagenum02	3	pagenum	3 / 5	C:cards
+c3.kicker03	3	kicker	From the IPC paper on information integrity	T:publication-043
+c3.headline04	3	headline	"USAID's advice: ""fringe outlets could serve as early detection platforms"""	Q:fringe_s Q:fringe_src Q:under Q:fringe
+c3.label05	3	label	On rating a narrative by its reach	Q:fringe_src Q:under Q:fringe
+c3.who06	3	who	"The paper is headed ""USAID’s Responses to the NSC"". The points of contact: "	W:responses Q:fringe_src Q:under Q:fringe
+c3.name07	3	name	Vera Zakem, USAID DDI / DRG	N:zakem22 R:zakem22
+c3.who08	3	who	, and 	Q:fringe_src Q:under Q:fringe
+c3.name09	3	name	Johnny Walsh, USAID DDI / DRG	N:walsh43 R:walsh43
+c3.who10	3	who	.	Q:fringe_src Q:under Q:fringe
+c3.quote11	3	quote	"""fringe outlets and websites are likely to be the source of conspiracy theories and narratives that can trigger a wider and more viral response"""	Q:fringe_src
+c3.quote12	3	quote	"""narratives with low reach or only resonating on fringe outlets should not be underestimated"""	Q:under
+c3.quote13	3	quote	"""fringe outlets could serve as early detection platforms and therefore may warrant more attention"""	Q:fringe
+c3.source14	3	source	Summary of Conclusions: Information Integrity and Resilience IPC, USAID Response, p. 2	T:publication-043
+c3.grade15	3	grade	In the record: proposed.	G:r1_25-001
+c3.limit16	3	limit	"The point USAID is answering is about ""campaigns by foreign state and non-state actors""."	W:foreign Q:fringe_src Q:under Q:fringe
+c3.foot17	3	foot	Source: the 459 files usaid.gov posted as the USAID Files (data release v1.2). USAID's papers, not the White House's. Word for word.	C:n_files F:Source_the_n_files_files_usaid_gov_poste
+c4.mast01	4	mast	The USAID Files · In the agency's own files	F:The_USAID_Files_In_the_agency_s_own_file
+c4.pagenum02	4	pagenum	4 / 5	C:cards
+c4.kicker03	4	kicker	The e-mails of December 2022 and January 2023	D:jan23 D:dec9 D:dec13
+c4.headline04	4	headline	"A plan to engage tech companies, after ""many conversations with State and the NSC"". The proposed pilot: Burma and Bangladesh"	Q:many Q:tasked Q:pushed Q:process Q:attn Q:vision Q:pilot
+c4.label05	4	label	Who set the task	Q:tasked Q:pushed
+c4.name06	4	name	Garth Willis, Digital Development Executive Fellow	N:willis R:willis
+c4.who07	4	who	, to colleagues across USAID:	Q:tasked Q:pushed
+c4.quote08	4	quote	"""We have been tasked to send this list to the White House by COB on Tuesday 12/13."""	Q:tasked
+c4.quote09	4	quote	"""Both State and USAID pushed back that this is unreasonable, but the deadline was set for us."""	Q:pushed
+c4.source10	4	source	Sub-IPC on Tech and Atrocity Prevention: Key Events, p. 1 · December 9, 2022	T:publication-046 D:dec9
+c4.grade11	4	grade	In the record: done.	G:x1_22-060
+c4.label12	4	label	What the plan is	Q:process Q:attn
+c4.name13	4	name	Garth Willis, Digital Development Executive Fellow	N:willis R:willis
+c4.who14	4	who	, to colleagues across USAID:	Q:process Q:attn
+c4.quote15	4	quote	"""put in place a process to coordinate Tech companies with relevant USG Bureaus/Agencies/Departments in advance of a potential event to mitigate harm"""	Q:process
+c4.quote16	4	quote	"""This is an opportunity to get the attention of tech companies"""	Q:attn
+c4.source17	4	source	Sub-IPC on Tech and Atrocity Prevention: Key Events, p. 12 · December 13, 2022	T:publication-046 D:dec13
+c4.grade18	4	grade	In the record: proposed.	G:x1_22-061
+c4.label19	4	label	Where it would start	Q:vision Q:pilot
+c4.name20	4	name	Garth Willis, Digital Development Executive Fellow	N:willis R:willis
+c4.who21	4	who	, to 	Q:vision Q:pilot
+c4.name22	4	name	Michael Chelius, Division Chief, Democracy/Governance and Peace/Security (DGPS) Division, USAID Asia Bureau	N:chelius R:chelius
+c4.who23	4	who	:	Q:vision Q:pilot
+c4.quote24	4	quote	"""After many conversations with State and the NSC we were able to pare down the NSC vision to have a much longer list of countries for the pilot phase to 2-4 countries"""	Q:vision
+c4.quote25	4	quote	"""two countries that would work well for the pilot phase are Burma and Bangladesh"""	Q:pilot
+c4.source26	4	source	Sub-IPC on Tech and Atrocity Prevention: Key Events, p. 14 · January 23, 2023	T:publication-046 D:jan23
+c4.grade27	4	grade	In the record: proposed.	G:x1_22-061
+c4.limit28	4	limit	Subject to the agreement of USAID's bureaus and missions, the page says. Its stated aim is preventing atrocities.	Q:vision Q:pilot
+c4.foot29	4	foot	Source: the 459 files usaid.gov posted as the USAID Files (data release v1.2). USAID's papers, not the White House's. Word for word.	C:n_files F:Source_the_n_files_files_usaid_gov_poste
+c5.mast01	5	mast	The USAID Files · In the agency's own files	F:The_USAID_Files_In_the_agency_s_own_file
+c5.pagenum02	5	pagenum	5 / 5	C:cards
+c5.kicker03	5	kicker	IRC Senior Leadership Meeting, May 24, 2023	D:may24
+c5.headline04	5	headline	"The information integrity process ""faced domestic headwinds"", say USAID's notes. And the focus shifted to foreign malign influence"	Q:dom_hw Q:two Q:headwinds Q:shift Q:domdis
+c5.label05	5	label	In USAID's notes of a meeting	Q:two Q:headwinds Q:shift Q:domdis
+c5.who06	5	who	"Under ""White House/ NSC Conversation with"": "	W:wh_nsc Q:two Q:headwinds Q:shift Q:domdis
+c5.name07	5	name	John Dragseth, Resilience Response Director, Information Integrity, FMI, and Democracy	N:dragseth R:dragseth
+c5.who08	5	who	, and 	Q:two Q:headwinds Q:shift Q:domdis
+c5.name09	5	name	Lauren Protentis, Democracy and Human Rights Directorate at NSC	N:protentis R:protentis
+c5.who10	5	who	.	Q:two Q:headwinds Q:shift Q:domdis
+c5.quote11	5	quote	"""Two processes: Information Integrity and Resilience, and Foreign Malign Influences"""	Q:two
+c5.quote12	5	quote	"""IIR process faced domestic headwinds"""	Q:headwinds
+c5.quote13	5	quote	"""In the last six months, shift away from IIR, and more towards FMI and what they are doing in the information space"""	Q:shift
+c5.note14	5	note	"Under ""How we scope the challenge"":"	Q:scope Q:domdis
+c5.quote15	5	quote	"""Domestic disinformation from FMI"""	Q:domdis
+c5.source16	5	source	IRC Senior Leadership Meeting, p. 3 · May 24, 2023	T:batch-2-195 D:may24
+c5.grade17	5	grade	In the record: discussed.	G:x1_10-086
+c5.limit18	5	limit	IIR and FMI are short for the two processes. The notes are USAID's; these lines name no speaker.	Q:two Q:headwinds Q:shift Q:domdis
+c5.foot19	5	foot	Source: the 459 files usaid.gov posted as the USAID Files (data release v1.2). USAID's papers, not the White House's. Word for word.	C:n_files F:Source_the_n_files_files_usaid_gov_poste

@@ -1,0 +1,30 @@
+id	kind	value	row	document	page	page_source	header_line	nature	split	basis
+S:sb	scene	internal memo		publication-024	1			report	no	scenes.tsv: what the scene's words are (nature) and whether the row's platforms fit is split
+F:label.1.sb	fixed	USAID's answer to the Administrator								story.tsv
+R:p_zakem:a	role	USAID head of Information Resilience and DRG Senior Advisor		publication-024:1			Vera Zakem, USAID head of Information Resilience and DRG Senior Advisor			"NAMES_HELD.tsv: publication-024 p. 1 (text layer; the line ""Drafter:"" of the answer dated 10/31/2022)"
+N:Vera_Zakem	name	Vera Zakem								NAMES_HELD.tsv print_name yes
+D:sb	date	2022-10-31		publication-024	1		DATE: 10/31/2022			the date printed in the header line of the message quoted
+Q:sb.t	quote	Response to Administrator's October 30, 2022 Questions Regarding USAID response to disinformation efforts across bureaus		publication-024	1	text layer		report	no	word for word from the page (data repository, table pages)
+T:publication-024	title	MDM Response to February 2022 Disinformation Memo		publication-024						documents.title_on_usaid_gov
+Q:sb.q	quote	Whatever happened to NSM?		publication-024	1	text layer		report	no	word for word from the page (data repository, table pages)
+Q:sb.a	quote	This IPC met an untimely end earlier this year, when the draft NSM it produced failed to square the challenges of domestic vs. foreign disinformation. The Suite pulled it down, used the planned DC instead for an open-ended discussion of the issue, and NSC is just now preparing to reboot the process in the next month, with a focus exclusively on disinformation abroad.		publication-024	1	text layer		report	no	word for word from the page (data repository, table pages)
+Q:sb.p	quote	the draft NSM it produced		publication-024	1	text layer		report	no	word for word from the page (data repository, table pages)
+Q:sb.s	quote	The Suite		publication-024	1	text layer		report	no	word for word from the page (data repository, table pages)
+F:no_grade	fixed	Not graded: these words are in no row of the data release.								company.json no_grade_line
+Q:sb.n	quote	is developing a National Security Memorandum on how to respond to disinformation	x1_24-001	publication-024	1	OCR of page image; the quoted words were read against the page image		report	no	word for word from the page (data repository, table pages)
+F:limit.1.sb	fixed	NSM: a National Security Memorandum, spelled out on the same page in the passage it shows as an image under the question: the committee {q:sb.n}.								story.tsv
+S:sw	scene	internal memo	x1_24-002	publication-024	1			done	no	scenes.tsv: what the scene's words are (nature) and whether the row's platforms fit is split
+F:label.1.sw	fixed	USAID's own part, in the same answer								story.tsv
+R:p_walsh:a	role	Deputy Assistant Administrator for Democracy, Human Rights, and Governance		publication-187:2			Deputy Assistant Administrator for Democracy, Human Rights, and Governance			NAMES_HELD.tsv: publication-187 p. 2 (text layer; the signature of the e-mail of January 6, 2022); this page prints no title
+N:Johnny_Walsh	name	Johnny Walsh								NAMES_HELD.tsv print_name yes
+D:sw	date	2022-10-31	x1_24-002	publication-024	1		DATE: 10/31/2022			the date printed in the header line of the message quoted
+T:publication-187	title	Re: Meeting with Meta today		publication-187						documents.title_on_usaid_gov
+Q:sw.a	quote	Vera Zakem and Johnny Walsh are attending; on October 27th, they met with Rob Bershinski and Caitlin Durkovich, the new Deputy Homeland Security Advisor	x1_24-002	publication-024	1	text layer		done	no	word for word from the page (data repository, table pages)
+G:sw	grade	done	x1_24-002	publication-024	1					the row's grade in the data repository (rows.grade), in plain words
+N:Rob_Bershinski	name	Rob Bershinski								NAMES_HELD.tsv print_name yes
+F:limit.1.sw	fixed	The page prints no title for Rob Bershinski.								story.tsv
+F:quote_key	fixed	Each quotation is word for word from its page. An orange bar marks words written at USAID; a grey bar, words written by others.								company.json
+Q:sb.h	quote	failed to square the challenges of domestic vs. foreign disinformation		publication-024	1	text layer		report	no	word for word from the page (data repository, table pages)
+C:all_files	count	459								the number of lines of the data repository's table documents
+F:foot	fixed	Source: the {all} files usaid.gov posted as the USAID Files (data release v1.2). Quotations are word for word; each carries its file, page and the date its page prints.								company.json
+F:masthead	fixed	The USAID Files · In the agency's own files								company.json

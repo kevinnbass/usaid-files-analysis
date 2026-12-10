@@ -1,0 +1,30 @@
+path	sha256	what it is
+REPRODUCE.md	8a3a63633188f90ad26f898677b8aa4e0fabcbece829482d695babd8030f03ed	how to make the pictures again and check every element
+RUN.txt	4ecbd710bcb639ed3b6febc3f2abfe658ff510adc310d81c3a9247232bdd46c1	written by the trial at this place, posted/gdi_cards/, on copies of release analysis-v1.13 and release data-v1.2 under env -i (the project's scripts/trial_posted_pack.py)
+RUN.pack-trial.txt	fd826e7a3374e3439929ec36b1a1f47f8735f49f1c9610c7c0bdd94fa1be0384	the trial record the pack was handed over with (its RUN.txt), kept beside the trial at this place: the trial of REPRODUCE.md on a copy of this pack alone
+build/EXPECTED.sha256	b9c91f11a6423890393ce4c1e58b089c515aa1de46890b5ec3656671eff31c89	the files the command must write, with their sha256
+build/INPUTS.tsv	7912de3c1b6a899d2f57829bf0a9290a697a0e2996443ebca46672a830f38670	every input with its sha256
+build/build_gdi_cards.py	ea0d003bff3c6d976ca69e58808bad3ff38b9fae63d69bacbcfcedbec62ba70c	the card builder
+build/capture_gdi_cards.py	1f5515dcc8b0e8c488dbb275dc9a845c146194cdc067419e70b30bb575dca203	the browser capture of the Meta cards, unchanged
+build/power_style.py	5f22510a624210c0854bbe660d4113d4e8618fa879918650c77d32647cd263b8	the fonts and CSS of the Power and Meta cards, unchanged
+check_figure.py	046ebbcb59a83c8ed0b2b0558dafdd9254d7c039fa492b287db89935b6c1a1a5	the check of every element, with its controls
+claims.tsv	0471559b84097e7ca75efb3add4a7ce2caa5760293870863d47a71e19f3d5d73	every claim, with its passage, file and page
+data/company.json	57a5350a7c7612963a5148d82222c022d3f8afebdb90260f6efb15a75c6d579e	the names, roles and lists the build and the check use
+data/dates.tsv	01e9edf161c53e5c97b9ccf23986bf03555cf3d41a480a520dd246f376105bf6	every date drawn, as printed
+data/passages.tsv	897023e70a0ea84e1d180d33b3813ea0f26ddaefaa8964f69d35b79c2237543a	the checked passages drawn
+data/quotes.tsv	6d6057c23d12c7182cea86e4fdd843918d74310eeb4d2a735c5feae456589522	every quotation and its passage
+data/scenes.tsv	8868428061f848e71936143e801a88f6977858433b7ba13233e99aebc18fedc5	the scenes and whose act each is
+data/story.tsv	3ecb4db4a4aedaef73f8584fbeffe4ebea0e533c264a30242765cf41cf64f2d4	the cards' specification
+elements.tsv	c14377be13116e2bb277e0da9764c02b1c096f33c86f3311b031f3d9df6e88e0	every string drawn, with its claims
+gdi_card_01.png	0cb2b720104af85779b6777a602fc833cbd6657e56ddecf0ede9834302a6776b	a card, as the build draws it
+gdi_card_02.png	7a41227179246465f3c373eb0a86c403fc9aead5955f5ad73a756aa726e7af09	a card, as the build draws it
+gdi_card_03.png	1252bfc5d30b6cad6ba64c60c800c331b93a5e9971a8cd64f7e8a58236a972d2	a card, as the build draws it
+gdi_card_04.png	d414f166bc200dcf6b2c68c370da1955bc252b11ba8d2605ef587862830c068f	a card, as the build draws it
+gdi_card_05.png	51553717128d60cbe35b0de844c41e1651edbb2ffd7a33cf789ee81fde04e0fc	a card, as the build draws it
+gdi_card_06.png	e3d1f6e9448aba3affee422a4b2626d7dcf8a510ee052b8ac39ca0a6c7921d94	a card, as the build draws it
+gdi_card_07.png	314e0b706bd94a4188a1e226c14910638497c208ed10488d303b0636b6a72660	a card, as the build draws it
+gdi_card_08.png	ad3ec88d416dcf5f2172c22074b8692302ebffc966efd3b165a02b003ab561d2	a card, as the build draws it
+gdi_card_09.png	1cc5612e363cc27ea256f5e42c4ddf81af78ccf1e9dde495404772eb87bac7ba	a card, as the build draws it
+gdi_card_10.png	fd7031953c7943a8652361eb7090103a5a67d57afed76d82dbfab224e8272e19	a card, as the build draws it
+gdi_card_11.png	78fe6b8ba671dfb5cadea131d7ed689d4b8646eea334b1b294baa935d252a0c1	a card, as the build draws it
+gdi_cards_all_in_one.png	22322bffcb0710a302cf861feee9c5349ec83ed7f209c218b8147e0acb0bf3e1	the cards one under the other
