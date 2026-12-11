@@ -1,0 +1,20 @@
+path	sha256	what it is
+REPRODUCE.md	2c1936e5b8d214e9c79c78afb0e07948067a80364a1e7d75e60e4e8c55052201	how to make the picture again and check every element; what the pages do not say
+RUN.txt	d4a8e6811f3be5accf6139277412224c552d1f937b064c477ea1ea4e1f10f1ea	the trial of REPRODUCE.md on a copy of this pack alone
+build/EXPECTED.sha256	ba2cbb0f53e69e307b6e4617d750c50f87a5fc03d47a85c3ef7cffd56480cf8b	the files the command must write, with their sha256
+build/INPUTS.tsv	a62500700b85c95fb1147ecccd6f448ba237e7b2121afc0411adc85dcc37981f	every input with its sha256
+build/build_cards.py	296340cad525d1067e41eb6c8480a24480ab92044d0b2ec0d70fad93cf99dc7a	draws the card
+build/capture_cards.py	7517e1d69b4506dc505d3f081890117ac2b1776a8d7d64a948db6ca747608d7b	the browser capture
+build/power_style.py	5f22510a624210c0854bbe660d4113d4e8618fa879918650c77d32647cd263b8	the fonts
+check_figure.py	722cf53740a0d2b44a01ea1980f1b3f85521760445ee202d425f5e5eb65427b0	checks every element
+claims.tsv	d24a4c737e37c645eaa4c8314f0522e8b93e8f33e556d85b5cc5c1870636ae75	one line per claim
+data/card_words.tsv	bd814c7ba226c1f3bf786c34d4c01b7ffdc6dbc2a7f563922e86b746ec3bdc13	what the pages say where the card uses its own words
+data/cards.json	cd8cb993c60572209cd404c2604aa59b1ed2770735ae5b78f297ba003ce5f549	the card's specification
+data/drawn_in_part.tsv	de22af88d196b0688107a3781d4411d654a3ad884762513a8a4a2cc8f8df95f4	the line drawn in part, and the words it leaves out
+data/lines.tsv	07bd4864c0338b3bfe8a34c46aa790dde66079a990524425552a0ffe648b9e2a	every line the quotations are taken from, as the check of this file prints it, with its page
+data/page_words.tsv	0ec232b5a018aa3a5924a960968ab291285f6db9a67f6512bfe4e98a3cca1af4	the two headings drawn ("HYGIENE"; "Talking points for the committee folks")
+data/people.tsv	41b37d70b5410ad20c673866468f562ec7d344d3c449d8d0dd02e1192b933d5b	the name and title, as p. 7 prints them (and p. 4, an image page)
+data/quotes.tsv	15bd1919e44eb9e4bc7c5dd3cb13c95d3d7089e5f246d87853cd670c1ac5f102	every quotation, its line, page and whose words
+data/rows.tsv	f25c971fb5110747b7cb4a32b2f5a296bc09e88055d527e8c59982fad54213aa	checked passages the card quotes (none: every quotation is page words of data/lines.tsv)
+elements.tsv	842b8440f00ad15fcb41111266cd22c9477f70a5401e8de868412bea666ed61b	every string drawn
+hygiene_notes_card_01.png	f1d9a525b4222cc0d2abce87548ac121aa1a28d863e8129efccd3c9b28e86518	the card

@@ -1,0 +1,11 @@
+qid	source	kind	document	page	whose	text
+foia	L11	line	publication-123	7	presentation_notes_chioma_ayogu	Write emails and gchats as if you expect them to get FOIA’d or requested by the Hill.
+wapo	L02	line	publication-123	6	presentation_notes_chioma_ayogu	Keep it factual. Keep it out of the Washington Post.
+disc	DISC	line	publication-123	7	presentation_notes_chioma_ayogu	Remember there are some exceptions, but the default is disclosure.
+view	L04	line	publication-123	6	presentation_notes_chioma_ayogu	Due to first amendment legal considerations, any USAID work in this space must be viewpoint neutral.
+bad	L05	line	publication-123	6	presentation_notes_chioma_ayogu	People are allowed to say bad things about USAID and its work.
+lens	L21	line	publication-123	17	notes_writer_not_printed	In short, USAID should continue to exercise appropriate caution in how it engages with tech companies. Put your FOIA+ or litigation lens on.
+jord	L29	line	publication-123	19	notes_writer_not_printed	The oversight request from Jordan has been picked up by the Washington Post (9/23 article) and a few other news outlets.
+test	L25	line	publication-123	19	notes_writer_not_printed	Only write things that pass the Washington Post Test
+phone	L26	line	publication-123	19	notes_writer_not_printed	If in doubt, pick up the phone.
+flags	L27	line	publication-123	19	notes_writer_not_printed	Be precise about language. Avoid language that might raise red flags (e.g., influence, change, shape)

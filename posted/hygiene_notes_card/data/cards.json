@@ -1,0 +1,192 @@
+{
+ "mast": "The USAID Files · Content moderation",
+ "kicker": [
+  "kick",
+  "A USAID notes file on content moderation, the injunction and the Hill"
+ ],
+ "headline": [
+  "head",
+  "The \"Washington Post Test\": what a USAID notes file says about writing things down",
+  [
+   "test"
+  ]
+ ],
+ "foot": "Source: the files usaid.gov posted as the USAID Files, quoted word for word; each line names its file and page.",
+ "key": [
+  [
+   "key",
+   "No page shows which of these lines were spoken or sent. The file prints no author line and no date of its own."
+  ]
+ ],
+ "type_px": {
+  "quote": 19.5,
+  "big": 38,
+  "small": 16.5,
+  "who": 15.5,
+  "source": 13,
+  "box": 18,
+  "headline": 34,
+  "kicker": 14
+ },
+ "red": "test",
+ "must": [
+  "view",
+  "disc"
+ ],
+ "line5": [],
+ "p10": [],
+ "rows": [
+  {
+   "box": [
+    "box1",
+    "A list headed \"HYGIENE\"",
+    [
+     "hyg"
+    ]
+   ],
+   "tone": "list",
+   "who": [
+    "who1",
+    [
+     [
+      "k",
+      "The notes; writer not printed. A few lines above the list:"
+     ]
+    ]
+   ],
+   "items": [
+    [
+     "q",
+     "jord",
+     "small"
+    ],
+    [
+     "q",
+     "test",
+     "big"
+    ],
+    [
+     "q",
+     "phone",
+     "big"
+    ],
+    [
+     "q",
+     "flags"
+    ]
+   ],
+   "src": [
+    [
+     "publication-123",
+     "19"
+    ]
+   ]
+  },
+  {
+   "box": [
+    "box2",
+    "A lawyer's notes for a presentation",
+    []
+   ],
+   "tone": "pres",
+   "who": [
+    "who2",
+    [
+     [
+      "p",
+      "ayogu"
+     ],
+     [
+      "k",
+      ", USAID, as the notes introduce the speaker"
+     ]
+    ]
+   ],
+   "items": [
+    [
+     "q",
+     "wapo",
+     "big"
+    ],
+    [
+     "q",
+     "foia"
+    ],
+    [
+     "q",
+     "disc"
+    ]
+   ],
+   "src": [
+    [
+     "publication-123",
+     "6-7"
+    ]
+   ]
+  },
+  {
+   "box": [
+    "box3",
+    "Talking points",
+    []
+   ],
+   "tone": "notes",
+   "who": [
+    "who3",
+    [
+     [
+      "k",
+      "Under the heading \"Talking points for the committee folks\"; writer not printed"
+     ]
+    ],
+    [
+     "tpcf"
+    ]
+   ],
+   "items": [
+    [
+     "q",
+     "lens"
+    ]
+   ],
+   "src": [
+    [
+     "publication-123",
+     "16-17"
+    ]
+   ]
+  },
+  {
+   "box": [
+    "box4",
+    "The same notes",
+    []
+   ],
+   "tone": "limit",
+   "who": [
+    "who4",
+    [
+     [
+      "k",
+      "What the same presentation notes say USAID may not do:"
+     ]
+    ]
+   ],
+   "items": [
+    [
+     "il",
+     [
+      "view",
+      "bad"
+     ]
+    ]
+   ],
+   "src": [
+    [
+     "publication-123",
+     "6"
+    ]
+   ]
+  }
+ ]
+}

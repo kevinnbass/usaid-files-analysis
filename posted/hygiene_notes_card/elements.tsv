@@ -1,0 +1,30 @@
+element	card	kind	text	claims	waiting	whose_words
+c1.mast01	1	mast	The USAID Files · Content moderation	F:The_USAID_Files_Content_moderation		
+c1.kicker02	1	kicker	A USAID notes file on content moderation, the injunction and the Hill	K:kick		
+c1.headline03	1	headline	"The ""Washington Post Test"": what a USAID notes file says about writing things down"	K:head Q:test		
+c1.box04	1	box	"A list headed ""HYGIENE"""	K:box1 W:hyg		
+c1.cardwords05	1	cardwords	The notes; writer not printed. A few lines above the list:	K:who1		
+c1.quote06	1	quote	"""The oversight request from Jordan has been picked up by the Washington Post (9/23 article) and a few other news outlets."""	Q:jord		notes_writer_not_printed
+c1.quote07	1	quote	"""Only write things that pass the Washington Post Test"""	Q:test		notes_writer_not_printed
+c1.quote08	1	quote	"""If in doubt, pick up the phone."""	Q:phone		notes_writer_not_printed
+c1.quote09	1	quote	"""Be precise about language. Avoid language that might raise red flags (e.g., influence, change, shape)"""	Q:flags		notes_writer_not_printed
+c1.source10	1	source	Injunction and Content Moderation Talking points for the committee folks, p. 19	T:publication-123		
+c1.box11	1	box	A lawyer's notes for a presentation	K:box2		
+c1.name12	1	name	Chioma Ayogu,	N:ayogu		
+c1.role13	1	role	acting Assistant General Counsel for Africa	R:ayogu		
+c1.cardwords14	1	cardwords	, USAID, as the notes introduce the speaker	K:who2		
+c1.quote15	1	quote	"""Keep it factual. Keep it out of the Washington Post."""	Q:wapo		presentation_notes_chioma_ayogu
+c1.quote16	1	quote	"""Write emails and gchats as if you expect them to get FOIA’d or requested by the Hill."""	Q:foia		presentation_notes_chioma_ayogu
+c1.quote17	1	quote	"""Remember there are some exceptions, but the default is disclosure."""	Q:disc		presentation_notes_chioma_ayogu
+c1.source18	1	source	Injunction and Content Moderation Talking points for the committee folks, pp. 6-7	T:publication-123		
+c1.box19	1	box	Talking points	K:box3		
+c1.cardwords20	1	cardwords	"Under the heading ""Talking points for the committee folks""; writer not printed"	K:who3 W:tpcf		
+c1.quote21	1	quote	"""In short, USAID should continue to exercise appropriate caution in how it engages with tech companies. Put your FOIA+ or litigation lens on."""	Q:lens		notes_writer_not_printed
+c1.source22	1	source	Injunction and Content Moderation Talking points for the committee folks, pp. 16-17	T:publication-123		
+c1.box23	1	box	The same notes	K:box4		
+c1.cardwords24	1	cardwords	What the same presentation notes say USAID may not do:	K:who4		
+c1.quote25	1	quote	"""Due to first amendment legal considerations, any USAID work in this space must be viewpoint neutral."""	Q:view		presentation_notes_chioma_ayogu
+c1.quote26	1	quote	"""People are allowed to say bad things about USAID and its work."""	Q:bad		presentation_notes_chioma_ayogu
+c1.source27	1	source	Injunction and Content Moderation Talking points for the committee folks, p. 6	T:publication-123		
+c1.key28	1	key	No page shows which of these lines were spoken or sent. The file prints no author line and no date of its own.	K:key		
+c1.foot29	1	foot	Source: the files usaid.gov posted as the USAID Files, quoted word for word; each line names its file and page.	F:Source_the_files_usaid_gov_posted_as_the		
