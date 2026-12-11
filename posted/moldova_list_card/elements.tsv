@@ -1,0 +1,56 @@
+element	card	kind	text	claims	waiting	whose_words
+c1.mast01	1	mast	The USAID Files · USAID and Meta	F:The_USAID_Files_USAID_and_Meta		
+c1.kicker02	1	kicker	Meta's trusted partner program and a list from Moldova, 2022	K:kick		
+c1.headline03	1	headline	The question on the trusted list from the Moldova mission, and what the files print before and after it	K:head		
+c1.date04	1	date	March 15, 2022	D:d0315		
+c1.name05	1	name	Sandra Luff	N:luff		
+c1.cardwords06	1	cardwords	, from an fb.com address, to 	K:w0315		
+c1.name07	1	name	Johnny Walsh,	N:walsh		
+c1.role08	1	role	Deputy Assistant Administrator for Democracy, Human Rights, and Governance	R:walsh		
+c1.cardwords09	1	cardwords	, USAID	K:w0315		
+c1.quote10	1	quote	"""Apologies for the delay in getting back to you on the Trusted Partners program and how we might involve USAID in its expansion."""	Q:luff		meta_email
+c1.cardwords11	1	cardwords	From the program's one-pager, pasted into the same e-mail:	K:onepager		
+c1.quote12	1	quote	"""Trusted Partners are under no obligation to report to Facebook."""	Q:lim_a		meta_onepager
+c1.quote13	1	quote	"""When Trusted Partners do report, we will only remove the content and accounts that are in violation of our Community Standards."""	Q:lim_b		meta_onepager
+c1.source14	1	source	Re: Trusted Partners, pp. 5-7	T:publication-211		
+c1.date15	1	date	Oct. 28, 2022	D:d1028n		
+c1.cardwords16	1	cardwords	Notes of USAID's IRC External Engagement Subgroup; among those attending, 	K:w1028n		
+c1.name17	1	name	Vera Zakem	N:zakem124		
+c1.quote18	1	quote	"""As an example, we worked with the Moldova mission to come up with a list of trusted organizations—media and others—"""	Q:notes_a		usaid_notes
+c1.quote19	1	quote	"""that have been vetted by the interagency that can be passed to Meta."""	Q:notes_b		usaid_notes
+c1.source20	1	source	IRC External Engagement Subgroup Meeting Notes (Draft), p. 1	T:batch-2-124		
+c1.date21	1	date	Oct. 28, 2022	D:d1028e		
+c1.name22	1	name	Vera Zakem,	N:zakem190		
+c1.role23	1	role	Senior Technology and Democracy Advisor	R:zakem190		
+c1.cardwords24	1	cardwords	, USAID, to 	K:w1028e		
+c1.name25	1	name	Brian Rice	N:rice		
+c1.cardwords26	1	cardwords	 of Meta	K:w1028e		
+c1.quote27	1	quote	"""Did anything ever result from us forwarding the trusted list from our Moldova mission to you guys?"""	Q:ask		usaid_email
+c1.source28	1	source	Re: Meta Eastern Europe contact, pp. 2-3	T:publication-190		
+c1.date29	1	date	Oct. 31, 2022	D:d1031		
+c1.name30	1	name	Brian Rice	N:rice		
+c1.cardwords31	1	cardwords	 of Meta, answering on the same page	K:w1031		
+c1.quote32	1	quote	"""And let me dig in on the trusted list —I know the team was planning to go to work there."""	Q:dig		meta_email
+c1.source33	1	source	Re: Meta Eastern Europe contact, p. 2	T:publication-190		
+c1.date34	1	date	Dec. 8, 2022	D:d1208		
+c1.name35	1	name	Vera Zakem,	N:zakem114		
+c1.role36	1	role	Senior Technology and Democracy Advisor	R:zakem114		
+c1.cardwords37	1	cardwords	, USAID, answering 	K:w1208		
+c1.name38	1	name	Luis Azurduy,	N:azurduy		
+c1.role39	1	role	Team Lead, Democracy, Human Rights and Governance	R:azurduy		
+c1.cardwords40	1	cardwords	, USAID, on a meeting with Meta	K:w1208		
+c1.quote41	1	quote	"""Meta has accepted a number of organizations from Moldova into its trusted partner program separate to fact checking so worth exploring that."""	Q:acc		usaid_email
+c1.quote42	1	quote	"""I don't think they do it for most countries."""	Q:most		usaid_email
+c1.quote43	1	quote	"""We should develop a criteria across the globe of countries we might want to propose, of course including LAC!"""	Q:crit		usaid_email
+c1.source44	1	source	Fwd: From the WWU, pp. 1-2	T:publication-114		
+c1.date45	1	date	Dec. 17, 2022	D:d1217		
+c1.name46	1	name	Vera Zakem,	N:zakem099		
+c1.role47	1	role	Chief Digital Democracy and Rights Officer	R:zakem099		
+c1.cardwords48	1	cardwords	, USAID, to USAID colleagues: questions for a call with Meta	K:w1217		
+c1.quote49	1	quote	"""Moldova: Now that our vetted organizations are in your trusted partner program, what does this mean? Is there a POC for them?"""	Q:q17a		usaid_email
+c1.quote50	1	quote	"""Do they get priority escalation? Will you be monitoring and/or addressing any issues that arise in any specific way?"""	Q:q17b		usaid_email
+c1.cardwords51	1	cardwords	Meta's answers to these questions are not in this file.	K:noanswer		
+c1.source52	1	source	Call with meta on Monday, pp. 1-3	T:publication-099		
+c1.key53	1	key	Each line: the page's words, at the date the page prints. A blue date: words written at Meta. A grey or red date: words written at USAID.	K:order		
+c1.key54	1	key	No page read for this card names an organization on the list.	K:noname		
+c1.foot55	1	foot	Source: the files usaid.gov posted as the USAID Files, quoted word for word; each line names its file and page.	F:Source_the_files_usaid_gov_posted_as_the		

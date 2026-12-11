@@ -1,0 +1,307 @@
+{
+ "form": "timeline",
+ "mast": "The USAID Files · USAID and Meta",
+ "kicker": [
+  "kick",
+  "Meta's trusted partner program and a list from Moldova, 2022"
+ ],
+ "headline": [
+  "head",
+  "The question on the trusted list from the Moldova mission, and what the files print before and after it"
+ ],
+ "foot": "Source: the files usaid.gov posted as the USAID Files, quoted word for word; each line names its file and page.",
+ "key": [
+  [
+   "order",
+   "Each line: the page's words, at the date the page prints. A blue date: words written at Meta. A grey or red date: words written at USAID."
+  ],
+  [
+   "noname",
+   "No page read for this card names an organization on the list."
+  ]
+ ],
+ "label_lines": [
+  "onepager"
+ ],
+ "type_px": {
+  "quote": 16,
+  "big": 27,
+  "who": 13.5,
+  "cardwords": 13.5,
+  "source": 11.5,
+  "date": 16.5,
+  "headline": 27,
+  "kicker": 13.5
+ },
+ "rows": [
+  {
+   "did": "d0315",
+   "voice": "meta",
+   "who": [
+    "w0315",
+    [
+     [
+      "p2",
+      "luff"
+     ],
+     [
+      "k",
+      ", from an fb.com address, to "
+     ],
+     [
+      "p",
+      "walsh"
+     ],
+     [
+      "k",
+      ", USAID"
+     ]
+    ]
+   ],
+   "src": [
+    [
+     "publication-211",
+     "5-7"
+    ]
+   ],
+   "items": [
+    [
+     "q",
+     "luff"
+    ],
+    [
+     "k",
+     "onepager",
+     [
+      [
+       "k",
+       "From the program's one-pager, pasted into the same e-mail:"
+      ]
+     ]
+    ],
+    [
+     "il",
+     [
+      [
+       "q",
+       "lim_a"
+      ],
+      [
+       "q",
+       "lim_b"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "did": "d1028n",
+   "voice": "usaid",
+   "who": [
+    "w1028n",
+    [
+     [
+      "k",
+      "Notes of USAID's IRC External Engagement Subgroup; among those attending, "
+     ],
+     [
+      "p2",
+      "zakem124"
+     ]
+    ]
+   ],
+   "src": [
+    [
+     "batch-2-124",
+     "1"
+    ]
+   ],
+   "items": [
+    [
+     "il",
+     [
+      [
+       "q",
+       "notes_a"
+      ],
+      [
+       "q",
+       "notes_b"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "did": "d1028e",
+   "voice": "usaid",
+   "big": [
+    "ask"
+   ],
+   "who": [
+    "w1028e",
+    [
+     [
+      "p",
+      "zakem190"
+     ],
+     [
+      "k",
+      ", USAID, to "
+     ],
+     [
+      "p2",
+      "rice"
+     ],
+     [
+      "k",
+      " of Meta"
+     ]
+    ]
+   ],
+   "src": [
+    [
+     "publication-190",
+     "2-3"
+    ]
+   ],
+   "items": [
+    [
+     "q",
+     "ask"
+    ]
+   ]
+  },
+  {
+   "did": "d1031",
+   "voice": "meta",
+   "who": [
+    "w1031",
+    [
+     [
+      "p2",
+      "rice"
+     ],
+     [
+      "k",
+      " of Meta, answering on the same page"
+     ]
+    ]
+   ],
+   "src": [
+    [
+     "publication-190",
+     "2"
+    ]
+   ],
+   "items": [
+    [
+     "q",
+     "dig"
+    ]
+   ]
+  },
+  {
+   "did": "d1208",
+   "voice": "usaid",
+   "big": [
+    "acc"
+   ],
+   "red": "acc",
+   "who": [
+    "w1208",
+    [
+     [
+      "p",
+      "zakem114"
+     ],
+     [
+      "k",
+      ", USAID, answering "
+     ],
+     [
+      "p",
+      "azurduy"
+     ],
+     [
+      "k",
+      ", USAID, on a meeting with Meta"
+     ]
+    ]
+   ],
+   "src": [
+    [
+     "publication-114",
+     "1-2"
+    ]
+   ],
+   "items": [
+    [
+     "q",
+     "acc"
+    ],
+    [
+     "il",
+     [
+      [
+       "q",
+       "most"
+      ],
+      [
+       "q",
+       "crit"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "did": "d1217",
+   "voice": "usaid",
+   "who": [
+    "w1217",
+    [
+     [
+      "p",
+      "zakem099"
+     ],
+     [
+      "k",
+      ", USAID, to USAID colleagues: questions for a call with Meta"
+     ]
+    ]
+   ],
+   "src": [
+    [
+     "publication-099",
+     "1-3"
+    ]
+   ],
+   "items": [
+    [
+     "il",
+     [
+      [
+       "q",
+       "q17a"
+      ],
+      [
+       "q",
+       "q17b"
+      ]
+     ]
+    ],
+    [
+     "k",
+     "noanswer",
+     [
+      [
+       "k",
+       "Meta's answers to these questions are not in this file."
+      ]
+     ]
+    ]
+   ]
+  }
+ ]
+}

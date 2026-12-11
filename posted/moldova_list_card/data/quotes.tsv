@@ -1,0 +1,13 @@
+qid	uid	whose	text
+luff	M-1695	meta_email	Apologies for the delay in getting back to you on the Trusted Partners program and how we might involve USAID in its expansion.
+lim_a	M-2753	meta_onepager	Trusted Partners are under no obligation to report to Facebook.
+lim_b	M-2753	meta_onepager	When Trusted Partners do report, we will only remove the content and accounts that are in violation of our Community Standards.
+notes_a	M-0097	usaid_notes	As an example, we worked with the Moldova mission to come up with a list of trusted organizations—media and others—
+notes_b	M-0097	usaid_notes	that have been vetted by the interagency that can be passed to Meta.
+ask	M-1488	usaid_email	Did anything ever result from us forwarding the trusted list from our Moldova mission to you guys?
+dig	M-2680	meta_email	And let me dig in on the trusted list —I know the team was planning to go to work there.
+acc	M-0783	usaid_email	Meta has accepted a number of organizations from Moldova into its trusted partner program separate to fact checking so worth exploring that.
+most	M-0784	usaid_email	I don't think they do it for most countries.
+crit	M-0784	usaid_email	We should develop a criteria across the globe of countries we might want to propose, of course including LAC!
+q17a	M-0651	usaid_email	Moldova: Now that our vetted organizations are in your trusted partner program, what does this mean? Is there a POC for them?
+q17b	M-0651	usaid_email	Do they get priority escalation? Will you be monitoring and/or addressing any issues that arise in any specific way?

@@ -1,0 +1,21 @@
+path	sha256	what it is
+REPRODUCE.md	2c7a286144316b2f6615be117dfbe1ffaed80296a2d505d7900a1b5c8a56fa8d	how to make the picture again and check every element; what the pages do not say
+RUN.txt	a2da4b51ff5b07ea806cac75ad132686b3b7c13753fffa570675eb8f9fa3b5c1	the trial of REPRODUCE.md on a copy of this pack alone
+build/EXPECTED.sha256	b8174144abd2afb3f032a1ad67464e41e8fff23d6540485f59772f8af5dbec00	the files the command must write, with their sha256
+build/INPUTS.tsv	5f62f9b6bfdcb4bcdbac0202edb567cab510f1106d59c37dd4d79fac3ca97876	every input with its sha256
+build/build_cards.py	a87c3fd82c86762aeb6bcd7ebf44c0afe345c48e892ec7ea32f310c464382900	draws the card
+build/capture_cards.py	7517e1d69b4506dc505d3f081890117ac2b1776a8d7d64a948db6ca747608d7b	the browser capture
+build/power_style.py	5f22510a624210c0854bbe660d4113d4e8618fa879918650c77d32647cd263b8	the fonts
+check_figure.py	8bffe74748e94367c4f7b1594ed52d17f78ed857973275cc28eb81011108651e	checks every element
+claims.tsv	12987af8fa867f4e99d143adfebfc42783b547fb920dadbf04f501bc7bad0295	one line per claim
+data/card_words.tsv	2ed5e5e30f70b30a3dd6702096026ceeac507e2bc445d05dd546389ecd824b8c	what the page says where the card uses its own words
+data/cards.json	d8bf387805eb8238ac459b304fedd958c82ddcbe93a10d3110635cb8daeead74	the card's specification
+data/dates.tsv	e0f8da9f1acd9c4e01938a8e9afd3d5bf1df9b9cc3306c2fe3e70e842da62f8a	every date, as printed
+data/drawn_in_part.tsv	05c2aa17b8e75df2bd23cc0b8dabdeae290d373b97d8acefd8fc6737ce11aac8	the three passages drawn in part, and the words each leaves out
+data/page_words.tsv	be1a875da9ab6de81e94a1ebd8ac117ad9279ac6aa996d12a6d5d460c5bf746f	words of a page in no passage (none here)
+data/people.tsv	833876c37f6563e7416886502fb2a824a9ef63558865a0b1505c0a55c02fa3a3	every name and title, as printed, and its table line
+data/quotes.tsv	799ed3bf707329b57d0c396735c2a6bf161eff1756b60e15c6f24bd262eaa0f9	every quotation and its passage
+data/released_rows.tsv	4d51110f129ba1f182c299b504802a965e0f4f33453931a61c5ebed09f19cb85	rows of the published data release the card quotes (none here)
+data/rows.tsv	1d1fd4c78618ab7521d4360a2f802c6f52049aa74e08641872316a99cec9e422	the eight checked passages the card quotes
+elements.tsv	b349642bb2415c9e557d43b7224070ce4db05eb8c05acc2dfd5f3cf58617f6c6	every string drawn
+moldova_list_card_01.png	4821fb4d55326a826a2b5f740cc1c91e3916d0d6bc3e06ef772952bac181b657	the card

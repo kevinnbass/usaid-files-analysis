@@ -1,0 +1,71 @@
+RUN.txt: the trial of posted/moldova_list_card/ (paths: <trial> the trial folder, <data> the data repository, <python> a Python with playwright 1.62.0)
+started 2026-12-11T05:47:11Z; the command ended 2026-12-11T05:47:13Z; the checks ended 2026-12-11T05:47:13Z (clock: date -u)
+<trial>/analysis: an otherwise empty folder holding a copy of this pack at posted/moldova_list_card/ (without RUN.txt, PACK.tsv and SHA256SUMS.txt), made read-only before the command
+<data>: the data repository, read-only use
+browser: Google Chrome 158.0.8127.88 
+environment of the shell (all of it): PATH=<python>/bin:/usr/bin:/bin HOME=<trial>/home TMPDIR=<trial>/tmp ANALYSIS=<trial>/analysis DATA=<data> OUT=<trial>/out
+
+the command, as written in REPRODUCE.md ("## The command"), run with bash -e:
+  python3 -I -B "$ANALYSIS/posted/moldova_list_card/build/build_cards.py" --data "$DATA" --out "$OUT/cards" --png --browser chrome
+  (cd "$OUT" && sha256sum -c "$ANALYSIS/posted/moldova_list_card/build/EXPECTED.sha256")
+  cp "$OUT/cards/card-1.png" "$OUT/moldova_list_card_01.png"
+  cmp "$OUT/cards/card-1.png" "$ANALYSIS/posted/moldova_list_card/moldova_list_card_01.png"
+exit status 0
+its output:
+  cards 1; elements 55; claims 50
+  captured with google-chrome 158.0.8127.88: card-1.png 3000x3000
+  cards/card-1.html: OK
+  cards/elements.tsv: OK
+  cards/claims.tsv: OK
+  cards/card-1.png: OK
+
+the check, as written in REPRODUCE.md ("## How to check every element"), run with bash -e:
+  python3 -I -B "$ANALYSIS/posted/moldova_list_card/check_figure.py" --data "$DATA"
+  python3 -I -B "$ANALYSIS/posted/moldova_list_card/check_figure.py" --data "$DATA" --control
+exit status 0
+its output:
+  V: ok
+  Q1: ok
+  Q2: ok
+  Q3: ok
+  Q4: ok
+  W: ok
+  LIM: ok
+  K: ok
+  X: ok
+  ORG: ok
+  NUM: ok
+  PR: ok
+  U: ok
+  T: ok
+  S: ok
+  D: ok
+  N: ok
+  KW: ok
+  RED: ok
+  CHECK PASS 55 elements
+  reported by Q1: a changed word in a quotation (c1.quote50: not inside passage M-0651 on publication-099 p. 1)
+  reported by D: a wrong date (c1.date34: draws 'Dec. 9, 2022', the claim 'Dec. 8, 2022')
+  reported by Q1: a wrong page for a quotation (c1.quote41: not inside passage M-0783 on publication-114 p. 2)
+  reported by S: a wrong page on a source line (c1.source44: 'Fwd: From the WWU, p. 2' does not name the file and pages of its line ([('pu)
+  reported by X: "Meta accepted USAID's list" in the card's own words (c1.cardwords51: 'accept' in the card's own words)
+  reported by W: the Dec. 8 sentence cut before "separate to fact checking" (passage M-0783: the quotations drawn (with the words left out in the open) do not give it )
+  reported by ORG: an organization named (c1.key54: 'Promo-LEX' is no word of the lexicon (an organization named?))
+  reported by LIM: Meta's own limit taken off the card (Meta's own limit not drawn in type: 'When Trusted Partners do report, we will only remo')
+  reported by PR: a pronoun for a person (c1.cardwords31: a pronoun outside quotation marks)
+  reported by NUM: a count in the card's own words (c1.key54: a number in the card's own words: 'No page read for this card names 12 organizat)
+  reported by U: a row id drawn (c1.source52: a row id or folder name drawn)
+  reported by T: a title changed (c1.source52: 'Call with Meta on Monday' is not the posted title)
+  reported by N: a title not the day's own file's (c1.role47: draws 'Senior Technology and Democracy Advisor', the role 'Chief Digital Democr)
+  reported by Q4: a quoted run in no quotation (c1.cardwords31: quoted run in no quotation claim it cites: 'the list was received')
+  reported by V: an element citing a claim that does not exist (c1.mast01: cites F:nowhere, not in claims.tsv)
+  reported by RED: a second red element (red on [('d1028e', 'ask'), ('d1208', 'acc')]: one red element, the Dec. 8, 2022 quotation,)
+  reported by Q3: a quotation over 25 words (c1.quote27: 27 words)
+  reported by K: whose words wrong (c1.quote27: whose_words 'meta_email', the passage's 'usaid_email')
+  reported by KW: a line of the card's own words not its card-words row (K:w1031: the line as drawn 'Brian Rice of Meta, replying on the same page' is not its clai)
+  reported by D: a date out of order (c1.date29: draws 'Oct. 27, 2022', the claim 'Oct. 31, 2022')
+  reported by Q2: a quotation set on a page that does not print it (c1.quote32: not on publication-114 p. 2)
+  CONTROL PASS: 21 of 21 changes reported
+
+pictures of the pack written at the top of OUT, byte for byte: 1 of 1; lines of the table of expected outputs that hold: 4 of 4
+files written or changed in the analysis copy: 0
