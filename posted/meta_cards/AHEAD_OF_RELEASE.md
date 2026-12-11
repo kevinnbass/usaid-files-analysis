@@ -2,7 +2,7 @@
 
 The branch `meta-cards` is release v1.12 of this repository (commit 6a79149) with seventeen folders added from
 2026-12-09 to 2026-12-11: `posted/meta_cards/` (this one), `posted/midterms_email_oct_7_2022/`, `posted/nsm_answer_oct_31_2022/`,
-`posted/gdi_cards/`, `posted/white_house_cards/`, `posted/white_house_own_words_cards/`, `posted/white_house_people_cards/`, `posted/gec_cards/`, `posted/gec_kinds_card/`, `posted/platforms_cards/`, `posted/security_cards/`, `posted/twitter_card/`, `posted/defense_cards/`, `posted/moldova_list_card/`, `posted/belarus_partners_card/`, `posted/guatemala_migrants_card/` and `posted/hygiene_notes_card/`. `main` has since moved on: its release v1.14 of 2026-12-10 lists the first five of them and carries them without these notes; it does not hold the other twelve until a release lists them.
+`posted/gdi_cards/`, `posted/white_house_cards/`, `posted/white_house_own_words_cards/`, `posted/white_house_people_cards/`, `posted/gec_cards/`, `posted/gec_kinds_card/`, `posted/platforms_cards/`, `posted/security_cards/`, `posted/twitter_card/`, `posted/defense_cards/`, `posted/moldova_list_card/`, `posted/belarus_partners_card/`, `posted/guatemala_migrants_card/` and `posted/hygiene_notes_card/`. `main` has since moved on: its release v1.14 of 2026-12-10 lists the first five of them and carries them without these notes; it does not hold the other twelve until a release lists them. The card of `posted/hygiene_notes_card/` was replaced on 2026-12-11 by a form with three rows; its earlier form, with four rows, is commit 164ab06 of this branch.
 
 On this branch, until then:
 

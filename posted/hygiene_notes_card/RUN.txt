@@ -1,5 +1,5 @@
 RUN.txt: the trial of posted/hygiene_notes_card/ (paths: <trial> the trial folder, <data> the data repository, <python> a Python with playwright 1.62.0)
-started 2026-12-11T07:19:24Z; the command ended 2026-12-11T07:19:26Z; the checks ended 2026-12-11T07:19:26Z (clock: date -u)
+started 2026-12-11T23:33:00Z; the command ended 2026-12-11T23:33:02Z; the checks ended 2026-12-11T23:33:02Z (clock: date -u)
 <trial>/analysis: an otherwise empty folder holding a copy of this pack at posted/hygiene_notes_card/ (without RUN.txt, PACK.tsv and SHA256SUMS.txt), made read-only before the command
 <data>: the data repository, read-only use
 browser: Google Chrome 158.0.8127.88 
@@ -12,7 +12,7 @@ the command, as written in REPRODUCE.md ("## The command"), run with bash -e:
   cmp "$OUT/cards/card-1.png" "$ANALYSIS/posted/hygiene_notes_card/hygiene_notes_card_01.png"
 exit status 0
 its output:
-  cards 1; elements 29; claims 28
+  cards 1; elements 24; claims 24
   captured with google-chrome 158.0.8127.88: card-1.png 3000x3000
   cards/card-1.html: OK
   cards/elements.tsv: OK
@@ -37,6 +37,7 @@ its output:
   L5: ok
   HID: ok
   MUST: ok
+  OFF: ok
   NUM: ok
   PR: ok
   U: ok
@@ -45,22 +46,22 @@ its output:
   N: ok
   KW: ok
   RED: ok
-  CHECK PASS 29 elements
+  CHECK PASS 24 elements
   reported by Q1: a changed word (c1.quote08: not, character for character, inside the line L26 on publication-123 p. 19 (th)
   reported by Q1: a wrong page (c1.quote07: not, character for character, inside the line L25 on publication-123 p. 19 (th)
   reported by P10: a line of p. 10 given to Chioma Ayogu (c1.quote99: a line of p. 10 given to the presentations of Chioma Ayogu)
   reported by YR: a year put on a presentation (c1.cardwords14: a year in the card's own words)
-  reported by YR: "July 4, 2024" printed (c1.key28: a year in the card's own words)
+  reported by YR: "July 4, 2024" printed (c1.key23: a year in the card's own words)
   reported by L5: line 5 without the words that make it a hypothetical question (c1.box11: the question of p. 8 drawn without the hypothetical example's words or its secon)
-  reported by HID: a line of the card's own saying a record was hidden or deleted (c1.key28: 'hid' in the card's own words)
-  reported by HID: a line of the card's own saying records were deleted (c1.key28: 'deleted' in the card's own words)
-  reported by MUST: the card without the viewpoint sentence (not on the card in type: '"Due to first amendment legal considerations, any USAID work in )
+  reported by HID: a line of the card's own saying a record was hidden or deleted (c1.key23: 'hid' in the card's own words)
+  reported by HID: a line of the card's own saying records were deleted (c1.key23: 'deleted' in the card's own words)
+  reported by MUST: the card without a line it must hold (not on the card in type: '"Remember there are some exceptions, but the default is disclosu)
   reported by P15: a line from pp. 1 to 5 that data/lines.tsv does not give (c1.quote97: words of p. 1 data/lines.tsv does not give)
   reported by Q2: a quotation set on a file that does not print it (c1.quote07: not on publication-083 p. 19)
   reported by Q3: a quotation over 25 words (c1.quote07: 35 words)
-  reported by Q4: a quoted run in no quotation (c1.key28: quoted run in no quotation claim it cites: 'Delete it after reading.')
+  reported by Q4: a quoted run in no quotation (c1.key23: quoted run in no quotation claim it cites: 'Delete it after reading.')
   reported by K: whose words wrong (a line of the notes given to the presentations) (c1.quote06: whose_words 'presentation_notes_chioma_ayogu', data/quotes.tsv 'notes_writer_n)
-  reported by NUM: a count in the card's own words (c1.key28: a number in the card's own words: 'None of the 19 pages shows which of these lin)
+  reported by NUM: a count in the card's own words (c1.key23: a number in the card's own words: 'None of the 19 pages shows which of these lin)
   reported by PR: a pronoun for Chioma Ayogu (c1.cardwords14: a pronoun outside quotation marks)
   reported by U: a line id drawn (c1.source10: a row id, line id or folder name drawn)
   reported by T: a title changed (c1.source10: 'Injunction and Content Moderation Talking Points' is not the posted title)
@@ -69,8 +70,11 @@ its output:
   reported by KW: a line of the card's own words not its card-words row (K:box1: the line as drawn 'A list headed "HYGIENE" (secret)' is not its claim 'A list head)
   reported by V: an element citing a claim that does not exist (c1.mast01: cites F:nowhere, not in claims.tsv)
   reported by RED: a second red element (a second red element)
+  reported by OFF: the label of the row taken off the picture drawn again (c1.box96: 'The same notes', words of the row taken off the picture)
+  reported by OFF: a quotation of the row taken off the picture drawn again (c1.quote94: 'bad things about USAID', words of the row taken off the picture)
+  reported by Q1: a changed word in a row that stays (c1.quote15: drawn text is not its claim's words)
   reported by W: a line cut short (line L29: drawn in part, the words left out are not those data/drawn_in_part.tsv names: 'o)
-  CONTROL PASS: 24 of 24 changes reported
+  CONTROL PASS: 27 of 27 changes reported
 
 pictures of the pack written at the top of OUT, byte for byte: 1 of 1; lines of the table of expected outputs that hold: 4 of 4
 files written or changed in the analysis copy: 0

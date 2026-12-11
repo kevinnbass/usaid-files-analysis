@@ -1,20 +1,20 @@
 path	sha256	what it is
-REPRODUCE.md	2c1936e5b8d214e9c79c78afb0e07948067a80364a1e7d75e60e4e8c55052201	how to make the picture again and check every element; what the pages do not say
-RUN.txt	d4a8e6811f3be5accf6139277412224c552d1f937b064c477ea1ea4e1f10f1ea	the trial of REPRODUCE.md on a copy of this pack alone
-build/EXPECTED.sha256	ba2cbb0f53e69e307b6e4617d750c50f87a5fc03d47a85c3ef7cffd56480cf8b	the files the command must write, with their sha256
-build/INPUTS.tsv	a62500700b85c95fb1147ecccd6f448ba237e7b2121afc0411adc85dcc37981f	every input with its sha256
+REPRODUCE.md	6df41684bc830b0a49f21b072467f09bb1681be29a053e385d47550862150136	how to make the picture again and check every element; what the pages do not say
+RUN.txt	6b54256b88866844328ab4c20684c4a18d9687ac4ad36715a501796fafa551cf	the trial of REPRODUCE.md on a copy of this pack alone
+build/EXPECTED.sha256	6300ba2811c81939e33e360328467de045b8c19b4a9330ced933b9fb71bae165	the files the command must write, with their sha256
+build/INPUTS.tsv	8ab1e3a858cf5342bbeeafe9cc155836c9ffc7fc15358e6830c294e2ebeb7257	every input with its sha256
 build/build_cards.py	296340cad525d1067e41eb6c8480a24480ab92044d0b2ec0d70fad93cf99dc7a	draws the card
 build/capture_cards.py	7517e1d69b4506dc505d3f081890117ac2b1776a8d7d64a948db6ca747608d7b	the browser capture
 build/power_style.py	5f22510a624210c0854bbe660d4113d4e8618fa879918650c77d32647cd263b8	the fonts
-check_figure.py	722cf53740a0d2b44a01ea1980f1b3f85521760445ee202d425f5e5eb65427b0	checks every element
-claims.tsv	d24a4c737e37c645eaa4c8314f0522e8b93e8f33e556d85b5cc5c1870636ae75	one line per claim
-data/card_words.tsv	bd814c7ba226c1f3bf786c34d4c01b7ffdc6dbc2a7f563922e86b746ec3bdc13	what the pages say where the card uses its own words
-data/cards.json	cd8cb993c60572209cd404c2604aa59b1ed2770735ae5b78f297ba003ce5f549	the card's specification
-data/drawn_in_part.tsv	de22af88d196b0688107a3781d4411d654a3ad884762513a8a4a2cc8f8df95f4	the line drawn in part, and the words it leaves out
-data/lines.tsv	07bd4864c0338b3bfe8a34c46aa790dde66079a990524425552a0ffe648b9e2a	every line the quotations are taken from, as the check of this file prints it, with its page
+check_figure.py	404628e9d5c1fda8a6d6cb6a2fe840ed8ecdcacc7590f61fc174011da7b1a09b	checks every element
+claims.tsv	2bd3d1567dab070e9647bc3b13d420cb969258036033dc1b11497d30b3ae6669	one line per claim
+data/card_words.tsv	d23a4d2f26ffb5c16b759ebe03815fb21829ae75ad75c0d1408c01dcce66dbf4	what the pages say where the card uses its own words
+data/cards.json	196c6b5b1da0dc0816546375d209e7c2b3e6291f602f7424625c7977933c27c2	the card's specification
+data/drawn_in_part.tsv	0238bc743e6066a0db80cf57e0ee64c75bd7d32d97b95a2d0c6ae38fabbb926f	lines drawn in part and the words they leave out (none: each quotation is its whole line)
+data/lines.tsv	a22794ee4f3b992558a0ecc11c7ea2729a396c6b38d7dce05f8aa7b0a0aeabda	every line the quotations are taken from, as the check of this file prints it, with its page
 data/page_words.tsv	0ec232b5a018aa3a5924a960968ab291285f6db9a67f6512bfe4e98a3cca1af4	the two headings drawn ("HYGIENE"; "Talking points for the committee folks")
 data/people.tsv	41b37d70b5410ad20c673866468f562ec7d344d3c449d8d0dd02e1192b933d5b	the name and title, as p. 7 prints them (and p. 4, an image page)
-data/quotes.tsv	15bd1919e44eb9e4bc7c5dd3cb13c95d3d7089e5f246d87853cd670c1ac5f102	every quotation, its line, page and whose words
+data/quotes.tsv	99493d5960cd7ae5396d586ac00b0dd1ad07989b30235916ba625909bb91ceda	every quotation, its line, page and whose words
 data/rows.tsv	f25c971fb5110747b7cb4a32b2f5a296bc09e88055d527e8c59982fad54213aa	checked passages the card quotes (none: every quotation is page words of data/lines.tsv)
-elements.tsv	842b8440f00ad15fcb41111266cd22c9477f70a5401e8de868412bea666ed61b	every string drawn
-hygiene_notes_card_01.png	f1d9a525b4222cc0d2abce87548ac121aa1a28d863e8129efccd3c9b28e86518	the card
+elements.tsv	460b73fe68abb3b9c2f42499b92ad4318d89d8ee4bccd5af233115fa0a0a3e8d	every string drawn
+hygiene_notes_card_01.png	ada3a29266df136ec6d98cf519d5f1c126f5cb663cd241a8943a418e99146291	the card

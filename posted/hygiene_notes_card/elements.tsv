@@ -21,10 +21,5 @@ c1.box19	1	box	Talking points	K:box3
 c1.cardwords20	1	cardwords	"Under the heading ""Talking points for the committee folks""; writer not printed"	K:who3 W:tpcf		
 c1.quote21	1	quote	"""In short, USAID should continue to exercise appropriate caution in how it engages with tech companies. Put your FOIA+ or litigation lens on."""	Q:lens		notes_writer_not_printed
 c1.source22	1	source	Injunction and Content Moderation Talking points for the committee folks, pp. 16-17	T:publication-123		
-c1.box23	1	box	The same notes	K:box4		
-c1.cardwords24	1	cardwords	What the same presentation notes say USAID may not do:	K:who4		
-c1.quote25	1	quote	"""Due to first amendment legal considerations, any USAID work in this space must be viewpoint neutral."""	Q:view		presentation_notes_chioma_ayogu
-c1.quote26	1	quote	"""People are allowed to say bad things about USAID and its work."""	Q:bad		presentation_notes_chioma_ayogu
-c1.source27	1	source	Injunction and Content Moderation Talking points for the committee folks, p. 6	T:publication-123		
-c1.key28	1	key	No page shows which of these lines were spoken or sent. The file prints no author line and no date of its own.	K:key		
-c1.foot29	1	foot	Source: the files usaid.gov posted as the USAID Files, quoted word for word; each line names its file and page.	F:Source_the_files_usaid_gov_posted_as_the		
+c1.key23	1	key	No page shows which of these lines were spoken or sent. The file prints no author line and no date of its own.	K:key		
+c1.foot24	1	foot	Source: the files usaid.gov posted as the USAID Files, quoted word for word; each line names its file and page.	F:Source_the_files_usaid_gov_posted_as_the		

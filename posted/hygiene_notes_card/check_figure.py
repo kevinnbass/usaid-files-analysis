@@ -23,8 +23,10 @@ and data/ beside this file. One line per rule; the run ends "CHECK PASS <n> elem
        question inside a "Hypothetical example", and its second sentence
   HID  the card's own words never say that anyone hid, deleted, destroyed, withheld, concealed or covered up a record, or that USAID
        coerced a company
-  MUST the lines the card must hold in type stand on it whole (cards.json "must": on this card the viewpoint sentence and the
-       disclosure line)
+  MUST the lines the card must hold in type stand on it whole (cards.json "must": on this card the disclosure line)
+  OFF  the row an earlier form of this card drew under "The same notes" (p. 6) is drawn nowhere: not its label, not its who line,
+       not either of its two quotations ("Due to first amendment legal considerations ..." and "People are allowed to say bad
+       things about USAID and its work."); REPRODUCE.md gives both under Limits
   NUM  no number in the card's own words
   PR   no pronoun for a person outside quotation marks
   U    no row id (M-0000), no line id (L00) and no folder name (words joined by an underscore) is drawn
@@ -48,12 +50,13 @@ from pathlib import Path
 csv.field_size_limit(10**9)
 HERE = Path(__file__).resolve().parent
 PRON = r'\b(he|she|him|her|his|hers|himself|herself)\b'
-RULES = ('V', 'Q1', 'Q2', 'Q3', 'Q4', 'W', 'K', 'P10', 'YR', 'P15', 'L5', 'HID', 'MUST', 'NUM', 'PR', 'U', 'T', 'S', 'N', 'KW', 'RED')
+RULES = ('V', 'Q1', 'Q2', 'Q3', 'Q4', 'W', 'K', 'P10', 'YR', 'P15', 'L5', 'HID', 'MUST', 'OFF', 'NUM', 'PR', 'U', 'T', 'S', 'N', 'KW', 'RED')
 OWN_KINDS = ('cardwords', 'kicker', 'headline', 'key', 'foot', 'mast', 'box')
 HID_PAT = re.compile(r'\b(hid|hide|hidden|hiding|delet\w*|destroy\w*|withh[eo]ld\w*|conceal\w*|cover(ed)?[- ]up|shred\w*|coerc\w*|scrub\w*|buried|bury)\b', re.I)
 PRES = 'presentation_notes_chioma_ayogu'
 PRES_PAGES = {4, 5, 6, 7, 8}
 L5_Q = 'Why is USAID still asking unless the intent is to coerce the tech company to do something.'
+OFF_PAT = re.compile(r'the same notes|may not do|first amendment|viewpoint neutral|bad things about USAID', re.I)
 L5_B = 'That is, USAID says it is not coercing tech companies, but do its actions say otherwise?'
 
 
@@ -228,6 +231,9 @@ def check(s):
         t = '"' + s.q[m]['text'] + '"'
         if not any(e['text'] == t for e in quotes):
             bad['MUST'].append(f'not on the card in type: {t[:70]!r}')
+    for e in E:
+        if OFF_PAT.search(e['text']):
+            bad['OFF'].append(f"{e['element']}: {OFF_PAT.search(e['text']).group(0)!r}, words of the row taken off the picture")
     for e in E:
         if e['kind'] == 'source':
             for c in e['claims'].split():
@@ -437,6 +443,30 @@ def plants(s0):
     def p_red(s):
         s.spec['red2'] = s.spec['must'][0]
     P.append(('RED', 'a second red element', p_red))
+
+    def p_off_label(s):          # the fourth row's label drawn again, with its claim and its card-words row, all consistent
+        i = max(i for i, e in enumerate(s.el) if e['kind'] == 'source') + 1
+        t = 'The same notes'
+        s.cl['K:box4'] = dict(id='K:box4', kind='card', value=t, passage='', document='publication-123', page='6', where='p. 6', printed_as='', basis='the card\'s own words')
+        s.k['box4'] = dict(kid='box4', document='publication-123', page='6', what_the_page_says='p. 6', drawn=t)
+        s.el[i:i] = [dict(element='c1.box96', card='1', kind='box', text=t, claims='K:box4', waiting='', whose_words=''),
+                     dict(element='c1.source95', card='1', kind='source', text='Injunction and Content Moderation Talking points for the committee folks, p. 6', claims='T:publication-123', waiting='', whose_words='')]
+    P.append(('OFF', 'the label of the row taken off the picture drawn again', p_off_label))
+
+    def p_off_quote(s):          # one of the row's two quotations drawn again, in a row that stays, with its claim, quotation and line
+        e = next(e for e in s.el if e['kind'] == 'quote' and e['whose_words'] == PRES)
+        t = 'People are allowed to say bad things about USAID and its work.'
+        s.cl['Q:bad'] = dict(id='Q:bad', kind='quote', value=t, passage='', document='publication-123', page='6', where='text layer', printed_as='', basis='word for word from the page')
+        s.q['bad'] = dict(qid='bad', source='L05', kind='line', document='publication-123', page='6', whose=PRES, text=t)
+        s.lead['L05'] = dict(lid='L05', stands_in='the check of this file, line L05', document='publication-123', page='6', text=t)
+        i = s.el.index(e)
+        s.el.insert(i + 1, dict(element='c1.quote94', card='1', kind='quote', text='"' + t + '"', claims='Q:bad', waiting='', whose_words=PRES))
+    P.append(('OFF', 'a quotation of the row taken off the picture drawn again', p_off_quote))
+
+    def p_stay_word(s):          # a changed word in a row that stays (the lawyer's notes): the element alone
+        e = next(e for e in s.el if e['kind'] == 'quote' and 'Keep it factual' in e['text'])
+        e['text'] = e['text'].replace('Keep it factual', 'Keep it plain')
+    P.append(('Q1', 'a changed word in a row that stays', p_stay_word))
 
     def p_part(s):          # a line drawn in part, cut further than drawn_in_part.tsv says
         e = next(e for e in s.el if e['kind'] == 'quote' and len(e['text'].split()) > 8)

@@ -19,18 +19,17 @@
   ]
  ],
  "type_px": {
-  "quote": 19.5,
-  "big": 38,
-  "small": 16.5,
-  "who": 15.5,
-  "source": 13,
-  "box": 18,
+  "quote": 22.5,
+  "big": 44.0,
+  "small": 19.0,
+  "who": 18.0,
+  "source": 15.0,
+  "box": 21.0,
   "headline": 34,
   "kicker": 14
  },
  "red": "test",
  "must": [
-  "view",
   "disc"
  ],
  "line5": [],
@@ -153,38 +152,6 @@
     [
      "publication-123",
      "16-17"
-    ]
-   ]
-  },
-  {
-   "box": [
-    "box4",
-    "The same notes",
-    []
-   ],
-   "tone": "limit",
-   "who": [
-    "who4",
-    [
-     [
-      "k",
-      "What the same presentation notes say USAID may not do:"
-     ]
-    ]
-   ],
-   "items": [
-    [
-     "il",
-     [
-      "view",
-      "bad"
-     ]
-    ]
-   ],
-   "src": [
-    [
-     "publication-123",
-     "6"
     ]
    ]
   }

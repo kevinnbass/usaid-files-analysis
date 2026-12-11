@@ -1,4 +1,4 @@
-# Reproducing the card on a USAID notes file: the list headed "HYGIENE" and what the same notes say USAID may not do (1 card)
+# Reproducing the card on a USAID notes file: the list headed "HYGIENE", a lawyer's notes for a presentation, and talking points (1 card)
 
 For an agent that has only the two repositories: this analysis repository (ANALYSIS; this folder stands in it as `posted/hygiene_notes_card/`) and the
 data repository (DATA, whose `usaid_files.sqlite` holds the page texts).
@@ -6,7 +6,7 @@ data repository (DATA, whose `usaid_files.sqlite` holds the page texts).
 ## What the figure shows
 
 One file usaid.gov posted as the USAID Files, "Injunction and Content Moderation Talking points for the committee folks" (19 pages): a
-notes file, pieces one under another, each under its own heading. The card sets four pieces of it in rows. At the left of each row, what
+notes file, pieces one under another, each under its own heading. The card sets three pieces of it in rows. At the left of each row, what
 kind of paper the piece is; then whose words they are where the page prints it; then the page's words; then the file and pages.
 - A list headed "HYGIENE" (p. 19; the notes, writer not printed): "Only write things that pass the Washington Post Test" (in red, the
   card's one red element), "If in doubt, pick up the phone." and "Be precise about language. Avoid language that might raise red flags
@@ -18,8 +18,6 @@ kind of paper the piece is; then whose words they are where the page prints it; 
   disclosure."
 - Talking points under the heading "Talking points for the committee folks" (pp. 16-17; writer not printed): "In short, USAID should
   continue to exercise appropriate caution in how it engages with tech companies. Put your FOIA+ or litigation lens on."
-- What the same presentation notes say USAID may not do (p. 6): "Due to first amendment legal considerations, any USAID work in this
-  space must be viewpoint neutral." and "People are allowed to say bad things about USAID and its work."
 The card counts nothing.
 
 ## Quotations, names, and the card's own words
@@ -27,8 +25,7 @@ The card counts nothing.
 Every quotation stands character for character inside one line of `data/lines.tsv` (the line as the check of this file prints it, or
 page words read for this card) and on that line's page; `check_figure.py`, rules Q1 and Q2. None of the card's quotations is a row of the
 checked passages table (`data/rows.tsv` is empty for this card): each stands on a page of the file's text layer, found there by script.
-A line drawn in part leaves out only the words `data/drawn_in_part.tsv` names (the viewpoint sentence is the first of two sentences of its
-bullet). `whose_words` in `elements.tsv`: `presentation_notes_chioma_ayogu` for the lines of the two presentations (pp. 4 to 8), and
+The card draws no line in part: each quotation is its whole line, and `data/drawn_in_part.tsv` holds no row. `whose_words` in `elements.tsv`: `presentation_notes_chioma_ayogu` for the lines of the two presentations (pp. 4 to 8), and
 `notes_writer_not_printed` for the rest. The page's own curved apostrophe stays inside a quotation as the page prints it ("FOIA’d").
 
 The name and title: `data/people.tsv`, both from p. 7, where the notes introduce the speaker in the first person; p. 4 (an image page,
@@ -47,9 +44,12 @@ quotation marks are the card's own words: `data/card_words.tsv` gives what the p
   "Gossip, angry comments, profanity, and other unprofessional statements generally WILL be disclosed." and "The fact that the release of a
   record would be personally embarrassing is not grounds to not disclose." (p. 19); the card does not draw them.
 - The same notes say what USAID may not do: "Due to first amendment legal considerations, any USAID work in this space must be viewpoint
-  neutral." (p. 6; again on pp. 8 and 12), drawn on the card; "The guiding principle is that USAID cannot tell social media and tech
-  companies what to do or how to spend their money" (p. 6), and "Due to these sensitivities, USAID should redirect or table any
-  discussions of specific content moderation requests or about account suspensions or terminations." (p. 19), not drawn.
+  neutral." (p. 6; again on pp. 8 and 12) and "People are allowed to say bad things about USAID and its work." (p. 6), not drawn. An
+  earlier form of this card, pushed to the branch `meta-cards` of this repository on 2026-12-11 (commit 164ab06), drew these two
+  sentences as a fourth row; this form does not draw them. The same notes also print "The guiding principle is
+  that USAID cannot tell social media and tech companies what to do or how to spend their money" (p. 6), and "Due to these
+  sensitivities, USAID should redirect or table any discussions of specific content moderation requests or about account suspensions or
+  terminations." (p. 19), not drawn.
 - Pages 4 and 5 show tracked changes and p. 1 is a draft with comments in its margin: the card draws nothing from pp. 1 to 5. Page 10
   holds pasted paragraphs of writers the page does not name; the card draws nothing from it. Page 16 prints a date for the injunction
   that the card does not print.
@@ -60,11 +60,11 @@ quotation marks are the card's own words: `data/card_words.tsv` gives what the p
 
 | file | build's name | sha256 | headline |
 |---|---|---|---|
-| `hygiene_notes_card_01.png` | card-1.png | `f1d9a525b4222cc0d2abce87548ac121aa1a28d863e8129efccd3c9b28e86518` | The "Washington Post Test": what a USAID notes file says about writing things down |
+| `hygiene_notes_card_01.png` | card-1.png | `ada3a29266df136ec6d98cf519d5f1c126f5cb663cd241a8943a418e99146291` | The "Washington Post Test": what a USAID notes file says about writing things down |
 
 ## Files
 
-`elements.tsv`: every string drawn (29). `claims.tsv`: what each rests on (28). `data/`: the inputs. `build/`: the
+`elements.tsv`: every string drawn (24). `claims.tsv`: what each rests on (24). `data/`: the inputs. `build/`: the
 builder, its fonts, the browser capture, `INPUTS.tsv`, `EXPECTED.sha256`. `check_figure.py`: checks every element. `RUN.txt`,
 `PACK.tsv`, `SHA256SUMS.txt`: the trial, the list of files, their sha256.
 
@@ -72,14 +72,14 @@ builder, its fonts, the browser capture, `INPUTS.tsv`, `EXPECTED.sha256`. `check
 
 | input | sha256 |
 |---|---|
-| `data/cards.json` (this pack) | `cd8cb993c60572209cd404c2604aa59b1ed2770735ae5b78f297ba003ce5f549` |
-| `data/lines.tsv` (this pack) | `07bd4864c0338b3bfe8a34c46aa790dde66079a990524425552a0ffe648b9e2a` |
-| `data/quotes.tsv` (this pack) | `15bd1919e44eb9e4bc7c5dd3cb13c95d3d7089e5f246d87853cd670c1ac5f102` |
+| `data/cards.json` (this pack) | `196c6b5b1da0dc0816546375d209e7c2b3e6291f602f7424625c7977933c27c2` |
+| `data/lines.tsv` (this pack) | `a22794ee4f3b992558a0ecc11c7ea2729a396c6b38d7dce05f8aa7b0a0aeabda` |
+| `data/quotes.tsv` (this pack) | `99493d5960cd7ae5396d586ac00b0dd1ad07989b30235916ba625909bb91ceda` |
 | `data/rows.tsv` (this pack) | `f25c971fb5110747b7cb4a32b2f5a296bc09e88055d527e8c59982fad54213aa` |
 | `data/people.tsv` (this pack) | `41b37d70b5410ad20c673866468f562ec7d344d3c449d8d0dd02e1192b933d5b` |
 | `data/page_words.tsv` (this pack) | `0ec232b5a018aa3a5924a960968ab291285f6db9a67f6512bfe4e98a3cca1af4` |
-| `data/card_words.tsv` (this pack) | `bd814c7ba226c1f3bf786c34d4c01b7ffdc6dbc2a7f563922e86b746ec3bdc13` |
-| `data/drawn_in_part.tsv` (this pack) | `de22af88d196b0688107a3781d4411d654a3ad884762513a8a4a2cc8f8df95f4` |
+| `data/card_words.tsv` (this pack) | `d23a4d2f26ffb5c16b759ebe03815fb21829ae75ad75c0d1408c01dcce66dbf4` |
+| `data/drawn_in_part.tsv` (this pack) | `0238bc743e6066a0db80cf57e0ee64c75bd7d32d97b95a2d0c6ae38fabbb926f` |
 | `build/build_cards.py` (this pack) | `296340cad525d1067e41eb6c8480a24480ab92044d0b2ec0d70fad93cf99dc7a` |
 | `build/power_style.py` (this pack) | `5f22510a624210c0854bbe660d4113d4e8618fa879918650c77d32647cd263b8` |
 | `build/capture_cards.py` (this pack) | `7517e1d69b4506dc505d3f081890117ac2b1776a8d7d64a948db6ca747608d7b` |
@@ -106,10 +106,10 @@ Every line of this table must hold:
 
 | file written | sha256 |
 |---|---|
-| `$OUT/cards/card-1.html` | `39dd8a7a6f30e53426003df6e65f87400031a7580d3ec6ba66221db1f630c58e` |
-| `$OUT/cards/elements.tsv` | `842b8440f00ad15fcb41111266cd22c9477f70a5401e8de868412bea666ed61b` |
-| `$OUT/cards/claims.tsv` | `d24a4c737e37c645eaa4c8314f0522e8b93e8f33e556d85b5cc5c1870636ae75` |
-| `$OUT/cards/card-1.png` | `f1d9a525b4222cc0d2abce87548ac121aa1a28d863e8129efccd3c9b28e86518` |
+| `$OUT/cards/card-1.html` | `f5c0be9e86fd7bb759376fdcb6b31a18701cfdf58d41ecae9fa4117b74a1792d` |
+| `$OUT/cards/elements.tsv` | `460b73fe68abb3b9c2f42499b92ad4318d89d8ee4bccd5af233115fa0a0a3e8d` |
+| `$OUT/cards/claims.tsv` | `2bd3d1567dab070e9647bc3b13d420cb969258036033dc1b11497d30b3ae6669` |
+| `$OUT/cards/card-1.png` | `ada3a29266df136ec6d98cf519d5f1c126f5cb663cd241a8943a418e99146291` |
 
 With another browser or font build the pixels may differ while the HTML, and so every string, stays the same: compare the HTML first.
 
@@ -120,7 +120,7 @@ python3 -I -B "$ANALYSIS/posted/hygiene_notes_card/check_figure.py" --data "$DAT
 python3 -I -B "$ANALYSIS/posted/hygiene_notes_card/check_figure.py" --data "$DATA" --control
 ```
 
-The first ends `CHECK PASS 29 elements`. The second plants 24 faults in memory, one at a time, each of which its own rule must report; it ends `CONTROL PASS: 24 of 24 changes reported`.
+The first ends `CHECK PASS 24 elements`. The second plants 27 faults in memory, one at a time, each of which its own rule must report; it ends `CONTROL PASS: 27 of 27 changes reported`.
 
 ## What the trial showed
 
