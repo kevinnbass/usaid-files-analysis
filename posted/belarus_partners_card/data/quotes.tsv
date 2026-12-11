@@ -1,0 +1,12 @@
+qid	uid	whose	text
+grp	M-2815	usaid_email	My OTI colleagues are working with a local group in Belarus (ePramova) that is putting out information aligned with the democracy movement.
+warn	M-2815	usaid_email	The group organizes extensively on Facebook, but received a warning from Facebook for content that they think might have been misinterpreted,
+reach	M-2815	usaid_email	and subsequently have seen a dramatic diminishment in their reach.
+anchor	M-3707	usaid_email_quoting_its_anchor	"According to our anchor in Belarus, ""[ePramova] is a prominent and well-respected US-backed organization (and which is not extremist) which plays an important role in the democratic movement."""
+limit	M-1935	usaid_email	But we don't know all the details about this case and we haven't funded ePramova directly,
+task	M-3705	facebook_email	I can create an internal task to have it investigated more closely.
+help	M-3708	usaid_email	I wanted to share something we need your help with.
+ads	M-3708	usaid_email	"We have a local partner based in Poland (""Rabochy Ruh"") who works in Belarus and cannot activate their YouTube Ads account."
+build	M-3709	usaid_email	"""Rabochy Ruh"" is now working to build its presence on YouTube as a means of communicating with its broad community of supporters,"
+adv	M-3709	usaid_email	and has received advisory support already from USAID to do so.
+engage	M-1937	google_email	Thanks, Vera. I'm engaging with our colleagues in Europe and will circle back asap.

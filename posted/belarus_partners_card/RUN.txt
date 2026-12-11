@@ -1,0 +1,87 @@
+RUN.txt: the trial of posted/belarus_partners_card/ (paths: <trial> the trial folder, <data> the data repository, <python> a Python with playwright 1.62.0)
+started 2026-12-11T07:09:57Z; the command ended 2026-12-11T07:09:59Z; the checks ended 2026-12-11T07:09:59Z (clock: date -u)
+<trial>/analysis: an otherwise empty folder holding a copy of this pack at posted/belarus_partners_card/ (without RUN.txt, PACK.tsv and SHA256SUMS.txt), made read-only before the command
+<data>: the data repository, read-only use
+browser: Google Chrome 158.0.8127.88 
+environment of the shell (all of it): PATH=<python>/bin:/usr/bin:/bin HOME=<trial>/home TMPDIR=<trial>/tmp ANALYSIS=<trial>/analysis DATA=<data> OUT=<trial>/out
+
+the command, as written in REPRODUCE.md ("## The command"), run with bash -e:
+  python3 -I -B "$ANALYSIS/posted/belarus_partners_card/build/build_cards.py" --data "$DATA" --out "$OUT/cards" --png --browser chrome
+  (cd "$OUT" && sha256sum -c "$ANALYSIS/posted/belarus_partners_card/build/EXPECTED.sha256")
+  cp "$OUT/cards/card-1.png" "$OUT/belarus_partners_card_01.png"
+  cmp "$OUT/cards/card-1.png" "$ANALYSIS/posted/belarus_partners_card/belarus_partners_card_01.png"
+exit status 0
+its output:
+  cards 1; elements 46; claims 35
+  captured with google-chrome 158.0.8127.88: card-1.png 3000x3000
+  cards/card-1.html: OK
+  cards/elements.tsv: OK
+  cards/claims.tsv: OK
+  cards/card-1.png: OK
+
+the check, as written in REPRODUCE.md ("## How to check every element"), run with bash -e:
+  python3 -I -B "$ANALYSIS/posted/belarus_partners_card/check_figure.py" --data "$DATA"
+  python3 -I -B "$ANALYSIS/posted/belarus_partners_card/check_figure.py" --data "$DATA" --control
+exit status 0
+its output:
+  V: ok
+  Q1: ok
+  Q2: ok
+  Q3: ok
+  Q4: ok
+  W: ok
+  K: ok
+  USB: ok
+  OPP: ok
+  FUND: ok
+  X: ok
+  SUM: ok
+  NT: ok
+  AG: ok
+  TH: ok
+  ORG: ok
+  NUM: ok
+  PR: ok
+  U: ok
+  T: ok
+  S: ok
+  D: ok
+  N: ok
+  KW: ok
+  RED: ok
+  CHECK PASS 46 elements
+  reported by Q1: a changed word in a quotation (c1.quote23: not inside passage M-3705 on publication-232 p. 2)
+  reported by D: a wrong date (c1.date26: draws 'July 17, 2022', the claim 'July 18, 2022')
+  reported by Q1: a wrong page for a quotation (c1.quote32: not inside passage M-3708 on publication-233 p. 2)
+  reported by S: a wrong page on a source line (c1.source36: 'Re: support with paid promotion on YT, p. 2' does not name the file and page)
+  reported by USB: "US-backed" outside the anchor's sentence (c1.thread04: "US-backed" outside the anchor's sentence drawn whole)
+  reported by USB: the anchor's sentence cut before "US-backed", its attribution gone (c1.quote15: "US-backed" outside the anchor's sentence drawn whole)
+  reported by OPP: "opposition" in the card's own words (c1.thread25: "opposition" drawn)
+  reported by FUND: the card's own words say USAID funds the group (c1.thread04: 'funds' in the card's own words)
+  reported by SUM: a line of the group's summary given to Joshua Machleder (c1.quote99: words of the group's own summary drawn as the line of "A USAID adviser's e-mai)
+  reported by NT: a title added where the pages print none (c1.cardwords29: a title of Vera Zakem drawn, whose file prints none)
+  reported by X: a line saying what Facebook or Google did (c1.against44: 'Facebook restored': the card's own words say what a company did)
+  reported by AG: the box with the withdrawn wording put back ("back onto a platform", "restored", "unblocked") (the box in type on what the requests are and what no page shows is not on the card whole)
+  reported by AG: a withdrawn word put back beside the box's new words, which stay whole ("restored") (c1.against44: says more than the pages of what was asked ('restored'))
+  reported by AG: the card without the box on what the requests are (the box in type on what the requests are and what no page shows is not on the card whole)
+  reported by AG: the box without "No page shows what Facebook or Google then did." (the box in type on what the requests are and what no page shows is not on the card whole)
+  reported by TH: a thread heading changed (thread headings: ['To Facebook, 2021: ePramova, a', 'To YouTube, 2022: Rabochy Ruh,'])
+  reported by ORG: an organization the pages do not name (c1.thread25: 'Solidarnosc' is no word of the lexicon (an organization named?))
+  reported by PR: a pronoun for a person (c1.cardwords21: a pronoun outside quotation marks)
+  reported by NUM: a count in the card's own words (c1.against44: a number in the card's own words: "Both of the 2 ask a company to look into )
+  reported by U: a row id drawn (c1.source17: a row id or folder name drawn)
+  reported by T: a title changed (c1.source36: 'Re: support with paid promotion on YouTube' is not the posted title)
+  reported by N: a title not as its file prints it (c1.role08: draws 'Senior Media Advisor', the role 'Senior Media and Internet Freedom Advis)
+  reported by Q4: a quoted run in no quotation (c1.cardwords40: quoted run in no quotation claim it cites: 'the account was unblocked')
+  reported by V: an element citing a claim that does not exist (c1.mast01: cites F:nowhere, not in claims.tsv)
+  reported by RED: a second red element (red on [('d0621', 'task'), ('d0719', 'engage')]: one red element, Facebook's reply of June)
+  reported by Q3: a quotation over 25 words (c1.quote16: 39 words)
+  reported by K: whose words wrong (the anchor's sentence given as the writer's own) (c1.quote15: whose_words 'usaid_email', the passage's 'usaid_email_quoting_its_anchor')
+  reported by KW: a line of the card's own words not its card-words row (K:w0621: the line as drawn "Facebook's reply: Mike Bradow, from a Facebook address, to Jos)
+  reported by D: a date out of order (c1.date37: draws 'July 17, 2022', the claim 'July 19, 2022')
+  reported by Q2: a quotation set on a page that does not print it (c1.quote42: not on publication-232 p. 1)
+  reported by W: a piece of a passage left out that data/drawn_in_part.tsv does not name (passage M-3709: the quotations drawn (with the words left out in the open) do not give it )
+  CONTROL PASS: 31 of 31 changes reported
+
+pictures of the pack written at the top of OUT, byte for byte: 1 of 1; lines of the table of expected outputs that hold: 4 of 4
+files written or changed in the analysis copy: 0

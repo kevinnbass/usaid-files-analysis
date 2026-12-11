@@ -1,0 +1,47 @@
+element	card	kind	text	claims	waiting	whose_words
+c1.mast01	1	mast	The USAID Files · USAID, Facebook and Google	F:The_USAID_Files_USAID_Facebook_and_Googl		
+c1.kicker02	1	kicker	Two e-mail threads in the files, June 2021 and July 2022	K:kick		
+c1.headline03	1	headline	USAID staff write to their contacts at Facebook and Google for two groups that work in Belarus, and the contacts take it up	K:head		
+c1.thread04	1	thread	To Facebook, 2021: ePramova, a group in Belarus	K:th1		
+c1.date05	1	date	June 17, 2021	D:d0617		
+c1.cardwords06	1	cardwords	A USAID adviser's e-mail: 	K:w0617		
+c1.name07	1	name	Joshua Machleder,	N:machleder		
+c1.role08	1	role	Senior Media and Internet Freedom Advisor	R:machleder		
+c1.cardwords09	1	cardwords	, USAID, to 	K:w0617		
+c1.name10	1	name	Mike Bradow	N:bradow		
+c1.cardwords11	1	cardwords	 at an fb.com address	K:w0617		
+c1.quote12	1	quote	"""My OTI colleagues are working with a local group in Belarus (ePramova) that is putting out information aligned with the democracy movement."""	Q:grp		usaid_email
+c1.quote13	1	quote	"""The group organizes extensively on Facebook, but received a warning from Facebook for content that they think might have been misinterpreted,"""	Q:warn		usaid_email
+c1.quote14	1	quote	"""and subsequently have seen a dramatic diminishment in their reach."""	Q:reach		usaid_email
+c1.quote15	1	quote	"""According to our anchor in Belarus, ""[ePramova] is a prominent and well-respected US-backed organization (and which is not extremist) which plays an important role in the democratic movement."""""	Q:anchor		usaid_email_quoting_its_anchor
+c1.quote16	1	quote	"""But we don't know all the details about this case and we haven't funded ePramova directly,"""	Q:limit		usaid_email
+c1.source17	1	source	Re: question about belarus, p. 2	T:publication-232		
+c1.date18	1	date	June 21, 2021	D:d0621		
+c1.cardwords19	1	cardwords	Facebook's reply: 	K:w0621		
+c1.name20	1	name	Mike Bradow	N:bradow		
+c1.cardwords21	1	cardwords	, from an fb.com address, to 	K:w0621		
+c1.name22	1	name	Joshua Machleder	N:machleder_b		
+c1.quote23	1	quote	"""I can create an internal task to have it investigated more closely."""	Q:task		facebook_email
+c1.source24	1	source	Re: question about belarus, p. 2	T:publication-232		
+c1.thread25	1	thread	To Google, 2022: Rabochy Ruh, a partner that works in Belarus	K:th2		
+c1.date26	1	date	July 18, 2022	D:d0718		
+c1.cardwords27	1	cardwords	A USAID official's e-mail: 	K:w0718		
+c1.name28	1	name	Vera Zakem	N:zakem		
+c1.cardwords29	1	cardwords	, from a usaid.gov address, to 	K:w0718		
+c1.name30	1	name	Josh Blumenfeld	N:blumenfeld		
+c1.cardwords31	1	cardwords	 at a google.com address	K:w0718		
+c1.quote32	1	quote	"""I wanted to share something we need your help with."""	Q:help		usaid_email
+c1.quote33	1	quote	"""We have a local partner based in Poland (""Rabochy Ruh"") who works in Belarus and cannot activate their YouTube Ads account."""	Q:ads		usaid_email
+c1.quote34	1	quote	"""""Rabochy Ruh"" is now working to build its presence on YouTube as a means of communicating with its broad community of supporters,"""	Q:build		usaid_email
+c1.quote35	1	quote	"""and has received advisory support already from USAID to do so."""	Q:adv		usaid_email
+c1.source36	1	source	Re: support with paid promotion on YT, p. 1	T:publication-233		
+c1.date37	1	date	July 19, 2022	D:d0719		
+c1.cardwords38	1	cardwords	Google's reply: 	K:w0719		
+c1.name39	1	name	Josh Blumenfeld	N:blumenfeld		
+c1.cardwords40	1	cardwords	, from a google.com address, to 	K:w0719		
+c1.name41	1	name	Vera Zakem	N:zakem		
+c1.quote42	1	quote	"""Thanks, Vera. I'm engaging with our colleagues in Europe and will circle back asap."""	Q:engage		google_email
+c1.source43	1	source	Re: support with paid promotion on YT, p. 1	T:publication-233		
+c1.against44	1	against	Both ask a company to look into a group's trouble on its platform: a page's reach that fell after a warning, an advertising account that is blocked. Neither asks that anything be taken down. No page shows what Facebook or Google then did.	K:against		
+c1.key45	1	key	Each line: the page's words, at the date the page prints. A grey date: words written at USAID. A blue or red date: words written at Facebook or Google.	K:order		
+c1.foot46	1	foot	Source: the files usaid.gov posted as the USAID Files, quoted word for word; each line names its file and page.	F:Source_the_files_usaid_gov_posted_as_the		

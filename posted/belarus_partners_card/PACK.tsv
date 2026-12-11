@@ -1,0 +1,21 @@
+path	sha256	what it is
+REPRODUCE.md	e04476777cf5c92d8c1d9d23d0f7bc6634de0dc8c06bce7ab440230ef7c1ab3e	how to make the picture again and check every element; what the pages do not say
+RUN.txt	c44b11cc16adbb2cc990d83b87a74bab1666468775d37659e09eb6cdbe315cfe	the trial of REPRODUCE.md on a copy of this pack alone
+belarus_partners_card_01.png	bc7b8a8daf847b30fcaabfc215eeefedc87f7ed9593e483dac53911924ef4212	the card
+build/EXPECTED.sha256	f91702afe4b948e2470c8639c609e507a54365fc82949838d37c7cb372af513c	the files the command must write, with their sha256
+build/INPUTS.tsv	095bb9cd8add2686bf076b4d9994cd06f96572052ab584c33768a2e95959dd77	every input with its sha256
+build/build_cards.py	abcf053e300559805e25b002fa64dc987cde8084c178ab05e19637fd1648f7bd	draws the card
+build/capture_cards.py	7517e1d69b4506dc505d3f081890117ac2b1776a8d7d64a948db6ca747608d7b	the browser capture
+build/power_style.py	5f22510a624210c0854bbe660d4113d4e8618fa879918650c77d32647cd263b8	the fonts
+check_figure.py	2d2cef056398c0002cceef20ec5beb45c3ef3770ba93ae770a0da2f7fa9d4e96	checks every element
+claims.tsv	b0f851c40860d3ce0c478f492786d943f12836249bd201c5b86b7fcc1f453554	one line per claim
+data/card_words.tsv	b004498bd6c4458ed79b2522444039aa2ab8ef7686afd4f60d7a612d76a8999d	what the page says where the card uses its own words
+data/cards.json	6853a15c55a7dbd15146ce84db2c987ebbffc57cddd9a1a47cde5e593290f00b	the card's specification
+data/dates.tsv	f7627ca1b1e70abe1ee845b5d3abd517fc6590a8c5a8bd36a0f5273bb4761f36	every date, as printed
+data/drawn_in_part.tsv	20335e025eba1e998e3c90208f56ead001aebeda3a64bf2d4820f97804b7c05b	the three passages drawn in part, and the words each leaves out
+data/page_words.tsv	be1a875da9ab6de81e94a1ebd8ac117ad9279ac6aa996d12a6d5d460c5bf746f	words of a page in no passage (none here)
+data/people.tsv	7e28aba140c2d30d58ec71082a33017a0ce3f49f97d02fb8af1f18f37a26db8f	every name and title, as printed, and its table line
+data/quotes.tsv	b4388f1aebb8460a36f6fb3610d92395d143a5bc0149c0c579aa0cad623e65da	every quotation and its passage
+data/released_rows.tsv	4d51110f129ba1f182c299b504802a965e0f4f33453931a61c5ebed09f19cb85	rows of the published data release the card quotes (none here)
+data/rows.tsv	2e264b6d65d651f69aedf3b92380ed861be213bb0fce72aadde2eb8d5e10ede3	the seven checked passages the card quotes
+elements.tsv	403d091e982d6f3328c1f42adfde8611e9b45c5a9915e67286c1d7b5341dba78	every string drawn
