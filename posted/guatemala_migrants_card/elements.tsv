@@ -1,0 +1,40 @@
+element	card	kind	text	claims	waiting	whose_words
+c1.mast01	1	mast	The USAID Files · USAID and Meta	F:The_USAID_Files_USAID_and_Meta		
+c1.kicker02	1	kicker	USAID/Guatemala, Meta and migrants, 2021 to 2024	K:kick		
+c1.headline03	1	headline	Migrant caravans on a list of asks for Meta, and the line USAID's own General Counsel drew	K:head		
+c1.date04	1	date	March 20, 2021	D:d0320		
+c1.name05	1	name	Anupama Rajaraman,	N:raj		
+c1.role06	1	role	Mission Director	R:raj		
+c1.cardwords07	1	cardwords	, USAID/Guatemala, in an e-mail to an fb.com address, on two Facebook groups it links	K:wA		
+c1.quote08	1	quote	"""I have an informal inquiry for FB."""	Q:inf		usaid_email
+c1.quote09	1	quote	"""I'm curious (again this is not a formal question from the U.S. Government) if FB has policies governing groups like these."""	Q:cur		usaid_email
+c1.cardwords10	1	cardwords	The file is one page; it holds no answer from Facebook.	K:noansA		
+c1.source11	1	source	Question regarding Facebook Groups that Target Migrants, p. 1	T:publication-132		
+c1.undate12	1	undate	No date	K:undated		
+c1.cardwords13	1	cardwords	A one-page list, headed:	K:wB		
+c1.quote14	1	quote	"""Asks for Meta from USAID/Guate/DGO & MO"""	Q:head		usaid_list
+c1.cardwords15	1	cardwords	It prints no date, no writer and no addressee; no page in the files shows it sent.	K:unsent		
+c1.quote16	1	quote	"""Engagement around mitigating the use of Meta products in the formation of mass migrant movements (Caravans) and cross-national migrant movements."""	Q:car		usaid_list
+c1.quote17	1	quote	"""Can a process be defined which could streamline the process for canceling facebook pages used to promote coyote services or fake work visas?"""	Q:coy		usaid_list
+c1.source18	1	source	Asks for Meta from USAID Guate DGO & MO, p. 1	T:publication-093		
+c1.undate19	1	undate	2023	K:year2023		
+c1.cardwords20	1	cardwords	A USAID draft with reviewers' comments in its margins: a note signed 	K:wC		
+c1.name21	1	name	Vera	N:vera		
+c1.cardwords22	1	cardwords	 plans a meeting with Meta, and its list carries the same item, word for word:	K:wC		
+c1.quote23	1	quote	"""Engagement around mitigating the use of Meta products in the formation of mass migrant movements (Caravans) and cross-national migrant movements."""	Q:car23		usaid_draft
+c1.source24	1	source	USAID Meta engagement, p. 1	T:publication-247		
+c1.date25	1	date	Sept. 7, 2023	D:d0907		
+c1.cardwords26	1	cardwords	Notes of a group meeting, in the same draft; they name no one as attending:	K:wD		
+c1.quote27	1	quote	"""Exercise additional caution if talking to social companies about their content moderation"""	Q:caut		usaid_notes
+c1.quote28	1	quote	"""Make it clear that it's a referral and not something else; we don't want to cross the line into a directive"""	Q:dir		usaid_notes
+c1.source29	1	source	USAID Meta engagement, pp. 13-14	T:publication-247		
+c1.date30	1	date	April 9, 2024	D:d0409		
+c1.cardwords31	1	cardwords	A USAID briefer for the meeting of LAC/ DAA 	K:wE		
+c1.name32	1	name	Mileydi Guilarte	N:gui		
+c1.cardwords33	1	cardwords	 with Meta:	K:wE		
+c1.quote34	1	quote	"""Per GC guidance, this meeting should not discuss specific Meta content or posts."""	Q:gc		usaid_briefer
+c1.quote35	1	quote	"""If the conversation veers toward discussions about having specific posts or content removed, retained, posted, or promoted, USAID should redirect the conversation."""	Q:redir		usaid_briefer
+c1.cardwords36	1	cardwords	GC: on p. 6 the same briefer names the office of the General Counsel (GC).	K:gloss		
+c1.source37	1	source	04 09 24 Briefer for DAA Guilarte Meeting with Meta CAM, pp. 1 and 6	T:publication-083		
+c1.key38	1	key	Each line: words written at USAID, as the page prints them. Grey or red: what was asked and planned. Green: USAID's own caution, in the same files.	K:order		
+c1.foot39	1	foot	Source: the files usaid.gov posted as the USAID Files, quoted word for word; each line names its file and page.	F:Source_the_files_usaid_gov_posted_as_the		

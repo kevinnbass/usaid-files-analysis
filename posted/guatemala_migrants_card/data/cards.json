@@ -1,0 +1,239 @@
+{
+ "form": "timeline",
+ "mast": "The USAID Files · USAID and Meta",
+ "kicker": [
+  "kick",
+  "USAID/Guatemala, Meta and migrants, 2021 to 2024"
+ ],
+ "headline": [
+  "head",
+  "Migrant caravans on a list of asks for Meta, and the line USAID's own General Counsel drew"
+ ],
+ "foot": "Source: the files usaid.gov posted as the USAID Files, quoted word for word; each line names its file and page.",
+ "key": [
+  [
+   "order",
+   "Each line: words written at USAID, as the page prints them. Grey or red: what was asked and planned. Green: USAID's own caution, in the same files."
+  ]
+ ],
+ "label_lines": [],
+ "type_px": {
+  "quote": 17,
+  "big": 28,
+  "who": 14.5,
+  "cardwords": 14.5,
+  "source": 12,
+  "date": 18,
+  "headline": 30,
+  "kicker": 14
+ },
+ "rows": [
+  {
+   "did": "d0320",
+   "voice": "usaid",
+   "who": [
+    "wA",
+    [
+     [
+      "p",
+      "raj"
+     ],
+     [
+      "k",
+      ", USAID/Guatemala, in an e-mail to an fb.com address, on two Facebook groups it links"
+     ]
+    ]
+   ],
+   "src": [
+    [
+     "publication-132",
+     "1"
+    ]
+   ],
+   "items": [
+    [
+     "il",
+     [
+      [
+       "q",
+       "inf"
+      ],
+      [
+       "q",
+       "cur"
+      ]
+     ]
+    ],
+    [
+     "k",
+     "noansA",
+     [
+      [
+       "k",
+       "The file is one page; it holds no answer from Facebook."
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "undated": "undated",
+   "voice": "usaid",
+   "big": [
+    "car"
+   ],
+   "red": "car",
+   "who": [
+    "wB",
+    [
+     [
+      "k",
+      "A one-page list, headed:"
+     ]
+    ]
+   ],
+   "src": [
+    [
+     "publication-093",
+     "1"
+    ]
+   ],
+   "items": [
+    [
+     "q",
+     "head"
+    ],
+    [
+     "k",
+     "unsent",
+     [
+      [
+       "k",
+       "It prints no date, no writer and no addressee; no page in the files shows it sent."
+      ]
+     ]
+    ],
+    [
+     "q",
+     "car"
+    ],
+    [
+     "q",
+     "coy"
+    ]
+   ]
+  },
+  {
+   "undated": "year2023",
+   "voice": "usaid",
+   "who": [
+    "wC",
+    [
+     [
+      "k",
+      "A USAID draft with reviewers' comments in its margins: a note signed "
+     ],
+     [
+      "p2",
+      "vera"
+     ],
+     [
+      "k",
+      " plans a meeting with Meta, and its list carries the same item, word for word:"
+     ]
+    ]
+   ],
+   "src": [
+    [
+     "publication-247",
+     "1"
+    ]
+   ],
+   "items": [
+    [
+     "q",
+     "car23"
+    ]
+   ]
+  },
+  {
+   "did": "d0907",
+   "voice": "caution",
+   "who": [
+    "wD",
+    [
+     [
+      "k",
+      "Notes of a group meeting, in the same draft; they name no one as attending:"
+     ]
+    ]
+   ],
+   "src": [
+    [
+     "publication-247",
+     "13-14"
+    ]
+   ],
+   "items": [
+    [
+     "q",
+     "caut"
+    ],
+    [
+     "q",
+     "dir"
+    ]
+   ]
+  },
+  {
+   "did": "d0409",
+   "voice": "caution",
+   "big": [
+    "gc"
+   ],
+   "who": [
+    "wE",
+    [
+     [
+      "k",
+      "A USAID briefer for the meeting of LAC/ DAA "
+     ],
+     [
+      "p2",
+      "gui"
+     ],
+     [
+      "k",
+      " with Meta:"
+     ]
+    ]
+   ],
+   "src": [
+    [
+     "publication-083",
+     "1 and 6"
+    ]
+   ],
+   "items": [
+    [
+     "q",
+     "gc"
+    ],
+    [
+     "q",
+     "redir"
+    ],
+    [
+     "k",
+     "gloss",
+     [
+      [
+       "k",
+       "GC: on p. 6 the same briefer names the office of the General Counsel (GC)."
+      ]
+     ]
+    ]
+   ]
+  }
+ ]
+}

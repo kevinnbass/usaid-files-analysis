@@ -1,0 +1,11 @@
+qid	uid	whose	text
+inf	M-2530	usaid_email	I have an informal inquiry for FB.
+cur	M-2531	usaid_email	I'm curious (again this is not a formal question from the U.S. Government) if FB has policies governing groups like these.
+head	M-3133	usaid_list	Asks for Meta from USAID/Guate/DGO & MO
+car	M-0540	usaid_list	Engagement around mitigating the use of Meta products in the formation of mass migrant movements (Caravans) and cross-national migrant movements.
+coy	M-0537	usaid_list	Can a process be defined which could streamline the process for canceling facebook pages used to promote coyote services or fake work visas?
+car23	M-2130	usaid_draft	Engagement around mitigating the use of Meta products in the formation of mass migrant movements (Caravans) and cross-national migrant movements.
+caut	M-2209	usaid_notes	Exercise additional caution if talking to social companies about their content moderation
+dir	M-2211	usaid_notes	Make it clear that it's a referral and not something else; we don't want to cross the line into a directive
+gc	M-2365	usaid_briefer	Per GC guidance, this meeting should not discuss specific Meta content or posts.
+redir	M-2365	usaid_briefer	If the conversation veers toward discussions about having specific posts or content removed, retained, posted, or promoted, USAID should redirect the conversation.

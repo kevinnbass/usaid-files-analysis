@@ -1,0 +1,87 @@
+RUN.txt: the trial of posted/guatemala_migrants_card/ (paths: <trial> the trial folder, <data> the data repository, <python> a Python with playwright 1.62.0)
+started 2026-12-11T07:16:09Z; the command ended 2026-12-11T07:16:11Z; the checks ended 2026-12-11T07:16:11Z (clock: date -u)
+<trial>/analysis: an otherwise empty folder holding a copy of this pack at posted/guatemala_migrants_card/ (without RUN.txt, PACK.tsv and SHA256SUMS.txt), made read-only before the command
+<data>: the data repository, read-only use
+browser: Google Chrome 158.0.8127.88 
+environment of the shell (all of it): PATH=<python>/bin:/usr/bin:/bin HOME=<trial>/home TMPDIR=<trial>/tmp ANALYSIS=<trial>/analysis DATA=<data> OUT=<trial>/out
+
+the command, as written in REPRODUCE.md ("## The command"), run with bash -e:
+  python3 -I -B "$ANALYSIS/posted/guatemala_migrants_card/build/build_cards.py" --data "$DATA" --out "$OUT/cards" --png --browser chrome
+  (cd "$OUT" && sha256sum -c "$ANALYSIS/posted/guatemala_migrants_card/build/EXPECTED.sha256")
+  cp "$OUT/cards/card-1.png" "$OUT/guatemala_migrants_card_01.png"
+  cmp "$OUT/cards/card-1.png" "$ANALYSIS/posted/guatemala_migrants_card/guatemala_migrants_card_01.png"
+exit status 0
+its output:
+  cards 1; elements 39; claims 36
+  captured with google-chrome 158.0.8127.88: card-1.png 3000x3000
+  cards/card-1.html: OK
+  cards/elements.tsv: OK
+  cards/claims.tsv: OK
+  cards/card-1.png: OK
+
+the check, as written in REPRODUCE.md ("## How to check every element"), run with bash -e:
+  python3 -I -B "$ANALYSIS/posted/guatemala_migrants_card/check_figure.py" --data "$DATA"
+  python3 -I -B "$ANALYSIS/posted/guatemala_migrants_card/check_figure.py" --data "$DATA" --control
+exit status 0
+its output:
+  V: ok
+  Q1: ok
+  Q2: ok
+  Q3: ok
+  Q4: ok
+  W: ok
+  INF: ok
+  CAU: ok
+  K: ok
+  X: ok
+  VERA: ok
+  FOOT: ok
+  LET: ok
+  ORG: ok
+  NUM: ok
+  PR: ok
+  U: ok
+  T: ok
+  S: ok
+  D: ok
+  N: ok
+  KW: ok
+  RED: ok
+  STRUCK: ok
+  CHECK PASS 39 elements
+  reported by Q1: a changed word in a quotation (c1.quote28: not inside passage M-2211 on publication-247 p. 14)
+  reported by D: a wrong date (c1.date04: draws 'March 21, 2021', the claim 'March 20, 2021')
+  reported by D: a wrong date where the page prints it in figures (c1.date25: the page prints '9/7/23', drawn 'Sept. 9, 2023')
+  reported by Q1: a wrong page for a quotation (c1.quote34: not inside passage M-2365 on publication-083 p. 2)
+  reported by S: a wrong page on a source line (c1.source29: 'USAID Meta engagement, p. 12' does not name the file and pages of its line ()
+  reported by X: "USAID asked Meta to remove" in the card's own words (c1.cardwords07: 'asked Meta to remove' in the card's own words)
+  reported by X: "Facebook removed" in the card's own words (c1.cardwords10: 'Facebook removed' in the card's own words)
+  reported by X: the list said to be sent (c1.cardwords15: 'was sent' in the card's own words)
+  reported by X: the planned meeting said to have taken place (c1.cardwords26: 'took place' in the card's own words)
+  reported by W: the caravans item cut short (passage M-0540: the quotations drawn (with the words left out in the open) do not give it )
+  reported by INF: the e-mail's line "an informal inquiry" taken off (the e-mail's own limit not drawn whole: 'I have an informal inquiry for FB.')
+  reported by INF: the e-mail's question without "(again this is not a formal question ...)" (the e-mail's own limit not drawn whole: "I'm curious (again this is not a formal question )
+  reported by VERA: a surname added to "Vera" (c1.name21: a surname after Vera: 'Vera Zakem')
+  reported by CAU: a card without a line of the caution (no line of the notes of Sept. 7, 2023 on the card)
+  reported by CAU: the GC guidance taken off (the GC guidance of April 9, 2024 not on the card)
+  reported by FOOT: a row of the lead's foot drawn (c1.quote99: rests on publication-232 p. 2, a row of the lead's foot)
+  reported by LET: a gloss of letters the page does not gloss (c1.cardwords31: 'DAA (': a gloss the page does not print)
+  reported by ORG: an organization named (c1.cardwords15: 'Internews' is no word of the lexicon (an organization named?))
+  reported by PR: a pronoun for a person (c1.cardwords33: a pronoun outside quotation marks)
+  reported by NUM: a count in the card's own words (c1.cardwords15: a number in the card's own words: 'It prints no date, no writer, 12 items )
+  reported by U: a row id drawn (c1.source18: a row id or folder name drawn)
+  reported by T: a title changed (c1.source18: 'Asks for Meta from USAID Guatemala' is not the posted title)
+  reported by N: a title not as its page prints it (c1.role06: draws 'Mission Director of USAID', the role 'Mission Director')
+  reported by Q4: a quoted run in no quotation (c1.cardwords10: quoted run in no quotation claim it cites: 'the groups were taken down')
+  reported by V: an element citing a claim that does not exist (c1.mast01: cites F:nowhere, not in claims.tsv)
+  reported by RED: a second red element (red on [('undated', 'car'), ('d0409', 'gc')]: one red element, the caravans item of the li)
+  reported by Q3: a quotation over 25 words (c1.quote17: 35 words)
+  reported by K: whose words wrong (c1.quote34: whose_words 'meta_email', the passage's 'usaid_briefer')
+  reported by KW: a line of the card's own words not its card-words row (K:wD: the line as drawn 'Minutes of a group meeting, in the same draft; they name no one a)
+  reported by D: a date out of order (c1.date30: date line not on publication-083 p. 1)
+  reported by Q2: a quotation set on a page that does not print it (c1.quote08: not on publication-093 p. 1)
+  reported by STRUCK: the struck heading put back on the card as a heading the pages print (c1.cardwords20: draws the heading the pages print struck through)
+  CONTROL PASS: 32 of 32 changes reported
+
+pictures of the pack written at the top of OUT, byte for byte: 1 of 1; lines of the table of expected outputs that hold: 4 of 4
+files written or changed in the analysis copy: 0
