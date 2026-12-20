@@ -1,0 +1,33 @@
+id	kind	value	passage	document	page	where	printed_as	basis
+C:names	count	8						data/names.tsv | editorial selections
+C:union	count	69						data/union.tsv | distinct files
+C:files	count	459						data/release.tsv | original listing
+C:overlap	count	16						data/union.tsv | files with multiple names
+C:files1	count	28						data/counts.tsv | White House
+C:files2	count	19						data/counts.tsv | Joe Biden
+C:files3	count	12						data/counts.tsv | Vladimir Putin
+C:files4	count	11						data/counts.tsv | WHO
+C:files5	count	11						data/counts.tsv | NATO
+C:files6	count	7						data/counts.tsv | CIA
+C:files7	count	6						data/counts.tsv | CDC
+C:files8	count	2						data/counts.tsv | Bill Gates
+F:source	fixed	SOURCE   USAID.GOV						data/references.tsv | agency_address
+F:dates	fixed	NOVEMBER AND DECEMBER 2026						REPRODUCE.md | Two 2026 releases
+F:title	fixed	Eight names in the USAID Files						data/names.tsv | 8 selections
+F:total	fixed	{union} of {files} files						data/union.tsv | data/release.tsv | 69 distinct IDs | 459 IDs
+F:lead	fixed	contain at least one of these names.						data/union.tsv | at least one selected name per row
+F:label	fixed	Name						data/labels.tsv
+F:column	fixed	Files						data/labels.tsv
+F:name1	fixed	White House						data/names.tsv | White House
+F:name2	fixed	Joe Biden						data/names.tsv | Joe Biden
+F:name3	fixed	Vladimir Putin						data/names.tsv | Vladimir Putin
+F:name4	fixed	WHO						data/names.tsv | WHO
+F:name5	fixed	NATO						data/names.tsv | NATO
+F:name6	fixed	CIA						data/names.tsv | CIA
+F:name7	fixed	U.S. CDC						data/names.tsv | CDC
+F:name8	fixed	Bill Gates						data/names.tsv | Bill Gates
+F:overlap	fixed	{overlap} files include more than one name.						data/union.tsv | 16 IDs with at least two names
+F:copy	fixed	Repeated material counts in each file.						LIMITS.md | Separate file IDs
+F:scope1	fixed	The count includes government and country labels,						data/references.tsv | form
+F:scope2	fixed	headlines, quoted claims, a sign and a logo.						data/references.tsv | form
+F:principle	fixed	A mention alone does not establish a role.						LIMITS.md | What a reference means

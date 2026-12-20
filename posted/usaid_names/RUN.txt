@@ -1,0 +1,44 @@
+Reproduction trial for posted/usaid_names/
+A separate read-only copy containing the candidate files except RUN.txt, PACK.tsv and SHA256SUMS.txt.
+The shell used the local data repository read-only and a new output directory.
+Python, fonts and rendering requirements are in REPRODUCE.md.
+Started 2026-12-20T04:24:53Z
+
+The command
+python3 -I -B "$ANALYSIS/posted/usaid_names/build/build_card.py" --data "$DATA" --out "$OUT/card" --png
+(cd "$OUT" && sha256sum -c "$ANALYSIS/posted/usaid_names/build/EXPECTED.sha256")
+cp "$OUT/card/card-1.png" "$OUT/usaid_names_01.png"
+cmp "$OUT/card/card-1.png" "$ANALYSIS/posted/usaid_names/usaid_names_01.png"
+Exit status 0
+69 of 459 files | 8 selections | 96 name and file pairs | 16 overlaps
+PNG SHA-256 67c5123a5258091a8505898279382f39e9af586e7d8acf00e419fb1dea416d9c
+card/card-1.html: OK
+card/card-1.png: OK
+card/claims.tsv: OK
+card/counts.tsv: OK
+card/elements.tsv: OK
+card/geometry.tsv: OK
+card/union.tsv: OK
+
+How to check every element
+python3 -I -B "$ANALYSIS/posted/usaid_names/check_figure.py" --data "$DATA"
+python3 -I -B "$ANALYSIS/posted/usaid_names/check_figure.py" --data "$DATA" --control
+Exit status 0
+L 459 files matched to the official listing and the data release
+P 69 original PDFs and 96 printed references matched
+C 69 distinct files, 16 with more than one name, 61 without standalone labels
+Q 36 supporting passages checked against their pages
+E 28 strings and 32 claims matched to the figure
+B Eight bars and all 54 positions checked
+I Input and output hashes agree
+CHECK PASS 28 elements
+L 459 files matched to the official listing and the data release
+P 69 original PDFs and 96 printed references matched
+C 69 distinct files, 16 with more than one name, 61 without standalone labels
+Q 36 supporting passages checked against their pages
+E 28 strings and 32 claims matched to the figure
+B Eight bars and all 54 positions checked
+I Input and output hashes agree
+CONTROL PASS: 15 of 15 changes reported
+
+Finished 2026-12-20T04:24:56Z

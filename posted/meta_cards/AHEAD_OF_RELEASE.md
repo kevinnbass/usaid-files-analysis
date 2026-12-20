@@ -1,20 +1,59 @@
 # This folder is on the branch `meta-cards`, ahead of the release that lists it
 
-The branch `meta-cards` is release v1.12 of this repository (commit 6a79149) with seventeen folders added from
-2026-12-09 to 2026-12-11: `posted/meta_cards/` (this one), `posted/midterms_email_oct_7_2022/`, `posted/nsm_answer_oct_31_2022/`,
-`posted/gdi_cards/`, `posted/white_house_cards/`, `posted/white_house_own_words_cards/`, `posted/white_house_people_cards/`, `posted/gec_cards/`, `posted/gec_kinds_card/`, `posted/platforms_cards/`, `posted/security_cards/`, `posted/twitter_card/`, `posted/defense_cards/`, `posted/moldova_list_card/`, `posted/belarus_partners_card/`, `posted/guatemala_migrants_card/` and `posted/hygiene_notes_card/`. `main` has since moved on: its release v1.14 of 2026-12-10 lists the first five of them and carries them without these notes; it does not hold the other twelve until a release lists them. The card of `posted/hygiene_notes_card/` was replaced on 2026-12-11 by a form with three rows; its earlier form, with four rows, is commit 164ab06 of this branch.
+The `meta-cards` branch starts with release v1.12 of this repository (commit 6a79149). Between
+2026-12-09 and 2026-12-20 it added eighteen folders under `posted/`.
 
-On this branch, until then:
+- `posted/meta_cards/` (this folder), `posted/midterms_email_oct_7_2022/`, `posted/nsm_answer_oct_31_2022/`
+- `posted/gdi_cards/`, `posted/white_house_cards/`, `posted/white_house_own_words_cards/`
+- `posted/white_house_people_cards/`, `posted/gec_cards/`, `posted/gec_kinds_card/`
+- `posted/platforms_cards/`, `posted/security_cards/`, `posted/twitter_card/`
+- `posted/defense_cards/`, `posted/moldova_list_card/`, `posted/belarus_partners_card/`
+- `posted/guatemala_migrants_card/`, `posted/hygiene_notes_card/`, [`posted/usaid_names/`](../usaid_names/)
 
-- `MANIFEST.sha256`, `README.md`, `POSTED.md`, `FIELDS.md`, `AGENTS.md` and `figures/README.md` do not name these folders or
-  their files, and `CHANGES.md` has no entry for them;
-- `python3 -I -B method/scripts/match_posted.py` ends `MATCH FAIL 2223 failures`: it compares every PNG of the repository with
-  every picture served for a post, and `posted/match.tsv` has no pairs for the 67 pictures of the seventeen folders yet (at release
-  v1.12 it ends `MATCH PASS 33 pictures`; with this folder alone it ended `MATCH FAIL 366 failures`, with the first three
-  `MATCH FAIL 432 failures`, with a set of ten in `posted/gdi_cards/` `MATCH FAIL 797 failures`, with the eleven
-  `MATCH FAIL 830 failures`, with the first five folders `MATCH FAIL 998 failures`, with six `MATCH FAIL 1163 failures`, with seven `MATCH FAIL 1330 failures`, with eight `MATCH FAIL 1496 failures`, with nine `MATCH FAIL 1530 failures`, with ten `MATCH FAIL 1695 failures`, with eleven `MATCH FAIL 1860 failures`, with twelve and 57 pictures `MATCH FAIL 1893 failures`, with twelve and 58 pictures `MATCH FAIL 1926 failures`, with thirteen `MATCH FAIL 2091 failures`, with fourteen `MATCH FAIL 2124 failures`, with fifteen `MATCH FAIL 2157 failures`, with sixteen `MATCH FAIL 2190 failures`); `sha256sum -c MANIFEST.sha256`,
-  `method/scripts/check_posted_lines.py` and `method/scripts/check_changes_entry.py` end as on `main`;
-- this note is not a line of `PACK.tsv`.
+Release v1.14 on `main` (2026-12-10) includes the first five folders without their branch notices. The other
+thirteen remain on this branch. The card in `posted/hygiene_notes_card/` changed to three rows on 2026-12-11.
+Commit 164ab06 preserves the earlier four-row card.
+
+## Repository checks on this branch
+
+The release lists in `MANIFEST.sha256`, `README.md`, `POSTED.md`, `FIELDS.md`, `AGENTS.md`,
+`figures/README.md` and `CHANGES.md` still describe v1.12. The manifest check with
+`sha256sum -c MANIFEST.sha256` and both `method/scripts/check_posted_lines.py` and
+`method/scripts/check_changes_entry.py` pass. Each folder's branch notice sits outside its `PACK.tsv`.
+
+Running `python3 -I -B method/scripts/match_posted.py` ends with `MATCH FAIL 2256 failures`.
+The v1.12 table `posted/match.tsv` has 1,221 comparisons. The 68 additional pictures each need a comparison
+with all 33 pictures served with earlier posts. The checker reports 2,244 missing comparisons, one difference
+in the total number of comparisons and 11 changes to the second-best scores printed in `POSTED.md`.
+The [eight names chart](../usaid_names/AHEAD_OF_RELEASE.md) accounts for 33 of those missing comparisons.
+
+### Image checks as folders were added
+
+Release v1.12 gives `MATCH PASS 33 pictures`. The table shows how the number of reported differences changed on the branch.
+
+| Folders added to v1.12 | Differences |
+| --- | ---: |
+| First folder | 366 |
+| First three folders | 432 |
+| First four, with ten GDI cards | 797 |
+| First four, with eleven GDI cards | 830 |
+| 5 folders | 998 |
+| 6 folders | 1,163 |
+| 7 folders | 1,330 |
+| 8 folders | 1,496 |
+| 9 folders | 1,530 |
+| 10 folders | 1,695 |
+| 11 folders | 1,860 |
+| 12 folders with 57 pictures | 1,893 |
+| 12 folders with 58 pictures | 1,926 |
+| 13 folders | 2,091 |
+| 14 folders | 2,124 |
+| 15 folders | 2,157 |
+| 16 folders | 2,190 |
+| 17 folders | 2,223 |
+| 18 folders | 2,256 |
+
+## The Meta cards
 
 The folder is complete in itself:
 

@@ -1,0 +1,13 @@
+element	text
+source	SOURCE   USAID.GOV
+dates	NOVEMBER AND DECEMBER 2026
+title	Eight names in the USAID Files
+total	{union} of {files} files
+lead	contain at least one of these names.
+label	Name
+column	Files
+overlap	{overlap} files include more than one name.
+copy	Repeated material counts in each file.
+scope1	The count includes government and country labels,
+scope2	headlines, quoted claims, a sign and a logo.
+principle	A mention alone does not establish a role.

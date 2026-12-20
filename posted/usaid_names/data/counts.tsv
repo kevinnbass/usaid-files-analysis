@@ -1,0 +1,9 @@
+name	files	files_without_standalone_labels	doc_ids
+White House	28	28	batch-2-011 | batch-2-014 | batch-2-030 | batch-2-033 | batch-2-066 | batch-2-069 | batch-2-086 | batch-2-088 | batch-2-090 | batch-2-092 | batch-2-111 | batch-2-165 | batch-2-166 | batch-2-171 | batch-2-177 | batch-2-195 | publication-014 | publication-038 | publication-040 | publication-046 | publication-097 | publication-105 | publication-120 | publication-123 | publication-157 | publication-184 | publication-202 | publication-241
+Joe Biden	19	11	batch-2-008 | batch-2-012 | batch-2-014 | batch-2-033 | batch-2-046 | batch-2-076 | batch-2-166 | batch-2-202 | batch-2-211 | publication-003 | publication-014 | publication-015 | publication-016 | publication-023 | publication-045 | publication-064 | publication-097 | publication-107 | publication-238
+Vladimir Putin	12	8	batch-2-063 | batch-2-067 | batch-2-105 | batch-2-122 | publication-003 | publication-014 | publication-049 | publication-054 | publication-076 | publication-090 | publication-095 | publication-107
+WHO	11	11	batch-2-046 | batch-2-152 | batch-2-165 | batch-2-181 | publication-003 | publication-014 | publication-015 | publication-098 | publication-148 | publication-149 | publication-164
+NATO	11	11	batch-2-024 | batch-2-166 | batch-2-195 | publication-003 | publication-014 | publication-018 | publication-041 | publication-043 | publication-044 | publication-054 | publication-121
+CIA	7	7	batch-2-120 | publication-003 | publication-043 | publication-049 | publication-107 | publication-181 | publication-240
+CDC	6	6	batch-2-169 | publication-064 | publication-107 | publication-123 | publication-219 | publication-253
+Bill Gates	2	2	publication-003 | publication-049

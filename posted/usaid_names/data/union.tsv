@@ -1,0 +1,70 @@
+doc_id	number_of_names	names
+batch-2-008	1	Joe Biden
+batch-2-011	1	White House
+batch-2-012	1	Joe Biden
+batch-2-014	2	White House | Joe Biden
+batch-2-024	1	NATO
+batch-2-030	1	White House
+batch-2-033	2	White House | Joe Biden
+batch-2-046	2	Joe Biden | WHO
+batch-2-063	1	Vladimir Putin
+batch-2-066	1	White House
+batch-2-067	1	Vladimir Putin
+batch-2-069	1	White House
+batch-2-076	1	Joe Biden
+batch-2-086	1	White House
+batch-2-088	1	White House
+batch-2-090	1	White House
+batch-2-092	1	White House
+batch-2-105	1	Vladimir Putin
+batch-2-111	1	White House
+batch-2-120	1	CIA
+batch-2-122	1	Vladimir Putin
+batch-2-152	1	WHO
+batch-2-165	2	White House | WHO
+batch-2-166	3	White House | Joe Biden | NATO
+batch-2-169	1	CDC
+batch-2-171	1	White House
+batch-2-177	1	White House
+batch-2-181	1	WHO
+batch-2-195	2	White House | NATO
+batch-2-202	1	Joe Biden
+batch-2-211	1	Joe Biden
+publication-003	6	Joe Biden | Vladimir Putin | WHO | NATO | CIA | Bill Gates
+publication-014	5	White House | Joe Biden | Vladimir Putin | WHO | NATO
+publication-015	2	Joe Biden | WHO
+publication-016	1	Joe Biden
+publication-018	1	NATO
+publication-023	1	Joe Biden
+publication-038	1	White House
+publication-040	1	White House
+publication-041	1	NATO
+publication-043	2	NATO | CIA
+publication-044	1	NATO
+publication-045	1	Joe Biden
+publication-046	1	White House
+publication-049	3	Vladimir Putin | CIA | Bill Gates
+publication-054	2	Vladimir Putin | NATO
+publication-064	2	Joe Biden | CDC
+publication-076	1	Vladimir Putin
+publication-090	1	Vladimir Putin
+publication-095	1	Vladimir Putin
+publication-097	2	White House | Joe Biden
+publication-098	1	WHO
+publication-105	1	White House
+publication-107	4	Joe Biden | Vladimir Putin | CIA | CDC
+publication-120	1	White House
+publication-121	1	NATO
+publication-123	2	White House | CDC
+publication-148	1	WHO
+publication-149	1	WHO
+publication-157	1	White House
+publication-164	1	WHO
+publication-181	1	CIA
+publication-184	1	White House
+publication-202	1	White House
+publication-219	1	CDC
+publication-238	1	Joe Biden
+publication-240	1	CIA
+publication-241	1	White House
+publication-253	1	CDC

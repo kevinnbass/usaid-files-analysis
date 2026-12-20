@@ -1,0 +1,29 @@
+element	card	kind	text	claims	waiting	whose_words
+c1.source	1	own	SOURCE   USAID.GOV	F:source		
+c1.dates	1	own	NOVEMBER AND DECEMBER 2026	F:dates		
+c1.title	1	count	Eight names in the USAID Files	C:names F:title		
+c1.total	1	count	69 of 459 files	C:union C:files F:total		
+c1.lead	1	own	contain at least one of these names.	C:union F:lead		
+c1.label	1	own	Name	F:label		
+c1.column	1	own	Files	F:column		
+c1.name1	1	own	White House	F:name1		
+c1.files1	1	count	28	C:files1		
+c1.name2	1	own	Joe Biden	F:name2		
+c1.files2	1	count	19	C:files2		
+c1.name3	1	own	Vladimir Putin	F:name3		
+c1.files3	1	count	12	C:files3		
+c1.name4	1	own	WHO	F:name4		
+c1.files4	1	count	11	C:files4		
+c1.name5	1	own	NATO	F:name5		
+c1.files5	1	count	11	C:files5		
+c1.name6	1	own	CIA	F:name6		
+c1.files6	1	count	7	C:files6		
+c1.name7	1	own	U.S. CDC	F:name7		
+c1.files7	1	count	6	C:files7		
+c1.name8	1	own	Bill Gates	F:name8		
+c1.files8	1	count	2	C:files8		
+c1.overlap	1	count	16 files include more than one name.	C:overlap F:overlap		
+c1.copy	1	own	Repeated material counts in each file.	F:copy		
+c1.scope1	1	own	The count includes government and country labels,	F:scope1		
+c1.scope2	1	own	headlines, quoted claims, a sign and a logo.	F:scope2		
+c1.principle	1	own	A mention alone does not establish a role.	F:principle		

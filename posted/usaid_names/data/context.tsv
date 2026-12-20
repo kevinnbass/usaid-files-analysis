@@ -1,0 +1,37 @@
+id	kind	value	passage	document	page	where	printed_as	basis
+W:headline14	page	Bill Gates		publication-003	106	Figure 14 | top headline in graphic		The two files reproduce the same graphic about South African coverage. This is a headline, with no evidence here of a role for Gates.
+W:podcast14	page	Disinformation in 2020, from “Plandemic” to Bill Gates to “Obamagate”		publication-003	152	Podcast listing		The title names Bill Gates. The listing alone cannot establish an appearance by Gates.
+W:headline9	page	Bill Gates		publication-049	38	Figure 9 | top headline in graphic		The two files reproduce the same graphic about South African coverage. This is a headline, with no evidence here of a role for Gates.
+W:podcast9	page	Disinformation in 2020, from “Plandemic” to Bill Gates to “Obamagate”		publication-049	82	Podcast listing		The title names Bill Gates. The listing alone cannot establish an appearance by Gates.
+W:logo	page	CDC		publication-064	15	Logo at bottom right		The logo counts as a visible reference. It does not establish authorship or endorsement.
+W:sign	page	CIA		publication-049	45	Handwritten sign in photograph		The reference is on a sign. The sign supplies no evidence of agency involvement.
+W:date	page	June 1, 2021		batch-2-169	1	Heading		Date of the feedback document.
+W:meeting	page	USAID hosted a meeting with the CDC on June 15, 2020		batch-2-169	1	Second bullet under USAID efforts		The later feedback document describes an earlier meeting.
+W:topics	page	research applications, the fact-checking lists, available tools and to identify common operating practices such as professional standards		batch-2-169	1	Second bullet under USAID efforts		The subject is fact checking. There is no identification here of a list of individual accounts.
+W:sharing	page	continuing to share approaches and methods for tracking and responding to misinformation		batch-2-169	1	Last bullet		The agencies committed to sharing methods. The sentence describes a commitment.
+W:sender	page	Adam Tomasek		publication-097	1	From line		The signature identifies the USAID COVID-19 Task Force.
+W:october	page	October 6, 2021		publication-097	1	Message header		Date of the request for a call.
+W:request	page	I would like to schedule some time for a short call		publication-097	1	Message body		A request to a Facebook contact does not establish that the call took place.
+W:summit	page	President Biden's hosting of the Global COVID Summit		publication-097	1	Message body		The email refers to President Biden and a White House fact sheet.
+W:fact_sheet	page	White House fact sheet		publication-097	1	Message body		The same file qualifies under the White House and Joe Biden.
+W:ideas	page	some ideas which may be of interest to Facebook		publication-097	1	Message body		The author sought a discussion.
+W:notes	page	Vera Zakem’s TPs for MDM Seminar		batch-2-202	1	First line		Prepared notes, distinct from a transcript.
+W:fund	page	International Fund for Public Interest Media		batch-2-202	3	Last paragraph		This paragraph continues on page 4 and precedes the separate Media Viability Accelerator.
+W:independence	page	support to independent media		batch-2-202	4	First paragraph		The notes describe the purpose of the support.
+W:plans	page	plans to provide grants to a diverse group of 14 media outlets from 10 countries		batch-2-202	4	First paragraph		The notes describe planned grants. They do not document payment to those outlets.
+W:diversity	page	foster increased diversity in the newsroom		batch-2-202	4	First paragraph		A stated aim of the planned grants.
+W:news	page	increase production of fact-based quality news content		batch-2-202	4	First paragraph		Another stated aim.
+W:seed	page	USAID provided $20 million in critical seed capital		batch-2-202	4	First paragraph		Funding attributed to USAID in prepared notes.
+W:announcement	page	announced during the first Summit for Democracy in 2021, by U.S. President Joe Biden		batch-2-202	4	First paragraph		The notes attribute the announcement to Biden.
+W:pledges	page	grants pool reached $50 million thanks to pledges by democratic governments, philanthropies, and tech corporations		batch-2-202	4	First paragraph		The pool includes pledges from several sources. Do not add it to the seed capital or assign the entire pool to USAID.
+W:responses	page	USAID’s Responses to the NSC		publication-043	1	Heading beneath title		The comments are USAID’s. They are about an assessment reviewed by National Security Council staff.
+W:review	page	NSC staff reviewed NATO’s risk framework		publication-043	1	Second action paragraph		The summary describes a review.
+W:pilot	page	review the NATO risk assessment framework and confirm support to pilot its use in analysis of emerging information manipulation campaigns from foreign actors		publication-043	1	Second action paragraph		These are requested steps. The passage does not establish adoption or implementation.
+W:recommendations	page	USAID has a few recommendations regarding the NATO risk assessment framework		publication-043	1	Bullet following the second action paragraph		USAID gives its view of the framework.
+W:accurate	page	factually accurate information that could be misrepresented to discredit the US		publication-043	1	Last bullet on the page		USAID thought the assessment overlooked the risk of misrepresentation. This is USAID’s description of the assessment.
+W:ethiopia	page	discrediting our foreign policy in Ethiopia		publication-043	1	Same sentence, parenthetical example		The example concerns how someone might misrepresent facts to discredit policy.
+W:harm	page	extreme speech which could contribute to offline harm and even violence		publication-043	1	End of that sentence		The sentence raises a second concern about violence.
+W:reach	page	a wider and more viral response		publication-043	2	First bullet		USAID says current reach can understate how far a story may spread.
+W:violence	page	hate speech online that rises to the level of ethnic violence around elections		publication-043	2	Second bullet		A separate example of a local risk under a test focused on US policy. No location is specified for this example.
+W:clear1	page	Vera Zakem Clear 7/18/2022		publication-043	5	Clearances table		Date of one clearance, distinct from any meeting date.
+W:clear2	page	Beatrice Reaud Clear 7/26/2022		publication-043	5	Clearances table		Second clearance in July 2022.
