@@ -1,0 +1,41 @@
+{
+ "sha256": "060caa05ff1b1c10a975036aacbbb2b48d4173942ae35ee1f932c816fde2cae5",
+ "document": "USAID's report, July 2023, chart on page 23 of the PDF",
+ "box": [
+  416,
+  378,
+  778,
+  484
+ ],
+ "page": 23,
+ "words": "Content Moderation: Actions to compel social media platforms to enforce or improve their terms of service. Rarely appeared in NORC's analysis.",
+ "marked_words": "Content Moderation ... Actions to compel",
+ "marks": [
+  [
+   8,
+   5,
+   202,
+   24
+  ],
+  [
+   211,
+   5,
+   299,
+   24
+  ],
+  [
+   8,
+   29,
+   69,
+   52
+  ]
+ ],
+ "ground": [
+  166,
+  197,
+  236
+ ],
+ "address": "https://www.usaid.gov/files/sa-resilience-and-integrity-program-review-draft-report-07-july-2023-e8e17d514404.pdf",
+ "page_sha256": "e8e17d5144047a4070fa54e02689111ce7db89e0d6522e8ee85d15424f022cce",
+ "how": "The chart is a picture inside the PDF, 789 by 984 dots. This is a part of that picture, dot by dot, nothing set anew."
+}

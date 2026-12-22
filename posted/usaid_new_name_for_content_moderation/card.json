@@ -1,0 +1,240 @@
+{
+ "card": {
+  "blocks": [
+   {
+    "big": "",
+    "cuts": [
+     {
+      "cut": "CUT_JULY",
+      "ground": [
+       166,
+       197,
+       236
+      ],
+      "marks": [
+       [
+        8,
+        5,
+        202,
+        24
+       ],
+       [
+        211,
+        5,
+        299,
+        24
+       ],
+       [
+        8,
+        29,
+        69,
+        52
+       ]
+      ],
+      "pieces": [],
+      "says": "Content Moderation: Actions to compel social media platforms to enforce or improve their terms of service. Rarely appeared in NORC’s analysis.",
+      "source": ""
+     }
+    ],
+    "label": "July 2023",
+    "scale": 7.25,
+    "size": 104,
+    "then": [
+     "In between, an email at USAID:",
+     "“Is there any suitable language we can use?”"
+    ]
+   },
+   {
+    "big": "",
+    "cuts": [
+     {
+      "cut": "CUT_AUGUST",
+      "ground": [
+       165,
+       198,
+       243
+      ],
+      "marks": [
+       [
+        8,
+        5,
+        285,
+        28
+       ],
+       [
+        8,
+        29,
+        166,
+        52
+       ]
+      ],
+      "pieces": [],
+      "says": "Trust & Safety Strengthening: Actions supporting social media platform enforcement of their terms of service. Rarely appeared in NORC’s analysis.",
+      "source": ""
+     }
+    ],
+    "label": "August 2023",
+    "scale": 7.25,
+    "size": 104,
+    "then": []
+   }
+  ],
+  "foot": [
+   "A contractor, NORC, wrote the report. It is about USAID’s work abroad."
+  ],
+  "foot_size": 80,
+  "high": 3600,
+  "kind": "papers",
+  "tally": {
+   "numbers": [
+    8,
+    0
+   ],
+   "of": [
+    "July 2023",
+    "August 2023"
+   ],
+   "said": [
+    "Times the report says",
+    "“content moderation”",
+    "July and August 2023"
+   ]
+  },
+  "title": [
+   "The same chart in a USAID report,",
+   "July and August 2023"
+  ],
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2308,
+    257
+   ],
+   "text": "The same chart in a USAID report,"
+  },
+  {
+   "box": [
+    130,
+    291,
+    1555,
+    425
+   ],
+   "text": "July and August 2023"
+  },
+  {
+   "box": [
+    130,
+    3410,
+    2552,
+    3485
+   ],
+   "text": "A contractor, NORC, wrote the report. It is about USAID’s work abroad."
+  },
+  {
+   "box": [
+    130,
+    3009,
+    326,
+    3231
+   ],
+   "text": "8"
+  },
+  {
+   "box": [
+    682,
+    3009,
+    878,
+    3231
+   ],
+   "text": "0"
+  },
+  {
+   "box": [
+    998,
+    2969,
+    1917,
+    3057
+   ],
+   "text": "Times the report says"
+  },
+  {
+   "box": [
+    998,
+    3085,
+    1910,
+    3155
+   ],
+   "text": "“content moderation”"
+  },
+  {
+   "box": [
+    998,
+    3201,
+    1935,
+    3290
+   ],
+   "text": "July and August 2023"
+  },
+  {
+   "box": [
+    130,
+    538,
+    612,
+    637
+   ],
+   "text": "July 2023"
+  },
+  {
+   "box": [
+    130,
+    1516,
+    1198,
+    1586
+   ],
+   "text": "In between, an email at USAID:"
+  },
+  {
+   "box": [
+    130,
+    1610,
+    2459,
+    1721
+   ],
+   "text": "“Is there any suitable language we can use?”"
+  },
+  {
+   "box": [
+    130,
+    1903,
+    760,
+    2003
+   ],
+   "text": "August 2023"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    676,
+    2761,
+    1451
+   ],
+   "name": "CUT_JULY"
+  },
+  {
+   "box": [
+    130,
+    2041,
+    2761,
+    2816
+   ],
+   "name": "CUT_AUGUST"
+  }
+ ],
+ "size": 1
+}

@@ -1,0 +1,59 @@
+{
+ "card": {
+  "title": [
+   "The same chart in a USAID report,",
+   "July and August 2023"
+  ],
+  "foot": [
+   "A contractor, NORC, wrote the report. It is about USAID's work abroad."
+  ],
+  "foot_size": 80
+ },
+ "picture": {
+  "kind": "papers",
+  "table": "quotations",
+  "tables": [
+   "quotations",
+   "words"
+  ],
+  "words": "words",
+  "high": 3600,
+  "blocks": [
+   {
+    "label": "July 2023",
+    "size": 104,
+    "scale": 7.25,
+    "cuts": [
+     "CUT_JULY"
+    ],
+    "then": [
+     "In between, an email at USAID:",
+     "\"Is there any suitable language we can use?\""
+    ]
+   },
+   {
+    "label": "August 2023",
+    "size": 104,
+    "scale": 7.25,
+    "cuts": [
+     "CUT_AUGUST"
+    ]
+   }
+  ],
+  "tally": {
+   "table": "words",
+   "by": "report",
+   "is": "words",
+   "words": "content moderation",
+   "of": [
+    "July 2023",
+    "August 2023"
+   ],
+   "said": [
+    "Times the report says",
+    "\"content moderation\"",
+    "July and August 2023"
+   ]
+  }
+ }
+}

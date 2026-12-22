@@ -1,0 +1,35 @@
+{
+ "sha256": "3e27d7e6f367875986395f7f2a7051dcd9751f2b40d3d88f49c34f26a917ac54",
+ "document": "USAID's report, August 2023, chart on page 28 of the PDF",
+ "box": [
+  442,
+  421,
+  804,
+  527
+ ],
+ "page": 28,
+ "words": "Trust & Safety Strengthening: Actions supporting social media platform enforcement of their terms of service. Rarely appeared in NORC's analysis.",
+ "marked_words": "Trust & Safety Strengthening ... Actions supporting",
+ "marks": [
+  [
+   8,
+   5,
+   285,
+   28
+  ],
+  [
+   8,
+   29,
+   166,
+   52
+  ]
+ ],
+ "ground": [
+  165,
+  198,
+  243
+ ],
+ "address": "https://www.usaid.gov/files/drg-ker-ii-mdm-program-review-n088-final-14aug2023-dwj-edits-on-trust-and-safety-3-redacted-75677cd163f4.pdf",
+ "page_sha256": "75677cd163f491b9548fba526e23d9e5ccde44bd0e3f3bb486ce41dc6284d12b",
+ "how": "The chart is a picture inside the PDF, 857 by 1022 dots. This is a part of that picture, dot by dot, nothing set anew."
+}
