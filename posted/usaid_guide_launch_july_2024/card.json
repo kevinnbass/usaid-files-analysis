@@ -1,0 +1,268 @@
+{
+ "card": {
+  "blocks": [
+   {
+    "big": "“under the microscope”",
+    "cuts": [
+     {
+      "cut": "CUT_SCOPE2",
+      "marks": [
+       [
+        24,
+        821,
+        1883,
+        1049
+       ]
+      ],
+      "pieces": [
+       [
+        16,
+        572,
+        4018,
+        786
+       ],
+       [
+        16,
+        826,
+        1907,
+        1040
+       ]
+      ],
+      "says": "how every aspect of this work has really come under the microscope"
+     }
+    ],
+    "label": "",
+    "scale": 0.62
+   },
+   {
+    "big": "“more enduring”",
+    "cuts": [
+     {
+      "cut": "CUT_ENDURE",
+      "marks": [
+       [
+        2308,
+        313,
+        5060,
+        541
+       ],
+       [
+        37,
+        566,
+        777,
+        794
+       ]
+      ],
+      "pieces": [
+       [
+        16,
+        64,
+        5138,
+        278
+       ],
+       [
+        16,
+        318,
+        5124,
+        532
+       ],
+       [
+        16,
+        571,
+        4410,
+        786
+       ]
+      ],
+      "says": "And all of us at USAID are fiercely committed to doing what we can to make your work easier, more effective, and more enduring—including with the launch of today’s new"
+     }
+    ],
+    "label": "",
+    "scale": 0.62
+   },
+   {
+    "big": "",
+    "cuts": [
+     {
+      "cut": "CUT_PRESS",
+      "marks": [
+       [
+        49,
+        40,
+        1841,
+        193
+       ]
+      ],
+      "pieces": [],
+      "says": "Is the event open to press? No"
+     },
+     {
+      "cut": "CUT_PARTY",
+      "marks": [
+       [
+        1345,
+        40,
+        3118,
+        193
+       ]
+      ],
+      "pieces": [],
+      "says": "5:00–6:00 p.m. Refreshments and celebration"
+     }
+    ],
+    "label": "From the plan for the meeting",
+    "scale": 0.66
+   }
+  ],
+  "foot": [
+   "Remarks as prepared. The work was abroad.",
+   "The celebration was for a new guide and the team."
+  ],
+  "high": 3120,
+  "kind": "papers",
+  "title": [
+   "Samantha Power’s script",
+   "for a closed USAID meeting"
+  ],
+  "under": "July 23, 2024, on information integrity"
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    1731,
+    257
+   ],
+   "text": "Samantha Power’s script"
+  },
+  {
+   "box": [
+    130,
+    291,
+    1895,
+    424
+   ],
+   "text": "for a closed USAID meeting"
+  },
+  {
+   "box": [
+    130,
+    472,
+    1843,
+    571
+   ],
+   "text": "July 23, 2024, on information integrity"
+  },
+  {
+   "box": [
+    130,
+    2938,
+    1703,
+    3005
+   ],
+   "text": "The celebration was for a new guide and the team."
+  },
+  {
+   "box": [
+    130,
+    2845,
+    1514,
+    2912
+   ],
+   "text": "Remarks as prepared. The work was abroad."
+  },
+  {
+   "box": [
+    130,
+    631,
+    2504,
+    835
+   ],
+   "text": "“under the microscope”"
+  },
+  {
+   "box": [
+    130,
+    1368,
+    1825,
+    1574
+   ],
+   "text": "“more enduring”"
+  },
+  {
+   "box": [
+    130,
+    2239,
+    1273,
+    2319
+   ],
+   "text": "From the plan for the meeting"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    879,
+    2678,
+    1051
+   ],
+   "name": "CUT_SCOPE2"
+  },
+  {
+   "box": [
+    130,
+    1074,
+    1369,
+    1246
+   ],
+   "name": "CUT_SCOPE2"
+  },
+  {
+   "box": [
+    130,
+    1618,
+    2869,
+    1769
+   ],
+   "name": "CUT_ENDURE"
+  },
+  {
+   "box": [
+    130,
+    1792,
+    2862,
+    1943
+   ],
+   "name": "CUT_ENDURE"
+  },
+  {
+   "box": [
+    130,
+    1966,
+    2489,
+    2117
+   ],
+   "name": "CUT_ENDURE"
+  },
+  {
+   "box": [
+    130,
+    2355,
+    1390,
+    2514
+   ],
+   "name": "CUT_PRESS"
+  },
+  {
+   "box": [
+    130,
+    2537,
+    2233,
+    2696
+   ],
+   "name": "CUT_PARTY"
+  }
+ ],
+ "size": 1
+}

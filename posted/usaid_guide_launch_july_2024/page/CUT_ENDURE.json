@@ -1,0 +1,56 @@
+{
+ "sha256": "c26440afb3e5442a7a944dcd7fe3657947ecf43063062c53fa0b37a6dae74aff",
+ "document": "Samantha Power's remarks as prepared, July 23, 2024, page 4",
+ "box": [
+  1259,
+  6072,
+  6419,
+  6794
+ ],
+ "pad": 64,
+ "page": 4,
+ "words": "And all of us at USAID are fiercely committed to doing what we can to make your work easier, more effective, and more enduring—including with the launch of today’s new",
+ "marked_words": "easier, more effective, and more enduring",
+ "marks": [
+  [
+   2308,
+   313,
+   5060,
+   541
+  ],
+  [
+   37,
+   566,
+   777,
+   794
+  ]
+ ],
+ "rows": [
+  [
+   16,
+   64,
+   5138,
+   278
+  ],
+  [
+   16,
+   318,
+   5124,
+   532
+  ],
+  [
+   16,
+   571,
+   4410,
+   786
+  ]
+ ],
+ "row_words": [
+  "And all of us at USAID are fiercely committed to doing what",
+  "we can to make your work easier, more effective, and more",
+  "enduring—including with the launch of today’s new"
+ ],
+ "address": "https://www.usaid.gov/files/7.23.2024%20-%20A_AID%20-%20IRC%20Drop-By%20Talking%20Points.docx_Redacted.pdf",
+ "page_sha256": "dc11c7bc26bf4d386b8f21281528ee8304c21969d7eeabcc5a85cacd74ca805e",
+ "how": "Whole words of page 4, rendered from the PDF at 864 dots an inch, with blank paper above and below, nothing set anew."
+}

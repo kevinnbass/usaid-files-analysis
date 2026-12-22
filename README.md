@@ -13,8 +13,9 @@ Version v1.12. Compiled by Kevin Bass (@kevinnbass). Corrections are welcome as 
 
 ## The cards on this branch
 
-This branch, `meta-cards`, holds eighteen folders of cards drawn from the same files, ahead of the release that lists them. Each shows its cards, the claims behind them with file and page, and a check. Newest first:
+This branch, `meta-cards`, holds nineteen folders of cards drawn from the same files, ahead of the release that lists them. Each shows its cards, the claims behind them with file and page, and a check. Newest first:
 
+- [Samantha Power's script for a closed USAID meeting on information integrity, July 23, 2024: the work was "under the microscope", and USAID would make it "easier, more effective, and more enduring"](posted/usaid_guide_launch_july_2024/)
 - [At least one of eight selected names is in 69 of the 459 files](posted/usaid_names/)
 - [The question on the trusted list from the Moldova mission, and what the files print before and after it](posted/moldova_list_card/)
 - [Migrant caravans on a list of asks for Meta, and the line USAID's own General Counsel drew](posted/guatemala_migrants_card/)

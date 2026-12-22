@@ -1,0 +1,13 @@
+# What this page does not show
+
+- **What was said.** The script is marked "AS PREPARED". The meeting was not recorded. An email of that evening reports one thing: "As Administrator Power said, the work that this group does is so critically important to the Agency."
+- **A celebration of the ruling.** No paper says so. The refreshments were for the guide and for the Council's work, and the guide was signed on May 9, 2024, before the Supreme Court ruled. The final plan has Power leave after five minutes of remarks, long before the refreshments. The food was up to the staff: "please sign up to bring food / beverage to share with your colleagues."
+- **Posts of Americans.** The papers are about USAID's work abroad. The final briefing says "we represent USAID's work in developing contexts outside of the United States", and the script speaks of "governments around the world using disinformation to manipulate their own citizens or communities in neighboring countries". No paper here shows that USAID had a post of an American taken down.
+- **Pressure on the companies.** The lawyers' rules forbid it. The script names one case in which posts were removed. A tool that USAID teams had helped to develop found a bot backed by China, and "social media platforms found that the content violated their factual standards—and removed it."
+- **Whose words the form has.** The purpose of the meeting and the three answers with "No" stand in the staff's form, in an earlier version of the briefing. They are not sentences of Power's. The final version has no form.
+- **A reason for closing the meeting.** The form gives none. It was a meeting of an agency's own staff.
+- **What the lawyers changed.** They write that in September 2024 "light edits were made to this guidance".
+- **What the ruling said about the government's conduct.** The Court decided that the states and the five people had no standing. It did not decide whether the government's contacts with the companies were lawful.
+- **When the Council began.** The script and both briefings say 2022. The final briefing has it so for Power: "you and Deputy Administrator Coleman appointed Vera Zakem as the Agency Coordinator on this issue and stood up the IRC." IRC is the Council. The memo of April 2024 that asks for approval of the guide begins "Last year, recognizing the threat of information manipulation", which would be 2023.
+- **Marks on the pages.** Some papers carried a mark for internal use at the head of the page. In the released copies it is struck through or blacked out, so this page does not quote it.
+- **What else there is.** USAID chose which files to publish. A page that was not published cannot be read here.

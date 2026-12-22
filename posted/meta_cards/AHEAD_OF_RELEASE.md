@@ -1,7 +1,7 @@
 # This folder is on the branch `meta-cards`, ahead of the release that lists it
 
 The `meta-cards` branch starts with release v1.12 of this repository (commit 6a79149). Between
-2026-12-09 and 2026-12-20 it added eighteen folders under `posted/`.
+2026-12-09 and 2026-12-22 it added nineteen folders under `posted/`.
 
 - `posted/meta_cards/` (this folder), `posted/midterms_email_oct_7_2022/`, `posted/nsm_answer_oct_31_2022/`
 - `posted/gdi_cards/`, `posted/white_house_cards/`, `posted/white_house_own_words_cards/`
@@ -9,24 +9,25 @@ The `meta-cards` branch starts with release v1.12 of this repository (commit 6a7
 - `posted/platforms_cards/`, `posted/security_cards/`, `posted/twitter_card/`
 - `posted/defense_cards/`, `posted/moldova_list_card/`, `posted/belarus_partners_card/`
 - `posted/guatemala_migrants_card/`, `posted/hygiene_notes_card/`, [`posted/usaid_names/`](../usaid_names/)
+- [`posted/usaid_guide_launch_july_2024/`](../usaid_guide_launch_july_2024/)
 
 Release v1.14 on `main` (2026-12-10) includes the first five folders without their branch notices. The other
-thirteen remain on this branch. The card in `posted/hygiene_notes_card/` changed to three rows on 2026-12-11.
+fourteen remain on this branch. The card in `posted/hygiene_notes_card/` changed to three rows on 2026-12-11.
 Commit 164ab06 preserves the earlier four-row card.
 
 ## Repository checks on this branch
 
 The release lists in `MANIFEST.sha256`, `README.md`, `POSTED.md`, `FIELDS.md`, `AGENTS.md`,
-`figures/README.md` and `CHANGES.md` still describe v1.12. The front page has one addition, the list of these eighteen
-folders, made on 2026-12-21 (US Central) with its line in `MANIFEST.sha256`. On the same day twelve of the folders got a
+`figures/README.md` and `CHANGES.md` still describe v1.12. The front page has one addition, the list of these nineteen
+folders, made on 2026-12-21 (US Central) and extended on 2026-12-22, with its line in `MANIFEST.sha256`. On 2026-12-21 twelve of the folders got a
 `README.md`, the page GitHub shows, with its line in the folder's lists. Of this branch's own files `MANIFEST.sha256`
-lists the front page and those twelve pages. The other files of the eighteen folders stand in the folders' own lists. The manifest check with
+lists the front page, those twelve pages and the page of the nineteenth folder. The other files of the nineteen folders stand in the folders' own lists. The manifest check with
 `sha256sum -c MANIFEST.sha256` and both `method/scripts/check_posted_lines.py` and
 `method/scripts/check_changes_entry.py` pass. Each folder's branch notice sits outside its `PACK.tsv`.
 
-Running `python3 -I -B method/scripts/match_posted.py` ends with `MATCH FAIL 2256 failures`.
-The v1.12 table `posted/match.tsv` has 1,221 comparisons. The 68 additional pictures each need a comparison
-with all 33 pictures served with earlier posts. The checker reports 2,244 missing comparisons, one difference
+Running `python3 -I -B method/scripts/match_posted.py` ends with `MATCH FAIL 2421 failures`.
+The v1.12 table `posted/match.tsv` has 1,221 comparisons. The 73 additional pictures each need a comparison
+with all 33 pictures served with earlier posts. The checker reports 2,409 missing comparisons, one difference
 in the total number of comparisons and 11 changes to the second-best scores printed in `POSTED.md`.
 The [eight names chart](../usaid_names/AHEAD_OF_RELEASE.md) accounts for 33 of those missing comparisons.
 
@@ -55,6 +56,7 @@ Release v1.12 gives `MATCH PASS 33 pictures`. The table shows how the number of 
 | 16 folders | 2,190 |
 | 17 folders | 2,223 |
 | 18 folders | 2,256 |
+| 19 folders | 2,421 |
 
 ## The Meta cards
 

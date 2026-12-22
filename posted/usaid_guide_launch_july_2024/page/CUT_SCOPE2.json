@@ -1,0 +1,43 @@
+{
+ "sha256": "ff4991fa4a9476c5df352ad25a2ca32caa913ec2d99176e05901d392a7b2922a",
+ "document": "Samantha Power's remarks as prepared, July 23, 2024, page 2",
+ "box": [
+  2123,
+  5786,
+  6280,
+  6762
+ ],
+ "pad": 64,
+ "page": 2,
+ "words": "Recently this has included Congressional investigations, but more broadly all of you know how every aspect of this work has really come under the microscope in ways that I know can",
+ "marked_words": "Congressional investigations, ... under the microscope",
+ "marks": [
+  [
+   24,
+   821,
+   1883,
+   1049
+  ]
+ ],
+ "rows": [
+  [
+   16,
+   572,
+   4018,
+   786
+  ],
+  [
+   16,
+   826,
+   1907,
+   1040
+  ]
+ ],
+ "row_words": [
+  "how every aspect of this work has really come",
+  "under the microscope"
+ ],
+ "address": "https://www.usaid.gov/files/7.23.2024%20-%20A_AID%20-%20IRC%20Drop-By%20Talking%20Points.docx_Redacted.pdf",
+ "page_sha256": "dc11c7bc26bf4d386b8f21281528ee8304c21969d7eeabcc5a85cacd74ca805e",
+ "how": "Whole words of page 2, rendered from the PDF at 864 dots an inch, with blank paper above and below, nothing set anew."
+}

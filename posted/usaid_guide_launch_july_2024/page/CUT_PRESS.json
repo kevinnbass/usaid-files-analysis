@@ -1,0 +1,25 @@
+{
+ "sha256": "7aed8f0a9f70db5f535ca200d2fe14594783dbc319eacf659d4359fc5074262e",
+ "document": "USAID, plan for the meeting of July 23, 2024, page 9",
+ "box": [
+  1239,
+  3645,
+  3137,
+  3789
+ ],
+ "pad": 43,
+ "page": 9,
+ "words": "Is the event open to press? No",
+ "marked_words": "Is the event open to press? No",
+ "marks": [
+  [
+   49,
+   40,
+   1841,
+   193
+  ]
+ ],
+ "address": "https://www.usaid.gov/files/A-AID%20IRC%20Briefer.pdf",
+ "page_sha256": "bc8e27f517bb0a880eaf3aaae7039789d66b2bc695fa531a0a93148530451907",
+ "how": "Whole words of page 9, rendered from the PDF at 864 dots an inch, with blank paper above and below, nothing set anew."
+}

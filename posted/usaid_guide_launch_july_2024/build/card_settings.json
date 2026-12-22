@@ -1,0 +1,46 @@
+{
+ "card": {
+  "title": [
+   "Samantha Power's script",
+   "for a closed USAID meeting"
+  ],
+  "under": "July 23, 2024, on information integrity",
+  "foot": [
+   "Remarks as prepared. The work was abroad.",
+   "The celebration was for a new guide and the team."
+  ]
+ },
+ "picture": {
+  "kind": "papers",
+  "table": "quotations",
+  "tables": [
+   "quotations"
+  ],
+  "words": "words",
+  "high": 3120,
+  "blocks": [
+   {
+    "big": "\"under the microscope\"",
+    "scale": 0.62,
+    "cuts": [
+     "CUT_SCOPE2"
+    ]
+   },
+   {
+    "big": "\"more enduring\"",
+    "scale": 0.62,
+    "cuts": [
+     "CUT_ENDURE"
+    ]
+   },
+   {
+    "label": "From the plan for the meeting",
+    "scale": 0.66,
+    "cuts": [
+     "CUT_PRESS",
+     "CUT_PARTY"
+    ]
+   }
+  ]
+ }
+}
