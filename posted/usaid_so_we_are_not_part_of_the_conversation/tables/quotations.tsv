@@ -1,0 +1,28 @@
+id	paper	page	words	where_used
+Q01	publication-247	13	Encourage direct collaboration between platforms and partners, so we are not part of the conversation	post, card, page
+Q02	publication-247	13	Use agendas and clear talking points with GC: that way we have a paper trail of all the conversations we have in case needed for a legal reason	post, page
+Q03	publication-247	13	We can provide input into general principles, but let's work closely with GC on anything that touches near content moderation	page
+Q04	publication-247	13	Exercise additional caution if talking to social companies about their content moderation	page
+Q05	publication-247	13	We use reports about disinfo/etc. to inform platforms, but we're not involved in what they do with those. Is that clear with GC?	page
+Q06	publication-247	14	If partner discovers content that violates platform policy (e.g. illegal act, call for violence), by raising that to the platform, there's an implicit suggestion of content moderation.	page
+Q07	publication-247	14	Content moderation referrals are different than content moderation direction	page, limits
+Q08	publication-247	14	Make it clear that it's a referral and not something else; we don't want to cross the line into a directive	post, card, page, limits
+Q09	publication-247	14	Not covered by the injunction, but in case it is, there is a carve out in the injunction for this	limits
+Q10	publication-247	12	Our implementing partner	page
+Q11	publication-247	1	aiming the last week of September	limits
+Q12	publication-141	1	FWIW between various partners and sub-awards I am pretty sure USAID is currently funding a lot of staff around the world to flag issues to the platforms through these trusted programs.	post, card, page
+Q13	publication-141	1	potentially one of the most important tools we have available to protect platform users – but only if they are done correctly	limits
+Q14	publication-141	1	Partners are volunteering huge amounts of time to make these programs work, with zero accountability or transparency.	limits
+Q15	publication-018	72	Internews, the implementing partner for the MPU	page
+Q16	publication-247	13	What about regulation? E.g. EU is starting to regulate US tech companies. State working on language about regulation. How does that affect what we do?	page
+Q17	publication-123	16	directly or indirectly (through third parties or implementing partners) urging or pressuring social media companies to remove or suppress	post, page
+Q18	publication-123	16	USAID was not named in the injunction, but its activities were impacted in certain circumstances, such as when USAID collaborated on activities with the State Department or	page
+Q19	publication-123	16	As a result, USAID is no longer prohibited from engaging in activities touching on content moderation in concert with State.	page
+Q20	publication-123	17	Carve out for doxing regarding local partners and staff	limits
+Q21	publication-123	18	Last time we had a doxing incident, our local partner had a direct POC at Meta and resolved the issue without us.	limits
+Q22	batch-2-030	6	Connecting USAID partners to social media company contacts	page
+Q23	order	4	collaborating, coordinating, partnering, switchboarding, and/or jointly working with the Election Integrity Partnership, the Virality Project, the Stanford Internet Observatory, or any like project or group for the purpose of urging, encouraging, pressuring, or inducing in any manner removal, deletion, suppression, or reduction of content posted with social-media companies containing protected free speech	card, page
+Q24	order	5	acting in concert with others who are engaged in said conduct	page
+Q25	ruling	69	implicate private, third-party actors that are not parties in this case and that may be entitled to their own First Amendment protections	page
+Q26	ruling	69	this provision cannot stand at this juncture	page
+Q27	batch-2-033	4	On June 26, 2024, the Supreme Court ruled 6-3 in Murthy v. Missouri, reversing a lower court order that had limited the contact the White House and other administration officials could have with social media	page

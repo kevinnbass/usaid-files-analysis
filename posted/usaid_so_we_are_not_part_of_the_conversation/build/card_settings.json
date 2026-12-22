@@ -1,0 +1,44 @@
+{
+ "card": {
+  "title": [
+   "USAID's staff on social media companies"
+  ],
+  "foot": [
+   "The notes also say: \"we don't want to cross the line into a directive\".",
+   "The work was abroad."
+  ],
+  "foot_size": 80
+ },
+ "picture": {
+  "kind": "papers",
+  "table": "quotations",
+  "tables": [
+   "quotations"
+  ],
+  "words": "words",
+  "high": 3400,
+  "blocks": [
+   {
+    "big": "\"so we are not part of the conversation\"",
+    "scale": 0.84,
+    "cuts": [
+     "CUT_NOTES"
+    ],
+    "from": {
+     "CUT_NOTES": "Notes of a staff meeting, September 7, 2023"
+    }
+   },
+   {
+    "label": "And who paid many of the partners?",
+    "size": 110,
+    "scale": 0.78,
+    "cuts": [
+     "CUT_MAIL"
+    ],
+    "from": {
+     "CUT_MAIL": "Internews, a group that USAID was paying, in an email to USAID, August 17, 2022"
+    }
+   }
+  ]
+ }
+}

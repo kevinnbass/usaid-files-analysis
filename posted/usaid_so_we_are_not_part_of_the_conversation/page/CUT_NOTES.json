@@ -1,0 +1,43 @@
+{
+ "sha256": "2487e3e50cc76b6dec964d50705f4a550f81074ebaf217dc1329470028bd0213",
+ "document": "Notes of USAID's staff, September 7, 2023, page 13 of the PDF",
+ "box": [
+  994,
+  5147,
+  5873,
+  5266
+ ],
+ "pad": 36,
+ "page": 13,
+ "words": "Encourage direct collaboration between platforms and partners, so we are not part of the conversation",
+ "marked_words": "so we are not part of the conversation",
+ "marks": [
+  [
+   3052,
+   34,
+   4832,
+   160
+  ]
+ ],
+ "rows": [
+  [
+   34,
+   36,
+   3043,
+   155
+  ],
+  [
+   3046,
+   36,
+   4867,
+   155
+  ]
+ ],
+ "row_words": [
+  "Encourage direct collaboration between platforms and partners,",
+  "so we are not part of the conversation"
+ ],
+ "address": "https://www.usaid.gov/files/usaid-meta-engagement-1721f9590765.pdf",
+ "page_sha256": "1721f9590765cd464742967f9fdeb840cba0673035a3dcff63d29464def920f0",
+ "how": "Whole words of page 13, rendered from the PDF at 864 dots an inch, with blank paper above and below, nothing set anew."
+}

@@ -1,0 +1,255 @@
+{
+ "card": {
+  "blocks": [
+   {
+    "big": "“so we are not part of the conversation”",
+    "cuts": [
+     {
+      "cut": "CUT_NOTES",
+      "ground": null,
+      "marks": [
+       [
+        3052,
+        34,
+        4832,
+        160
+       ]
+      ],
+      "pieces": [
+       [
+        34,
+        36,
+        3043,
+        155
+       ],
+       [
+        3046,
+        36,
+        4867,
+        155
+       ]
+      ],
+      "says": "Encourage direct collaboration between platforms and partners, so we are not part of the conversation",
+      "source": "Notes of a staff meeting, September 7, 2023"
+     }
+    ],
+    "label": "",
+    "scale": 0.84,
+    "size": 84,
+    "then": []
+   },
+   {
+    "big": "",
+    "cuts": [
+     {
+      "cut": "CUT_MAIL",
+      "ground": null,
+      "marks": [
+       [
+        3458,
+        36,
+        6073,
+        169
+       ],
+       [
+        44,
+        175,
+        1886,
+        310
+       ]
+      ],
+      "pieces": [
+       [
+        38,
+        39,
+        2603,
+        170
+       ],
+       [
+        2607,
+        39,
+        4853,
+        170
+       ],
+       [
+        4856,
+        39,
+        6104,
+        170
+       ],
+       [
+        38,
+        174,
+        1900,
+        305
+       ],
+       [
+        1904,
+        174,
+        3598,
+        305
+       ]
+      ],
+      "says": "FWIW between various partners and sub-awards I am pretty sure USAID is currently funding a lot of staff around the world to flag issues to the platforms through these trusted programs.",
+      "source": "Internews, a group that USAID was paying, in an email to USAID, August 17, 2022"
+     }
+    ],
+    "label": "And who paid many of the partners?",
+    "scale": 0.78,
+    "size": 110,
+    "then": []
+   }
+  ],
+  "foot": [
+   "The notes also say: “we don’t want to cross the line into a directive”.",
+   "The work was abroad."
+  ],
+  "foot_size": 80,
+  "high": 3400,
+  "kind": "papers",
+  "title": [
+   "USAID’s staff on social media companies"
+  ],
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2749,
+    257
+   ],
+   "text": "USAID’s staff on social media companies"
+  },
+  {
+   "box": [
+    130,
+    3226,
+    893,
+    3285
+   ],
+   "text": "The work was abroad."
+  },
+  {
+   "box": [
+    130,
+    3126,
+    2449,
+    3200
+   ],
+   "text": "The notes also say: “we don’t want to cross the line into a directive”."
+  },
+  {
+   "box": [
+    130,
+    507,
+    2011,
+    707
+   ],
+   "text": "“so we are not part"
+  },
+  {
+   "box": [
+    130,
+    772,
+    2168,
+    932
+   ],
+   "text": "of the conversation”"
+  },
+  {
+   "box": [
+    130,
+    1300,
+    1392,
+    1363
+   ],
+   "text": "Notes of a staff meeting, September 7, 2023"
+  },
+  {
+   "box": [
+    130,
+    1796,
+    1969,
+    1899
+   ],
+   "text": "And who paid many of the partners?"
+  },
+  {
+   "box": [
+    130,
+    2760,
+    2430,
+    2823
+   ],
+   "text": "Internews, a group that USAID was paying, in an email to USAID, August 17, 2022"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    976,
+    2725,
+    1115
+   ],
+   "name": "CUT_NOTES"
+  },
+  {
+   "box": [
+    130,
+    1138,
+    1727,
+    1277
+   ],
+   "name": "CUT_NOTES"
+  },
+  {
+   "box": [
+    130,
+    1940,
+    2198,
+    2081
+   ],
+   "name": "CUT_MAIL"
+  },
+  {
+   "box": [
+    130,
+    2104,
+    1949,
+    2245
+   ],
+   "name": "CUT_MAIL"
+  },
+  {
+   "box": [
+    130,
+    2268,
+    1170,
+    2409
+   ],
+   "name": "CUT_MAIL"
+  },
+  {
+   "box": [
+    130,
+    2432,
+    1649,
+    2573
+   ],
+   "name": "CUT_MAIL"
+  },
+  {
+   "box": [
+    130,
+    2596,
+    1518,
+    2737
+   ],
+   "name": "CUT_MAIL"
+  }
+ ],
+ "size": 1
+}

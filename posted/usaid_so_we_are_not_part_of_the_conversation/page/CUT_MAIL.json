@@ -1,0 +1,70 @@
+{
+ "sha256": "bf52a47958c31003b7d3cacd281ebfb8f8ebb174da63fe7dfc5508481f7ea939",
+ "document": "Email from Internews to USAID, August 17, 2022, page 1 of the PDF",
+ "box": [
+  470,
+  5708,
+  6587,
+  5974
+ ],
+ "pad": 39,
+ "page": 1,
+ "words": "FWIW between various partners and sub-awards I am pretty sure USAID is currently funding a lot of staff around the world to flag issues to the platforms through these trusted programs. I think given the labour, expertise and – in some",
+ "marked_words": "USAID is currently funding a lot of staff around the world to flag issues to the platforms",
+ "marks": [
+  [
+   3458,
+   36,
+   6073,
+   169
+  ],
+  [
+   44,
+   175,
+   1886,
+   310
+  ]
+ ],
+ "rows": [
+  [
+   38,
+   39,
+   2603,
+   170
+  ],
+  [
+   2607,
+   39,
+   4853,
+   170
+  ],
+  [
+   4856,
+   39,
+   6104,
+   170
+  ],
+  [
+   38,
+   174,
+   1900,
+   305
+  ],
+  [
+   1904,
+   174,
+   3598,
+   305
+  ]
+ ],
+ "row_words": [
+  "FWIW between various partners and sub-awards",
+  "I am pretty sure USAID is currently funding",
+  "a lot of staff around the",
+  "world to flag issues to the platforms",
+  "through these trusted programs."
+ ],
+ "address": "https://www.usaid.gov/files/re-youtube-trusted-flagger-program-bb06619dab57.pdf",
+ "page_sha256": "bb06619dab5781afebdc3d63d4a21b762de853adbf0b273a7fc7c6c741c3875b",
+ "how": "Whole words of page 1, rendered from the PDF at 864 dots an inch, with blank paper above and below, nothing set anew."
+}

@@ -13,8 +13,9 @@ Version v1.12. Compiled by Kevin Bass (@kevinnbass). Corrections are welcome as 
 
 ## The cards on this branch
 
-This branch, `meta-cards`, holds twenty-one folders of cards drawn from the same files, ahead of the release that lists them. Each shows its cards, the claims behind them with file and page, and a check. Newest first:
+This branch, `meta-cards`, holds twenty-two folders of cards drawn from the same files, ahead of the release that lists them. Each shows its cards, the claims behind them with file and page, and a check. Newest first:
 
+- [Notes of USAID's staff on social media companies, September 7, 2023: let platforms and partners talk directly, "so we are not part of the conversation", nine weeks after a judge's order that named outside groups](posted/usaid_so_we_are_not_part_of_the_conversation/)
 - [The same chart in a USAID report, July and August 2023: "Content Moderation" became "Trust & Safety Strengthening", and the count of the old words went from 8 to 0, with the emails in which the staff chose the name](posted/usaid_new_name_for_content_moderation/)
 - [USAID's "only independent news outlet" in Libya was a Facebook page of the BBC's charity, with money from USAID, and in the charity's own words "funded entirely by our donors"](posted/bbc_charity_facebook_page_libya/)
 - [Samantha Power's script for a closed USAID meeting on information integrity, July 23, 2024: the work was "under the microscope", and USAID would make it "easier, more effective, and more enduring"](posted/usaid_guide_launch_july_2024/)
