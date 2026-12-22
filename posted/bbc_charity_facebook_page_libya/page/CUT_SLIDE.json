@@ -1,0 +1,56 @@
+{
+ "sha256": "16deaeaf4b832142c84b113ce7cd3290714afa12315214d5aa34bc5fe40d1420",
+ "document": "Briefing for USAID's head, June 2023, slide on page 15 of the PDF",
+ "box": [
+  289,
+  1284,
+  8194,
+  1803
+ ],
+ "pad": 65,
+ "page": 15,
+ "words": "Libya: BBC Media Action supported “El Kul” network; best bang for the buck–only independent news outlet, 25-30% reach on FB, combats disinfo.",
+ "marked_words": "only independent news outlet",
+ "marks": [
+  [
+   7420,
+   65,
+   7828,
+   287
+  ],
+  [
+   74,
+   363,
+   2492,
+   592
+  ]
+ ],
+ "rows": [
+  [
+   63,
+   65,
+   5105,
+   285
+  ],
+  [
+   5110,
+   65,
+   7883,
+   285
+  ],
+  [
+   63,
+   363,
+   6195,
+   584
+  ]
+ ],
+ "row_words": [
+  "Libya: BBC Media Action supported “El Kul” network;",
+  "best bang for the buck–only",
+  "independent news outlet, 25-30% reach on FB, combats disinfo."
+ ],
+ "address": "https://www.usaid.gov/files/2.%20Briefer%20AAID%20Digital%20Democracy%20Mission%20Director%20Engagement%20%286.9.23%29.pdf",
+ "page_sha256": "7982f01a39f4a511c1cc73657963f5a76b27261088f399ef0950d418840c4e5c",
+ "how": "Whole words of page 15, rendered from the PDF at 864 dots an inch, with blank paper above and below, nothing set anew."
+}

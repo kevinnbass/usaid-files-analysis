@@ -1,0 +1,76 @@
+{
+ "sha256": "7ece747509c545111f31d8fcf7b378eff6a4766d10ce4a67a6103fe52ad51dae",
+ "document": "BBC Media Action, page on the flood in Libya",
+ "box": [
+  62,
+  6016,
+  3538,
+  6377
+ ],
+ "words": "one of the only at-scale independent, impartial, trusted sources of information for Libyan audiences, often reaching up to six million people in Libya and its diaspora population a month. It is funded entirely by our donors.",
+ "marked_words": "independent ... funded entirely by our donors",
+ "marks": [
+  [
+   1083,
+   2,
+   1655,
+   94
+  ],
+  [
+   2109,
+   266,
+   3420,
+   358
+  ]
+ ],
+ "rows": [
+  [
+   23,
+   0,
+   1689,
+   97
+  ],
+  [
+   1693,
+   0,
+   2972,
+   96
+  ],
+  [
+   25,
+   132,
+   1515,
+   229
+  ],
+  [
+   1517,
+   132,
+   3356,
+   229
+  ],
+  [
+   27,
+   265,
+   1923,
+   361
+  ],
+  [
+   1929,
+   264,
+   3476,
+   361
+  ]
+ ],
+ "row_words": [
+  "one of the only at-scale independent,",
+  "impartial, trusted sources of",
+  "information for Libyan audiences,",
+  "often reaching up to six million people in",
+  "Libya and its diaspora population a month.",
+  "It is funded entirely by our donors."
+ ],
+ "address": "https://www.bbc.co.uk/mediaaction/where-we-work/middle-east-and-north-africa/libya/flood-response",
+ "page_sha256": "4c4ae85012cac5ab0a47cc2b78360039c77bd78db2e159b340bf317e7d29b643",
+ "seen": "2026-12-22T23:13:55Z",
+ "how": "Whole words of three lines, as an ordinary browser 602 points wide showed the page on December 22, 2026, each line in two pieces, nothing set anew."
+}

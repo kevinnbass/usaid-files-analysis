@@ -1,0 +1,50 @@
+{
+ "card": {
+  "title": [
+   "Libya's \"only independent news outlet\""
+  ],
+  "under": "A Facebook page of the BBC's charity, with money from USAID",
+  "foot": [
+   "The charity is separate from BBC News. It started the page in 2015,",
+   "USAID's money came in 2022."
+  ],
+  "foot_size": 80
+ },
+ "picture": {
+  "kind": "papers",
+  "table": "quotations",
+  "tables": [
+   "quotations"
+  ],
+  "words": "words",
+  "high": 3600,
+  "blocks": [
+   {
+    "label": "USAID, June 2023",
+    "size": 96,
+    "scale": 0.43,
+    "cuts": [
+     "CUT_SLIDE"
+    ]
+   },
+   {
+    "big": "\"funded entirely by our donors\"",
+    "scale": 0.98,
+    "cuts": [
+     "CUT_OWN"
+    ],
+    "from": {
+     "CUT_OWN": "The charity, on its own page"
+    }
+   },
+   {
+    "label": "The partners it lists for Libya",
+    "size": 96,
+    "scale": 1.2,
+    "cuts": [
+     "CUT_PARTNERS"
+    ]
+   }
+  ]
+ }
+}

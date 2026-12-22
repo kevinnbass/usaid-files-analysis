@@ -1,0 +1,318 @@
+{
+ "card": {
+  "blocks": [
+   {
+    "big": "",
+    "cuts": [
+     {
+      "cut": "CUT_SLIDE",
+      "marks": [
+       [
+        7420,
+        65,
+        7828,
+        287
+       ],
+       [
+        74,
+        363,
+        2492,
+        592
+       ]
+      ],
+      "pieces": [
+       [
+        63,
+        65,
+        5105,
+        285
+       ],
+       [
+        5110,
+        65,
+        7883,
+        285
+       ],
+       [
+        63,
+        363,
+        6195,
+        584
+       ]
+      ],
+      "says": "Libya: BBC Media Action supported “El Kul” network; best bang for the buck–only independent news outlet, 25-30% reach on FB, combats disinfo.",
+      "source": ""
+     }
+    ],
+    "label": "USAID, June 2023",
+    "scale": 0.43,
+    "size": 96
+   },
+   {
+    "big": "“funded entirely by our donors”",
+    "cuts": [
+     {
+      "cut": "CUT_OWN",
+      "marks": [
+       [
+        1083,
+        2,
+        1655,
+        94
+       ],
+       [
+        2109,
+        266,
+        3420,
+        358
+       ]
+      ],
+      "pieces": [
+       [
+        23,
+        0,
+        1689,
+        97
+       ],
+       [
+        1693,
+        0,
+        2972,
+        96
+       ],
+       [
+        25,
+        132,
+        1515,
+        229
+       ],
+       [
+        1517,
+        132,
+        3356,
+        229
+       ],
+       [
+        27,
+        265,
+        1923,
+        361
+       ],
+       [
+        1929,
+        264,
+        3476,
+        361
+       ]
+      ],
+      "says": "one of the only at-scale independent, impartial, trusted sources of information for Libyan audiences, often reaching up to six million people in Libya and its diaspora population a month. It is funded entirely by our donors.",
+      "source": "The charity, on its own page"
+     }
+    ],
+    "label": "",
+    "scale": 0.98,
+    "size": 84
+   },
+   {
+    "big": "",
+    "cuts": [
+     {
+      "cut": "CUT_PARTNERS",
+      "marks": [
+       [
+        625,
+        40,
+        907,
+        129
+       ]
+      ],
+      "pieces": [],
+      "says": "Our partners: USAID, Dutch Embassy, United Nations Development Programme (UNDP)",
+      "source": ""
+     }
+    ],
+    "label": "The partners it lists for Libya",
+    "scale": 1.2,
+    "size": 96
+   }
+  ],
+  "foot": [
+   "The charity is separate from BBC News. It started the page in 2015,",
+   "USAID’s money came in 2022."
+  ],
+  "foot_size": 80,
+  "high": 3600,
+  "kind": "papers",
+  "title": [
+   "Libya’s “only independent news outlet”"
+  ],
+  "under": "A Facebook page of the BBC’s charity, with money from USAID"
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2624,
+    257
+   ],
+   "text": "Libya’s “only independent news outlet”"
+  },
+  {
+   "box": [
+    130,
+    305,
+    2859,
+    400
+   ],
+   "text": "A Facebook page of the BBC’s charity, with money from USAID"
+  },
+  {
+   "box": [
+    130,
+    3410,
+    1181,
+    3485
+   ],
+   "text": "USAID’s money came in 2022."
+  },
+  {
+   "box": [
+    130,
+    3308,
+    2454,
+    3384
+   ],
+   "text": "The charity is separate from BBC News. It started the page in 2015,"
+  },
+  {
+   "box": [
+    130,
+    489,
+    934,
+    576
+   ],
+   "text": "USAID, June 2023"
+  },
+  {
+   "box": [
+    130,
+    1247,
+    2865,
+    1424
+   ],
+   "text": "“funded entirely by our donors”"
+  },
+  {
+   "box": [
+    130,
+    2408,
+    934,
+    2470
+   ],
+   "text": "The charity, on its own page"
+  },
+  {
+   "box": [
+    130,
+    2649,
+    1390,
+    2740
+   ],
+   "text": "The partners it lists for Libya"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    619,
+    2365,
+    753
+   ],
+   "name": "CUT_SLIDE"
+  },
+  {
+   "box": [
+    130,
+    776,
+    1389,
+    910
+   ],
+   "name": "CUT_SLIDE"
+  },
+  {
+   "box": [
+    130,
+    933,
+    2834,
+    1067
+   ],
+   "name": "CUT_SLIDE"
+  },
+  {
+   "box": [
+    130,
+    1468,
+    1830,
+    1602
+   ],
+   "name": "CUT_OWN"
+  },
+  {
+   "box": [
+    130,
+    1625,
+    1450,
+    1758
+   ],
+   "name": "CUT_OWN"
+  },
+  {
+   "box": [
+    130,
+    1781,
+    1657,
+    1915
+   ],
+   "name": "CUT_OWN"
+  },
+  {
+   "box": [
+    130,
+    1938,
+    1999,
+    2072
+   ],
+   "name": "CUT_OWN"
+  },
+  {
+   "box": [
+    130,
+    2095,
+    2055,
+    2228
+   ],
+   "name": "CUT_OWN"
+  },
+  {
+   "box": [
+    130,
+    2251,
+    1713,
+    2385
+   ],
+   "name": "CUT_OWN"
+  },
+  {
+   "box": [
+    130,
+    2779,
+    2494,
+    3130
+   ],
+   "name": "CUT_PARTNERS"
+  }
+ ],
+ "size": 1
+}

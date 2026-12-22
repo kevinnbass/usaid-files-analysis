@@ -1,0 +1,24 @@
+{
+ "sha256": "dd241da088862313e1e1664fa218f631825c4fd4a320c391cc52040941db1703",
+ "document": "BBC Media Action, page on Libya",
+ "box": [
+  149,
+  2769,
+  2113,
+  3056
+ ],
+ "words": "Our partners: USAID, Dutch Embassy, United Nations Development Programme (UNDP)",
+ "marked_words": "USAID",
+ "marks": [
+  [
+   625,
+   40,
+   907,
+   129
+  ]
+ ],
+ "address": "https://www.bbc.co.uk/mediaaction/where-we-work/middle-east-and-north-africa/libya",
+ "page_sha256": "ea8ce1652f640bf138a77a0a76ae2b0bef804bdc7d640782651f472f4cfc1f58",
+ "seen": "2026-12-22T23:14:14Z",
+ "how": "Whole lines, as an ordinary browser 353 points wide showed the page on December 22, 2026, nothing set anew."
+}
