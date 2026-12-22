@@ -17,7 +17,10 @@ Commit 164ab06 preserves the earlier four-row card.
 ## Repository checks on this branch
 
 The release lists in `MANIFEST.sha256`, `README.md`, `POSTED.md`, `FIELDS.md`, `AGENTS.md`,
-`figures/README.md` and `CHANGES.md` still describe v1.12. The manifest check with
+`figures/README.md` and `CHANGES.md` still describe v1.12. The front page has one addition, the list of these eighteen
+folders, made on 2026-12-21 (US Central) with its line in `MANIFEST.sha256`. On the same day twelve of the folders got a
+`README.md`, the page GitHub shows, with its line in the folder's lists. Of this branch's own files `MANIFEST.sha256`
+lists the front page and those twelve pages. The other files of the eighteen folders stand in the folders' own lists. The manifest check with
 `sha256sum -c MANIFEST.sha256` and both `method/scripts/check_posted_lines.py` and
 `method/scripts/check_changes_entry.py` pass. Each folder's branch notice sits outside its `PACK.tsv`.
 
@@ -60,6 +63,6 @@ The folder is complete in itself:
 - `REPRODUCE.md`: what the ten cards show, the inputs, the command that rebuilds them, and how to check every element;
 - `RUN.txt`: the record of the trial of those commands on copies of this repository at release v1.12 and of the data repository
   at release v1.2 (the 11 pictures came out byte for byte; `CHECK PASS 244 elements`; `CONTROL PASS: 24 of 24 changes reported`);
-- `PACK.tsv`: the sha256 of every file of the folder but itself and this note (27 files).
+- `PACK.tsv`: the sha256 of every file of the folder but itself and this note (28 files).
 
 The release that lists the folders adds the pairs to `posted/match.tsv` and does not carry this note.

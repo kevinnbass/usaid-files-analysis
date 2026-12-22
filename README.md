@@ -11,6 +11,31 @@ Version v1.12. Compiled by Kevin Bass (@kevinnbass). Corrections are welcome as 
 
 **For agents.** `AGENTS.md` gives the route from the data repository's rows to every table and picture here: for each step the files it reads and writes, the command that rebuilds or checks it and the line that command ends with, the software each needs, what not to conclude, and how to cite a row.
 
+## The cards on this branch
+
+This branch, `meta-cards`, holds eighteen folders of cards drawn from the same files, ahead of the release that lists them. Each shows its cards, the claims behind them with file and page, and a check. Newest first:
+
+- [At least one of eight selected names is in 69 of the 459 files](posted/usaid_names/)
+- [The question on the trusted list from the Moldova mission, and what the files print before and after it](posted/moldova_list_card/)
+- [Migrant caravans on a list of asks for Meta, and the line USAID's own General Counsel drew](posted/guatemala_migrants_card/)
+- [USAID staff write to their contacts at Facebook and Google for two groups that work in Belarus, and the contacts take it up](posted/belarus_partners_card/)
+- [The "Washington Post Test": what a USAID notes file says about writing things down](posted/hygiene_notes_card/)
+- [In 2022 USAID's CMC Director wrote to a new colleague: "We run the USAID relationship with DOD"](posted/defense_cards/)
+- [In 2022 USAID's Director of Security wrote of bringing on an analyst "to help bring in IC products/information into the Agency"](posted/security_cards/)
+- [In 2024 USAID wrote its own staff a rule: they "cannot publicly or privately pressure a social media company"](posted/platforms_cards/)
+- [An undated USAID draft: Twitter was seen as a relatively good performer on trust and safety "until new leadership cut most of its trust and safety staff."](posted/twitter_card/)
+- [USAID's own files hold 229 checked passages on State's Global Engagement Center, 2020 to 2024](posted/gec_cards/)
+- [2020 to 2024: 42 passages about USAID and the GEC working with each other or passing each other information; 6 passages about USAID guarding its ground from the GEC](posted/gec_kinds_card/)
+- [10 White House and NSC staff of 2021 to 2024 speak in USAID's files. One NSC official holds 25 of the 52 passages.](posted/white_house_people_cards/)
+- [National Security Council staff, 2021 to 2024, in their own e-mails: Ethiopia, Twitter, YouTube, Anthropic](posted/white_house_own_words_cards/)
+- [The National Security Council keeps turning up in USAID's papers on disinformation](posted/white_house_cards/)
+- [USAID asked Danny Rogers of GDI to give a talk for the agency. At the talk, on Breitbart News: "they're certainly on our radar ... as a high-risk outlet". Then GDI proposed "Defund" for media in Moldova, Zambia and Armenia](posted/gdi_cards/)
+- [USAID and Meta, 2022 to 2023: an offer on content moderation, lists for Meta, and questions on who monitors content](posted/meta_cards/)
+- [The Administrator asked "Whatever happened to NSM?" The answer, drafted by Vera Zakem of USAID: the draft NSM "failed to square the challenges of domestic vs. foreign disinformation"](posted/nsm_answer_oct_31_2022/)
+- [Vera Zakem of USAID, October 7, 2022: "we need to get through the midterms without any leaks!"](posted/midterms_email_oct_7_2022/)
+
+What the branch changes in the repository's own checks is in [posted/meta_cards/AHEAD_OF_RELEASE.md](posted/meta_cards/AHEAD_OF_RELEASE.md).
+
 ## The figures
 
 ![The USAID Files plainly document 363 activities, most of kinds that polls on foreign aid do not name](figure/usaid_files_figure_plain_fit.png)

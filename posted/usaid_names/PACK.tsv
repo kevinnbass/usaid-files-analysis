@@ -1,6 +1,6 @@
 path	sha256	what it is
 LIMITS.md	3ec4e3aafb59515b78b2c6bc121bb052af95abb4542e7bb5b4197b165b5750c5	Selection, scope, alternatives and qualifications
-README.md	66fdf544cf1807ecbe872076d5e3df097daaa05f1d068425bb958ab840758bf4	The finding, names, counts and guide to the tables
+README.md	b35aa5b32c1fe142d6c5eb11142124c30a6cf151c7c7e85029a8ca0d48c63ba1	The finding, names, counts and guide to the tables
 REPRODUCE.md	409335dc45cbe8312db7dcd0405a575d511224ff93391d448bdf4eb94aea91a2	Commands to draw the chart and check its elements
 RUN.txt	069c4cf053112aac576c687f4d089facf694d7f1829ebbee262687b6781fc0d4	Output of the documented commands on a separate copy
 build/EXPECTED.sha256	0c363ed51e2ee5ab6362120d48d74f12af25261ac0e01b4240dae590a1521848	Hashes of the seven reproduced outputs

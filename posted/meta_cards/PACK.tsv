@@ -1,4 +1,5 @@
 path	sha256	copied_from_or_written	published_already
+README.md	22da3943a3e2818a94c32d1136c496d55517f0fce88e88884b98744cbf6903bb	written on 2026-12-21 as the folder's page: the finding, the card, its limits, its sources and the check	no
 REPRODUCE.md	823ff27b1b2dd015bde83c26e6b22d4660881cddc1578b54ad6d87eb0af241fa	written by figpack_meta from the passed folder's REPRODUCE_NOTES.md (sha256 fc0345ea5a723349ad4248fcbce030211dc001ad7981e0417eae0f2a51b8ccb7) in the form of posted/power_cards/REPRODUCE.md; its trial section from the trial this RUN.txt records	no
 RUN.txt	ea053f37bf8ec02a216c23ab7ee548af70fa6549c7d7586135e04f187ffe2741	written by the project's scripts/trial_posted_pack.py (the trial of this pack at posted/meta_cards/ on copies of release analysis-v1.12 and release data-v1.2)	no
 check_figure.py	d2df2790cec6fd80d5bb0c44a82b73d1f09b0c3aaaf0f7301dfd0d50e2b758b5	copied byte for byte from the passed folder of the supervisor's check (round 6, names and roles; its SHA256SUMS.txt sha256 f999fe634b8299be...), proved against that SHA256SUMS.txt	no

@@ -1,4 +1,6 @@
-# Eight names in the USAID Files
+# At least one of eight selected names is in 69 of the 459 USAID Files
+
+![File counts for eight selected names in the USAID Files](usaid_names_01.png)
 
 A review of both releases found **at least one of these eight names in 69 of the 459 files**. The count includes government and country labels, headlines, quoted claims, a sign and a logo. The same material can appear in separate files. A reference alone cannot establish that anyone took part.
 
@@ -25,4 +27,12 @@ The eight counts add up to 96 because **16 files refer to more than one of these
 
 [Rebuild the chart and check the counts](REPRODUCE.md) with this folder and [USAID Files data v1.2](https://github.com/kevinnbass/usaid-files-data). The [listing](https://github.com/kevinnbass/usaid-files-data/blob/main/proof/official_listing.tsv) identifies the two sets of files.
 
-![File counts for eight selected names in the USAID Files](usaid_names_01.png)
+The files are on [usaid.gov](https://www.usaid.gov/). With this branch and the data repository side by side:
+
+```sh
+git clone --branch meta-cards https://github.com/kevinnbass/usaid-files-analysis.git
+git clone https://github.com/kevinnbass/usaid-files-data.git
+python3 -I -B usaid-files-analysis/posted/usaid_names/check_figure.py --data usaid-files-data
+```
+
+It ends with `CHECK PASS 28 elements`.

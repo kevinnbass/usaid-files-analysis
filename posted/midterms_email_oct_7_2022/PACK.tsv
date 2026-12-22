@@ -1,4 +1,5 @@
 path	sha256	copied_from_or_written	published_already
+README.md	3a4d1b125ada8224ee5d30b87d99b68057158598681ce86b4900a22197106bdc	written on 2026-12-21 as the folder's page: the finding, the card, its limits, its sources and the check	no
 REPRODUCE.md	bb0a51a60c201a1c7b09cbf5b14d61d1905c139a8e038118a91705112dd8d5c0	written for this pack in the form of posted/meta_cards/REPRODUCE.md	no
 RUN.txt	17063b24d5fa67d175625f9c2083cad35d7efafcbe7e446ad7e7e834ca957951	written by the trial of this pack (three runs and a control on copies of the pack alone)	no
 build/EXPECTED.sha256	5d5f4d8c653b9b078ed3c4552079024d2794c58bb1321554c4560a97f33bbe84	the sha256 of the 4 files the command writes, from the build of this pack	no
