@@ -1,4 +1,5 @@
 path	sha256	from	published
+README.md	0113805283641d2f9244b10bf003b1e6961d287bdf072508f27ee5a17057c717	written on 2026-12-23 as the page of the folder: the finding, the picture, its limits, its sources and the check	no
 REPRODUCE.md	7e40d777127b4c5e56b3a6fa5df7da6d7800459ef35af14d32f2c56d823ae590	written by figpack_c	no
 RUN.txt	d0d56ce4beb03e0e06d17f99486a2bd908ed9cad2f81d4007934401700904e95	written by figpack_c	no
 build/INPUTS.tsv	12f820ace246668bc9629d2f8d6750c793968cf1b7110b990c53e716883738dd	written by figpack_c	no

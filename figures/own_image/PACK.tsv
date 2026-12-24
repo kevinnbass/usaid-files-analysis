@@ -2,6 +2,7 @@ path	sha256	bytes	copied_from_or_written	published_already
 figures/own_image/claims.tsv	e9ef8e6357584c8eece6a730e2d9a3960623a11bb77d00e6e16566120c246cff	38281	copied byte for byte from the published release analysis-v1.2, figures/own_image/claims.tsv	yes
 figures/own_image/elements.tsv	d793c07b298090958565d920beafd94d4dec6b3eed73e78f106c93e03bde320d	50154	copied byte for byte from the published release analysis-v1.2, figures/own_image/elements.tsv	yes
 figures/own_image/own_image.png	719f2235ac866f27b1ece316e7fa12bfce6ac70e6d04b47ef2f8329bb460d8b5	1821280	copied byte for byte from the published release analysis-v1.2, figures/own_image/own_image.png	yes
+figures/own_image/README.md	742a7d6f0f46795b2cbd4ad0018d77a4298b71de005af20a934d1b4a1d526c91	2114	written on 2026-12-23 as the page of the folder: the finding, the picture, its limits, its sources and the check	no
 figures/own_image/REPRODUCE.md	1dd3510f5504921958b68f57294450ecb169b3bf60d3a9b0ce44d1c87fd5cf38	10350	written by figpack_b	no
 figures/own_image/RUN.txt	02b878854b98ec9bbaab1ae54a426251bfebc231fd1c6935bbe06e503ff4c14d	17595	written by figpack_b: the record of the trial	no
 figures/own_image/check_figure.py	b38be73288fa353a4bce080ea296dd2a6c6ed5fad354226980b5cee89c7ac9a5	36269	written by figpack_b: the checks of the drawing lane's check.py and verify.py against the two repositories only	no

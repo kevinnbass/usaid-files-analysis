@@ -2,6 +2,7 @@ path	sha256	bytes	copied_from_or_written	published_already
 figures/ukraine_timeline/claims.tsv	d7855f482dd92909ccd4fd0a94567b6207ba729256f70a13ac90be49b7d65332	145507	copied byte for byte from the published release analysis-v1.2, figures/ukraine_timeline/claims.tsv	yes
 figures/ukraine_timeline/elements.tsv	310d1176dcdf2600e1b94c0299aaa526f2f9b01e46a1f9ec74aa50c643a39ef7	14508	copied byte for byte from the published release analysis-v1.2, figures/ukraine_timeline/elements.tsv	yes
 figures/ukraine_timeline/ukraine_timeline.png	558790a971a0494e20a2f2f62f4c05d9666c173f691378d28e3130c8afdd17f5	1825304	copied byte for byte from the published release analysis-v1.2, figures/ukraine_timeline/ukraine_timeline.png	yes
+figures/ukraine_timeline/README.md	ac69a2d8a760f7eddd1c5a9332ad33d46149d902382d75b4bff0231c1242a994	2084	written on 2026-12-23 as the page of the folder: the finding, the picture, its limits, its sources and the check	no
 figures/ukraine_timeline/REPRODUCE.md	decbe1b7527a49d629ecfad33bde552de2b80e28a79d9fa8d10baaa46b51d523	10094	written by figpack_b	no
 figures/ukraine_timeline/RUN.txt	90c543f9508716caaf6de3ecf626ebd6c2dc99145771108eb1f0864ca6cbd38d	12664	written by figpack_b: the record of the trial	no
 figures/ukraine_timeline/check_figure.py	879739fb1297985da3d5d90cbee33c1a7b66903a32d4c808041802003165b62d	39893	written by figpack_b: the checks of the drawing lane's check.py and verify.py against the two repositories only	no

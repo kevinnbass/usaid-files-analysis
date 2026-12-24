@@ -19,7 +19,7 @@ The lead figure counts only the 363 activities that the readers judged a plain f
 
 ![The USAID Files document 610 activities, most of kinds that polls on foreign aid do not name](figure/usaid_files_figure.png)
 
-Every text, bar, cell and number of both is listed in `figure/` (`figure_elements_plain_fit.tsv`, 83 elements; `figure_elements.tsv`, 83 elements), except the axis ticks and the axis title ("distinct activities"). 7 closer views on single questions (places, overlapping tests, platforms, Georgia and Ukraine in order, USAID's own image, the amounts the documents print) are in [`figures/`](figures/README.md), each with a table of every element on it and, for 5 of them, a table of every claim.
+Every text, bar, cell and number of both is listed in `figure/` (`figure_elements_plain_fit.tsv`, 83 elements; `figure_elements.tsv`, 83 elements), except the axis ticks and the axis title ("distinct activities"). 7 closer views on single questions ([places](figures/map/), [overlapping tests](figures/overlaps/), [platforms](figures/platforms/), [Georgia](figures/georgia_timeline/) and [Ukraine](figures/ukraine_timeline/) in order, [USAID's own image](figures/own_image/), [the amounts the documents print](figures/amounts/), and [the passages behind them](figures/sources/)) are in [`figures/`](figures/README.md), each with a table of every element on it and, for 5 of them, a table of every claim.
 
 ## What is here
 | path | what | size |

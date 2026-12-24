@@ -3,6 +3,7 @@ figures/amounts/amounts_1_paid_for.png	5505575623823d96e5ddee939a9583a65372fa96b
 figures/amounts/amounts_2_proposed.png	9c02c5cfc34db0bb7417fb231085367a407286d48c074898129b483fae1306be	1279645	copied byte for byte from the published release analysis-v1.2, figures/amounts/amounts_2_proposed.png	yes
 figures/amounts/claims.tsv	d64388a6bb773ea3fd7fa9ea54c365cb24b0af69f074bf8134d89b4d31792c28	51721	copied byte for byte from the published release analysis-v1.2, figures/amounts/claims.tsv	yes
 figures/amounts/elements.tsv	7a9a14979e9aed527aad18416f6e8c0f79dd6647a066c7afc142a4e6c3a7f18a	91334	copied byte for byte from the published release analysis-v1.2, figures/amounts/elements.tsv	yes
+figures/amounts/README.md	540b7d44095ce82e6110828e0729d4fe4501b38e68b71dee8fd1877f9ce1e7f4	2412	written on 2026-12-23 as the page of the folder: the finding, the picture, its limits, its sources and the check	no
 figures/amounts/REPRODUCE.md	32e6d630845848f0769d13dc023d3d05ea1164a61424c38317dc8d10ddb8f167	13040	written by figpack_b	no
 figures/amounts/RUN.txt	351134f82cde8ea380daba7c6aa3556d0e0658b4f5b1beaf492770d94113c56d	16610	written by figpack_b: the record of the trial	no
 figures/amounts/check_figure.py	9f6601f18a65ce8ef68c88bcb560cebc4ecfe30d77ef0977e2989983b64e2cd2	28114	written by figpack_b: the checks of the drawing lane's check.py and verify.py against the two repositories only	no

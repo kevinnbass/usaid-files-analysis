@@ -1,4 +1,5 @@
 path	sha256	from	published
+README.md	c22d370d4482c20fa66d30745a4de7a33f6bba687221965906ad11a1656127f9	written on 2026-12-23 as the page of the folder: the finding, the picture, its limits, its sources and the check	no
 REPRODUCE.md	ce0a09ab34fb07e5a08f77a1cfe087009fc9713133f0bde15fe30e5bf993b2d5	written by figpack_c; corrected for release v1.7 by scripts/fix_pack_texts_rc5.py (fifth README check, wave rc5)	no
 RUN.txt	c94ff9581ff4c1334300f3b0f718a1229c93994397b12d3a7cdf9b46d374840f	written by figpack_c	no
 build/INPUTS.tsv	029e826d957e00a1a93db7c92ee23cd4b62ad5999dfbcad350910f3adb353fb6	written by figpack_c	no
