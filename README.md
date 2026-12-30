@@ -21,6 +21,10 @@ The lead figure counts only the 363 activities that the readers judged a plain f
 
 Every text, bar, cell and number of both is listed in `figure/` (`figure_elements_plain_fit.tsv`, 83 elements; `figure_elements.tsv`, 83 elements), except the axis ticks and the axis title ("distinct activities"). 7 closer views on single questions ([places](figures/map/), [overlapping tests](figures/overlaps/), [platforms](figures/platforms/), [Georgia](figures/georgia_timeline/) and [Ukraine](figures/ukraine_timeline/) in order, [USAID's own image](figures/own_image/), [the amounts the documents print](figures/amounts/), and [the passages behind them](figures/sources/)) are in [`figures/`](figures/README.md), each with a table of every element on it and, for 5 of them, a table of every claim.
 
+## Stories out of the files
+
+- [The USAID official who wrote "without any leaks!" now works for California.](figures/the_usaid_official_who_wrote_without_any_leaks_now_works_for_california/) · Vera Zakem led USAID's council on disinformation. In October 2022, a month before the midterm elections, she wrote to colleagues that "we need to get through the midterms without any leaks!" Her e-mails and chats day by day from August to December 2022, the memo of December 15, 2023 in which she supports keeping a paper on this work inside the government, USAID's notes of her briefing for House staff 28 days later, and the job that Governor Gavin Newsom gave her in February 2025. What speaks against a big reading: she was answering a news story on other agencies, she wrote of staying away from all domestic election stuff, the memo's words aren't hers, and no paper shows that Newsom knew of the e-mail.
+
 ## What is here
 | path | what | size |
 |---|---|---|
