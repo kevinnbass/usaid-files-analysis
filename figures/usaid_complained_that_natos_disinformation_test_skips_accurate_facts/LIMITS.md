@@ -8,4 +8,4 @@
 
 **An order to anybody.** The paragraph is advice on a method for rating risk. It doesn't tell a company or an office to do something about accurate information.
 
-**"Skips" and "complained".** These are our words. USAID's are "does not take into account", under "a few recommendations".
+**"Misses" and "complained".** These are our words. USAID's are "does not take into account", under "a few recommendations".

@@ -1,4 +1,4 @@
-"""Draws CARD.png and two previews: a sentence out of USAID’s answer to the White House, as printed."""
+"""Draws CARD__v2.png and two previews: a sentence out of USAID’s answer to the White House, as printed."""
 import csv, sys
 from functools import lru_cache
 from pathlib import Path
@@ -43,9 +43,9 @@ class Card:
 
 def draw():
     c = Card()
-    c.text(220, 'USAID complained that', 176, 650, serif=True)
-    c.text(405, 'NATO’s disinformation test', 176, 650, serif=True)
-    c.text(590, 'skips accurate facts', 176, 650, rust, True)
+    c.text(220, 'USAID: NATO’s disinformation', 176, 650, serif=True)
+    c.text(405, 'test misses facts that', 176, 650, serif=True)
+    c.text(590, 'could be misrepresented', 176, 650, rust, True)
     c.text(712, 'USAID, America’s aid agency, in an answer to the White House, July 2022', 66, 520, sec)
     a, b = crop('heading.png', 1.19), crop('passage.png', 1.19)
     top = 800
@@ -62,9 +62,9 @@ def draw():
 
 def pictures():
     im = draw()
-    yield 'CARD.png', im
+    yield 'CARD__v2.png', im
     for w in (390, 1000):
-        yield f'preview{w}.png', im.resize((w, round(im.height*w/W)), Image.Resampling.LANCZOS)
+        yield f'preview{w}__v2.png', im.resize((w, round(im.height*w/W)), Image.Resampling.LANCZOS)
 
 
 if __name__ == '__main__' and '--write' in sys.argv:
