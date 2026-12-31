@@ -10,7 +10,7 @@
 
 **The first day of each promise.** September 22, 2023 is the day the Internet Archive saved the page. The page itself says that it was last changed on September 18, 2023. The promises can be older.
 
-**The State Department’s page in the months between.** The Archive has no copy that we got between September 22, 2023 and March 25, 2024. We don’t know whether the page stayed the same.
+**The State Department’s page in the months between.** The Archive has no copy that we got between September 22, 2023 and March 25, 2024. The page can have changed between those two days.
 
 **How the White House added up its billion.** It doesn’t say. $1,029.2 million is our sum of what the list prints.
 

@@ -103,7 +103,7 @@ def draw():
 
     # 1 every name with its sum, one scale for all bars
     y += 98
-    t(L, y, '1  Five of the nine names on the White House list were on that page', 76, 780, width=RR-L)
+    t(L, y, '1  Five of the nine promises on the White House list were on that page', 76, 780, width=RR-L)
     bx, dx = L+700, RR-420
     k = (RR-L)/total
     y += 48
@@ -144,7 +144,6 @@ def draw():
     d.line((L, y, RR, y), fill=LINE, width=3)
     y += 92
     kn = t(L, y, 'Not on that page', 66, 780, SEC)
-    t(L+kn+40, y, 'whether they were public earlier, we don’t know', 56, 480, SEC)
     y += 30
     for r in no:
         row(r, GRAY)

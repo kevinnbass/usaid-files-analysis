@@ -6,25 +6,25 @@
 
 On March 25, 2024 Vice President Kamala Harris spoke of <!-- wh_20240325_remarks_arevalo.html -->"Today’s announcement of more than $1 billion in new investments" in Central America. [The speech](https://bidenwhitehouse.archives.gov/briefing-room/speeches-remarks/2024/03/25/remarks-by-vice-president-harris-and-president-bernardo-arevalo-of-the-republic-of-guatemala-before-bilateral-meeting/) was held beside the president of Guatemala. The same day the White House put out [a list of nine names](https://bidenwhitehouse.archives.gov/briefing-room/statements-releases/2024/03/25/fact-sheet-vice-president-harris-announces-public-private-partnership-has-generated-more-than-5-2-billion-in-private-sector-commitments-for-northern-central-america/) under "NEW COMMITMENTS".
 
-Five of the nine were on [a page of the State Department](https://web.archive.org/web/20230922152511/https://www.state.gov/central-america-forward/organizations-within-central-america-forward/) as the Internet Archive saved it on September 22, 2023, 185 days earlier: Acceso, Corporación AG, Ficohsa, JA Worldwide and Meta. Four of them have sums on the list. They come to **$697.2 million of the $1,029.2 million** that the list prints for all, which is 68 percent.
+Five of the nine promises were on [a page of the State Department](https://web.archive.org/web/20230922152511/https://www.state.gov/central-america-forward/organizations-within-central-america-forward/) as the Internet Archive saved it on September 22, 2023, 185 days earlier: Acceso, Corporación AG, Ficohsa, JA Worldwide and Meta. Four of them have sums on the list. They come to **$697.2 million of the $1,029.2 million** that the list prints for all, which is 68 percent.
 
 The biggest is Ficohsa, a bank from Honduras, with $540 million. The day after the list, [the bank wrote](https://www.einpresswire.com/article/698875557/ficohsa-commits-to-doubling-sme-portfolio-within-five-years): <!-- ein_202403.html -->"Ficohsa yesterday reiterated its commitment to doubling its SME loan portfolio to US$910M within five years". SME means small and medium enterprises.
 
 ## The nine names
 
-| Name on the list | Sum on the list | On the State Department’s page | Earliest public day we found | Where |
+| Name on the list | Sum on the list | On the State Department’s page | Earliest public day in these papers | Where |
 | --- | ---: | --- | --- | --- |
 | Acceso | $3.6 million | yes | 2023-09-22 (185 days before) | [the State Department’s page](https://web.archive.org/web/20230922152511/https://www.state.gov/central-america-forward/organizations-within-central-america-forward/) |
-| Banco Cuscatlan | $30 million | no | not found |  |
+| Banco Cuscatlan | $30 million | no | none before the list |  |
 | Corporación AG | $150 million | yes | 2023-09-22 (185 days before) | [the State Department’s page](https://web.archive.org/web/20230922152511/https://www.state.gov/central-america-forward/organizations-within-central-america-forward/) |
 | Ficohsa | $540 million | yes | 2023-08-03 (235 days before) | [the news agency EFE on Infobae, for the $490 million](https://www.infobae.com/america/agencias/2023/08/03/ficohsa-se-une-a-la-iniciativa-de-kamala-harris-para-fomentar-el-desarrollo-en-centroamerica/) |
 | JA (Junior Achievement) Worldwide | $3.6 million | yes | 2023-09-22 (185 days before) | [the State Department’s page](https://web.archive.org/web/20230922152511/https://www.state.gov/central-america-forward/organizations-within-central-america-forward/) |
 | Meta | no sum | yes | 2022-09-26 (546 days before) | [a press release of the Partnership for Central America](https://www.centampartnership.org/press-room/pca-meta-announce-partnership) |
-| Pearson | no sum | no | not found |  |
-| Pantaleon | $42 million | no | not found |  |
-| Conecta | $260 million | no | not found |  |
+| Pearson | no sum | no | none before the list |  |
+| Pantaleon | $42 million | no | none before the list |  |
+| Conecta | $260 million | no | none before the list |  |
 
-Ficohsa’s $540 million are $490 million more in loans and $50 million in digital services. The day is that of the loans.
+Ficohsa’s $540 million are $490 million more in loans and $50 million in digital services. The day is that of the loans. Pantaleon stands on the State Department’s page with another promise: $9.4 million for the first phase of an industrial park on Guatemala’s southern coast. The list’s $42 million is “additional”, so it isn’t counted as old here.
 
 ## The five promises in both papers
 
@@ -37,7 +37,7 @@ Ficohsa’s $540 million are $490 million more in loans and $50 million in digit
 | JA (Junior Achievement) Worldwide | "will commit $3.6 million through an impact consortium" | "JA has committed $3.6 million through an impact consortium" | the same: "over 1,800" on the list, 1,807 on the page. On the page the consortium is for 7,500 women in six countries, 1,807 of them in these three |
 | Meta | "Meta will make a 3-year commitment to train 250,000 youth, entrepreneurs and small business owners in El Salvador, Guatemala, and Honduras by July 2025" | "Meta is pleased to make a 3-year commitment to train 250,000 youth, entrepreneurs and small business owners in El Salvador, Guatemala, and Honduras by July 2025" | the same: also the help for 9,000 women |
 
-[All ten promises](tables/the_promises_in_both_papers.tsv) · [The nine names](tables/the_nine_names.tsv) · [The bank in three papers](tables/the_bank_in_three_papers.tsv)
+[All nine, Ficohsa’s in two parts](tables/the_promises_in_both_papers.tsv) · [The nine names](tables/the_nine_names.tsv) · [The bank in three papers](tables/the_bank_in_three_papers.tsv)
 
 ## Meta, the oldest
 
