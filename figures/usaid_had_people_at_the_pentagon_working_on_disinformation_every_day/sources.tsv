@@ -1,0 +1,7 @@
+file	what it is	address	sha256
+usaid_email_20220511.pdf	USAID Files, publication-030, "New Senior Advisor for Technology and Democracy", May 11, 2022, the PDF	https://www.usaid.gov/files/fwd-new-senior-advisor-for-technology-and-democray-8baeed507f2f.pdf	8baeed507f2fc0bfd587a1a8d8538b14b2456b83c83c38d0300d0bd456cdc82b
+usaid_email_20220511_page1.txt	words of its PDF page 1, machine transcription, read against the picture	https://www.usaid.gov/files/fwd-new-senior-advisor-for-technology-and-democray-8baeed507f2f.pdf	14d1dc91b37d879155a5d953ed28f785fd9bea2179b93137b6b4a66a1599ae97
+usaid_memo_20220214_page17.txt	USAID Files, publication-003, memo of February 14, 2022, words of PDF page 17	https://www.usaid.gov/files/3a-im-on-usaids-response-to-disinformation-across-bureaus-february-22-2022-7d2255cb4195.pdf	018af837a000d63e12d4a548adb8c14687b267d6e6fa0421844ba397365cefff
+usaid_email_20230113.pdf	USAID Files, publication-069, "GDI", January 13, 2023, the PDF	https://www.usaid.gov/files/re-gdi-redacted-16e879d98799.pdf	16e879d9879963d5547f30fc36392d63dfcc2af956d73ddd9e59b6465abd7683
+usaid_email_20230113_page1.txt	words of its PDF page 1	https://www.usaid.gov/files/re-gdi-redacted-16e879d98799.pdf	754a43293ebc8fe957b69e6ae5d65b708339dbcd3d21091f924fb1c67f855ceb
+the_words.tsv	table of this page	tables/the_words.tsv	5cea35d8c7bfffcba89089e99d66e4a9d31f33c1e094cc113a2d23a8ca465269

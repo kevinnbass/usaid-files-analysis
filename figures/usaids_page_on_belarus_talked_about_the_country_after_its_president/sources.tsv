@@ -1,0 +1,9 @@
+file	what it is	date	address	sha256
+the_words.tsv	table	2026-12-30	tables/the_words.tsv	b777403bf0a506f071080f15066afb2cf857f658df65e1535a0e40af4c846d85
+the_award.tsv	table	2026-12-30	tables/the_award.tsv	9abde487a97f5395c58f1a9b27eeea0431a7c3f07996b54a324a743de8a0012a
+committed_by_may_24_2021.tsv	table, from the yearly grant files of USAspending.gov	2026-12-30	tables/committed_by_may_24_2021.tsv	694cba43430c3a918d995f24d83fb837925979e471f8b9b12fd433a58b11b480
+disinformation-activity-data-sheet-b61218963f8b.pdf	USAID Files: Disinformation Activity Data Sheet	May 2021 to March 2022	https://www.usaid.gov/files/disinformation-activity-data-sheet-b61218963f8b.pdf	b61218963f8b03f2f3b0137065096992aa7cec112d38c0b842b7245971e95e42
+re-proposed-sudan-training-participants-2ba49dc5bedd.pdf	USAID Files: Re: Proposed Sudan Training Participants	October 16 to 19, 2022	https://www.usaid.gov/files/re-proposed-sudan-training-participants-2ba49dc5bedd.pdf	2ba49dc5bedd757aacc10ee457193abb8c5ca4d9d85eba31c24d17778077ae28
+consolidated-q-a-a8cbdb8346b0.pdf	USAID Files: Consolidated Q&A, a draft	no date	https://www.usaid.gov/files/consolidated-q-a-a8cbdb8346b0.pdf	a8cbdb8346b0e8700b676bdc1b48b3c519d782b27dbb58e305ea4bcf734fefb3
+draft_answers_page12.txt	page 12 of the Consolidated Q&A, a scan, read into text by an AI model	no date	https://www.usaid.gov/files/consolidated-q-a-a8cbdb8346b0.pdf	d18288ba654b28c4c262a1108786d2d9afe583a53d5eb6d5a63ba75285e62e0b
+usaspending_award_72011319LA00001.json	USAspending.gov, the award	read 2026-12-30	https://api.usaspending.gov/api/v2/awards/ASST_NON_72011319LA00001_072/	d0c7bd70b061b4729538bcf0fa7a51023f28510b8085e49c92c945542135d258
