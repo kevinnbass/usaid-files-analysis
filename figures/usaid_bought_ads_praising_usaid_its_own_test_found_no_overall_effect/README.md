@@ -2,6 +2,12 @@
 
 ![Four panels. At the top, a cut-out of USAID's slide with "No overall effect." marked. Below it, a cut-out of the talk written for Samantha Power with "just two weeks" and "83 percent increase in people" marked. Then four bars by day: the first survey, the test, the second survey, and the ads for the millions, which begin after the second survey is over. At the bottom, USAID's own words on a constant drumbeat, from the slides and from the final report.](CARD.png)
 
+**A second card, one point only:**
+
+![USAID bought ads praising USAID. Its own test found "No overall effect"](CARD__v2.png)
+
+[That card in words](ALT__v2.txt). Draw it again: `python build/bigcard.py build/card_v2.json CARD__v2.png`.
+
 [The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [430 px](preview430.png) · [1000 px](preview1000.png)
 
 In 2022 and 2023 USAID paid for ads in Kenya about its work there. The goal on its slide: "Launch and test a digital ad campaign to raise awareness of USAID's water, food security, and nutrition in Kenya and improve public perception of U.S. assistance to Kenya." ([page 3](https://www.usaid.gov/files/IRC%20Kenya%20Ad%20Pilot%20Debrief%20-%20Presentation%20Version%20for%20Interagency.pdf))

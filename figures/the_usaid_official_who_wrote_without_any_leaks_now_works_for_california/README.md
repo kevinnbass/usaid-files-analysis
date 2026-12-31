@@ -2,6 +2,12 @@
 
 ![Vera Zakem’s words day by day, from August 2022 to December 2022, with the midterm elections as a green line and a cut-out of the e-mail of October 7, 2022. Below it the marked paragraph of a memo of December 15, 2023, the words to House staff of January 12, 2024, the presidential election as a second green line, and the job in California of February 13, 2025.](CARD.png)
 
+**A second card, one point only:**
+
+![USAID's disinformation official: "get through the midterms without any leaks!"](CARD__v2.png)
+
+[That card in words](ALT__v2.txt). Draw it again: `python build/bigcard.py build/card_v2.json CARD__v2.png`.
+
 [The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [430 px](preview430.png) · [1000 px](preview1000.png)
 
 On October 6, 2022, a month before the midterm elections, the White House science office sent USAID a link to a news story, with a note: "DHS, CISA, and NSF projects on misinformation correction are receiving negative social media attention. Link below to the original article (which NSF notes that it contains misinformation)." The next morning Vera Zakem, who was setting up USAID’s council on disinformation, wrote to her colleagues: "I think the biggest issue as we saw with DHS is how this issue is playing out on the right leading to US elections. This only confirms the point that we need to get through the midterms without any leaks!"
